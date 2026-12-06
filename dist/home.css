@@ -91,6 +91,7 @@ body[data-view="home"]{overflow:hidden}
 .home-features{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(6px,1.2svh,12px) 12px}
 .home-features h2{font-size:clamp(18px,min(2vw,3.5svh),27px);font-weight:750;line-height:1.3;letter-spacing:-.02em}
 .home-feature-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--home-feature-gap)}
+.home-project-source{grid-column:1/-1;justify-self:end;font-size:13px}
 .home-feature-card{position:relative;display:block;min-width:0;overflow:hidden;border:1px solid #3f5863;border-radius:10px;background:#111b21;color:#edf4f7}
 .home-feature-card:hover{border-color:#69e6f7}
 .home-feature-preview{position:relative;display:grid;place-items:center;height:clamp(58px,16svh,147px);overflow:hidden;background:#14222a}

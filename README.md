@@ -22,7 +22,7 @@ Counts below reflect the catalog on 2026-12-06; run `python -m motionlab stats` 
 | References | 1,245 | Reviewed examples, libraries, tools, case studies and learning resources |
 <!-- motionlab:catalog-summary:end -->
 
-[Explore Motion Lab](https://motion-lab.jtech-co.workers.dev/) · [Browse the data repository](https://motion-lab.jtech-co.workers.dev/repository)
+[Explore Motion Lab](https://motion-lab.jtech-co.workers.dev/) · [Browse the data repository](https://motion-lab.jtech-co.workers.dev/repository) · [GitHub source (Protocol314)](https://github.com/Protocol314/Motion-Lab)
 
 ## Quick start
 

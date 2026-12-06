@@ -22,7 +22,7 @@
 | 레퍼런스 | 1,245 | 검토한 예제, 라이브러리, 도구, 사례 연구, 학습 자료 |
 <!-- motionlab:catalog-summary:end -->
 
-[Motion Lab 열기](https://motion-lab.jtech-co.workers.dev/) · [데이터 저장소 탐색](https://motion-lab.jtech-co.workers.dev/repository)
+[Motion Lab 열기](https://motion-lab.jtech-co.workers.dev/) · [데이터 저장소 탐색](https://motion-lab.jtech-co.workers.dev/repository) · [GitHub 소스 (Protocol314)](https://github.com/Protocol314/Motion-Lab)
 
 ## 빠른 시작
 
