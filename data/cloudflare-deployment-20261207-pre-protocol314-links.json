@@ -1,0 +1,161 @@
+{
+  "version": 25,
+  "verifiedAt": "2026-12-06T15:01:35+00:00",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "a25fc313-6b6c-417d-ae92-693b520101f8",
+    "sourceCommitBeforeDeployment": "ceeeea4449ace3c08ef30325ce9b249471c72712",
+    "databaseName": "motion-lab-ee23edde8ded",
+    "databaseId": "14b0082d-5968-4346-b4d9-4dec01c7fc03",
+    "databaseBytes": 82550784,
+    "databaseQuickCheck": "ok (remote D1)",
+    "databaseUpdateMode": "new-database-full-seed-cloudflare-import-api",
+    "databaseSeedCatalogSha256": "ee23edde8dedf5aff2f1a396a402348d33ab074456c99651fdcde35722db3043",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1731,
+    "uploadedChangedAssetFiles": 42,
+    "sqlSha256": "72534afdb17b9af7808d756d3df2bf72c1500d0a01fc228f49947f4452346579",
+    "stageManifestSha256": "bc526e2fee280c2e7739178eecf08bd4f7f10adcc98e35671d9b17917bfd9da5",
+    "productionDeploymentId": "6e3eb9ff-0280-429b-8c7f-e719912c2b12",
+    "deployedAt": "2026-12-06T14:59:39.875291Z",
+    "trafficPercentage": 100
+  },
+  "previousDeployment": {
+    "workerVersionId": "56099f0f-178f-4c39-9f4f-99db2b79425c",
+    "productionDeploymentId": "92b35df7-021d-434f-98b7-6e3b20f4aac7",
+    "databaseName": "motion-lab-679b04b4da94",
+    "databaseId": "c16f03ee-1189-4a8c-8bf8-8a0658c08b79",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261206-pre-obsidianui.json",
+    "fullRecordSha256": "80ada624e60bf070120ac1863ad1fb4b745cc8244cc45791ab2bde78377f6676"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md",
+    "getdesignLinkReferences": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&type=design-system&q=getdesign",
+    "getdesignLinkSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&asset_type=design-system&q=getdesign&limit=100",
+    "favicon": "https://motion-lab.jtech-co.workers.dev/favicon.ico",
+    "faviconVersioned": "https://motion-lab.jtech-co.workers.dev/dist/favicon.ico?v=3850bbceae1a1029",
+    "obsidianUISearch": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&q=ObsidianUI",
+    "obsidianUIIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&q=ObsidianUI&limit=30",
+    "homepageStats": "https://motion-lab.jtech-co.workers.dev/dist/catalog-stats.json"
+  },
+  "catalog": {
+    "total": 13953,
+    "motion": 4170,
+    "design": 8538,
+    "references": 1245,
+    "designSystems": 84,
+    "sourceProjects": 356,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 151937206,
+    "sha256": "ee23edde8dedf5aff2f1a396a402348d33ab074456c99651fdcde35722db3043",
+    "updatedAt": "2026-12-06",
+    "getdesignPublicLinkReferences": 26,
+    "obsidianUIReferences": 13
+  },
+  "verification": {
+    "remoteD1": {
+      "records": 13953,
+      "refs": 1245,
+      "nonpublic": 0,
+      "indexed": 13953,
+      "aliases": 243,
+      "quickCheck": "ok",
+      "obsidianUIFtsMatches": 13
+    },
+    "catalogTransfer": {
+      "rawBytes": "matched",
+      "sha256": "matched",
+      "etagAnd304": "passed"
+    },
+    "obsidianUISearchAndDetails": {
+      "matches": 13,
+      "matchesLocalSQLite": true,
+      "ids": [
+        "ref-obsidianui-active-sessions",
+        "ref-obsidianui-analytics-dashboard",
+        "ref-obsidianui-art-gallery",
+        "ref-obsidianui-dashboard-shell",
+        "ref-obsidianui-discover-button",
+        "ref-obsidianui-draggable-marquee",
+        "ref-obsidianui-flip-text",
+        "ref-obsidianui-hover-img",
+        "ref-obsidianui-parallax-slider",
+        "ref-obsidianui-split-showcase",
+        "ref-obsidianui-status-bars",
+        "ref-obsidianui-text-stream",
+        "ref-obsidianui-v-prism"
+      ]
+    },
+    "staticFilesCompared": [
+      "index.html",
+      "home.js",
+      "catalog-stats.json",
+      "catalog-index.json",
+      "llms.txt"
+    ],
+    "homepageChart": {
+      "checkedInBrowser": true,
+      "ready": true,
+      "total": 13953,
+      "motion": {
+        "count": 4170,
+        "share": "29.9%"
+      },
+      "design": {
+        "count": 8538,
+        "share": "61.2%"
+      },
+      "references": {
+        "count": 1245,
+        "share": "8.9%"
+      }
+    },
+    "readme": {
+      "files": [
+        "README.md",
+        "README-KO.md",
+        "docs/assets/catalog-composition.svg"
+      ],
+      "matchesLocalCatalog": true,
+      "remoteRepositoryStatus": 404
+    },
+    "originProtections": {
+      "privatePathsReturned404": [
+        "/.env",
+        "/.git/config",
+        "/wrangler.jsonc",
+        "/backup.sql",
+        "/data/catalog.json",
+        "/__bulk/"
+      ],
+      "httpStaticRedirect": true,
+      "securityHeaders": true
+    },
+    "tests": {
+      "cloudflareWorkerChecksPassed": 25,
+      "readmeTestsPassed": 6
+    }
+  },
+  "reviewEvidence": "data/upstream/obsidianui/reference-manifest.json",
+  "stageEvidence": ".review-evidence/obsidianui-release-20261206/stage-manifest.json",
+  "publishedReferenceManifests": [
+    "data/design-diversity-reference-items.json",
+    "data/refresh-20261130-reference-items.json",
+    "data/3dtextures-followup-20261130-reference-items.json",
+    "data/obsidianui-reference-items.json"
+  ],
+  "gitPushPerformed": false
+}
