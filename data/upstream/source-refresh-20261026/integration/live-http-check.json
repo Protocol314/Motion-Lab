@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "startedAt": "2026-10-26T23:09:58.316822+00:00",
+  "baseUrl": "https://motion-lab.jtech-co.workers.dev",
+  "catalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+  "status": "passed",
+  "checks": [
+    {
+      "path": "/",
+      "method": "GET",
+      "status": 307,
+      "securityHeaders": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsedSeconds": 0.524,
+      "correctLocation": true
+    },
+    {
+      "path": "/api/stats",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 2475,
+      "sha256": "1a4f40a6801fdf939f52f5978b618c6923986e52d4be1d0e3b4326f52e3bd64d",
+      "elapsedSeconds": 0.631,
+      "exactLocalObject": true,
+      "total": 13418
+    },
+    {
+      "path": "/api/items/refresh-meteocons-mostly-clear-day",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 8428,
+      "sha256": "5736f5d3017963f4a00f920dd59eb38aba6b3a4755be2c74584558df5d113050",
+      "elapsedSeconds": 0.642,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=refresh-meteocons-mostly-clear-day&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 6983,
+      "sha256": "08a448ed873af98f9340d4a8f6d1426937e06741083aece32317f0ed42f51e69",
+      "elapsedSeconds": 0.764,
+      "sampleCanonicalFound": "refresh-meteocons-mostly-clear-day"
+    },
+    {
+      "path": "/api/items/refresh-20261026-material-ambientcg-bricks106a",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 33218,
+      "sha256": "50851377ccc31c6cf1e018aa8b4f3328f3323669cbedd5c53ee30135b549fa30",
+      "elapsedSeconds": 0.628,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-material-ambientcg-bricks106a&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 727,
+      "sha256": "c72a0732ac0d6ae1d5ec3238ce1618beab58efdee28fb109c549895c1e2c68d1",
+      "elapsedSeconds": 0.778,
+      "sampleCanonicalFound": "refresh-20261026-material-ambientcg-bricks106a"
+    },
+    {
+      "path": "/api/items/refresh-20261026-material-ambientcg-bricks106b",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 10787,
+      "sha256": "979984ef76586b55d7d7b96c69c28408932f8989b533742c949d1e6fcbe8e46e",
+      "elapsedSeconds": 0.78,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": true
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-material-ambientcg-bricks106b&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 727,
+      "sha256": "c72a0732ac0d6ae1d5ec3238ce1618beab58efdee28fb109c549895c1e2c68d1",
+      "elapsedSeconds": 0.753,
+      "sampleCanonicalFound": "refresh-20261026-material-ambientcg-bricks106a"
+    },
+    {
+      "path": "/api/items/refresh-20261026-openmoji-1fa8b",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 32669,
+      "sha256": "0e5efa2797836b08f36ab114bd1b7404e572d6497f971b592ac335ce5d56fbb2",
+      "elapsedSeconds": 0.638,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-openmoji-1fa8b&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 621,
+      "sha256": "011834b6078821d386bdce5078c84827fd448684e67f0d0990a1b4ee51bb1683",
+      "elapsedSeconds": 0.681,
+      "sampleCanonicalFound": "refresh-20261026-openmoji-1fa8b"
+    },
+    {
+      "path": "/api/items/refresh20261026-nxui-area-chart",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 12786,
+      "sha256": "a2bb851df0ae3c394d63c18bc186c6dc7ff0bd875c5e7bd98ccf2068ab32bd09",
+      "elapsedSeconds": 0.606,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=refresh20261026-nxui-area-chart&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 719,
+      "sha256": "d9e9fa98cb4449ce11e120f785109585c7e7f1ed677b58a94d9c07aca0b5160e",
+      "elapsedSeconds": 0.684,
+      "sampleCanonicalFound": "refresh20261026-nxui-area-chart"
+    },
+    {
+      "path": "/api/items/ref-refresh20261026-aceternity-gravity-trail",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 8360,
+      "sha256": "eea6fc29d0570f2b518a98b62d0615bec6e333ed217dcd11937c2da8890fe3ee",
+      "elapsedSeconds": 0.67,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=ref-refresh20261026-aceternity-gravity-trail&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 895,
+      "sha256": "679460d3c796e221ad644a24c0adcb0fa76ca3b5bb36ff575315822a98d15f38",
+      "elapsedSeconds": 0.726,
+      "sampleCanonicalFound": "ref-refresh20261026-aceternity-gravity-trail"
+    },
+    {
+      "path": "/api/items/discovery-motion-018-datamosh",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 35263,
+      "sha256": "f01c77509ea5b153b7ca0f76369ca6241484e2fa4860db4a153ba61380f49431",
+      "elapsedSeconds": 0.621,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=discovery-motion-018-datamosh&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 656,
+      "sha256": "f02ffc44a98bde152ffbf6040a479d6234982bf795c9fd8948903d2c70b97b05",
+      "elapsedSeconds": 0.737,
+      "sampleCanonicalFound": "discovery-motion-018-datamosh"
+    },
+    {
+      "path": "/api/items/expansion12-openmoji-e1d3",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 27220,
+      "sha256": "8a8616f9a62baf63cd9191903fb0db6f47b906b9b6c76e83ae8c9f6e278d6066",
+      "elapsedSeconds": 0.667,
+      "exactSourceAndFullNotice": true,
+      "aliasPreserved": false
+    },
+    {
+      "path": "/api/search-index?q=expansion12-openmoji-e1d3&limit=12",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 603,
+      "sha256": "3954de03ddbab62ed5e501295bd692afa226a4e1d8ef7098762f2464dd5cc0d9",
+      "elapsedSeconds": 0.726,
+      "sampleCanonicalFound": "expansion12-openmoji-e1d3"
+    },
+    {
+      "path": "/api/items/ref-mostros",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 26,
+      "sha256": "51cf40465b3b0676b041bd552d3e555f11c146e15ae3d67d98bb8fabe96da9b7",
+      "elapsedSeconds": 0.683
+    },
+    {
+      "path": "/dist/index.html",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 12334,
+      "sha256": "b3b6e21a5787b733b3d8272fd411632c047f6da0f534dd029ec810adef0c6bcf",
+      "elapsedSeconds": 0.642,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/library.html",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 8119,
+      "sha256": "c40e6c53e76604ce2872078f2b881a4691077d8a3928f2bdd3f5fe0426d742a2",
+      "elapsedSeconds": 0.58,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/app.js",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 95654,
+      "sha256": "903ecbdef81b5d4ae24782a379317ef99e61553028e314d263da69a98353885b",
+      "elapsedSeconds": 0.869,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/preview.js",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 57052,
+      "sha256": "c3d8405dd7d24b0777ebe54686319a60ca4aafc5fa7d4a495fb3a90932054b01",
+      "elapsedSeconds": 0.673,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/preview.css",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 4714,
+      "sha256": "08c1a40752d28873b523d92619cbc3b721c074b0723a59af7892d7c7d587cce6",
+      "elapsedSeconds": 0.639,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/home.js",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 30929,
+      "sha256": "2fac8c9f170ede41ded7d830c04f44a15dd1f5df42f7e7b7f5ac766d72d6381e",
+      "elapsedSeconds": 0.694,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/home.css",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 12039,
+      "sha256": "7e1cce346ae4dad96d620be775c3b5f1720a00e136b1d8e5f9e46da4beeaaffc",
+      "elapsedSeconds": 0.537,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/catalog-stats.json",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 2523,
+      "sha256": "bc6fba8b7b4a0bd3c1b4a31a6b8e73299110346e48870bb6a1d1b2d8b8f5ddb1",
+      "elapsedSeconds": 0.584,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/catalog-aliases.json",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 16793,
+      "sha256": "677b8549e0685eefe1b00c4e5b7c9347d00b375d91e00b15d357efe4fddcb624",
+      "elapsedSeconds": 0.647,
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/dist/assets/materials/refresh-20261026-material-ambientcg-bricks106a.jpg",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 334496,
+      "sha256": "2834be5d024d8db839c665e4f188e318fea15bf62cff92cdfbc0d94866b2056f",
+      "elapsedSeconds": 1.0,
+      "exactImageBytes": true
+    },
+    {
+      "path": "/dist/assets/materials/refresh-20261026-material-ambientcg-bricks106b.jpg",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 345497,
+      "sha256": "44f199adc61cbdea042015422cbfdc6457edaac00dca7e0aae040c6e9b02d27b",
+      "elapsedSeconds": 1.133,
+      "exactImageBytes": true
+    },
+    {
+      "path": "/.env",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.498
+    },
+    {
+      "path": "/.git/config",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.499
+    },
+    {
+      "path": "/data/motionlab.sqlite",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.469
+    },
+    {
+      "path": "/scripts/build.py",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.457
+    },
+    {
+      "path": "/.review-evidence/d1-rollback-1ecffae1040a-20261027.zip",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.476
+    },
+    {
+      "path": "/_cloudflare/catalog.sql",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.578
+    },
+    {
+      "path": "/cloudflare/worker.mjs",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.477
+    },
+    {
+      "path": "/__bulk/anything/0.bin",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.456
+    },
+    {
+      "path": "/api/search?limit=101",
+      "method": "GET",
+      "status": 400,
+      "securityHeaders": true,
+      "bytes": 37,
+      "sha256": "96f4b01805057c6fb70edf4f40f702a189333dd5e729b937393365707def7edf",
+      "elapsedSeconds": 0.446
+    },
+    {
+      "path": "/api/search",
+      "method": "POST",
+      "status": 405,
+      "securityHeaders": true,
+      "bytes": 29,
+      "sha256": "00d320dee17f2422e0f182faf265a26ff0b1b2307d2ea177ef2a68f95184bf4b",
+      "elapsedSeconds": 0.468,
+      "correctAllowHeader": true
+    },
+    {
+      "path": "/api/items/nonexistent-source-refresh-verification",
+      "method": "GET",
+      "status": 404,
+      "securityHeaders": true,
+      "bytes": 26,
+      "sha256": "51cf40465b3b0676b041bd552d3e555f11c146e15ae3d67d98bb8fabe96da9b7",
+      "elapsedSeconds": 0.719
+    },
+    {
+      "path": "/dist/catalog.json",
+      "method": "HEAD",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsedSeconds": 0.471,
+      "expectedContentLength": 145646308,
+      "expectedEtag": true
+    },
+    {
+      "path": "/dist/catalog.json",
+      "method": "GET",
+      "status": 304,
+      "securityHeaders": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsedSeconds": 0.495,
+      "conditionalEtagVerified": true
+    },
+    {
+      "path": "/dist/catalog.json",
+      "method": "GET",
+      "status": 200,
+      "securityHeaders": true,
+      "bytes": 145646308,
+      "sha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+      "elapsedSeconds": 8.241,
+      "exactLocalBytes": true
+    }
+  ],
+  "sequentialRequests": true,
+  "maximumConcurrentRequests": 1,
+  "renderedMotions": 0,
+  "originalJavaScriptExecuted": false,
+  "githubPushPerformed": false,
+  "streamBufferBytes": 1048576,
+  "responseLimits": {
+    "apiBytes": 8388608,
+    "individualStaticBytes": 26214400,
+    "cumulativeStaticBytes": 83886080,
+    "socketTimeoutSeconds": 30,
+    "requestDeadlineSeconds": 60
+  },
+  "scope": "Public HTTP/API object and byte equality; browser appearance/playback is verified separately.",
+  "completedAt": "2026-10-26T23:10:34.224735+00:00",
+  "requests": 44,
+  "staticBytesRead": 920150,
+  "fullCatalog": {
+    "bytes": 145646308,
+    "sha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86"
+  }
+}

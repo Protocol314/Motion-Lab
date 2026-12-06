@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-11-04",
+  "method": "Read-only baseline/current SQLite payloads, streamed static catalog and authoritative current imports/manifests; no source execution or rendering.",
+  "status": "pass",
+  "baselineDatabaseSha256": "bb5e3002e82df59e47216d0409ea9cf123ac79925e58a45270f0e7b3d0fd5bea",
+  "baselineDatabaseMatchesSavedReceipt": true,
+  "currentDatabaseSha256": "03c6d0cb02187058c9f54cfc457e4b1e5162cf81dd0813bcc0d410ca07ce12d0",
+  "currentCatalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+  "counts": {
+    "baseline": 13461,
+    "current": 13461
+  },
+  "aliases": {
+    "baseline": 243,
+    "current": 243,
+    "allRowsExactlyUnchanged": true,
+    "staticJsonMapsMatch": true
+  },
+  "scope": {
+    "targets": 56,
+    "allowedPatched": 26,
+    "actuallyChanged": 26,
+    "unchangedCatalogRecords": 13435,
+    "unchangedOutside56": 13405,
+    "unchangedWithin56": 30,
+    "all56StoredCodeLicenseAndIdentityInvariant": true
+  },
+  "verification": {
+    "baselineSnapshotEqualsBaselineSqlite": true,
+    "staticCatalogItemsCompared": 13461,
+    "genericStaticRecordValidationCount": 13461,
+    "rootBoundSourceReviewsValidated": 38,
+    "currentImportedTargetsMatched": 56,
+    "currentTargetManifestEntriesVerified": 45,
+    "all56DerivedAnalysisChecked": true,
+    "changedAnalysisSearchAndFacetsDeterministic": true,
+    "untouchedSearchAndFacetsUnchanged": true,
+    "quickCheck": [
+      [
+        "ok"
+      ]
+    ]
+  },
+  "changedRecords": [
+    {
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "changedPaths": [
+        "analysis.evidence.summaryEN",
+        "analysis.evidence.summaryKO",
+        "analysis.preview.limitations",
+        "description",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.evidence.summaryKO",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "changedPaths": [
+        "analysis.effects",
+        "analysis.preview.limitations",
+        "analysis.techniques",
+        "sourceReview.classification.effects",
+        "sourceReview.classification.techniques",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-framefields-swarm3d-pipeline",
+      "changedPaths": [
+        "analysis.preview.limitations",
+        "analysis.techniques",
+        "sourceReview.classification.techniques",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-accordion",
+      "changedPaths": [
+        "analysis.effects",
+        "sourceReview.classification.effects",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-bloomdissolve",
+      "changedPaths": [
+        "analysis.effects",
+        "analysis.evidence.summaryEN",
+        "analysis.evidence.summaryKO",
+        "description",
+        "sourceReview.classification.effects",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.evidence.summaryKO",
+        "sourceReview.preview.code",
+        "tags",
+        "title",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-bokehdissolve",
+      "changedPaths": [
+        "sourceReview.preview.code",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-brushwipe",
+      "changedPaths": [
+        "sourceReview.preview.code",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-cylinderroll",
+      "changedPaths": [
+        "sourceReview.preview.code",
+        "title",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-flamewipe",
+      "changedPaths": [
+        "analysis.components",
+        "analysis.effects",
+        "analysis.techniques",
+        "sourceReview.classification.components",
+        "sourceReview.classification.effects",
+        "sourceReview.classification.techniques",
+        "sourceReview.preview.code",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-halftone",
+      "changedPaths": [
+        "analysis.evidence.summaryEN",
+        "analysis.evidence.summaryKO",
+        "description",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.evidence.summaryKO",
+        "sourceReview.preview.code",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-inkbleed",
+      "changedPaths": [
+        "analysis.techniques",
+        "sourceReview.classification.techniques",
+        "sourceReview.preview.code",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lightrays",
+      "changedPaths": [
+        "analysis.effects",
+        "analysis.evidence.summaryEN",
+        "analysis.evidence.summaryKO",
+        "description",
+        "sourceReview.classification.effects",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.evidence.summaryKO",
+        "sourceReview.preview.code",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-pixelstretch",
+      "changedPaths": [
+        "analysis.components",
+        "sourceReview.classification.components",
+        "sourceReview.preview.code",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-puzzle",
+      "changedPaths": [
+        "analysis.effects",
+        "analysis.evidence.summaryEN",
+        "analysis.evidence.summaryKO",
+        "description",
+        "sourceReview.classification.effects",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.evidence.summaryKO",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-smokedissolve",
+      "changedPaths": [
+        "analysis.techniques",
+        "sourceReview.classification.techniques",
+        "sourceReview.preview.code",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "changedPaths": [
+        "analysis.evidence.summaryEN",
+        "analysis.preview.limitations",
+        "description",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-kansei-particle-sdf-flow",
+      "changedPaths": [
+        "analysis.evidence.summaryEN",
+        "analysis.preview.limitations",
+        "description",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "changedPaths": [
+        "analysis.evidence.signals",
+        "analysis.preview.limitations",
+        "sourceReview.dependencies",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-motion-fx-mural",
+      "changedPaths": [
+        "analysis.effects",
+        "analysis.evidence.signals",
+        "analysis.preview.limitations",
+        "analysis.techniques",
+        "sourceReview.classification.effects",
+        "sourceReview.classification.techniques",
+        "sourceReview.dependencies",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-pixelfx-chain-lightning",
+      "changedPaths": [
+        "analysis.preview.limitations",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-pixelfx-egg-hatch",
+      "changedPaths": [
+        "analysis.preview.limitations",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-pixelfx-health-bar-hit",
+      "changedPaths": [
+        "analysis.preview.limitations",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "changedPaths": [
+        "analysis.evidence.signals",
+        "analysis.evidence.summaryEN",
+        "analysis.evidence.summaryKO",
+        "analysis.preview.limitations",
+        "description",
+        "sourceReview.dependencies",
+        "sourceReview.evidence.summaryEN",
+        "sourceReview.evidence.summaryKO",
+        "sourceReview.limitations",
+        "sourceReview.preview.code",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261103",
+      "changedPaths": [
+        "analysis.evidence.signals",
+        "analysis.techniques",
+        "sourceReview.classification.techniques",
+        "sourceReview.dependencies",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "changedPaths": [
+        "analysis.effects",
+        "analysis.preview.limitations",
+        "sourceReview.classification.effects",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "tags",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "refresh-20261103-spektral-fragment",
+      "changedPaths": [
+        "analysis.evidence.signals",
+        "analysis.preview.limitations",
+        "sourceReview.limitations",
+        "sourceReview.preview.code",
+        "sourceReview.preview.limitations",
+        "verifiedAt"
+      ]
+    }
+  ],
+  "exceptions": [],
+  "originalProgramsExecuted": false,
+  "browserOrMotionExecuted": false,
+  "authoritativeInputsMutated": false,
+  "fullInputReceiptSha256": "d7feaca3c6aa82310843d18ba1bf49225e3bcbbe31d1226fdefc32d7072044be",
+  "targetSourceInvariantsPreservedIn": "data/preview-review-november-20261104.json records[].source"
+}

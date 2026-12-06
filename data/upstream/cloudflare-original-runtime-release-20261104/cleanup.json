@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "status": "complete",
+  "startedAt": "2026-11-03T18:37:50.332581+00:00",
+  "scope": "Only fixed private remaining-runtime audit and exactly owned current Cloudflare staging; no global caches or Wrangler state.",
+  "operatorAssertions": {
+    "explicitApply": true,
+    "allReviewRuntimesAndWritersStopped": true
+  },
+  "cloudflareRemoteMutations": 0,
+  "githubPushes": 0,
+  "staging": {
+    "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+    "manifestSha256": "12eac861ab41f41e7f60c75b331c56d450f83affc67ef07a5710dbb090d47079",
+    "counts": {
+      "sourceFiles": 1662,
+      "assetFiles": 1704,
+      "items": 13461,
+      "aliases": 243,
+      "bulkRoutes": 5,
+      "bulkParts": 44
+    },
+    "files": 1706,
+    "bytes": 1069925540,
+    "allOwnedPathsAndHashesVerifiedBeforeRemoval": true
+  },
+  "archive": {
+    "path": ".review-evidence/remaining-runtime-review-20261104.zip",
+    "sha256": "ed8d199ef3189f47ff32224a32af5fb3ed5b596fae1cee05862ad1a2b2c14ec4",
+    "bytes": 5059844,
+    "manifestSha256": "e5f9663e084f32a2cbdbf276d7a079bca4c99da74311d4ca7ab0f8fc69757b80",
+    "memberRule": "objects/<sha256 first 2>/<sha256>",
+    "fileIndexColumns": [
+      "originalPath",
+      "sha256",
+      "bytes"
+    ],
+    "originalFileCount": 294,
+    "originalBytes": 14483926,
+    "uniqueObjects": 275,
+    "uniqueObjectBytes": 14176917,
+    "everyObjectReadBackAndSha256Verified": true,
+    "scope": {
+      "remainingOriginalRuntimeReview20261104": true,
+      "allPrivateAuditBytesRetained": true,
+      "stagingOwnershipManifestRetained": true,
+      "rawReproducibleAssetsAndSqlNotDuplicated": true,
+      "oneShotReviewAndCleanupHelpersRetired": true
+    }
+  },
+  "evidenceIndex": {
+    "path": "data/review-evidence-index.json",
+    "sha256": "3c258b73dbcc87006e761e3d4edeb2627eaf5d10d0533d1d59ffa7041737ed53",
+    "bytes": 3562030,
+    "growthBytes": 45990
+  },
+  "completedAt": "2026-11-03T18:38:49.417010+00:00",
+  "removedFiles": 2008,
+  "removedLooseBytes": 1084470862,
+  "archiveReadbackVerified": true,
+  "auditOriginalsRemovedOnlyAfterVerification": true,
+  "allProtectedFilesUnchangedAfterCleanup": true,
+  "protectedFilesChecked": 11,
+  "preserved": {
+    "currentCatalogSqliteDistAndBuildInputs": true,
+    "acceptedUpstreamOriginalsAndLicenses": true,
+    "rebuildAndExpansionTools": true,
+    "historicalArchives": true,
+    "nodeModules": true,
+    "wranglerStateAndGlobalCaches": true,
+    "cloudflareResources": true
+  },
+  "regenerationCommand": "python -B -X utf8 scripts/build_cloudflare.py",
+  "netReclaimedBytes": 1079365028,
+  "emptyWranglerDirectoryRemoved": true,
+  "remainingTemporaryBrowserContext": "A temporary browser-generated404 error tab was blocked from explicit closure by URL policy; it contains no original motion/private reviewer and uses the normal automatic end-of-turn tab cleanup. All source runtimes, private server and successful live QA tab were explicitly closed.",
+  "compiledPythonCacheCleanup": {
+    "files": [
+      {
+        "path": "motionlab/__pycache__/__init__.cpython-314.pyc",
+        "bytes": 280,
+        "regeneratesFrom": "motionlab/__init__.py",
+        "sourceSha256": "e431fbe013fe829cb2800d2774cd50651484e225f180c204e94987e321f0b000"
+      },
+      {
+        "path": "motionlab/__pycache__/__main__.cpython-314.pyc",
+        "bytes": 11495,
+        "regeneratesFrom": "motionlab/__main__.py",
+        "sourceSha256": "e0c12ca49916a00ab4b49ec8e379ce41da41aa1f457613b1e427769a80f4ec6a"
+      },
+      {
+        "path": "motionlab/__pycache__/analysis_schema.cpython-314.pyc",
+        "bytes": 1317,
+        "regeneratesFrom": "motionlab/analysis_schema.py",
+        "sourceSha256": "ec7c565e0f5afeac5579892dd976b80f03ba2ddc2d15bf7f448cad0380a05cbb"
+      },
+      {
+        "path": "motionlab/__pycache__/catalog.cpython-314.pyc",
+        "bytes": 13418,
+        "regeneratesFrom": "motionlab/catalog.py",
+        "sourceSha256": "9e5d86c2839866c409d5bb874880c685898aea69ff46e7c2087ae09e526071d3"
+      },
+      {
+        "path": "motionlab/__pycache__/mcp.cpython-314.pyc",
+        "bytes": 11140,
+        "regeneratesFrom": "motionlab/mcp.py",
+        "sourceSha256": "dbcdb400e2eb33274b4bf0b7bb0c8be0dee31327c4c7c9deb26de4a7501b1fd4"
+      },
+      {
+        "path": "motionlab/__pycache__/payload_codec.cpython-314.pyc",
+        "bytes": 4753,
+        "regeneratesFrom": "motionlab/payload_codec.py",
+        "sourceSha256": "3871de0db9c55c52cf354460844e77ed86bb7567da80864f07457992c753b6b3"
+      },
+      {
+        "path": "motionlab/__pycache__/server.cpython-314.pyc",
+        "bytes": 14542,
+        "regeneratesFrom": "motionlab/server.py",
+        "sourceSha256": "18c6fd76002837aa3d57b7aa6f53834f60edafe3d29ee8dfee940c1bf56669c5"
+      },
+      {
+        "path": "motionlab/__pycache__/validation.cpython-314.pyc",
+        "bytes": 4451,
+        "regeneratesFrom": "motionlab/validation.py",
+        "sourceSha256": "901d883b3b61656faba98c5975d4d982bb40f9bb04fcec0fb88a5a6346f19073"
+      }
+    ],
+    "bytes": 61396,
+    "rebuildableCacheNotArchived": true
+  }
+}

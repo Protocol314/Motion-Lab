@@ -1,0 +1,1477 @@
+{
+  "version": 1,
+  "status": "verified",
+  "draft": false,
+  "draftedAt": "2026-11-03T17:29:33.907971+00:00",
+  "timezone": "Asia/Seoul",
+  "scope": {
+    "reason": "The12previously host-dependent original programs remaining after the56item preview review.",
+    "ids": [
+      "refresh-20261103-kansei-distance-fog",
+      "refresh-20261103-kansei-screen-space-glass",
+      "refresh-20261103-kansei-particle-sdf-flow",
+      "refresh-20261103-rikiya-20261027",
+      "refresh-20261103-rikiya-20261103",
+      "refresh-20261103-motion-fx-chrome-type",
+      "refresh-20261103-motion-fx-mural",
+      "refresh-20261103-framefields-swarm3d-pipeline",
+      "refresh-20261103-spektral-fragment",
+      "refresh-20261103-shaders-jpeg-block-compute",
+      "refresh-20261026-framefields-focus-zoom",
+      "refresh-20261026-motion-fx-lab-clear-drink-sequence"
+    ],
+    "count": 12,
+    "baselineCommit": "571bc327",
+    "catalogSha256AtScopeCapture": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a"
+  },
+  "summary": {
+    "nativeProgramExecutedSuccessful": 12,
+    "nativeOrAdapterVerificationComplete": 12,
+    "pending": 0,
+    "pendingIds": [],
+    "all12Complete": true,
+    "originalFullPresetVerified": 0,
+    "sourceAndFullNoticesPreserved": 12,
+    "sourceClassificationPass": 12,
+    "unappliedSummaryOrConceptCorrections": 0,
+    "appliedSummaryOrConceptCorrections": 2
+  },
+  "methodology": {
+    "browserAndGpuOperator": "Root only",
+    "thisDraftAuthorExecutedNewSource": false,
+    "globalMaximumConcurrentMotionScenes": 1,
+    "successSelection": "Only explicit done:true with captured frames; one selected successful profile per ID. Earlier failed attempts are retained separately.",
+    "nativeVsFullApp": "Actual source kernel, original module or canonical upstream-resolved shader is distinguished from complete source application/renderer. No full native preset is claimed.",
+    "qualityAndBounds": "Per-record resolution/frame/pool/iteration bounds and adaptation/input conditions are retained.",
+    "timingHonesty": "The failed18second Chrome profile lasted92.805seconds and remains diagnostic-only. The new outside-page close control is separately observed, not retroactively applied to earlier runs.",
+    "heavyGlobalTestsRepeated": false
+  },
+  "resourceController": {
+    "outsidePageCloseProbe": {
+      "outsidePage": true,
+      "closed": true,
+      "scheduledMs": 1000,
+      "elapsedMs": 1011
+    },
+    "latestCompletedChromeAbort": {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "elapsedMs": 3684,
+      "externalDeadlineMs": 9000,
+      "externalDeadlineFired": false,
+      "tabClosedByWatchdog": false,
+      "closeError": null
+    },
+    "latestChromeAbortCpuPercent": 41.01,
+    "limits": [
+      "A1second close probe observed1011ms; this is evidence of that probe, not a universal GPU-driver cancellation guarantee.",
+      "The earlier18second in-page Chrome budget returned only after92.805seconds. That failed attempt is retained diagnostically and is not a passed timing profile.",
+      "The3second KHR poll attempt returned an error safely; outside-page elapsed3684ms, CPU maximum41.01percent, deadline not fired.",
+      "A later Chrome KHR attempt was externally closed at 9024 ms; this is not a successful render or a universal driver cancellation guarantee.",
+      "Chrome and Clear subsequently completed their declared reduced-quality source profiles; all earlier failed/aborted runs remain diagnostic-only."
+    ],
+    "latestChromeCenterV3Abort": {
+      "sourceReceipt": "chrome-center-v3-attempt3-receipts.json",
+      "parentElapsedMs": 5280.230000004172,
+      "workerElapsedMs": 4279.72500000149,
+      "externalElapsedMs": 5827,
+      "frames": 0,
+      "stopReason": "cpu-load-budget",
+      "maxCpuPercent": 62.18,
+      "consecutiveHighCpu": 3,
+      "lastCpuPercent": 51.36,
+      "countedAsPass": false
+    },
+    "clearSucceededUnderGuard": {
+      "frames": 6,
+      "elapsedMs": 2869.244999997318,
+      "maxCpuPercent": 37.89,
+      "minimumAvailableMemoryMB": 29518,
+      "outsidePageElapsedMsIncludingUiPreparation": 6947
+    },
+    "controllerCadenceCorrection": {
+      "version": 1,
+      "appliedTo": "Private reviewer only",
+      "sourceBaselineSha256": "7c6d02dc548355e26bfe227daf1dd24090512ced7cb89a04856f025ca701b2e8",
+      "resultSha256": "965870574460d18fd9b87e2f551f440395667f8bb22363a639356ce6fe47f431",
+      "serverUnchanged": true,
+      "reason": "Prevent catch-up polls; retain actual unavailable-telemetry exception. Prior failure cause remains unconfirmed.",
+      "limitsUnchanged": {
+        "cpuPercent": 45,
+        "consecutiveHighSamples": 3,
+        "minimumMemoryMB": 2048,
+        "fetchAbortMs": 1000,
+        "parentMs": 8000,
+        "externalMs": 9000
+      },
+      "receipt": {
+        "path": ".review-evidence/remaining-runtime-20261104/ui/controller-cadence-applied.json",
+        "sha256": "477a3b5f6f3af4d055bac2c5f8a554ff18646723253c0e235408fa0c8a549c3b",
+        "bytes": 576
+      },
+      "sampleCadence": "Wait at least 400 ms after each completed sample; preserve unavailable-telemetry exceptions.",
+      "causalityLimit": "This is a separate safety improvement. It is not proof that the earlier unavailable-telemetry failure was fixed; that root cause remains unconfirmed."
+    },
+    "finalRuntimeStop": {
+      "receipt": {
+        "path": ".review-evidence/remaining-runtime-20261104/runtime-stop-receipt.json",
+        "sha256": "56cb8f50c73cb6f42205e76fc55cb670d94a13fe11591cac46c4cfb36f7a10b3",
+        "bytes": 528
+      },
+      "stoppedAt": "2026-11-03T18:20:39.664626+00:00",
+      "nativeReviewTabClosed": true,
+      "nativeWorkersCompletedOrTerminated": true,
+      "activeOriginalMotionScenes": 0,
+      "loopbackServerStopped": true,
+      "diagnosticLimit": "Server output included two client ConnectionAbortedError messages during prior budget responses; they are not individually timestamp-correlated to a specific failed sample. The failed v4 telemetry root cause remains unconfirmed."
+    },
+    "finalSuccessfulChromeProfile": {
+      "state": "verified-core-mechanism-quality-capped",
+      "frames": 6,
+      "parentElapsedMs": 2182.5250000059605,
+      "workerElapsedMs": 1762.4350000023842,
+      "externalElapsedMsIncludingUiPreparation": 2515,
+      "maximumCpuPercent": 40.29,
+      "minimumAvailableMemoryMB": 29921,
+      "timeoutOrGuardThresholdExceeded": false,
+      "outsideDeadlineFired": false
+    }
+  },
+  "records": [
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "title": "Depth-Reconstructed Distance Fog with Dome-Matched Sky",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/rust/kansei-core/src/shaders/distance_fog.wgsl",
+          "sha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+          "sha256": "d066ac4a79b89a4b5547fb1220978de940171022a65bf81036f3666a59e55e89"
+        },
+        "storedCodeSha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e",
+        "revision": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 75
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/siroko/kansei/blob/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "shader",
+          "effects": [
+            "fade"
+          ],
+          "components": [
+            "image",
+            "color",
+            "layer"
+          ],
+          "useCases": [
+            "ambient",
+            "design-kit"
+          ],
+          "techniques": [
+            "texture-sampling",
+            "gradient"
+          ]
+        },
+        "sha256": "bb227d238ce3448fe20d1a052a07674b2842f842dc96a067d05a6cfb9e6eaa16",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "5f3273f4bc029ca5ee0eb884e8a81095e462191c9e2ecd37ff6b4b437a7d52f6",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "fog-corrected-preview-receipts.json",
+          "state": "ready",
+          "mode": "illustration",
+          "postFix": true
+        },
+        "limits": [
+          "Static independently authored mechanism diagram; not an original runtime screenshot or playback.",
+          "Illustrates a constant sky color and maxOpacity=1, so the far object fully matches its backdrop. The original also supports directional sky gradients, a configurable opacity cap and a dome-distance cap.",
+          "No original WGSL, depth reconstruction, camera movement or host render pipeline is executed."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 4,
+        "elapsedMs": 1696.129999998957,
+        "scope": "Unchanged original compute kernel with authored perspective color/depth/GBuffer fixtures; original GPU output read back and displayed without a substitute effect.",
+        "caps": {
+          "width": 128,
+          "height": 80,
+          "maxFrames": 6,
+          "maxFps": 4,
+          "maxInputSeconds": 3,
+          "maxBufferSize": 16777216,
+          "maxTextureDimension2D": 1024,
+          "particlePool": 0
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-kansei-distance-fog",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Original kernel executes on authored depth/color/GBuffer data; full Kansei WASM scene host is not executed."
+      ],
+      "sourceSpecCorrection": {
+        "state": "applied",
+        "fields": [
+          "previewCode"
+        ],
+        "appliedAt": "2026-11-03T17:34:40.477886+00:00",
+        "fullCatalogBuildPending": false,
+        "postFixVisualReviewPending": false,
+        "postFixVisualReviewPassed": true
+      }
+    },
+    {
+      "id": "refresh-20261103-kansei-screen-space-glass",
+      "title": "Sphere-Proxy Screen-Space Refraction and Fresnel Glass",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/rust/kansei-core/src/shaders/screen_space_glass.wgsl",
+          "sha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+          "sha256": "d066ac4a79b89a4b5547fb1220978de940171022a65bf81036f3666a59e55e89"
+        },
+        "storedCodeSha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918",
+        "revision": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 139
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/siroko/kansei/blob/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "shader",
+          "effects": [
+            "blur",
+            "other"
+          ],
+          "components": [
+            "image",
+            "color",
+            "layer"
+          ],
+          "useCases": [
+            "ambient",
+            "design-kit"
+          ],
+          "techniques": [
+            "texture-sampling",
+            "filter"
+          ]
+        },
+        "sha256": "fe38ca5c13145535f0e543cee9bc76bebf01482c79dd3e025ecec326d4ae10a6",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "7068017ee630191cec45cd5a6cb7b3d9bac6a5ee2eb6f1d8fd26aa07c2d76e2d",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-four-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Static independently authored mechanism diagram; not an original runtime screenshot or playback.",
+          "The SVG isolates the described math/state mechanism and does not reproduce full volumetric lighting, geometry or interaction."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 4,
+        "elapsedMs": 1736.125,
+        "scope": "Unchanged original compute kernel with authored perspective color/depth/GBuffer fixtures; original GPU output read back and displayed without a substitute effect.",
+        "caps": {
+          "width": 128,
+          "height": 80,
+          "maxFrames": 6,
+          "maxFps": 4,
+          "maxInputSeconds": 3,
+          "maxBufferSize": 16777216,
+          "maxTextureDimension2D": 1024,
+          "particlePool": 0
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-kansei-screen-space-glass",
+        "scopeNotFullApp": true
+      },
+      "selectedStill": {
+        "path": "data/upstream/original-runtime-review-20261104/frames/glass-original.jpg",
+        "notice": "data/upstream/original-runtime-review-20261104/notices/kansei-MIT.txt"
+      },
+      "limits": [
+        "Original kernel executes on authored depth/color/GBuffer data; full Kansei WASM scene host is not executed."
+      ]
+    },
+    {
+      "id": "refresh-20261103-kansei-particle-sdf-flow",
+      "title": "Curl-Noise Particle Flow with SDF Repellers and Velocity Stretch",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/rust/kansei-wasm/demos/glass-particles/src/shaders/particles_sim.wgsl",
+          "sha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+          "sha256": "d066ac4a79b89a4b5547fb1220978de940171022a65bf81036f3666a59e55e89"
+        },
+        "storedCodeSha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640",
+        "revision": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 430
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/siroko/kansei/blob/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "animation",
+          "effects": [
+            "wave",
+            "rotate",
+            "scale"
+          ],
+          "components": [
+            "particles",
+            "shape",
+            "layer"
+          ],
+          "useCases": [
+            "ambient",
+            "design-kit"
+          ],
+          "techniques": [
+            "procedural-noise",
+            "transform"
+          ]
+        },
+        "sha256": "67ba6d120d4ad99e611d1332645fdae65010bde2eb2f67b50cd2ca8c2ac97ab8",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "84748f7f2f2ef17545cafef79d9f84d256c8e2f7ea577972ebdb9fc2ad9606b7",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-four-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Static independently authored mechanism diagram; not an original runtime screenshot or playback.",
+          "Illustrative paths are drawn rather than integrated from curl noise or contact calculations. Velocity orientation/stretch and obstacle avoidance are isolated; lifetime size ramps, floor impacts, pointer pushes and emitted glow are not reproduced."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 4,
+        "elapsedMs": 1990.6349999979138,
+        "scope": "Unchanged original compute kernel, authored initial state, actual GPU particle/instance readback shown as diagnostic projected boxes; original lighting/material host excluded.",
+        "caps": {
+          "width": 128,
+          "height": 80,
+          "maxFrames": 6,
+          "maxFps": 4,
+          "maxInputSeconds": 3,
+          "maxBufferSize": 16777216,
+          "maxTextureDimension2D": 1024,
+          "particlePool": 192
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-kansei-particle-sdf-flow",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Original compute and actual instances execute; original Kansei lighting/materials do not. Four short steps do not independently test lifetime expiry or floor-hit behavior."
+      ]
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "title": "Turing Moth Membranes and Reaction-pattern Input",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/20261027.frag",
+          "sha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/LICENSE",
+          "sha256": "75c48060180b91d8839a415a0aeabbba2a61b6674421a11fdc526656756ee27c"
+        },
+        "storedCodeSha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95",
+        "revision": "cbde03b89a24357a166c42650eb0c0fb2ef7e094",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 575
+        },
+        "language": "glsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/rikiya89/glsl_daily_practice/blob/cbde03b89a24357a166c42650eb0c0fb2ef7e094/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "shader",
+          "effects": [
+            "wave",
+            "rotate",
+            "pulse"
+          ],
+          "components": [
+            "shape",
+            "color",
+            "layer"
+          ],
+          "useCases": [
+            "ambient",
+            "attention"
+          ],
+          "techniques": [
+            "glsl",
+            "texture-sampling"
+          ]
+        },
+        "sha256": "8eae84834f03f2e94f0ee6463462e694fc48fcd7956c5e238a7d2f8379c00f4b",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "74869cb4023502d9b0e8470c13f49b12d6b234aa58c287ad82b271ff9ddf3e55",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-three-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static SVG mechanism diagram; no original runtime, timing, image or GPU output is reproduced."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 3,
+        "elapsedMs": 3670.4950000047684,
+        "scope": "Pinned original GLSL with documented private adapter/quality changes; complete authoring application not executed.",
+        "caps": {
+          "width": 32,
+          "height": 56,
+          "frameCap": 3,
+          "fpsCap": 4,
+          "raymarchStepCap": 150,
+          "mandelboxLoopCap": null
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false,
+          "raymarchSteps": 150,
+          "mandelboxLoopCap": null,
+          "defaultAA": 1,
+          "authorInputMode": "author-provided USE_RD_INPUT=0 fallback; no RD state or solver synthesized",
+          "defaultGrayScottInputVerified": false,
+          "adaptations": [
+            {
+              "originalLine": 52,
+              "reason": "Explicit author-provided fallback branch, same as the prior approved audit mode; default RD-state rendering is unverified."
+            },
+            {
+              "originalLine": 474,
+              "reason": "Dynamic uniform upper bound fixed to the original150 by the host. All existing hit/exit early-break rules remain intact."
+            }
+          ]
+        },
+        "proofId": "refresh-20261103-rikiya-20261027",
+        "scopeNotFullApp": true
+      },
+      "selectedStill": {
+        "path": "data/upstream/original-runtime-review-20261104/frames/moth-original.jpg",
+        "notice": "data/upstream/original-runtime-review-20261104/notices/rikiya-MIT.txt"
+      },
+      "limits": [
+        "Original SDF/analytical geometry and source iteration limits are exercised at small raster resolution; full preset/application fidelity is not claimed. Moth uses the source-provided no-RD fallback."
+      ]
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261103",
+      "title": "Scarab Wing-case Reveal of a Mandelbox Heart",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/20261103.frag",
+          "sha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/LICENSE",
+          "sha256": "75c48060180b91d8839a415a0aeabbba2a61b6674421a11fdc526656756ee27c"
+        },
+        "storedCodeSha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550",
+        "revision": "cbde03b89a24357a166c42650eb0c0fb2ef7e094",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 892
+        },
+        "language": "glsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/rikiya89/glsl_daily_practice/blob/cbde03b89a24357a166c42650eb0c0fb2ef7e094/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "shader",
+          "effects": [
+            "spring",
+            "rotate",
+            "pulse"
+          ],
+          "components": [
+            "shape",
+            "layer",
+            "color"
+          ],
+          "useCases": [
+            "ambient",
+            "attention"
+          ],
+          "techniques": [
+            "glsl",
+            "transform"
+          ]
+        },
+        "sha256": "2c1e834fe983dd4a2e0ce49560094834368bc356b9a8fb0aa354c2ca3621b0d0",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "bb5ad20bb39a7d4d0698d191a358a9c0cd9b44a3e67628c5fd6c0cbe207ba926",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-three-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static SVG mechanism diagram; no original runtime, timing, image or GPU output is reproduced."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 3,
+        "elapsedMs": 4635.760000005364,
+        "scope": "Pinned original GLSL with documented private adapter/quality changes; complete authoring application not executed.",
+        "caps": {
+          "width": 32,
+          "height": 56,
+          "frameCap": 3,
+          "fpsCap": 4,
+          "raymarchStepCap": 150,
+          "mandelboxLoopCap": 12
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false,
+          "raymarchSteps": 150,
+          "mandelboxLoopCap": 12,
+          "defaultAA": 1,
+          "authorInputMode": "no texture input; original analytical/SDF math",
+          "defaultGrayScottInputVerified": false,
+          "adaptations": [
+            {
+              "originalLine": 826,
+              "reason": "Dynamic upper bound fixed150, exactly the original raymarch maximum; original early hit and sphere-exit rules remain intact."
+            },
+            {
+              "originalLine": 283,
+              "reason": "Dynamic upper bound fixed12, preserving the original if(i>=fractalIterations) break. Original default detail.7 still executes10 folds."
+            }
+          ]
+        },
+        "proofId": "refresh-20261103-rikiya-20261103",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Original SDF/analytical geometry and source iteration limits are exercised at small raster resolution; full preset/application fidelity is not claimed. Moth uses the source-provided no-RD fallback."
+      ]
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "title": "Liquid Chrome Type Pour, Cast and Drain",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/chrome-type.js",
+          "sha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/LICENSE",
+          "sha256": "e734a3e8aa2adc9547a6eb251216eb008e85b34c03a840e42f05b9c1889ce2ca"
+        },
+        "storedCodeSha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20",
+        "revision": "bfdcc7f8bfbbaff451bd8179290679dae0c76f5d",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 894
+        },
+        "language": "javascript",
+        "license": "0BSD",
+        "licenseUrl": "https://github.com/howardc38/motion-fx-lab/blob/bfdcc7f8bfbbaff451bd8179290679dae0c76f5d/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "typography",
+          "effects": [
+            "text",
+            "spring",
+            "slide"
+          ],
+          "components": [
+            "text",
+            "shape",
+            "layer"
+          ],
+          "useCases": [
+            "ambient",
+            "attention"
+          ],
+          "techniques": [
+            "texture-sampling",
+            "transform"
+          ]
+        },
+        "sha256": "1e31ea2cbab55cbf61003293172d20ae69ca87aee293ee922d4e7f8ffef49f75",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "4aa2f90ce4378559a3237e16530a26bd9f9c1e1bdf6db62480852c5f11787800",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "state": "ready",
+          "mode": "illustration",
+          "rootScreenshot": "frames/chrome-preview.jpg"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 6,
+        "elapsedMs": 2182.5250000059605,
+        "workerElapsedMs": 1762.4350000023842,
+        "scope": "Original primary Chrome SDF geometry, 80-step raymarch, normals, analytic studio highlights, Fresnel, 24-step soft shadow and four-phase pour/nucleate/spring/drain timing execute at reduced raster and SDF sampling. Secondary crevice reflection, floor mirror bounce and extra edge AA are disabled quality features; no full-material/full-preset claim.",
+        "caps": {
+          "width": 64,
+          "height": 36,
+          "maxFrames": 6,
+          "maxFps": 6,
+          "loopDefaults": {
+            "uAuditGlyphIterations": 10,
+            "uAuditShadowIterations": 24,
+            "uAuditTraceIterations": 80,
+            "uAuditReflectionIterations": 0,
+            "uAuditFloorIterations": 0
+          },
+          "sdfSize": [
+            256,
+            64
+          ],
+          "extraEdgeAaSamples": 0,
+          "secondaryCreviceReflectionSamples": 0,
+          "floorMirrorSamples": 0,
+          "compileLimitMs": 5000,
+          "initializationLimitMs": 6000,
+          "drawingLimitMs": 3000,
+          "parentWallBudgetMs": 8000,
+          "independentExternalTabCloseMs": 9000
+        },
+        "quality": {
+          "rasterLimited": true,
+          "primaryGeometryAndMotionRetained": true,
+          "primaryRaymarchIterations": 80,
+          "softShadowIterations": 24,
+          "secondaryCreviceReflectionSamples": 0,
+          "floorMirrorSamples": 0,
+          "extraEdgeAaSamples": 0,
+          "fullOriginalMaterialVerified": false,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-motion-fx-chrome-type",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Secondary crevice reflections and floor mirror bounce are unverified; both quality features have zero samples in this profile.",
+        "Only six sampled poses at 64x36 are verified, not full-resolution/full-quality original playback.",
+        "Bounded success does not establish universal GPU-driver cancellation or scheduling guarantees."
+      ]
+    },
+    {
+      "id": "refresh-20261103-motion-fx-mural",
+      "title": "Seeded Stroke Fragments Assemble a Bento Type Mural",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/mural.js",
+          "sha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/LICENSE",
+          "sha256": "e734a3e8aa2adc9547a6eb251216eb008e85b34c03a840e42f05b9c1889ce2ca"
+        },
+        "storedCodeSha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd",
+        "revision": "bfdcc7f8bfbbaff451bd8179290679dae0c76f5d",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 1260
+        },
+        "language": "javascript",
+        "license": "0BSD",
+        "licenseUrl": "https://github.com/howardc38/motion-fx-lab/blob/bfdcc7f8bfbbaff451bd8179290679dae0c76f5d/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "typography",
+          "effects": [
+            "text",
+            "slide",
+            "rotate",
+            "stagger"
+          ],
+          "components": [
+            "text",
+            "stroke",
+            "grid"
+          ],
+          "useCases": [
+            "ambient",
+            "attention"
+          ],
+          "techniques": [
+            "transform"
+          ]
+        },
+        "sha256": "e2c4288d9e922175db9a5ec9a62275a83e29a6b9fe315b7351eae7264f760c25",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "b4b9cd9f1fcf4a233e563adb769a957fa716b1a8aaa10d7039cdc71bf4909412",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-six-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 6,
+        "elapsedMs": 2326.9500000029802,
+        "scope": "Actual original scene/SDF/path/material/camera/timeline formulas with documented lower sampling/tessellation and pinned original OFL outlines. Source defaults and authored words retained. Tiny low-quality output does not establish original full-resolution rendering.",
+        "caps": {
+          "width": 80,
+          "height": 45,
+          "maximumFps": 6,
+          "maximumFrames": 6
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-motion-fx-mural",
+        "scopeNotFullApp": true
+      },
+      "selectedStill": {
+        "path": "data/upstream/original-runtime-review-20261104/frames/mural-original.jpg",
+        "notice": "data/upstream/original-runtime-review-20261104/notices/motion-fx-0BSD.txt",
+        "fontNotice": "data/upstream/original-runtime-review-20261104/notices/mural-type-OFL.txt"
+      },
+      "limits": [
+        "Private source adapter and quality changes are recorded; original full-resolution/full-application rendering is not established."
+      ]
+    },
+    {
+      "id": "refresh-20261103-framefields-swarm3d-pipeline",
+      "title": "GPU Shard Swarm with Friction Heat and Secondary Sparks",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/swarm3d-pipeline.ts",
+          "sha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/LICENCE",
+          "sha256": "67cb23a71efc4c79b620b205abd05a59021eabf09c2e7bf2414b0c2f4830d26d"
+        },
+        "storedCodeSha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396",
+        "revision": "0c3ae0725012a9b5c5124f151c5e1385c4ceb539",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 1073
+        },
+        "language": "typescript",
+        "license": "Apache-2.0",
+        "licenseUrl": "https://github.com/gatewai-dev/framefields/blob/0c3ae0725012a9b5c5124f151c5e1385c4ceb539/LICENCE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "animation",
+          "effects": [
+            "rotate",
+            "wave",
+            "fade"
+          ],
+          "components": [
+            "particles",
+            "shape",
+            "color"
+          ],
+          "useCases": [
+            "ambient",
+            "attention"
+          ],
+          "techniques": [
+            "procedural-noise",
+            "transform",
+            "color-values"
+          ]
+        },
+        "sha256": "a352135b8a223752ea0131ade1983a620064f5d782c9150b9a8d672b31cd4e1c",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "d3e2794721f9326b86786c26b2a9204fc6c7f26632b1dd3a3bbab9d592546a02",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-four-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 6,
+        "elapsedMs": 3556.3000000044703,
+        "scope": "Unchanged original GPU simulation and instance packing. A diagnostic Canvas projection consumes the actual position, quaternion, color and emissive output; no replacement simulation is used.",
+        "caps": {
+          "maximumSimulationFrames": 6,
+          "particleSlots": 40,
+          "basePool": 32,
+          "sparkPool": 8,
+          "substeps": 1
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-framefields-swarm3d-pipeline",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Original GPU simulation and instance packing execute; a diagnostic projection displays actual outputs. Complete mesh renderer and isolated floor-heat causation are not established by the stills."
+      ]
+    },
+    {
+      "id": "refresh-20261103-spektral-fragment",
+      "title": "Sixteen-wavelength Prism Transport and Floor Caustics",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/fragment.wgsl",
+          "sha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/LICENSE",
+          "sha256": "30a3bfa1dc947b3fe74cd39fe8f47ccfdec59caa49a48a0a66dc831c62d8293d"
+        },
+        "storedCodeSha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0",
+        "revision": "4acb4c50005e953fa60d1dff3edc90e68f5e9564",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 186
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/kaltwrk/spektral/blob/4acb4c50005e953fa60d1dff3edc90e68f5e9564/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "shader",
+          "effects": [
+            "other"
+          ],
+          "components": [
+            "shape",
+            "stroke",
+            "color"
+          ],
+          "useCases": [
+            "ambient",
+            "attention"
+          ],
+          "techniques": [
+            "texture-sampling",
+            "transform"
+          ]
+        },
+        "sha256": "d9da202a8d53e7e81d1b1a5b0a0a01867775f2562040cac60a882729fbe528f5",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "1a53f41ff139789aca8bff0c982587f1a9117577df0dd3adab04f6ae90ee18f6",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-three-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 3,
+        "elapsedMs": 4080.8799999952316,
+        "scope": "Minimal pinned-original WebGPU stages in DedicatedWorker",
+        "caps": {
+          "width": 80,
+          "height": 50,
+          "causticResolution": [
+            64,
+            64
+          ],
+          "authorCausticResolution": [
+            384,
+            384
+          ]
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": false,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-spektral-fragment",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Original optical WGSL stages execute under64x64 caustic resolution; full React/Svelte/Vue host and original384x384 caustic preset are not claimed."
+      ]
+    },
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "title": "JPEG DCT Cell Compute with Previous-frame RGB and Sharp Alpha",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/discovery/shaders/CompressionArtifacts/index.ts",
+          "sha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/discovery/shaders/LICENSE",
+          "sha256": "eeaaa26f5c65cb6dfebf1c098ac2375fdcdb497cebf105b0542f229482b106f4"
+        },
+        "storedCodeSha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729",
+        "revision": "9eb037d8db63a0783f67d58ce7291726d698933f",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 162
+        },
+        "language": "typescript",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/shader-effects-inc/shaders/blob/9eb037d8db63a0783f67d58ce7291726d698933f/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "design",
+          "assetType": "shader",
+          "effects": [
+            "pixel"
+          ],
+          "components": [
+            "image",
+            "grid",
+            "layer",
+            "mask"
+          ],
+          "useCases": [
+            "design-kit"
+          ],
+          "techniques": [
+            "texture-sampling",
+            "filter"
+          ]
+        },
+        "sha256": "70bb8f750bd2b0dce73f3dde0e7e66aba5d33dd4aeb4a74eb23de6f57296c5b6",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "61164528c867516ce2c4f36b6e8e560cdb1445ffa98f82ac9d56aaba6456f481",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-three-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/refresh-november-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 3,
+        "elapsedMs": 1765.530000001192,
+        "scope": "Actual author-resolved canonical WGSL compute and final fragment; guarded compute entry and fullscreen vertex are private host glue. Original TypeScript builder/coreroot framework is not executed.",
+        "caps": {
+          "width": 96,
+          "height": 64,
+          "maxFrames": 3,
+          "maxFps": 4,
+          "maxElapsedSeconds": 3,
+          "cellTexture": [
+            1024,
+            1024
+          ],
+          "cellTextureBytes": 8388608,
+          "activeGrid": [
+            24,
+            16
+          ],
+          "quality": 12,
+          "maxBufferSize": 16777216,
+          "textureDimensionLimit": 1024
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261103-shaders-jpeg-block-compute",
+        "scopeNotFullApp": true
+      },
+      "selectedStill": {
+        "path": "data/upstream/original-runtime-review-20261104/frames/jpeg-original.jpg",
+        "notice": "data/upstream/original-runtime-review-20261104/notices/shaders-MIT.txt"
+      },
+      "limits": [
+        "Author-resolved upstream WGSL executes; original TypeScript component builder/coreroot application is not executed. Fixture tests demonstrate previous RGB/current alpha under96x64 caps."
+      ],
+      "sourceSpecCorrection": {
+        "state": "applied",
+        "fields": [
+          "summaryEN",
+          "summaryKO"
+        ],
+        "appliedAt": "2026-11-03T17:34:40.477886+00:00",
+        "fullCatalogBuildPending": false,
+        "postFixVisualReviewPending": false
+      }
+    },
+    {
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "title": "Click-cluster Product Demo Camera",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/focus-zoom.ts",
+          "sha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/LICENCE",
+          "sha256": "67cb23a71efc4c79b620b205abd05a59021eabf09c2e7bf2414b0c2f4830d26d"
+        },
+        "storedCodeSha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74",
+        "revision": "0c3ae0725012a9b5c5124f151c5e1385c4ceb539",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 270
+        },
+        "language": "typescript",
+        "license": "Apache-2.0",
+        "licenseUrl": "https://github.com/gatewai-dev/framefields/blob/0c3ae0725012a9b5c5124f151c5e1385c4ceb539/LICENCE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "animation",
+          "effects": [
+            "scale",
+            "slide"
+          ],
+          "components": [
+            "layer",
+            "image"
+          ],
+          "useCases": [
+            "intro"
+          ],
+          "techniques": [
+            "transform"
+          ]
+        },
+        "sha256": "1513231f259e160afbdc40f9d71bec9f873210828b6c4cb67e9abb0bfb815ede",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "0ad659ceb571529b48c7b1b83d174ddd48f8b9d9a34d125abcd7ef99f26d93ca",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "privateReceipt": "phase-four-receipts.json",
+          "state": "ready",
+          "mode": "illustration"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/expansion12-source-refresh-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 6,
+        "elapsedMs": 1672.695000000298,
+        "scope": "The original component build, click planner, camera solver and sample baker run unchanged. A small authored Canvas fixture consumes the original cameraAt/toScreen outputs. Schema construction and full renderer/blur are outside this harness.",
+        "caps": {
+          "maximumOutputFrames": 6
+        },
+        "quality": {
+          "rasterLimited": true,
+          "algorithmLoopQualityReduced": false,
+          "originalShaderBodiesChanged": null,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261026-framefields-focus-zoom",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "Original component build/planner/camera solver execute on an authored layout fixture; complete layout renderer/shutter blur do not. Runtime drift0 does not independently test nonzero drift."
+      ]
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "title": "Clear: Authored Bottle and Water Product Sequence",
+      "status": "native-or-adapter-verified",
+      "nativeProgramExecutedSuccessful": true,
+      "nativeOrAdapterVerificationComplete": true,
+      "originalFullPresetVerified": false,
+      "fullApplicationHostVerified": false,
+      "originalQualityReduced": true,
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/stable-material-studies-clear.js",
+          "sha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/LICENSE",
+          "sha256": "e734a3e8aa2adc9547a6eb251216eb008e85b34c03a840e42f05b9c1889ce2ca"
+        },
+        "storedCodeSha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97",
+        "revision": "bfdcc7f8bfbbaff451bd8179290679dae0c76f5d",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 610
+        },
+        "language": "javascript",
+        "license": "0BSD",
+        "licenseUrl": "https://github.com/howardc38/motion-fx-lab/blob/bfdcc7f8bfbbaff451bd8179290679dae0c76f5d/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true,
+        "sourceAndFullNoticeUnchangedAtUpdatedDraft": true,
+        "sourceAndFullNoticeUnchangedAtFinalVerification": true
+      },
+      "classification": {
+        "verdict": "source-analysis-pass",
+        "value": {
+          "domain": "motion",
+          "assetType": "animation",
+          "effects": [
+            "slide",
+            "rotate",
+            "scale",
+            "text"
+          ],
+          "components": [
+            "shape",
+            "text",
+            "layer"
+          ],
+          "useCases": [
+            "intro"
+          ],
+          "techniques": [
+            "transform",
+            "texture-sampling"
+          ]
+        },
+        "sha256": "f2d62c1bac5eaca00956876a2824d0319bd557ea422a25ddf2623beca857f1fb",
+        "runtimeFidelityComparisonComplete": true
+      },
+      "localPreview": {
+        "mode": "illustration",
+        "sha256": "07b20328a5a65e9a08a065aa169fdb177f36dcf62474a128af8ed7da9c7f5d4e",
+        "isOriginalPlayback": false,
+        "rootLocalRender": {
+          "state": "ready",
+          "mode": "illustration",
+          "rootScreenshot": "frames/clear-preview.jpg"
+        },
+        "limits": [
+          "Independent static CC0 mechanism diagram; it is not original motion playback or a recorded source frame.",
+          "Shapes, colors, camera projection and numerical outputs are illustrative; no source runtime, GPU computation or optional media is executed."
+        ]
+      },
+      "authoritativeInput": "data/expansion12-source-refresh-items.json",
+      "pendingSourceSpecCorrection": null,
+      "execution": {
+        "frames": 6,
+        "elapsedMs": 2869.244999997318,
+        "workerElapsedMs": 2444.1500000059605,
+        "scope": "Original Clear scene, camera, lights, physical-material and timeline formulas execute with explicit low-resolution environment, PMREM, marching-cubes and transmission caps. Six authored sequence times are sampled; this is not full-quality preset verification.",
+        "caps": {
+          "viewport": [
+            80,
+            45
+          ],
+          "environmentCanvas": [
+            64,
+            32
+          ],
+          "pmremCubeFace": 16,
+          "pmremAtlas": [
+            336,
+            64
+          ],
+          "marchingCubesResolution": 12,
+          "marchingCubesMaxPolygons": 4096,
+          "transmissionResolutionScale": 0.25,
+          "maxFrames": 6,
+          "maxFps": 4,
+          "compilePollingLimitMs": 5000,
+          "initializationLimitMs": 6000,
+          "drawingLimitMs": 3000,
+          "parentWallBudgetMs": 8000,
+          "independentExternalTabCloseMs": 9000
+        },
+        "quality": {
+          "rasterLimited": true,
+          "environmentSamplingReduced": true,
+          "marchingCubesResolutionReduced": true,
+          "transmissionSamplingReduced": true,
+          "originalSceneAndTimelineRetained": true,
+          "fullNativePresetVerified": false
+        },
+        "proofId": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+        "scopeNotFullApp": true
+      },
+      "limits": [
+        "No full-resolution original application or full quality preset is claimed.",
+        "The six poses sample the source timeline rather than continuously playing all fifteen seconds.",
+        "WebGL submission and driver scheduling have no guaranteed universal wall bound; external termination remains separate."
+      ]
+    }
+  ],
+  "proofDirectory": "data/upstream/original-runtime-review-20261104",
+  "proofIndex": {
+    "path": "data/upstream/original-runtime-review-20261104/proof-index.json",
+    "sha256": "7ba4898adf78b848a67233410db5a8fecceb8edb59d27f24ae1a60c6f1937f13",
+    "files": 21
+  },
+  "proofs": {
+    "successfulExecutions": "data/upstream/original-runtime-review-20261104/successful-executions.json",
+    "failedAttempts": "data/upstream/original-runtime-review-20261104/failed-attempts-and-resource-controller.json",
+    "fidelity": "data/upstream/original-runtime-review-20261104/fidelity-findings.json",
+    "sourceBounds": "data/upstream/original-runtime-review-20261104/source-bounds.json",
+    "postFixValidation": "data/upstream/original-runtime-review-20261104/post-fix-validation.json"
+  },
+  "completionGate": [
+    "PASS: all twelve declared native/core source mechanisms have bounded successful receipts.",
+    "PASS: all twelve source classifications and corresponding local concept comparisons are complete.",
+    "PASS: two sourceSpec corrections applied; corrected fog visual review, full catalog build and offline SQL checks passed.",
+    "PASS: original code, full notices, IDs and classifications remain unchanged; proof-index readback verified.",
+    "Final deployment is a separate root operation; this report does not claim the new live binding is deployed."
+  ],
+  "limitations": [
+    "All twelve declared source mechanisms are verified within their recorded adapter and quality limits; no full original preset is verified.",
+    "A successful low-resolution source/adapter run is evidence of the declared mechanism and fixture, not every original application feature or full preset.",
+    "Source programs remain inert in the public Motion Lab renderer; private audit execution is a separate operation."
+  ],
+  "sourceSpecCorrectionsAppliedAt": "2026-11-03T17:34:40.477886+00:00",
+  "catalogRebuildPending": false,
+  "updatedAt": "2026-11-03T18:21:27.281868+00:00",
+  "currentCatalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "verifiedAt": "2026-11-03T18:21:27.281868+00:00",
+  "completionGatePassed": true
+}

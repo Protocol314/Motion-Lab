@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+  "sourceExecution": false,
+  "browserExecution": false,
+  "scope": "The only candidate group from the prior static D4 screen of all 211 Lucian Icons source modules.",
+  "candidateScreen": {
+    "path": "data/upstream/lucian-review-20261026/icon-geometry-screen.json",
+    "sha256": "f9f6b447ed0cace9101fa19cd9c769bf772d90f71ed4e7abb2846228f60fb9ec",
+    "modules": 211,
+    "candidateGroups": 1
+  },
+  "decision": "merge-direction-variants",
+  "sources": [
+    {
+      "id": "lucian-icons-undo",
+      "path": "data/upstream/expansion12-lucian-icons/code/undo.js",
+      "storedSourceSha256": "0f14d973d23276c0e09bc4a190c454be558d9cbb72feda4df247f3a09cdc9d0a",
+      "codeSha256": "0f14d973d23276c0e09bc4a190c454be558d9cbb72feda4df247f3a09cdc9d0a",
+      "recordSha256": "eb9d8e93a5670fb0525fa176463a5ffb9f02e507eecafc4c61f4f1a546ddfd5d",
+      "license": "MIT",
+      "sourceUrl": "https://lucianlabs.dev/icons/#undo"
+    },
+    {
+      "id": "lucian-icons-redo",
+      "path": "data/upstream/expansion12-lucian-icons/code/redo.js",
+      "storedSourceSha256": "a221a7ffdf5e64225320af4fb1c442b3d1dc42e321aa8261e783d3d3d1865adf",
+      "codeSha256": "a221a7ffdf5e64225320af4fb1c442b3d1dc42e321aa8261e783d3d3d1865adf",
+      "recordSha256": "2371c7e3d84a79ea288f75ef96d317a95c3e1ebd7dafaa69d756c14b2d0a8425",
+      "license": "MIT",
+      "sourceUrl": "https://lucianlabs.dev/icons/#redo"
+    }
+  ],
+  "proof": {
+    "transform": {
+      "x": "24-x",
+      "y": "y",
+      "axisX": 12
+    },
+    "svgGeometry": [
+      "Undo M4.5 9 h10 becomes Redo M19.5 9 h-10.",
+      "Undo a5.25 5.25 0 0 1 0 10.5 becomes Redo a5.25 5.25 0 0 0 0 10.5: horizontal reflection preserves radii and flips the sweep flag.",
+      "Undo H11 becomes Redo H13.",
+      "Undo head M8.5 5 L4.5 9 L8.5 13 becomes Redo M15.5 5 L19.5 9 L15.5 13 (relative m15.5 5 4 4 -4 4)."
+    ],
+    "animation": "Deep JSON equality after negating every translate.x and rotate; all parts, durations, delays, easing, offsets, scale values, and frame counts equal.",
+    "origins": "Deep JSON equality after x→24-x for every part origin.",
+    "effectEqualityVerified": true,
+    "originEqualityVerified": true,
+    "sameColor": true,
+    "interpretation": "These semantic Undo/Redo labels remain searchable aliases and complete original variants, while the same reflected motion technique occupies one catalogue card."
+  },
+  "proposedGroup": {
+    "id": "lucian-icons-undo",
+    "mode": "motion",
+    "ids": [
+      "lucian-icons-undo",
+      "lucian-icons-redo"
+    ],
+    "expectedCodeSha256": {
+      "lucian-icons-undo": "0f14d973d23276c0e09bc4a190c454be558d9cbb72feda4df247f3a09cdc9d0a",
+      "lucian-icons-redo": "a221a7ffdf5e64225320af4fb1c442b3d1dc42e321aa8261e783d3d3d1865adf"
+    },
+    "expectedRecordSha256": {
+      "lucian-icons-undo": "eb9d8e93a5670fb0525fa176463a5ffb9f02e507eecafc4c61f4f1a546ddfd5d",
+      "lucian-icons-redo": "2371c7e3d84a79ea288f75ef96d317a95c3e1ebd7dafaa69d756c14b2d0a8425"
+    },
+    "relations": [
+      {
+        "ids": [
+          "lucian-icons-undo",
+          "lucian-icons-redo"
+        ],
+        "type": "horizontal-reflection",
+        "reason": "Exact horizontally reflected geometry, origins and animation state; only arrow direction and semantic Undo/Redo labels differ."
+      }
+    ],
+    "groupingBasis": "Static source JSON and analytic SVG path review: x→24-x, translate.x→-translate.x, rotate→-rotate, arc sweep flips; timing/easing/scale unchanged."
+  },
+  "retention": "Keep both original source bodies, MIT notices, source URLs and adapted previews in consolidation variants; resolve both IDs directly."
+}

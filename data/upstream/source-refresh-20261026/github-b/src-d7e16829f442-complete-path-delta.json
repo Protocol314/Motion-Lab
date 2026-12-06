@@ -1,0 +1,3792 @@
+{
+  "sourceId": "src-d7e16829f442",
+  "baselineTreeSha": "6f39a889db74978d93d882643e3cd2073b3666d6",
+  "currentTreeSha": "8d18eb1afdfc40b3413982321981cf5bc9c0c197",
+  "baselineNodes": 809,
+  "currentNodes": 1127,
+  "truncated": false,
+  "added": [
+    {
+      "path": ".changeset/v3-community-compatibility.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28e52498dee2f367b38fd9e3ff9d971f3724ed34",
+      "size": 157,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/28e52498dee2f367b38fd9e3ff9d971f3724ed34"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "721d46bbea5fd46665734c882f662366a5aa0583",
+      "size": 547,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/721d46bbea5fd46665734c882f662366a5aa0583"
+    },
+    {
+      "path": "V3-ROADMAP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c681d70b775eb58921c7cde7b91bb2a8f96912b7",
+      "size": 116048,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c681d70b775eb58921c7cde7b91bb2a8f96912b7"
+    },
+    {
+      "path": "V3-VISUAL-REFERENCES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e79dc369b1cc50617b1a0e68cb6a92e16006ee1a",
+      "size": 25632,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e79dc369b1cc50617b1a0e68cb6a92e16006ee1a"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/annotations-layout.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08e0f4982b629d1f879002f46f71c8e101758cdf",
+      "size": 33187,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/08e0f4982b629d1f879002f46f71c8e101758cdf"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/annotations-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "117f57b85df2e11b6dc8af21f8822697b0172524",
+      "size": 25347,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/117f57b85df2e11b6dc8af21f8822697b0172524"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/annotations-regions.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49b5def164996b093bf415e34dc010b50723e0bd",
+      "size": 11632,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/49b5def164996b093bf415e34dc010b50723e0bd"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/blur-pyramid.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70c2cd86b3a31dd5c87115d9e79be49c8ff14b05",
+      "size": 6644,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/70c2cd86b3a31dd5c87115d9e79be49c8ff14b05"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/cell-paint-mask.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b32009c5032f60b74391d28a2fcad43e1bc4a7f5",
+      "size": 1978,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b32009c5032f60b74391d28a2fcad43e1bc4a7f5"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/color-map-lut.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82bd0c4ce59f2e787b73156c2f56d9507c8bf5df",
+      "size": 10337,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/82bd0c4ce59f2e787b73156c2f56d9507c8bf5df"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/composition-tree.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8098946d52cdd3e2e8193299b04f3f748d361b6",
+      "size": 2113,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d8098946d52cdd3e2e8193299b04f3f748d361b6"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/connected-dots-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bf167b65538468891c31c3bff8993cae4d53a24",
+      "size": 31257,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0bf167b65538468891c31c3bff8993cae4d53a24"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/displaced-rings-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a09efbbc8304b667bb5360791e9893b3043869ff",
+      "size": 13765,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a09efbbc8304b667bb5360791e9893b3043869ff"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/dot-grid-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f72322cff86d418f0a04d6405c928720fdb0d0d",
+      "size": 7480,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1f72322cff86d418f0a04d6405c928720fdb0d0d"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/erosion-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7d8ac704fced6b1d9c8fdaeffcfeb007c01eeec",
+      "size": 9367,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e7d8ac704fced6b1d9c8fdaeffcfeb007c01eeec"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/flares-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2da2f4ad277d9a41971cacb0a1605a5ee92e5dc4",
+      "size": 13152,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2da2f4ad277d9a41971cacb0a1605a5ee92e5dc4"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/focus-blur-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e711af04287a4b04e98ec5e3436b9e2980fb61aa",
+      "size": 12898,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e711af04287a4b04e98ec5e3436b9e2980fb61aa"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/glass-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b964b3c9b087357dc47d7c1d0224f1c77cf3aeb",
+      "size": 14487,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4b964b3c9b087357dc47d7c1d0224f1c77cf3aeb"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/gradient-map-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "020dd99ae8aa88718be84da74213d9eca5b13f2d",
+      "size": 3315,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/020dd99ae8aa88718be84da74213d9eca5b13f2d"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/grain-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b1356928e27e16f65168c4b3c4c3f8f3b873cd1",
+      "size": 9423,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2b1356928e27e16f65168c4b3c4c3f8f3b873cd1"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/group-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3364cba4641c632f6959fdf9caca25d7ccade56",
+      "size": 3468,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f3364cba4641c632f6959fdf9caca25d7ccade56"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/layer-hierarchy.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eef28aaec1144769d8b8104c2d1936ef334203c7",
+      "size": 2145,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/eef28aaec1144769d8b8104c2d1936ef334203c7"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/layer-mask.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d3412a2b4a9825a8168d8eafeae22e295bbaeb9",
+      "size": 13020,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8d3412a2b4a9825a8168d8eafeae22e295bbaeb9"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/lumen-print-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b470392a4e5aa0dd2940b0607b6335a44778fe7e",
+      "size": 11937,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b470392a4e5aa0dd2940b0607b6335a44778fe7e"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/outline-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c12e8c2b0641056fcc1e55c3424bd3240160f71",
+      "size": 13958,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9c12e8c2b0641056fcc1e55c3424bd3240160f71"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/photocopy-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daf1dabf13deadab6aab5ebdd9d318d71a79cf9e",
+      "size": 11033,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/daf1dabf13deadab6aab5ebdd9d318d71a79cf9e"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/photographic-cells-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bde05e59d36dc2fd0c6f6dd832798000c3a1253",
+      "size": 15163,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8bde05e59d36dc2fd0c6f6dd832798000c3a1253"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/relief-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2609174e1098e5c93100894581f1344771f93ee7",
+      "size": 11637,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2609174e1098e5c93100894581f1344771f93ee7"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/shape-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eecaee546885d4d69cbb756a915ea6a20b8fd1e4",
+      "size": 14703,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/eecaee546885d4d69cbb756a915ea6a20b8fd1e4"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/signal-rot-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0290fbe01a8383648fd70390b505c7d9063a671",
+      "size": 11137,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e0290fbe01a8383648fd70390b505c7d9063a671"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/svg-palette.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c21ce6d5ce414f1af3b3a8fc078c0f725fe8a62a",
+      "size": 6229,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c21ce6d5ce414f1af3b3a8fc078c0f725fe8a62a"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/svg-shape-field.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f204002d2c966e91f2f3f5b15ce24e5b4a245b51",
+      "size": 8479,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f204002d2c966e91f2f3f5b15ce24e5b4a245b51"
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/text-layout.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eefdebc8b3a9f2116054413bcf702586a9dd4f2",
+      "size": 5028,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5eefdebc8b3a9f2116054413bcf702586a9dd4f2"
+    },
+    {
+      "path": "public/environments/empty_warehouse_01_1k.hdr",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5066e1e983f31a441e5af87512214dde86710478",
+      "size": 1672140,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5066e1e983f31a441e5af87512214dde86710478"
+    },
+    {
+      "path": "public/environments/monochrome_studio_02_1k.hdr",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "307a7254a11a835e586e1c49e23f517f255b282e",
+      "size": 1562415,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/307a7254a11a835e586e1c49e23f517f255b282e"
+    },
+    {
+      "path": "public/environments/neon_photostudio_1k.hdr",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "996a9615105caa6334b8230dbee3693b5818f377",
+      "size": 1618638,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/996a9615105caa6334b8230dbee3693b5818f377"
+    },
+    {
+      "path": "public/environments/studio_small_03_1k.hdr",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4d32e709713c53e25e4f09de9239086b0eaccaf",
+      "size": 1686299,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c4d32e709713c53e25e4f09de9239086b0eaccaf"
+    },
+    {
+      "path": "public/environments/venice_sunset_1k.hdr",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e33781bada1860b9ef6263c8cc13e440695a9cf",
+      "size": 1440400,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0e33781bada1860b9ef6263c8cc13e440695a9cf"
+    },
+    {
+      "path": "public/examples/effects/annotations.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c578d86244de0bae57d23fb7b7ea53ce966dcf6",
+      "size": 70100,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4c578d86244de0bae57d23fb7b7ea53ce966dcf6"
+    },
+    {
+      "path": "public/examples/effects/ascii.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2717789b0a866bd215587102922a4135642ac1e",
+      "size": 196686,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c2717789b0a866bd215587102922a4135642ac1e"
+    },
+    {
+      "path": "public/examples/effects/blob-tracking.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66d8c1e9b63df9a86e55936e051100f713b3b5ca",
+      "size": 53800,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/66d8c1e9b63df9a86e55936e051100f713b3b5ca"
+    },
+    {
+      "path": "public/examples/effects/bloom.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84f43d61c4e8abf7e2d0f5ad37a750cdb9a0b755",
+      "size": 31702,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/84f43d61c4e8abf7e2d0f5ad37a750cdb9a0b755"
+    },
+    {
+      "path": "public/examples/effects/chromatic-aberration.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8014b6dedbfcc620ff0e628d407ec3e9735c2137",
+      "size": 170988,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8014b6dedbfcc620ff0e628d407ec3e9735c2137"
+    },
+    {
+      "path": "public/examples/effects/circuit-bent.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5033980c3e6b114ecbd3456ddec7388f3387155e",
+      "size": 106568,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5033980c3e6b114ecbd3456ddec7388f3387155e"
+    },
+    {
+      "path": "public/examples/effects/connected-dots.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6c931d009ac03c77db06e2124484059ce187e74",
+      "size": 178348,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c6c931d009ac03c77db06e2124484059ce187e74"
+    },
+    {
+      "path": "public/examples/effects/crt.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dddc7c94198867b81ba519457a1a8cdebbde8aca",
+      "size": 104634,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/dddc7c94198867b81ba519457a1a8cdebbde8aca"
+    },
+    {
+      "path": "public/examples/effects/displaced-rings.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c838d788a8342b908ab363f719802f81fd421a6",
+      "size": 75760,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1c838d788a8342b908ab363f719802f81fd421a6"
+    },
+    {
+      "path": "public/examples/effects/displacement-map.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8a169e631535406ab4f5f54944659e4457695ba",
+      "size": 63880,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d8a169e631535406ab4f5f54944659e4457695ba"
+    },
+    {
+      "path": "public/examples/effects/dithering.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba0f5692ffa904e16e015c2106b23f0089b88dab",
+      "size": 69154,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ba0f5692ffa904e16e015c2106b23f0089b88dab"
+    },
+    {
+      "path": "public/examples/effects/dot-grid.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b91a8b7a3fdfa8503757e53aa69f2c0f3e3495bf",
+      "size": 120698,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b91a8b7a3fdfa8503757e53aa69f2c0f3e3495bf"
+    },
+    {
+      "path": "public/examples/effects/edge-detect.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "863948de435dbc713cbbe41a73f30f9471ef241e",
+      "size": 99872,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/863948de435dbc713cbbe41a73f30f9471ef241e"
+    },
+    {
+      "path": "public/examples/effects/erosion.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01986a7b867f38daf4fd44b1bae8d89bc22d5682",
+      "size": 83136,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/01986a7b867f38daf4fd44b1bae8d89bc22d5682"
+    },
+    {
+      "path": "public/examples/effects/flares.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4aca945022c8c0822c9982c3d1236e9e19580d60",
+      "size": 18046,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4aca945022c8c0822c9982c3d1236e9e19580d60"
+    },
+    {
+      "path": "public/examples/effects/focus-blur.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4763e5fce1ec4aa11f1a9f7e5c8b1a0160c579a",
+      "size": 27080,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f4763e5fce1ec4aa11f1a9f7e5c8b1a0160c579a"
+    },
+    {
+      "path": "public/examples/effects/glass.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e1f6e96cf8c3a922f096bb91e1156ec09be62c2",
+      "size": 163686,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5e1f6e96cf8c3a922f096bb91e1156ec09be62c2"
+    },
+    {
+      "path": "public/examples/effects/gradient-map.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb0f902251bb94d9857437a6b603fb2d93dce93e",
+      "size": 149090,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fb0f902251bb94d9857437a6b603fb2d93dce93e"
+    },
+    {
+      "path": "public/examples/effects/grain.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17b2b857358e3a546fd17fa0c27ba50f0f4662c4",
+      "size": 157464,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/17b2b857358e3a546fd17fa0c27ba50f0f4662c4"
+    },
+    {
+      "path": "public/examples/effects/halftone.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "327a1b9d43cd5a64e013cf73ea282828220b7467",
+      "size": 409392,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/327a1b9d43cd5a64e013cf73ea282828220b7467"
+    },
+    {
+      "path": "public/examples/effects/ink.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518ef0b13b214473478175c1bac6440aa00775e3",
+      "size": 22800,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/518ef0b13b214473478175c1bac6440aa00775e3"
+    },
+    {
+      "path": "public/examples/effects/lumen-print.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3863b53847d0237ed0ad6a0ec1e4326061ffcf34",
+      "size": 238622,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3863b53847d0237ed0ad6a0ec1e4326061ffcf34"
+    },
+    {
+      "path": "public/examples/effects/outline.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "519b0a0358af2b817721868ebb7dc874aa9691c6",
+      "size": 82188,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/519b0a0358af2b817721868ebb7dc874aa9691c6"
+    },
+    {
+      "path": "public/examples/effects/particle-grid.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9de560922c3e6c2cfeab3e22299b9ab342b8acf",
+      "size": 173042,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e9de560922c3e6c2cfeab3e22299b9ab342b8acf"
+    },
+    {
+      "path": "public/examples/effects/pattern.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "403b0afe68517a060c3bbb6164caa73740be7532",
+      "size": 3270,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/403b0afe68517a060c3bbb6164caa73740be7532"
+    },
+    {
+      "path": "public/examples/effects/photocopy.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f7af7ebcf40ce425ffe118b65d26f541412cd94",
+      "size": 164162,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6f7af7ebcf40ce425ffe118b65d26f541412cd94"
+    },
+    {
+      "path": "public/examples/effects/photographic-cells.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dab05943a2241c270b9de88362ecd6f54990517f",
+      "size": 109476,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/dab05943a2241c270b9de88362ecd6f54990517f"
+    },
+    {
+      "path": "public/examples/effects/pixel-sorting.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bd324b749bf74ab2bc1c741a4eba585cd2c2b1a",
+      "size": 26656,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1bd324b749bf74ab2bc1c741a4eba585cd2c2b1a"
+    },
+    {
+      "path": "public/examples/effects/pixelation.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb3724168fa0db8aa97a707999b130698e78dee3",
+      "size": 13468,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fb3724168fa0db8aa97a707999b130698e78dee3"
+    },
+    {
+      "path": "public/examples/effects/plotter.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "879286329ec3c5537ed6f73eee6a7c3a4836eed3",
+      "size": 196374,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/879286329ec3c5537ed6f73eee6a7c3a4836eed3"
+    },
+    {
+      "path": "public/examples/effects/posterize.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "098c6a1c441773e4671f2f63f0e239c0bb0e7f6b",
+      "size": 334354,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/098c6a1c441773e4671f2f63f0e239c0bb0e7f6b"
+    },
+    {
+      "path": "public/examples/effects/relief.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3955a0d26ae003f989ed3ca9349a51c0d8fe81eb",
+      "size": 214476,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3955a0d26ae003f989ed3ca9349a51c0d8fe81eb"
+    },
+    {
+      "path": "public/examples/effects/signal-rot.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08be60ae11c94083d45097f563cc614631c88dd0",
+      "size": 26040,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/08be60ae11c94083d45097f563cc614631c88dd0"
+    },
+    {
+      "path": "public/examples/effects/slice.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef9c43a3af915720e5f429443ff44d7ce106a856",
+      "size": 34318,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ef9c43a3af915720e5f429443ff44d7ce106a856"
+    },
+    {
+      "path": "public/examples/effects/threshold.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ac5a13cdcfbcfabca22d9fc095567d6883b13e9",
+      "size": 25826,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5ac5a13cdcfbcfabca22d9fc095567d6883b13e9"
+    },
+    {
+      "path": "public/examples/effects/voxel.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc1e77bbfca676e2fada5b32af2d570d71ad8023",
+      "size": 79244,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fc1e77bbfca676e2fada5b32af2d570d71ad8023"
+    },
+    {
+      "path": "public/examples/v3/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e093e624ec8a284fd5fc670a360b5209527d725",
+      "size": 5100,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4e093e624ec8a284fd5fc670a360b5209527d725"
+    },
+    {
+      "path": "public/examples/v3/color-field.lab",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e0da88bc7da86db81f5515a65065d2acf531241",
+      "size": 9925,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0e0da88bc7da86db81f5515a65065d2acf531241"
+    },
+    {
+      "path": "public/examples/v3/color-field.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bc7d9996049c6c5cdc72908bffa3a5521a6f7c2",
+      "size": 783297,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2bc7d9996049c6c5cdc72908bffa3a5521a6f7c2"
+    },
+    {
+      "path": "public/examples/v3/painted-flora.lab",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6764069b393fd8aaadc795eaab13746f3cc866c4",
+      "size": 50334,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6764069b393fd8aaadc795eaab13746f3cc866c4"
+    },
+    {
+      "path": "public/examples/v3/painted-flora.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d475cb1351a4937853d7f82121d4b1609b3651c",
+      "size": 395501,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9d475cb1351a4937853d7f82121d4b1609b3651c"
+    },
+    {
+      "path": "public/opengraph-image.gif",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdffa422c8b03db6d8ec589085cf2bb0edd81a7c",
+      "size": 2073241,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bdffa422c8b03db6d8ec589085cf2bb0edd81a7c"
+    },
+    {
+      "path": "public/opengraph-image.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8907a6c534ad114b70fe86042d5b009845b8d8de",
+      "size": 126161,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8907a6c534ad114b70fe86042d5b009845b8d8de"
+    },
+    {
+      "path": "public/scenes/default/editorial/flora.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c0e732fb1155a47bd3da7a8ff68cba8cbc3bb56",
+      "size": 70480,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7c0e732fb1155a47bd3da7a8ff68cba8cbc3bb56"
+    },
+    {
+      "path": "public/scenes/default/editorial/registration.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b10b9b0862445877537940b3a0eab09dedc7482",
+      "size": 381,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4b10b9b0862445877537940b3a0eab09dedc7482"
+    },
+    {
+      "path": "public/scenes/default/editorial/specimen-lines.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac78196fb65fd7f9d3e3b954bbd57b45e1c1e0c7",
+      "size": 365,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ac78196fb65fd7f9d3e3b954bbd57b45e1c1e0c7"
+    },
+    {
+      "path": "public/three/basis/basis_transcoder.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f02a4ac8504ea07512bd1106e7fe98012aecd6a",
+      "size": 57529,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6f02a4ac8504ea07512bd1106e7fe98012aecd6a"
+    },
+    {
+      "path": "public/three/basis/basis_transcoder.wasm",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc64682561438128604ac550da774f8cc6617460",
+      "size": 527333,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bc64682561438128604ac550da774f8cc6617460"
+    },
+    {
+      "path": "public/three/draco/draco_decoder.wasm",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "469904ebcb7b83523db73913a19c349528105ff8",
+      "size": 192420,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/469904ebcb7b83523db73913a19c349528105ff8"
+    },
+    {
+      "path": "public/three/draco/draco_wasm_wrapper.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43f15568384c84f9506cd86fc4a8736e1ba2ec1f",
+      "size": 58456,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/43f15568384c84f9506cd86fc4a8736e1ba2ec1f"
+    },
+    {
+      "path": "scripts/generate-editorial-studies.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de9baafe5d7c8bef9c213a8332b7cc25e55c8127",
+      "size": 5615,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/de9baafe5d7c8bef9c213a8332b7cc25e55c8127"
+    },
+    {
+      "path": "src/app/theme-skin.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7becce00e9ef0395fde1bc7cb1cc2439d07af17c",
+      "size": 19320,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7becce00e9ef0395fde1bc7cb1cc2439d07af17c"
+    },
+    {
+      "path": "src/app/tools/shader-lab/community/layout.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7580cc927e5220c6caa5aab06df0e1a5fdc724ce",
+      "size": 357,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7580cc927e5220c6caa5aab06df0e1a5fdc724ce"
+    },
+    {
+      "path": "src/app/tools/shader-lab/x-card/route.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e7387ad082dddb46726152f06ba86954b4dc00a",
+      "size": 598,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4e7387ad082dddb46726152f06ba86954b4dc00a"
+    },
+    {
+      "path": "src/components/community/community-toolbar.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c53978684e9a0369bb18c14ef2ad00c473d57812",
+      "size": 3646,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c53978684e9a0369bb18c14ef2ad00c473d57812"
+    },
+    {
+      "path": "src/components/community/lucide-heart-icon.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "453463ad341e9324a0d6fb5d02ae8c0a83fe92d9",
+      "size": 544,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/453463ad341e9324a0d6fb5d02ae8c0a83fe92d9"
+    },
+    {
+      "path": "src/components/community/stat-number.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aca4bd64d7728db0d021a081b6941dab5ce6417d",
+      "size": 625,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/aca4bd64d7728db0d021a081b6941dab5ce6417d"
+    },
+    {
+      "path": "src/components/editor/annotation-handles-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66dc8d3efaac29b80c3be5aed0dc1e08648b7165",
+      "size": 2209,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/66dc8d3efaac29b80c3be5aed0dc1e08648b7165"
+    },
+    {
+      "path": "src/components/editor/annotations-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "529c98480747c45b120483b91ab6ebacb9ad6156",
+      "size": 2138,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/529c98480747c45b120483b91ab6ebacb9ad6156"
+    },
+    {
+      "path": "src/components/editor/cell-paint-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79f5b41972702f7dae487d613fbe839312fe961e",
+      "size": 801,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/79f5b41972702f7dae487d613fbe839312fe961e"
+    },
+    {
+      "path": "src/components/editor/cell-paint-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d8543bbb424aff00dd8a8717281d3d698f85b88",
+      "size": 7733,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8d8543bbb424aff00dd8a8717281d3d698f85b88"
+    },
+    {
+      "path": "src/components/editor/connected-dots-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "932a17ce2ce4e26857aa306b4e6c24549bc750ac",
+      "size": 3472,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/932a17ce2ce4e26857aa306b4e6c24549bc750ac"
+    },
+    {
+      "path": "src/components/editor/dot-grid-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ced65ad5f69ce62ebd71eb0fb7a7cd6b4df3c96",
+      "size": 2099,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3ced65ad5f69ce62ebd71eb0fb7a7cd6b4df3c96"
+    },
+    {
+      "path": "src/components/editor/effect-style-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cfa3927e085f6d9644f13e3cdfdf3fd2b285185",
+      "size": 3203,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0cfa3927e085f6d9644f13e3cdfdf3fd2b285185"
+    },
+    {
+      "path": "src/components/editor/erosion-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26cd127dbfaa03b359a2ef8f6ee6407576643f2a",
+      "size": 2086,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/26cd127dbfaa03b359a2ef8f6ee6407576643f2a"
+    },
+    {
+      "path": "src/components/editor/flares-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91de4703ad5fdba6da030a3d2a7f2d32718a0b8b",
+      "size": 2083,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/91de4703ad5fdba6da030a3d2a7f2d32718a0b8b"
+    },
+    {
+      "path": "src/components/editor/focus-blur-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd75579af4183a8318417fa277be8cc5bfa06b0e",
+      "size": 2120,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bd75579af4183a8318417fa277be8cc5bfa06b0e"
+    },
+    {
+      "path": "src/components/editor/geometry-handles.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "414281cecdcc09fbaeae437cf73ae5ee55765366",
+      "size": 23123,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/414281cecdcc09fbaeae437cf73ae5ee55765366"
+    },
+    {
+      "path": "src/components/editor/glass-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57abe7e74bce09df2ae27be590ae006ef3fc3cd9",
+      "size": 2048,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/57abe7e74bce09df2ae27be590ae006ef3fc3cd9"
+    },
+    {
+      "path": "src/components/editor/gradient-map-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df89137f9195792bc8c2e66feb8f5597543c8086",
+      "size": 3215,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/df89137f9195792bc8c2e66feb8f5597543c8086"
+    },
+    {
+      "path": "src/components/editor/gradient-points-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "227985f023547e5c6f5c6d0dc31c9c2f1d98bea4",
+      "size": 7652,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/227985f023547e5c6f5c6d0dc31c9c2f1d98bea4"
+    },
+    {
+      "path": "src/components/editor/grain-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f0c21c689f420ab74f474ca7eebc76a422ab793",
+      "size": 1983,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6f0c21c689f420ab74f474ca7eebc76a422ab793"
+    },
+    {
+      "path": "src/components/editor/layer-group-location.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "707adc84ade42cbccdf68a841d3220bb5f222536",
+      "size": 1825,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/707adc84ade42cbccdf68a841d3220bb5f222536"
+    },
+    {
+      "path": "src/components/editor/layer-mask-section.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f322ef4c1818f1a26bea4a4a1042cab7406a470",
+      "size": 10992,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2f322ef4c1818f1a26bea4a4a1042cab7406a470"
+    },
+    {
+      "path": "src/components/editor/layout-grid-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3df732183fc67ae219ea40c8c4b744cda74be602",
+      "size": 1650,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3df732183fc67ae219ea40c8c4b744cda74be602"
+    },
+    {
+      "path": "src/components/editor/lumen-print-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bbf0138c80adcf4d62191f4a11b6e1ca56b6b0c",
+      "size": 3121,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2bbf0138c80adcf4d62191f4a11b6e1ca56b6b0c"
+    },
+    {
+      "path": "src/components/editor/mask-handles-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11eddf1f946de7f4e69f215a4804d672ce79fd9d",
+      "size": 1865,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/11eddf1f946de7f4e69f215a4804d672ce79fd9d"
+    },
+    {
+      "path": "src/components/editor/model-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4599ab5b9ee38badc8588693361c6c619ed6332",
+      "size": 11181,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d4599ab5b9ee38badc8588693361c6c619ed6332"
+    },
+    {
+      "path": "src/components/editor/model-gizmo-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7620697e9f5e4d426d8ea6dfc78eb4f8831bd542",
+      "size": 29255,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7620697e9f5e4d426d8ea6dfc78eb4f8831bd542"
+    },
+    {
+      "path": "src/components/editor/outline-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc8cfe92da5372ecbd6e2847bd1fb1b22e4e7562",
+      "size": 2094,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bc8cfe92da5372ecbd6e2847bd1fb1b22e4e7562"
+    },
+    {
+      "path": "src/components/editor/paint-brush-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c024a8ac6b04b8d02f6f85290861f80b4c026251",
+      "size": 3193,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c024a8ac6b04b8d02f6f85290861f80b4c026251"
+    },
+    {
+      "path": "src/components/editor/pattern-motif-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92b66d02911a014a149defbbfac4ec14ce9fb450",
+      "size": 17536,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/92b66d02911a014a149defbbfac4ec14ce9fb450"
+    },
+    {
+      "path": "src/components/editor/photocopy-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "936a4d6d4baf9d56213dc92e16b0021fd81c4911",
+      "size": 2060,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/936a4d6d4baf9d56213dc92e16b0021fd81c4911"
+    },
+    {
+      "path": "src/components/editor/plotter-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14af9a3a2438a429a2ae0ddcaefa4a7da619e53c",
+      "size": 2047,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/14af9a3a2438a429a2ae0ddcaefa4a7da619e53c"
+    },
+    {
+      "path": "src/components/editor/project-menu.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6349a6a36f62ce3c5311d21a64636ff422ed8f2c",
+      "size": 852,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6349a6a36f62ce3c5311d21a64636ff422ed8f2c"
+    },
+    {
+      "path": "src/components/editor/relief-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0246de65ad9e03abe33b6ebb234b8f17cf0d7613",
+      "size": 2041,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0246de65ad9e03abe33b6ebb234b8f17cf0d7613"
+    },
+    {
+      "path": "src/components/editor/shape-handles-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81ade9c5441d9a083fdda2fff5a4184c012b3c94",
+      "size": 2271,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/81ade9c5441d9a083fdda2fff5a4184c012b3c94"
+    },
+    {
+      "path": "src/components/editor/signal-rot-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d40bc15f75e9d1f6c7d224b6e2761b0f101f078c",
+      "size": 2117,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d40bc15f75e9d1f6c7d224b6e2761b0f101f078c"
+    },
+    {
+      "path": "src/components/editor/svg-shape-controls.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0b7eb4271cc98312e26b793bdc7137bbb58909d",
+      "size": 7120,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d0b7eb4271cc98312e26b793bdc7137bbb58909d"
+    },
+    {
+      "path": "src/components/editor/text-edit-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d87ccce02578dc2f0e0d8329d8f34d7b42339dd0",
+      "size": 5564,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d87ccce02578dc2f0e0d8329d8f34d7b42339dd0"
+    },
+    {
+      "path": "src/components/editor/text-handles-overlay.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69e42213984bba67470659a9af969ac6b8f24afc",
+      "size": 5208,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/69e42213984bba67470659a9af969ac6b8f24afc"
+    },
+    {
+      "path": "src/components/editor/theme-mount.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7e7ff657c901f7d0784ad5be5787a1ee1bbf3e3",
+      "size": 725,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a7e7ff657c901f7d0784ad5be5787a1ee1bbf3e3"
+    },
+    {
+      "path": "src/components/editor/theme-toggle-button.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d80e88e2f1538a3c2ae19b91901875519b81729b",
+      "size": 930,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d80e88e2f1538a3c2ae19b91901875519b81729b"
+    },
+    {
+      "path": "src/components/editor/use-layer-drag.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b966d6c1a695b9c956a1d1a05e40ef6b0e45201",
+      "size": 6883,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4b966d6c1a695b9c956a1d1a05e40ef6b0e45201"
+    },
+    {
+      "path": "src/components/editor/use-model-clips.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "314eac3bfb0212071c653dce87684bfdd2616fa7",
+      "size": 1044,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/314eac3bfb0212071c653dce87684bfdd2616fa7"
+    },
+    {
+      "path": "src/components/ui/axis-fields/index.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db721effda2e7f7ab06c4e3dfeaa733b8bc43891",
+      "size": 4021,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/db721effda2e7f7ab06c4e3dfeaa733b8bc43891"
+    },
+    {
+      "path": "src/components/ui/info-hint/index.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccd60104770bd7f06f9ce09cb55ee9ca5bb7efb1",
+      "size": 1400,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ccd60104770bd7f06f9ce09cb55ee9ca5bb7efb1"
+    },
+    {
+      "path": "src/lib/community/viewer-audio.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa27a86ccffd8add9a16eeaac98d7a10bf6c451b",
+      "size": 1822,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fa27a86ccffd8add9a16eeaac98d7a10bf6c451b"
+    },
+    {
+      "path": "src/lib/editor/blank-project.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d06c9813cd66cebdf3b72894a44ef459acd750cd",
+      "size": 1530,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d06c9813cd66cebdf3b72894a44ef459acd750cd"
+    },
+    {
+      "path": "src/lib/editor/color-luminance.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9532901c8cecd9f2ab708d493809712f6a1ab654",
+      "size": 472,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9532901c8cecd9f2ab708d493809712f6a1ab654"
+    },
+    {
+      "path": "src/lib/editor/config/connected-dots-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c65c3b35522cae5c58e8afb1d0b5a13e04e9399d",
+      "size": 9646,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c65c3b35522cae5c58e8afb1d0b5a13e04e9399d"
+    },
+    {
+      "path": "src/lib/editor/config/dot-grid-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8c56c506e9c2b1ad155bb72b81bebf56711bc64",
+      "size": 2809,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a8c56c506e9c2b1ad155bb72b81bebf56711bc64"
+    },
+    {
+      "path": "src/lib/editor/config/erosion-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15516fff0cc7572fe9b6ddae7e55fcdb2ee6d397",
+      "size": 2122,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/15516fff0cc7572fe9b6ddae7e55fcdb2ee6d397"
+    },
+    {
+      "path": "src/lib/editor/config/flares-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cae613d7f2c287e7d52df40e8f41d7649b479155",
+      "size": 2870,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/cae613d7f2c287e7d52df40e8f41d7649b479155"
+    },
+    {
+      "path": "src/lib/editor/config/focus-blur-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfe49253cad4cac70683f209e32d1138a10470b3",
+      "size": 2908,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/dfe49253cad4cac70683f209e32d1138a10470b3"
+    },
+    {
+      "path": "src/lib/editor/config/glass-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b958fb575f466e7ee37292b078851a42b11f4907",
+      "size": 3078,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b958fb575f466e7ee37292b078851a42b11f4907"
+    },
+    {
+      "path": "src/lib/editor/config/grain-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "873f77c2a59f5e39896c9133e5bc29fad7881c3c",
+      "size": 1981,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/873f77c2a59f5e39896c9133e5bc29fad7881c3c"
+    },
+    {
+      "path": "src/lib/editor/config/lumen-print-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad52605eea470eed780fcdfdc92449e76068736f",
+      "size": 4579,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ad52605eea470eed780fcdfdc92449e76068736f"
+    },
+    {
+      "path": "src/lib/editor/config/model-options.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b6a463f05f01814f022dfe17627b0e7ed8c5413",
+      "size": 2761,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7b6a463f05f01814f022dfe17627b0e7ed8c5413"
+    },
+    {
+      "path": "src/lib/editor/config/outline-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b7c60dc25d8b7c5223e25f0de18231ef8ef8375",
+      "size": 2084,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5b7c60dc25d8b7c5223e25f0de18231ef8ef8375"
+    },
+    {
+      "path": "src/lib/editor/config/photocopy-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18c81fbaf053cd062fbf5ea53061862fbeac5362",
+      "size": 2316,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/18c81fbaf053cd062fbf5ea53061862fbeac5362"
+    },
+    {
+      "path": "src/lib/editor/config/plotter-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7d5ec710f45ec5fbdf8e62ceaa0f46a54474027",
+      "size": 2905,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f7d5ec710f45ec5fbdf8e62ceaa0f46a54474027"
+    },
+    {
+      "path": "src/lib/editor/config/relief-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72295c6801eade80acf0ab53696f8c27b66e675a",
+      "size": 3487,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/72295c6801eade80acf0ab53696f8c27b66e675a"
+    },
+    {
+      "path": "src/lib/editor/config/signal-rot-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2030b0a0cc4a10745a548aefdd17334c9695c6bd",
+      "size": 2450,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2030b0a0cc4a10745a548aefdd17334c9695c6bd"
+    },
+    {
+      "path": "src/lib/editor/depth/depth-protocol.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aac4abdf4b9c054b80c7d085b0eaaebdbc9359f0",
+      "size": 444,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/aac4abdf4b9c054b80c7d085b0eaaebdbc9359f0"
+    },
+    {
+      "path": "src/lib/editor/depth/estimate-depth-client.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69f2bb70afc0e8de1f5f3250ca0b9d8783dd0bce",
+      "size": 2430,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/69f2bb70afc0e8de1f5f3250ca0b9d8783dd0bce"
+    },
+    {
+      "path": "src/lib/editor/depth/estimate.worker.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f44a27a2749eb09e5212d44e95632f33d56777f",
+      "size": 2545,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2f44a27a2749eb09e5212d44e95632f33d56777f"
+    },
+    {
+      "path": "src/lib/editor/layer-groups.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3d52220a8cf4768d67e39b97cb0961dd070e494",
+      "size": 5985,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e3d52220a8cf4768d67e39b97cb0961dd070e494"
+    },
+    {
+      "path": "src/lib/editor/layout-grid.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f6a05d45eb371f3a4a5e657efaaf6c27959d47c",
+      "size": 2436,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4f6a05d45eb371f3a4a5e657efaaf6c27959d47c"
+    },
+    {
+      "path": "src/lib/editor/mask-animation.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20f1316f8df5ecebb134849fb07e33aed9f93bd4",
+      "size": 5486,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/20f1316f8df5ecebb134849fb07e33aed9f93bd4"
+    },
+    {
+      "path": "src/lib/editor/mesh-gradient.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6611caf49f74c70ed96c7bc6f296ccc5f02837e6",
+      "size": 9125,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6611caf49f74c70ed96c7bc6f296ccc5f02837e6"
+    },
+    {
+      "path": "src/lib/editor/model-animation.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb2bb3cdc07ff901f300e3201fd0b46c4aae60b6",
+      "size": 8495,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fb2bb3cdc07ff901f300e3201fd0b46c4aae60b6"
+    },
+    {
+      "path": "src/lib/editor/model-framing.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85b6844496e0f366a3119b08b40d957094cc6068",
+      "size": 5744,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/85b6844496e0f366a3119b08b40d957094cc6068"
+    },
+    {
+      "path": "src/lib/editor/paint/cell-paint-brush.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11fa27ecf2989cb9646fe03a484d3bf7d8daad20",
+      "size": 2351,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/11fa27ecf2989cb9646fe03a484d3bf7d8daad20"
+    },
+    {
+      "path": "src/lib/editor/pattern-motifs.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81d25aaa792f6ac0569197df152faef3d1f84e18",
+      "size": 37,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/81d25aaa792f6ac0569197df152faef3d1f84e18"
+    },
+    {
+      "path": "src/lib/editor/project-start.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b78aec37da5b6ed9d8b64c375d598c9d13d85480",
+      "size": 1732,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b78aec37da5b6ed9d8b64c375d598c9d13d85480"
+    },
+    {
+      "path": "src/lib/editor/project-version.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b36d4e0866e029f74a0524c8c956fca9bea4dbb",
+      "size": 46,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8b36d4e0866e029f74a0524c8c956fca9bea4dbb"
+    },
+    {
+      "path": "src/lib/editor/scene-adjustments.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2806cd8aee691be6ec8004d29bf5b20f895699be",
+      "size": 1340,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2806cd8aee691be6ec8004d29bf5b20f895699be"
+    },
+    {
+      "path": "src/lib/editor/text-geometry.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63e2de399fa798c2b767c6a27bdfd288e1bdb4d2",
+      "size": 2795,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/63e2de399fa798c2b767c6a27bdfd288e1bdb4d2"
+    },
+    {
+      "path": "src/renderer/annotations-layout.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7404e65770397fbe040e2069f1ba21b7dcec13e",
+      "size": 33213,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d7404e65770397fbe040e2069f1ba21b7dcec13e"
+    },
+    {
+      "path": "src/renderer/annotations-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "234235d39497506b5aaa66dc1b000e4763d37527",
+      "size": 25511,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/234235d39497506b5aaa66dc1b000e4763d37527"
+    },
+    {
+      "path": "src/renderer/annotations-regions.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49b5def164996b093bf415e34dc010b50723e0bd",
+      "size": 11632,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/49b5def164996b093bf415e34dc010b50723e0bd"
+    },
+    {
+      "path": "src/renderer/blur-pyramid.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70c2cd86b3a31dd5c87115d9e79be49c8ff14b05",
+      "size": 6644,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/70c2cd86b3a31dd5c87115d9e79be49c8ff14b05"
+    },
+    {
+      "path": "src/renderer/cell-paint-mask.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b32009c5032f60b74391d28a2fcad43e1bc4a7f5",
+      "size": 1978,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b32009c5032f60b74391d28a2fcad43e1bc4a7f5"
+    },
+    {
+      "path": "src/renderer/color-map-lut.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82bd0c4ce59f2e787b73156c2f56d9507c8bf5df",
+      "size": 10337,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/82bd0c4ce59f2e787b73156c2f56d9507c8bf5df"
+    },
+    {
+      "path": "src/renderer/composition-tree.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8098946d52cdd3e2e8193299b04f3f748d361b6",
+      "size": 2113,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d8098946d52cdd3e2e8193299b04f3f748d361b6"
+    },
+    {
+      "path": "src/renderer/connected-dots-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd3346a0737bf08f25fc7f548658d9a8664d46a1",
+      "size": 31274,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/dd3346a0737bf08f25fc7f548658d9a8664d46a1"
+    },
+    {
+      "path": "src/renderer/displaced-rings-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e77a9507b9b8631e4b67b0df1b7a97d7ad9a87a",
+      "size": 13764,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7e77a9507b9b8631e4b67b0df1b7a97d7ad9a87a"
+    },
+    {
+      "path": "src/renderer/dot-grid-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dbd159dbea6c2be8baa1e9531478d91e9ebb536",
+      "size": 7488,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7dbd159dbea6c2be8baa1e9531478d91e9ebb536"
+    },
+    {
+      "path": "src/renderer/erosion-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f372fc84dd8f13e0db1c96068c41602d4fbc71b2",
+      "size": 9375,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f372fc84dd8f13e0db1c96068c41602d4fbc71b2"
+    },
+    {
+      "path": "src/renderer/flares-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ecd65f4a6f5bd583ea163c9bb21aad99870b24d",
+      "size": 13160,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6ecd65f4a6f5bd583ea163c9bb21aad99870b24d"
+    },
+    {
+      "path": "src/renderer/focus-blur-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbdc9f290de241080fe5267730b0386f2f280029",
+      "size": 12915,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/cbdc9f290de241080fe5267730b0386f2f280029"
+    },
+    {
+      "path": "src/renderer/glass-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab329bc80978fd06dc5b63dba70a1e2f971a5c91",
+      "size": 14504,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ab329bc80978fd06dc5b63dba70a1e2f971a5c91"
+    },
+    {
+      "path": "src/renderer/gradient-map-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c9010d0bd1bbbcff9401d29973275206a02ce17",
+      "size": 3332,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3c9010d0bd1bbbcff9401d29973275206a02ce17"
+    },
+    {
+      "path": "src/renderer/grain-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca77a07d3e665d2383226673881977c2b311797d",
+      "size": 9529,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ca77a07d3e665d2383226673881977c2b311797d"
+    },
+    {
+      "path": "src/renderer/group-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a892bfe1aad21d16089e2c8da74f62d483094ce",
+      "size": 3713,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8a892bfe1aad21d16089e2c8da74f62d483094ce"
+    },
+    {
+      "path": "src/renderer/layer-hierarchy.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "926dfcc91caf8be5db0490ed04a67c160a7793d6",
+      "size": 2446,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/926dfcc91caf8be5db0490ed04a67c160a7793d6"
+    },
+    {
+      "path": "src/renderer/layer-mask.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e33d43280f1bbac338500a0362ea71942a55c538",
+      "size": 13092,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e33d43280f1bbac338500a0362ea71942a55c538"
+    },
+    {
+      "path": "src/renderer/lumen-print-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d396d14709ab1b0e248cd1e6ee14acf8e1ff022",
+      "size": 11954,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3d396d14709ab1b0e248cd1e6ee14acf8e1ff022"
+    },
+    {
+      "path": "src/renderer/model-contact-shadow.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23ca3c12846854ef143026469bebeeea47c4a35f",
+      "size": 6207,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/23ca3c12846854ef143026469bebeeea47c4a35f"
+    },
+    {
+      "path": "src/renderer/model-loaders.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c40af12df8a0a5078e46a60f5147fe61c2b15849",
+      "size": 2669,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c40af12df8a0a5078e46a60f5147fe61c2b15849"
+    },
+    {
+      "path": "src/renderer/model-materials.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70133baec78064b3d671514245a1440ff48519b4",
+      "size": 6570,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/70133baec78064b3d671514245a1440ff48519b4"
+    },
+    {
+      "path": "src/renderer/model-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "684a7cabe2c4aadd33979162eab6580687f81cac",
+      "size": 40365,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/684a7cabe2c4aadd33979162eab6580687f81cac"
+    },
+    {
+      "path": "src/renderer/model-svg.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac92afcc232e87a547077957186614d996b620c7",
+      "size": 7170,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ac92afcc232e87a547077957186614d996b620c7"
+    },
+    {
+      "path": "src/renderer/outline-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1365d90a8d26b4d3b0cda3398ab5e8192123a77",
+      "size": 13966,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b1365d90a8d26b4d3b0cda3398ab5e8192123a77"
+    },
+    {
+      "path": "src/renderer/photocopy-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a78099c8df97d78123eec4bfc49d3fa70c1f3577",
+      "size": 11050,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a78099c8df97d78123eec4bfc49d3fa70c1f3577"
+    },
+    {
+      "path": "src/renderer/photographic-cells-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14e18eb116cb6acbdd19bee19f3d65a358074151",
+      "size": 15162,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/14e18eb116cb6acbdd19bee19f3d65a358074151"
+    },
+    {
+      "path": "src/renderer/relief-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "107fe79a20ea65279dbf875cef148043da6b92e9",
+      "size": 11645,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/107fe79a20ea65279dbf875cef148043da6b92e9"
+    },
+    {
+      "path": "src/renderer/shape-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c99aa781a747a54c0479e90f3e82fd3600a8860",
+      "size": 14729,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7c99aa781a747a54c0479e90f3e82fd3600a8860"
+    },
+    {
+      "path": "src/renderer/signal-rot-pass.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd84d4152de386dee4146a325b140e0863aa51f7",
+      "size": 11145,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/dd84d4152de386dee4146a325b140e0863aa51f7"
+    },
+    {
+      "path": "src/renderer/svg-palette.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c21ce6d5ce414f1af3b3a8fc078c0f725fe8a62a",
+      "size": 6229,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c21ce6d5ce414f1af3b3a8fc078c0f725fe8a62a"
+    },
+    {
+      "path": "src/renderer/svg-shape-field.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97226381773769670a6c9a2ad020e2b8ccabbd42",
+      "size": 8488,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/97226381773769670a6c9a2ad020e2b8ccabbd42"
+    },
+    {
+      "path": "src/renderer/text-layout.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eefdebc8b3a9f2116054413bcf702586a9dd4f2",
+      "size": 5028,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5eefdebc8b3a9f2116054413bcf702586a9dd4f2"
+    },
+    {
+      "path": "src/store/canvas-handles-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72e83ecb6af35fb721d9cbbdca0fd2033bb22066",
+      "size": 1302,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/72e83ecb6af35fb721d9cbbdca0fd2033bb22066"
+    },
+    {
+      "path": "src/store/cell-paint-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dd71989c90ecba57654c610e8cd387c4971417e",
+      "size": 4522,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5dd71989c90ecba57654c610e8cd387c4971417e"
+    },
+    {
+      "path": "src/store/model-gizmo-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebe19e6e83970d6b04a44f4d3ce37da98166d63c",
+      "size": 509,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ebe19e6e83970d6b04a44f4d3ce37da98166d63c"
+    },
+    {
+      "path": "src/store/text-edit-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37935abf3f5a5ef9f7ed740390d3371a70eeaf00",
+      "size": 1181,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/37935abf3f5a5ef9f7ed740390d3371a70eeaf00"
+    },
+    {
+      "path": "src/store/theme-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "185ff92c1ad59211bcef634fc706e0b06c6607a6",
+      "size": 703,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/185ff92c1ad59211bcef634fc706e0b06c6607a6"
+    },
+    {
+      "path": "src/types/webgpu.d.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbd44f35fa691e48f1512b8c0fb7b6283a9b6bc7",
+      "size": 40,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/cbd44f35fa691e48f1512b8c0fb7b6283a9b6bc7"
+    },
+    {
+      "path": "tests/community/v3-compatibility.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebb839ec24f425045742e335fe620b7765cf1c97",
+      "size": 19541,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ebb839ec24f425045742e335fe620b7765cf1c97"
+    },
+    {
+      "path": "tests/composition/ANNOTATION-EXTRAS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5721d232575f0dc39b3e07252c977bdace60c6a0",
+      "size": 2922,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5721d232575f0dc39b3e07252c977bdace60c6a0"
+    },
+    {
+      "path": "tests/composition/ANNOTATIONS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4522fb02a7def9edde16ef822fb2be823932e9db",
+      "size": 2206,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4522fb02a7def9edde16ef822fb2be823932e9db"
+    },
+    {
+      "path": "tests/composition/ARTBOARD-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8894c4b8a80078dd42e1032ff4c6cdf1bf6c5df",
+      "size": 1829,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a8894c4b8a80078dd42e1032ff4c6cdf1bf6c5df"
+    },
+    {
+      "path": "tests/composition/BLOB-TRACKING-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea6ab75ae1ccc470af2181cbdf93f997c86016aa",
+      "size": 2567,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ea6ab75ae1ccc470af2181cbdf93f997c86016aa"
+    },
+    {
+      "path": "tests/composition/CELL-PAINT-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50d14122475b3aa58c75bafe48043e20a411aeed",
+      "size": 5255,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/50d14122475b3aa58c75bafe48043e20a411aeed"
+    },
+    {
+      "path": "tests/composition/CELL-SCATTER-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6db66d28f75b502d1550948d9fbdf2c3692510bb",
+      "size": 2195,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6db66d28f75b502d1550948d9fbdf2c3692510bb"
+    },
+    {
+      "path": "tests/composition/CLEAN-PROJECTS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a832937ef87cfee67467eed44087e7048078ca83",
+      "size": 1454,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a832937ef87cfee67467eed44087e7048078ca83"
+    },
+    {
+      "path": "tests/composition/CONNECTED-DOTS-EDGES-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90e2117d174271f7ff8c60e1cc614635b2cf61f5",
+      "size": 2072,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/90e2117d174271f7ff8c60e1cc614635b2cf61f5"
+    },
+    {
+      "path": "tests/composition/CONNECTED-DOTS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17496a23da79d5afa6796d5bb90c9f679775dcc7",
+      "size": 2176,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/17496a23da79d5afa6796d5bb90c9f679775dcc7"
+    },
+    {
+      "path": "tests/composition/DEPTH-PARALLAX-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58158ae5b2f42a16fc7202acb158d00573d60dee",
+      "size": 4206,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/58158ae5b2f42a16fc7202acb158d00573d60dee"
+    },
+    {
+      "path": "tests/composition/DISPLACED-RINGS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b6b0640691be5e6cc9a2227c99c12325b1824fe",
+      "size": 4410,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1b6b0640691be5e6cc9a2227c99c12325b1824fe"
+    },
+    {
+      "path": "tests/composition/DOT-GRID-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68250f5f5a210e4b48ba1a881972099cb4a6786b",
+      "size": 1587,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/68250f5f5a210e4b48ba1a881972099cb4a6786b"
+    },
+    {
+      "path": "tests/composition/EROSION-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f49807c1ba96246c5b23587d558883109e57372",
+      "size": 1674,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1f49807c1ba96246c5b23587d558883109e57372"
+    },
+    {
+      "path": "tests/composition/FLARES-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b10e3837b1d31ccbee46729171478609aa883ca",
+      "size": 1487,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7b10e3837b1d31ccbee46729171478609aa883ca"
+    },
+    {
+      "path": "tests/composition/FOCUS-BLUR-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d222e189aee49dd977256de66954f6a9d0f7fd64",
+      "size": 1759,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d222e189aee49dd977256de66954f6a9d0f7fd64"
+    },
+    {
+      "path": "tests/composition/GLASS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "938a3ebbf1cd13406dcc5bd1d2c52f96cfde8ba6",
+      "size": 1565,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/938a3ebbf1cd13406dcc5bd1d2c52f96cfde8ba6"
+    },
+    {
+      "path": "tests/composition/GRADIENT-MAP-KEYFRAMES-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa52a79abf4ac688d5f0c85e3186072fcdaf5d7d",
+      "size": 2455,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fa52a79abf4ac688d5f0c85e3186072fcdaf5d7d"
+    },
+    {
+      "path": "tests/composition/GRADIENT-MAP-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b72713be8de49d701f71d04bde40a71a7d79773c",
+      "size": 1783,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b72713be8de49d701f71d04bde40a71a7d79773c"
+    },
+    {
+      "path": "tests/composition/GRAIN-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2080f6eb2a39e245bfb67cad6247d8657c8a73e0",
+      "size": 2444,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2080f6eb2a39e245bfb67cad6247d8657c8a73e0"
+    },
+    {
+      "path": "tests/composition/GROUPS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a54c73b86845299130e423cb0c851257c78f9e3e",
+      "size": 2604,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a54c73b86845299130e423cb0c851257c78f9e3e"
+    },
+    {
+      "path": "tests/composition/LAYER-MASKS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d823ee513fa79a45cf89e1d3da6d944355dd4f89",
+      "size": 2868,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d823ee513fa79a45cf89e1d3da6d944355dd4f89"
+    },
+    {
+      "path": "tests/composition/LUMEN-PRINT-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e201acacebcc119cfafc66dd4b52491af1a55f7",
+      "size": 1638,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8e201acacebcc119cfafc66dd4b52491af1a55f7"
+    },
+    {
+      "path": "tests/composition/MODEL-LAYER-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "415e13433b39ee14683194f9355bf0926437375e",
+      "size": 5578,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/415e13433b39ee14683194f9355bf0926437375e"
+    },
+    {
+      "path": "tests/composition/PATTERN-MOTIFS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5531c5a10353f96258be6dd80480a9f62a39475d",
+      "size": 2013,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5531c5a10353f96258be6dd80480a9f62a39475d"
+    },
+    {
+      "path": "tests/composition/PHOTOGRAPHIC-CELLS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "261fa25b67ee7c62a7b024f79e5a0f7ef51ad908",
+      "size": 5935,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/261fa25b67ee7c62a7b024f79e5a0f7ef51ad908"
+    },
+    {
+      "path": "tests/composition/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03218d879552b6c55f717e34eb3b3cda51b989b8",
+      "size": 52828,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/03218d879552b6c55f717e34eb3b3cda51b989b8"
+    },
+    {
+      "path": "tests/composition/RELIEF-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aafe4c6fbb8d5b5f2defd96b2edcadd3c1abad65",
+      "size": 1866,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/aafe4c6fbb8d5b5f2defd96b2edcadd3c1abad65"
+    },
+    {
+      "path": "tests/composition/SHAPE-LAYERS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdb33c5cdea873ff632ea4997a3434ed976125b7",
+      "size": 2253,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/cdb33c5cdea873ff632ea4997a3434ed976125b7"
+    },
+    {
+      "path": "tests/composition/SIGNAL-ROT-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bbf224f70d267d5f0bc760e0fa5255d36d827e0",
+      "size": 1520,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/4bbf224f70d267d5f0bc760e0fa5255d36d827e0"
+    },
+    {
+      "path": "tests/composition/SVG-SHAPES-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0951c21cf3ac3f4a8c9eb2ecc94e63ffb89226e",
+      "size": 1689,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e0951c21cf3ac3f4a8c9eb2ecc94e63ffb89226e"
+    },
+    {
+      "path": "tests/composition/TEXT-EDITING-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33aa85528f2cd17e209705b0c0e77b52486a5855",
+      "size": 2113,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/33aa85528f2cd17e209705b0c0e77b52486a5855"
+    },
+    {
+      "path": "tests/composition/THRESHOLD-COLORS-MANUAL-QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75aa8cc69f5105f8589e2184d58fb162b337df69",
+      "size": 2641,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/75aa8cc69f5105f8589e2184d58fb162b337df69"
+    },
+    {
+      "path": "tests/composition/alpha-compositing.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b20ad15d3d65a7470c1eb22da504d37e3069cf8c",
+      "size": 10779,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b20ad15d3d65a7470c1eb22da504d37e3069cf8c"
+    },
+    {
+      "path": "tests/composition/annotation-extras-cases.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85dade43fdd3a66f5b1f32f63e4ceae3364c82ea",
+      "size": 2201,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/85dade43fdd3a66f5b1f32f63e4ceae3364c82ea"
+    },
+    {
+      "path": "tests/composition/annotation-extras.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7a4522d3276ccc5548f24f089ebcb3bf6f8869a",
+      "size": 35437,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f7a4522d3276ccc5548f24f089ebcb3bf6f8869a"
+    },
+    {
+      "path": "tests/composition/annotations-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d36be467a0a7504a241353cb85e06c2ce26385d",
+      "size": 6737,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8d36be467a0a7504a241353cb85e06c2ce26385d"
+    },
+    {
+      "path": "tests/composition/annotations.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0998c45e48ab31a2187a835da9e39d47d529444f",
+      "size": 14494,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0998c45e48ab31a2187a835da9e39d47d529444f"
+    },
+    {
+      "path": "tests/composition/artboard-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c65e9393acd05e0ee17b717eb6ff6f7c082b0509",
+      "size": 7922,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c65e9393acd05e0ee17b717eb6ff6f7c082b0509"
+    },
+    {
+      "path": "tests/composition/artboard.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f26d778eb905304bb39009d3dcb5e40e97e974b5",
+      "size": 6315,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f26d778eb905304bb39009d3dcb5e40e97e974b5"
+    },
+    {
+      "path": "tests/composition/baselines/contained-image-halftone.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f2640e0d504ab12bd3c15da09335b3165630472",
+      "size": 146482,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7f2640e0d504ab12bd3c15da09335b3165630472"
+    },
+    {
+      "path": "tests/composition/baselines/legacy-blends.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8c1a9f8b77bdaebb4b58918eb5ac9e26e75cccf",
+      "size": 26455,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d8c1a9f8b77bdaebb4b58918eb5ac9e26e75cccf"
+    },
+    {
+      "path": "tests/composition/baselines/legacy-text-mask.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb1c40ec487f75cead898c1caffac855b91e7abb",
+      "size": 8940,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bb1c40ec487f75cead898c1caffac855b91e7abb"
+    },
+    {
+      "path": "tests/composition/baselines/solid-text-background.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8645a06bf3128b5e34767720d1c230b59908693e",
+      "size": 16171,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8645a06bf3128b5e34767720d1c230b59908693e"
+    },
+    {
+      "path": "tests/composition/baselines/transparent-text-screen.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd1d17c05fc9d2f6a796343b5158a902e33e0c79",
+      "size": 16878,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bd1d17c05fc9d2f6a796343b5158a902e33e0c79"
+    },
+    {
+      "path": "tests/composition/blob-motion-probe-browser.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cace179f7867fede0d85697caff7eb5e3c05982",
+      "size": 2905,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9cace179f7867fede0d85697caff7eb5e3c05982"
+    },
+    {
+      "path": "tests/composition/blob-motion-probe.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5edf64eeb6c55153b9f5fd6c46cc5f18db73845d",
+      "size": 1268,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5edf64eeb6c55153b9f5fd6c46cc5f18db73845d"
+    },
+    {
+      "path": "tests/composition/blob-tracking-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e1a1e0dce8d3a78d7eefb642309a4e2c6c2af1d",
+      "size": 6411,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9e1a1e0dce8d3a78d7eefb642309a4e2c6c2af1d"
+    },
+    {
+      "path": "tests/composition/blob-tracking.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0618bf1b559cddef7f3506041f84f34f640f059e",
+      "size": 12269,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0618bf1b559cddef7f3506041f84f34f640f059e"
+    },
+    {
+      "path": "tests/composition/browser.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "274b6f53aa157301d0d97f45027c4fb80e937bf7",
+      "size": 18218,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/274b6f53aa157301d0d97f45027c4fb80e937bf7"
+    },
+    {
+      "path": "tests/composition/cell-edge-scatter.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ec37365ca32e2363d8ec8d72138d39b38fde5b3",
+      "size": 5560,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3ec37365ca32e2363d8ec8d72138d39b38fde5b3"
+    },
+    {
+      "path": "tests/composition/cell-paint-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e43c52e104509d9c428ab6ee729d686f12ae68f0",
+      "size": 10062,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e43c52e104509d9c428ab6ee729d686f12ae68f0"
+    },
+    {
+      "path": "tests/composition/clean-projects-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5a9a07f6d17b57f57cd2a50e61219bafb4acfb8",
+      "size": 11887,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c5a9a07f6d17b57f57cd2a50e61219bafb4acfb8"
+    },
+    {
+      "path": "tests/composition/clean-projects.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54a45c4572bf9e442768195596859d4f9c2ef071",
+      "size": 8299,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/54a45c4572bf9e442768195596859d4f9c2ef071"
+    },
+    {
+      "path": "tests/composition/connected-dots-edges.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7c29008734b878f95e05fd95d97c843cf598e48",
+      "size": 18753,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f7c29008734b878f95e05fd95d97c843cf598e48"
+    },
+    {
+      "path": "tests/composition/connected-dots.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52e5f458fec9ba8018f9af954c02c8a982ed6c28",
+      "size": 16247,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/52e5f458fec9ba8018f9af954c02c8a982ed6c28"
+    },
+    {
+      "path": "tests/composition/depth-estimate-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84a10ea82a759f1be3ee98802b11fd1eb3af2acc",
+      "size": 6266,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/84a10ea82a759f1be3ee98802b11fd1eb3af2acc"
+    },
+    {
+      "path": "tests/composition/depth-parallax-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ca27926f6c836cb3812329e7c1bc33225d9f840",
+      "size": 9165,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2ca27926f6c836cb3812329e7c1bc33225d9f840"
+    },
+    {
+      "path": "tests/composition/depth-parallax.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5753162d501c6992d46f10133315e266909c5a3",
+      "size": 37790,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b5753162d501c6992d46f10133315e266909c5a3"
+    },
+    {
+      "path": "tests/composition/displaced-rings.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9c8ea4d4efbb7753316c147193aa6ecc2586a1d",
+      "size": 19899,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a9c8ea4d4efbb7753316c147193aa6ecc2586a1d"
+    },
+    {
+      "path": "tests/composition/dot-grid.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65e4495da38b63169ae3ed980a40c91c75383999",
+      "size": 12719,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/65e4495da38b63169ae3ed980a40c91c75383999"
+    },
+    {
+      "path": "tests/composition/editor-groups.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14b034524f96856de983db5bf5cf4070d19c6723",
+      "size": 13848,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/14b034524f96856de983db5bf5cf4070d19c6723"
+    },
+    {
+      "path": "tests/composition/editorial-studies-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75531d0d719f670fbeb1ad88cd066dc0e08dc941",
+      "size": 5183,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/75531d0d719f670fbeb1ad88cd066dc0e08dc941"
+    },
+    {
+      "path": "tests/composition/effect-video-performance-browser.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12497c5d0c5c661a4867722e3a8582d5a96259ee",
+      "size": 7238,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/12497c5d0c5c661a4867722e3a8582d5a96259ee"
+    },
+    {
+      "path": "tests/composition/effect-video-performance.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0e7f62558312c6441cc2321094828d5998326f0",
+      "size": 1922,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e0e7f62558312c6441cc2321094828d5998326f0"
+    },
+    {
+      "path": "tests/composition/erosion.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e4b1ec1d6aa6844e00d9321ae0455e59e14f486",
+      "size": 13916,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2e4b1ec1d6aa6844e00d9321ae0455e59e14f486"
+    },
+    {
+      "path": "tests/composition/fixtures/alpha-sample.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7be9db5a469259b6ff68352556675ca720ae0b50",
+      "size": 511,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7be9db5a469259b6ff68352556675ca720ae0b50"
+    },
+    {
+      "path": "tests/composition/fixtures/contained-image-halftone.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b66ba465fdc52e228618c33bc7d7c60f87ff81b",
+      "size": 4179,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5b66ba465fdc52e228618c33bc7d7c60f87ff81b"
+    },
+    {
+      "path": "tests/composition/fixtures/dof-study-depth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7b4201597f5121ac5f3b0dfd1e4992953dda94b",
+      "size": 36220,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a7b4201597f5121ac5f3b0dfd1e4992953dda94b"
+    },
+    {
+      "path": "tests/composition/fixtures/dof-study.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53fda54ecc66e22e3ba5056591cb16171750ee85",
+      "size": 25280,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/53fda54ecc66e22e3ba5056591cb16171750ee85"
+    },
+    {
+      "path": "tests/composition/fixtures/existing-default-project.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33dfad0ac76135d64716a7af7b68a99c2a73f77c",
+      "size": 10675,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/33dfad0ac76135d64716a7af7b68a99c2a73f77c"
+    },
+    {
+      "path": "tests/composition/fixtures/legacy-text-mask.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4134be9d32565e63ff0cfc5b88d2e7275fcf82c",
+      "size": 3321,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d4134be9d32565e63ff0cfc5b88d2e7275fcf82c"
+    },
+    {
+      "path": "tests/composition/fixtures/motif-blue-half.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "386106b597babcf07758516668162cbad7639077",
+      "size": 147,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/386106b597babcf07758516668162cbad7639077"
+    },
+    {
+      "path": "tests/composition/fixtures/motif-green.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d481fe514473f1313a47606312e9ee37c280501b",
+      "size": 141,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d481fe514473f1313a47606312e9ee37c280501b"
+    },
+    {
+      "path": "tests/composition/fixtures/motif-red.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efe1927f63ab28d57400c0d5e36e330e15110dea",
+      "size": 141,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/efe1927f63ab28d57400c0d5e36e330e15110dea"
+    },
+    {
+      "path": "tests/composition/fixtures/shape-two-tone.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "311e646ea560ed3d0afc80022857ead619408ac9",
+      "size": 172,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/311e646ea560ed3d0afc80022857ead619408ac9"
+    },
+    {
+      "path": "tests/composition/fixtures/shape-wide.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f9c010894b5dca603af4b76de145d25b9be60aa",
+      "size": 100,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2f9c010894b5dca603af4b76de145d25b9be60aa"
+    },
+    {
+      "path": "tests/composition/fixtures/solid-text-background.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cf18469f682730e38cf084c27cd5fbb27af936d",
+      "size": 3326,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2cf18469f682730e38cf084c27cd5fbb27af936d"
+    },
+    {
+      "path": "tests/composition/fixtures/transparent-text-screen.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96d0c2de195e946213e7c0b85f577a59a103c0ed",
+      "size": 3323,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/96d0c2de195e946213e7c0b85f577a59a103c0ed"
+    },
+    {
+      "path": "tests/composition/flares.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eca809f35719e5edfe6c6a47715c2517d3f0529b",
+      "size": 13449,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/eca809f35719e5edfe6c6a47715c2517d3f0529b"
+    },
+    {
+      "path": "tests/composition/focus-blur.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61d6f1df232cc4067043159069917ed83723cc42",
+      "size": 15335,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/61d6f1df232cc4067043159069917ed83723cc42"
+    },
+    {
+      "path": "tests/composition/glass.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55859cd56c116010597d047db555a926601cbf7b",
+      "size": 14240,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/55859cd56c116010597d047db555a926601cbf7b"
+    },
+    {
+      "path": "tests/composition/gradient-map-keyframes-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab506cc059a3562ad8bbe144447d8857e843f30a",
+      "size": 7882,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ab506cc059a3562ad8bbe144447d8857e843f30a"
+    },
+    {
+      "path": "tests/composition/gradient-map-keyframes.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ca83cd5f26c34c6d4d2e392653c70760e24521f",
+      "size": 19427,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2ca83cd5f26c34c6d4d2e392653c70760e24521f"
+    },
+    {
+      "path": "tests/composition/gradient-map-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c960c157b875c6c0cf47f4cedb66fb0ac49395e",
+      "size": 7278,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0c960c157b875c6c0cf47f4cedb66fb0ac49395e"
+    },
+    {
+      "path": "tests/composition/gradient-map.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ec48c69202d8cfc5227f6b58d277783701ea330",
+      "size": 14077,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1ec48c69202d8cfc5227f6b58d277783701ea330"
+    },
+    {
+      "path": "tests/composition/grain.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a40c35c88f684205c3811f121f2a7879535ec5",
+      "size": 22409,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a3a40c35c88f684205c3811f121f2a7879535ec5"
+    },
+    {
+      "path": "tests/composition/group-drag-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a52cb87eecf91765eb21fb2bfd919725ba418d32",
+      "size": 9659,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a52cb87eecf91765eb21fb2bfd919725ba418d32"
+    },
+    {
+      "path": "tests/composition/groups.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1613f22c1e8201c53553370be79fd07d6dac30cd",
+      "size": 15772,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1613f22c1e8201c53553370be79fd07d6dac30cd"
+    },
+    {
+      "path": "tests/composition/layer-drops.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba21a875075b692f307cd06dc41b215b652ccb71",
+      "size": 4707,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ba21a875075b692f307cd06dc41b215b652ccb71"
+    },
+    {
+      "path": "tests/composition/layer-masks-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ef27ecbec9a8987b00c63ccd066b41ba9490d8a",
+      "size": 10670,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3ef27ecbec9a8987b00c63ccd066b41ba9490d8a"
+    },
+    {
+      "path": "tests/composition/layer-masks.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e455ce5c8e2d601b533696ff7effe34dacc9c04",
+      "size": 24604,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/8e455ce5c8e2d601b533696ff7effe34dacc9c04"
+    },
+    {
+      "path": "tests/composition/lumen-print.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9b325bd6abbd109e6268afb688037713ba02c33",
+      "size": 12574,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b9b325bd6abbd109e6268afb688037713ba02c33"
+    },
+    {
+      "path": "tests/composition/media-bounds.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21bbab2b6d2497d80848efef462164e36aa1757e",
+      "size": 7266,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/21bbab2b6d2497d80848efef462164e36aa1757e"
+    },
+    {
+      "path": "tests/composition/model-animation.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25887345181bf56563b052f469e9d01298a70300",
+      "size": 14672,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/25887345181bf56563b052f469e9d01298a70300"
+    },
+    {
+      "path": "tests/composition/model-layer-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b81119e8db366b73d8b3c1377d58a11fb9c9b48a",
+      "size": 13599,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/b81119e8db366b73d8b3c1377d58a11fb9c9b48a"
+    },
+    {
+      "path": "tests/composition/model-layer.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bdaf0bf2c319f763f8a42073f299abcd6a898c7",
+      "size": 28152,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3bdaf0bf2c319f763f8a42073f299abcd6a898c7"
+    },
+    {
+      "path": "tests/composition/model-svg.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9e3c2860df9c8569ca7f9527df20ecec6feabb8",
+      "size": 10210,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c9e3c2860df9c8569ca7f9527df20ecec6feabb8"
+    },
+    {
+      "path": "tests/composition/outline.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf17f699532be64965b26fa165f4f6e5cf070790",
+      "size": 14206,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/cf17f699532be64965b26fa165f4f6e5cf070790"
+    },
+    {
+      "path": "tests/composition/pattern-motifs.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d89e423715cb05aeed5b0b4bd96a6902337f7306",
+      "size": 13704,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d89e423715cb05aeed5b0b4bd96a6902337f7306"
+    },
+    {
+      "path": "tests/composition/photocopy.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f867a8b04a90fbceb17984b40350b90a82ce37f",
+      "size": 12933,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9f867a8b04a90fbceb17984b40350b90a82ce37f"
+    },
+    {
+      "path": "tests/composition/photographic-cells.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbe7929e336db01a292059dc54642cd6ea6a1039",
+      "size": 36249,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bbe7929e336db01a292059dc54642cd6ea6a1039"
+    },
+    {
+      "path": "tests/composition/plotter.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcf39cd1882e375eeae05d790a5584dc1af70020",
+      "size": 14379,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/bcf39cd1882e375eeae05d790a5584dc1af70020"
+    },
+    {
+      "path": "tests/composition/relief.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3796cc99d48581047ec6a5004bde0b5521cd552e",
+      "size": 14111,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/3796cc99d48581047ec6a5004bde0b5521cd552e"
+    },
+    {
+      "path": "tests/composition/run.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "032d30878fbc486500c69375be1445ba333f60fb",
+      "size": 26612,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/032d30878fbc486500c69375be1445ba333f60fb"
+    },
+    {
+      "path": "tests/composition/shape-layers-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9528a2e339adfd9ce19a8ce3179e8d5441916058",
+      "size": 7420,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9528a2e339adfd9ce19a8ce3179e8d5441916058"
+    },
+    {
+      "path": "tests/composition/shape-layers.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c54310a8d84a40281742bca75bc7b424aca5a74d",
+      "size": 11988,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c54310a8d84a40281742bca75bc7b424aca5a74d"
+    },
+    {
+      "path": "tests/composition/signal-rot.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7e36aba6763d3436657af33445f082c43409023",
+      "size": 13314,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f7e36aba6763d3436657af33445f082c43409023"
+    },
+    {
+      "path": "tests/composition/svg-shapes.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01d8632127f4fd6fc862aa284e22fc5a13af3d47",
+      "size": 13787,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/01d8632127f4fd6fc862aa284e22fc5a13af3d47"
+    },
+    {
+      "path": "tests/composition/text-editing-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1303c186b1a8e2276040ede211e177fba06a8ca",
+      "size": 7592,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c1303c186b1a8e2276040ede211e177fba06a8ca"
+    },
+    {
+      "path": "tests/composition/text-editing.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4d7a17477744930d64a229487e55a25251c3b29",
+      "size": 9396,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e4d7a17477744930d64a229487e55a25251c3b29"
+    },
+    {
+      "path": "tests/composition/threshold-colors-ui.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddd18b3561b21ce163b8297891e91b1a2ae4f9b3",
+      "size": 5824,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/ddd18b3561b21ce163b8297891e91b1a2ae4f9b3"
+    },
+    {
+      "path": "tests/composition/threshold-colors.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bc9cb67fd85dc413e1c6db7d7b41d622365192a",
+      "size": 11104,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0bc9cb67fd85dc413e1c6db7d7b41d622365192a"
+    },
+    {
+      "path": "tests/composition/transparent-text.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0291020e32b34b71bdae5cda7cd68db4e656cba",
+      "size": 7630,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f0291020e32b34b71bdae5cda7cd68db4e656cba"
+    },
+    {
+      "path": "tests/composition/tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5e2740be60cc53fe3e414f116e4f99edc4ae385",
+      "size": 200,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f5e2740be60cc53fe3e414f116e4f99edc4ae385"
+    },
+    {
+      "path": "tests/composition/wgsl-capture.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80efabae87581f5af1ca32b3f4ad730e2fe5e05e",
+      "size": 5386,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/80efabae87581f5af1ca32b3f4ad730e2fe5e05e"
+    },
+    {
+      "path": "tests/composition/wgsl-scan.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e98c95439dab537cf28fcad749aa90366938b9f7",
+      "size": 4137,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/e98c95439dab537cf28fcad749aa90366938b9f7"
+    }
+  ],
+  "removed": [
+    {
+      "path": "public/examples/ascii.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40c9215a723ab66f79d746ae30197e431e2eeac6",
+      "size": 128704,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/40c9215a723ab66f79d746ae30197e431e2eeac6"
+    },
+    {
+      "path": "public/examples/blob-tracking.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36859b9278497f642a9ada7cb1227955e7a9a3c",
+      "size": 28556,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a36859b9278497f642a9ada7cb1227955e7a9a3c"
+    },
+    {
+      "path": "public/examples/chromatic-aberration.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0429ced89ca774b7c3ee933fc06ecc09b7182d7e",
+      "size": 91514,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0429ced89ca774b7c3ee933fc06ecc09b7182d7e"
+    },
+    {
+      "path": "public/examples/circuit-bent.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2557b3ee8c12c8a99948260ecde10a7363371ce7",
+      "size": 286760,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2557b3ee8c12c8a99948260ecde10a7363371ce7"
+    },
+    {
+      "path": "public/examples/crt.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0cfe024368cb82c0d243683a8ba8e9ebc9a94ce",
+      "size": 292936,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/a0cfe024368cb82c0d243683a8ba8e9ebc9a94ce"
+    },
+    {
+      "path": "public/examples/directional-blur.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e942178d0746a343ac4627cb2efa0d2878579f6",
+      "size": 32670,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/6e942178d0746a343ac4627cb2efa0d2878579f6"
+    },
+    {
+      "path": "public/examples/displacement-map.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19ac5022878a9ae24998e7227734cd5a6d3271cb",
+      "size": 184844,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/19ac5022878a9ae24998e7227734cd5a6d3271cb"
+    },
+    {
+      "path": "public/examples/dithering.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f77a85291b68f63d631d4fe0fab826e694acaa2",
+      "size": 104664,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/0f77a85291b68f63d631d4fe0fab826e694acaa2"
+    },
+    {
+      "path": "public/examples/edge-detect.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9557d4b0b8bb0ae467f857a8470b8142756df4d",
+      "size": 232664,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/c9557d4b0b8bb0ae467f857a8470b8142756df4d"
+    },
+    {
+      "path": "public/examples/fluted-glass.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d7cfbab10c6c1fb6a1c7c79442010dbf6dc59f1",
+      "size": 78576,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/2d7cfbab10c6c1fb6a1c7c79442010dbf6dc59f1"
+    },
+    {
+      "path": "public/examples/halftone.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f72b88a0681ab02297c9c8b73b2d75d500ffaaf",
+      "size": 874826,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5f72b88a0681ab02297c9c8b73b2d75d500ffaaf"
+    },
+    {
+      "path": "public/examples/ink.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f571f6c47cc8b0ab784a19a67982543c4c3f3f5",
+      "size": 57010,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/1f571f6c47cc8b0ab784a19a67982543c4c3f3f5"
+    },
+    {
+      "path": "public/examples/particle-grid.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65b9425ec303f47894fc307456931c2969348f1c",
+      "size": 217312,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/65b9425ec303f47894fc307456931c2969348f1c"
+    },
+    {
+      "path": "public/examples/pattern.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14d305ecf4ddb8bca6880b0ea33f64068fca3d90",
+      "size": 71838,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/14d305ecf4ddb8bca6880b0ea33f64068fca3d90"
+    },
+    {
+      "path": "public/examples/pixel-sorting.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67c904688ff5383b23ec620b37d62b71505604aa",
+      "size": 127918,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/67c904688ff5383b23ec620b37d62b71505604aa"
+    },
+    {
+      "path": "public/examples/pixelation.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5da6f29ffc8bb4c90fc70145abead4f08c5355d7",
+      "size": 56952,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/5da6f29ffc8bb4c90fc70145abead4f08c5355d7"
+    },
+    {
+      "path": "public/examples/plotter.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8b4f7545fb6e755355f87617c3bc63d1ffa2e6c",
+      "size": 124218,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/d8b4f7545fb6e755355f87617c3bc63d1ffa2e6c"
+    },
+    {
+      "path": "public/examples/posterize.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f57119085ee6f07765372bdb751719279461a8f4",
+      "size": 156734,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/f57119085ee6f07765372bdb751719279461a8f4"
+    },
+    {
+      "path": "public/examples/progressive-blur.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45d8b2f530991d5dffa03768a8f46f3a33e339b3",
+      "size": 91738,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/45d8b2f530991d5dffa03768a8f46f3a33e339b3"
+    },
+    {
+      "path": "public/examples/slice.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c0e732fb1155a47bd3da7a8ff68cba8cbc3bb56",
+      "size": 70480,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/7c0e732fb1155a47bd3da7a8ff68cba8cbc3bb56"
+    },
+    {
+      "path": "public/examples/threshold.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a23bb45ff38aa25d847e56a200848f2b9e7907",
+      "size": 150904,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/98a23bb45ff38aa25d847e56a200848f2b9e7907"
+    },
+    {
+      "path": "public/examples/voxel.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb88a3e986fb17d0d52472e584d6030bfafa492b",
+      "size": 40576,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/fb88a3e986fb17d0d52472e584d6030bfafa492b"
+    },
+    {
+      "path": "src/app/opengraph-image.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c7efcd3395b96dbc8adef9d25fa4d1511fb5d88",
+      "size": 400044,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9c7efcd3395b96dbc8adef9d25fa4d1511fb5d88"
+    },
+    {
+      "path": "src/app/twitter-image.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c7efcd3395b96dbc8adef9d25fa4d1511fb5d88",
+      "size": 400044,
+      "url": "https://api.github.com/repos/basementstudio/shader-lab/git/blobs/9c7efcd3395b96dbc8adef9d25fa4d1511fb5d88"
+    }
+  ],
+  "modified": [
+    {
+      "path": ".gitattributes",
+      "baselineSha": "807ee35b1e6bb10ce2e7476a860d0fddd94e622e",
+      "currentSha": "7104d8a6c155cda69ab444f2da768db17688dba7",
+      "baselineSize": 727,
+      "currentSize": 754
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "baselineSha": "63cabcc72777e93d54d33d1337409169920d2505",
+      "currentSha": "598b883e7088a182c0b90935c869d15c2577e939",
+      "baselineSize": 1225,
+      "currentSize": 2069
+    },
+    {
+      "path": "biome.json",
+      "baselineSha": "fc4d0b6b64c0915eea91be68b50eef3ccc2f6389",
+      "currentSha": "d732ca29bb67f74437357f37fce07f1e84a0136d",
+      "baselineSize": 6031,
+      "currentSize": 6054
+    },
+    {
+      "path": "bun.lock",
+      "baselineSha": "5860ee77380b0920ea68901ce07909555409e1ba",
+      "currentSha": "4b8d99cebf0e4bf7a95ccfea55ac8b21e207585b",
+      "baselineSize": 343083,
+      "currentSize": 360273
+    },
+    {
+      "path": "package.json",
+      "baselineSha": "fc2897ef4eaf5ce300030f853e27351cb42b0dcb",
+      "currentSha": "9b6e3c7834dd516d1ad729f1eedbb8b73953be58",
+      "baselineSize": 3452,
+      "currentSize": 3613
+    },
+    {
+      "path": "packages/shader-lab-mcp/CHANGELOG.md",
+      "baselineSha": "e0d5c10101c9c5233e19dbb6575d3f28189af525",
+      "currentSha": "5bfbe9b4044f12d35200e2ac3feb44a2f820b479",
+      "baselineSize": 511,
+      "currentSize": 777
+    },
+    {
+      "path": "packages/shader-lab-mcp/package.json",
+      "baselineSha": "01633a9fd9441c0d5b7d2df1adc5d2ea2fd93a34",
+      "currentSha": "8d8d1b774e353427b58bfcbe1bdab5f5707b6993",
+      "baselineSize": 1390,
+      "currentSize": 1390
+    },
+    {
+      "path": "packages/shader-lab-mcp/src/lib/shader-reference-data.ts",
+      "baselineSha": "c3a1b314553899dfce73a8bcd7ede72ceb129850",
+      "currentSha": "fb13429bb88b1ac05e289f40bccffcb83c8a3d56",
+      "baselineSize": 44660,
+      "currentSize": 44925
+    },
+    {
+      "path": "packages/shader-lab-mcp/src/tools/update-layer.ts",
+      "baselineSha": "b24a9a4f4198a698c48f741b9846a820c796e198",
+      "currentSha": "ab4a51f162ae5a0d83e3b4b78e0d6d4bf36efb1f",
+      "baselineSize": 953,
+      "currentSize": 1768
+    },
+    {
+      "path": "packages/shader-lab-react/CHANGELOG.md",
+      "baselineSha": "22b5f442322b2863a4ce95dedbe7f20a8b3c707f",
+      "currentSha": "0b29e6b805deec2c5126ade40b3917594c89f115",
+      "baselineSize": 16822,
+      "currentSize": 33846
+    },
+    {
+      "path": "packages/shader-lab-react/README.md",
+      "baselineSha": "3136c7192b538c977e0c2ef63d684e4c3316dfa6",
+      "currentSha": "4e0ed5646ed5fdd5789c48f8955a40558de63d63",
+      "baselineSize": 22602,
+      "currentSize": 24437
+    },
+    {
+      "path": "packages/shader-lab-react/package.json",
+      "baselineSha": "35d2f3614aa398ef42103888274c7081697095df",
+      "currentSha": "f9ade94ec38828f7a3f3d63e39df7bf963774660",
+      "baselineSize": 1314,
+      "currentSize": 1314
+    },
+    {
+      "path": "packages/shader-lab-react/src/ambient/three-tsl.d.ts",
+      "baselineSha": "de8f35c0ae1942857edd384749f577a648529eb3",
+      "currentSha": "e6140857decda793244d29af1d63b91f74ec31bb",
+      "baselineSize": 4893,
+      "currentSize": 5555
+    },
+    {
+      "path": "packages/shader-lab-react/src/ambient/three-webgpu.d.ts",
+      "baselineSha": "8740a73745dc52a90854cb9843d29ff2c412a8a7",
+      "currentSha": "122555f409e704da069345b0c0cffb5ae98203d4",
+      "baselineSize": 2090,
+      "currentSize": 2169
+    },
+    {
+      "path": "packages/shader-lab-react/src/index.ts",
+      "baselineSha": "bb5d9e563d62dd1bbfbb55524eda42d3ceff089a",
+      "currentSha": "5a9e758213a13f108d715d15832b11225681d7ac",
+      "baselineSize": 2443,
+      "currentSize": 2519
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/ascii-pass.ts",
+      "baselineSha": "9656fb3089217ccfe5909f64e14be815e6c40c75",
+      "currentSha": "5ed8aeccb0d2bdd8c4c40b48cf59b81ce71469e6",
+      "baselineSize": 23987,
+      "currentSize": 24073
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/blend-modes.ts",
+      "baselineSha": "9a67bc744edaa75985db88bf549c2c73783f3a99",
+      "currentSha": "50e4ccc8d642982b9f41e16f5a5dd30f4b10bf24",
+      "baselineSize": 6908,
+      "currentSize": 8867
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/blob-label-atlas.ts",
+      "baselineSha": "615b49a088a6522978385458f5be68fc345ff64e",
+      "currentSha": "94933771fcc8b708dcc5e79ddaa42223369c192e",
+      "baselineSize": 1637,
+      "currentSize": 1720
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/blob-tracking-inner-effects.ts",
+      "baselineSha": "cdf374189d5640e4ce25606216ee41a559c7f829",
+      "currentSha": "6a72c979fa877dff8c19dcd338581d13b23a2b29",
+      "baselineSize": 2610,
+      "currentSize": 2860
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/blob-tracking-pass.ts",
+      "baselineSha": "e5bcbf59c8854e9773973181fb93ce3b7f144e56",
+      "currentSha": "6c35b03aa97a4b47f8b2fabece3af39ae17a74c3",
+      "baselineSize": 57150,
+      "currentSize": 68795
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/blob-tracking-tracker.ts",
+      "baselineSha": "a56a6867de93e800f6b6e487229565467a314bd3",
+      "currentSha": "5cc702ec25344d404ff72e6d2aec83be11abde37",
+      "baselineSize": 13444,
+      "currentSize": 15175
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/contracts.ts",
+      "baselineSha": "bc80f7350ab198a179e097e1df6dcd9fd892ae55",
+      "currentSha": "8b077a23e8dde5a8f452b3296670ec16213f5001",
+      "baselineSize": 1387,
+      "currentSize": 1670
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/create-headless-renderer.ts",
+      "baselineSha": "43a61156bec1099d1a7e728abb01665070377ea1",
+      "currentSha": "30d01df9b88e72ee08c095b43b9a8be42bd1c141",
+      "baselineSize": 3972,
+      "currentSize": 4093
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/create-webgpu-renderer.ts",
+      "baselineSha": "d8b1b088c63d88fa626b2e2e8479f2744ec85cf7",
+      "currentSha": "42b03203ffd6157443c9a1bcd476f934f458883b",
+      "baselineSize": 2025,
+      "currentSize": 2146
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/gradient-pass.ts",
+      "baselineSha": "c0426416dbf4a98e906683577e83f9d63e09782b",
+      "currentSha": "3ec9826693ea5d965d1efd9a60623e14f5bfe8d9",
+      "baselineSize": 16373,
+      "currentSize": 20141
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/halftone-pass.ts",
+      "baselineSha": "e0448329dd53ba00ea00f73ca66369e4c61b00e4",
+      "currentSha": "8f6953a9289f96cd2a99e343515ff52a2cbc5daf",
+      "baselineSize": 27823,
+      "currentSize": 27909
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/media-pass.ts",
+      "baselineSha": "6296bf00010840ec5062d75589a48e4d76ed69fd",
+      "currentSha": "04479b2b54a5c6b6b0f22b1049e6c11839f79894",
+      "baselineSize": 6201,
+      "currentSize": 19432
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/pass-node.ts",
+      "baselineSha": "6e4b7ef934c3ba61061c1cabb62e6d3168ae9b16",
+      "currentSha": "c8c1c5033ac55f10591da81900d65e58f33317ec",
+      "baselineSize": 10264,
+      "currentSize": 12107
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/pattern-atlas.ts",
+      "baselineSha": "a49e5ea8f11b473cc6f7dd3a47c08d0a6697a5f1",
+      "currentSha": "afa017495fa7a75cad14ab9e37e12917ca047d93",
+      "baselineSize": 4019,
+      "currentSize": 6633
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/pattern-pass.ts",
+      "baselineSha": "d924dd516ae2883fa09a55150cdbffe8e0003837",
+      "currentSha": "0168bdb810b30ac045fcd952a6ef72063c846823",
+      "baselineSize": 16546,
+      "currentSize": 21553
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/pipeline-manager.ts",
+      "baselineSha": "ca6886b3222f62b2d6ae09369f974ab9f3e557ee",
+      "currentSha": "3b69a6cb97ba7edcfbe002e88786724b3ad7765e",
+      "baselineSize": 17820,
+      "currentSize": 25815
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/plotter-pass.ts",
+      "baselineSha": "806ebea17b1d1618e35cb379753d43facbf8f112",
+      "currentSha": "1a270b2e370d066c6db9df664adc09bf7a9928e0",
+      "baselineSize": 6604,
+      "currentSize": 18807
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/text-pass.ts",
+      "baselineSha": "a1ab871924028538ba80b8ce514fd3522a21c36e",
+      "currentSha": "7fab9496530ba642356b27d5211b490c9b0fb060",
+      "baselineSize": 9320,
+      "currentSize": 7895
+    },
+    {
+      "path": "packages/shader-lab-react/src/renderer/threshold-pass.ts",
+      "baselineSha": "7aa396082c1a06c944e82146c7121e820aa4a181",
+      "currentSha": "5a110cdc441c52ff595fef74e108eab72970dd7e",
+      "baselineSize": 2858,
+      "currentSize": 3573
+    },
+    {
+      "path": "packages/shader-lab-react/src/timeline.ts",
+      "baselineSha": "449270ecff63257ba8f226d106d308881016d168",
+      "currentSha": "babbdf9f56a262a4590c072781fdeeee9c97beed",
+      "baselineSize": 7813,
+      "currentSize": 9179
+    },
+    {
+      "path": "packages/shader-lab-react/src/types.ts",
+      "baselineSha": "99c0a9b8f3c39cea1ab029c5f431c1f476339dac",
+      "currentSha": "aea68d0cc9b9fcabc155a84874e7fac620476ff8",
+      "baselineSize": 3714,
+      "currentSize": 4726
+    },
+    {
+      "path": "src/app/globals.css",
+      "baselineSha": "ec9c8e7730e1be92e660f9638ea98ceb137debd1",
+      "currentSha": "93fe4f0a24576f0cb9f9939e6aeba8c4f143c663",
+      "baselineSize": 7745,
+      "currentSize": 8499
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "baselineSha": "576a4914fc807220848711f281092a8dbff85130",
+      "currentSha": "7e413ddf98da38892d1e4df378f0909b71a81709",
+      "baselineSize": 2302,
+      "currentSize": 2720
+    },
+    {
+      "path": "src/app/tools/shader-lab/about/page.tsx",
+      "baselineSha": "63326dd91107d30f8ee3f3646c4cca324be74470",
+      "currentSha": "3574713b00fd3db9f88754116d5b983fc3679ebe",
+      "baselineSize": 13314,
+      "currentSize": 13356
+    },
+    {
+      "path": "src/app/tools/shader-lab/community/[slug]/page.tsx",
+      "baselineSha": "9962309940b92df65f019c69fcec6c8bd85724de",
+      "currentSha": "bbd12ba1d496a1f4de11d713f066527194f6ecd1",
+      "baselineSize": 12736,
+      "currentSize": 12476
+    },
+    {
+      "path": "src/app/tools/shader-lab/community/effects/[effect]/page.tsx",
+      "baselineSha": "33a66ab61b6e8a72e819013982f7d180578403e1",
+      "currentSha": "7ed8499c35818d30e47ca26b1121881acc087a97",
+      "baselineSize": 7556,
+      "currentSize": 7966
+    },
+    {
+      "path": "src/app/tools/shader-lab/community/effects/page.tsx",
+      "baselineSha": "f85edbdf316fb403356fcec4e0c723975857441d",
+      "currentSha": "093a341a18d196d8a66d47006ade27cb87b16814",
+      "baselineSize": 4418,
+      "currentSize": 4360
+    },
+    {
+      "path": "src/app/tools/shader-lab/community/page.tsx",
+      "baselineSha": "eec705c50f1713f7240dacd4b75d63457f7be884",
+      "currentSha": "3b1d9dcb707a2b12a6acd7a8a391cb8074214a90",
+      "baselineSize": 4582,
+      "currentSize": 4320
+    },
+    {
+      "path": "src/app/tools/shader-lab/community/u/[handle]/page.tsx",
+      "baselineSha": "49b761ba8a28e1eecffa3d63812e4e58c981c293",
+      "currentSha": "dbb683eeac32a426b4ce9e3453b7ea55335ac731",
+      "baselineSize": 6218,
+      "currentSize": 5396
+    },
+    {
+      "path": "src/app/tools/shader-lab/page.tsx",
+      "baselineSha": "e461b2333bc92b49a498bf8f18f747017030e95f",
+      "currentSha": "5f482c6e70c7aff25b4744e52fa8281c5c3fb6e2",
+      "baselineSize": 1284,
+      "currentSize": 1470
+    },
+    {
+      "path": "src/app/tools/shader-lab/privacy/page.tsx",
+      "baselineSha": "ccd38ecd9e02713594553eda48bc90b85855c3c8",
+      "currentSha": "3ef6551b676bef488bf59259e2a9f5511d0f6a86",
+      "baselineSize": 9051,
+      "currentSize": 9093
+    },
+    {
+      "path": "src/components/community/community-hero.tsx",
+      "baselineSha": "6aa7a98ecea96e6561d93539a8b90a05d0784c02",
+      "currentSha": "d62063a6960acd16e83e4549732cb497e8d0311a",
+      "baselineSize": 3442,
+      "currentSize": 4722
+    },
+    {
+      "path": "src/components/community/profile-header.tsx",
+      "baselineSha": "448140e781acb3ae3b399bc47f7dd5197235d467",
+      "currentSha": "ebb31d58b7238191b6e295eea1d7f26f97d15174",
+      "baselineSize": 3080,
+      "currentSize": 5781
+    },
+    {
+      "path": "src/components/community/public-scene-card.tsx",
+      "baselineSha": "5938f7b3b4e32d4f97517997d050e3598aae35f8",
+      "currentSha": "e0833785dbd9f32694fa3695c84e78347be7e29c",
+      "baselineSize": 2987,
+      "currentSize": 3215
+    },
+    {
+      "path": "src/components/community/public-scene-effect-filter.tsx",
+      "baselineSha": "da88f42b20b1d357c3820a8cfbdb98ea74a1db1d",
+      "currentSha": "6fc307075dc9299c01786f9ad92c67c3143deea4",
+      "baselineSize": 2933,
+      "currentSize": 2785
+    },
+    {
+      "path": "src/components/community/scene-card.tsx",
+      "baselineSha": "afeba533b21dce2852359a5c0d9aee5717d985e3",
+      "currentSha": "fefc0c52ef6c30cd58f36cecc38dc8ee9883905e",
+      "baselineSize": 4688,
+      "currentSize": 4594
+    },
+    {
+      "path": "src/components/community/scene-tag.tsx",
+      "baselineSha": "c68a935f1d4a6d1e45eb2dce369c3628c629a28f",
+      "currentSha": "31032ff90847be75163f33ba80e26465065879a8",
+      "baselineSize": 448,
+      "currentSize": 643
+    },
+    {
+      "path": "src/components/community/scene-viewer.tsx",
+      "baselineSha": "0c33382ba607aff69764e62bff531cf384f4498b",
+      "currentSha": "26cc6b7ae9b0b3135050890b72e1c0570b4991fa",
+      "baselineSize": 11217,
+      "currentSize": 12484
+    },
+    {
+      "path": "src/components/editor/audio-link-button.tsx",
+      "baselineSha": "5b9c587c8b5f5f8026fae000ea8423a25b60e2ca",
+      "currentSha": "eb2c98cf8db08380d6acc5bcf01b389428876d3b",
+      "baselineSize": 13626,
+      "currentSize": 13821
+    },
+    {
+      "path": "src/components/editor/audio-source-control.tsx",
+      "baselineSha": "c3cb12a32f8b5113214b5a15bce01623c9dd9bee",
+      "currentSha": "1ef08744ebd25887940aedbf7d6ae24e30e5b1c6",
+      "baselineSize": 17937,
+      "currentSize": 17942
+    },
+    {
+      "path": "src/components/editor/audio-spectrum-display.tsx",
+      "baselineSha": "5496ee26cf4c5f0dfc8bfca235093dd3845e0a89",
+      "currentSha": "d1aeb253b72f491e84336820a89b987bf8b1b3a5",
+      "baselineSize": 3903,
+      "currentSize": 4046
+    },
+    {
+      "path": "src/components/editor/autosave-mount.tsx",
+      "baselineSha": "9906ed638243843d9154a1008134ba8dd97f809f",
+      "currentSha": "0e1f8c354ad72b407d99be52109cf13538bbcb9e",
+      "baselineSize": 11677,
+      "currentSize": 12453
+    },
+    {
+      "path": "src/components/editor/blob-inner-effect-section.tsx",
+      "baselineSha": "f5980194ac83ac76f45dabde51ce7e0fc97a9821",
+      "currentSha": "1426f726363dd19c82fa38203f529137cb03b6db",
+      "baselineSize": 5677,
+      "currentSize": 8782
+    },
+    {
+      "path": "src/components/editor/curve-editor.tsx",
+      "baselineSha": "af7eb1e941d18071ee74d7fe5bce83bda731835f",
+      "currentSha": "89f8c1c7621fe2cc8b16feef5a6a7e097039e137",
+      "baselineSize": 17923,
+      "currentSize": 18030
+    },
+    {
+      "path": "src/components/editor/draft-save-mount.tsx",
+      "baselineSha": "153b8501bb66cadde6dc76b2b2ceccd8710cb86f",
+      "currentSha": "45914c90c2bba39899554a88bd3e7a1fd6342f56",
+      "baselineSize": 6041,
+      "currentSize": 6077
+    },
+    {
+      "path": "src/components/editor/editor-canvas-viewport.tsx",
+      "baselineSha": "e774b88c5030a3d9e9dc94af9be828850f3ba964",
+      "currentSha": "8d81f6ee7e56cd0b8db8fbab84f6e7fbc1d39f48",
+      "baselineSize": 13537,
+      "currentSize": 19912
+    },
+    {
+      "path": "src/components/editor/editor-export-dialog.tsx",
+      "baselineSha": "329bcec4d0f3ce114da2e75f27b2a3d6fc4905a2",
+      "currentSha": "33eb061adf3d088a105378346aebd241e82d0931",
+      "baselineSize": 61889,
+      "currentSize": 62336
+    },
+    {
+      "path": "src/components/editor/editor-shortcuts.tsx",
+      "baselineSha": "fdbd130f07d05a5280dd86547bffc34f5103a044",
+      "currentSha": "cd1a4d904b2ec961bca773f6ad87e845ab63f23e",
+      "baselineSize": 2885,
+      "currentSize": 3534
+    },
+    {
+      "path": "src/components/editor/editor-timeline-overlay.tsx",
+      "baselineSha": "0d07e25f02be0716c5e85626c8cd98b09bd46b86",
+      "currentSha": "31de89a6560f0172f551625dbcba61a4db48d723",
+      "baselineSize": 59694,
+      "currentSize": 60329
+    },
+    {
+      "path": "src/components/editor/editor-topbar.tsx",
+      "baselineSha": "f471ad0944ecaf1e37485cfa70e50d7e4bcdc532",
+      "currentSha": "c4615577abbbaac8a80d549aaecdfdaf3670ef7d",
+      "baselineSize": 26474,
+      "currentSize": 29460
+    },
+    {
+      "path": "src/components/editor/layer-picker.tsx",
+      "baselineSha": "5653918744dbd33368f4133ff53706357513e812",
+      "currentSha": "29214e73372162743c632fd51c98f0e3d4a91c77",
+      "baselineSize": 18099,
+      "currentSize": 19629
+    },
+    {
+      "path": "src/components/editor/layer-sidebar.tsx",
+      "baselineSha": "d444a1d1a42da1c287d9af57e7ba54d53d3a516d",
+      "currentSha": "d4346efdc744b15cefc854034d7b412eacd1cb58",
+      "baselineSize": 27038,
+      "currentSize": 27904
+    },
+    {
+      "path": "src/components/editor/mobile-editor-dock.tsx",
+      "baselineSha": "3a99c3d260699de883a30c4fb0d4e83823536640",
+      "currentSha": "40e34fc77cf83f68f0ad12183c2447baa7742518",
+      "baselineSize": 3077,
+      "currentSize": 3505
+    },
+    {
+      "path": "src/components/editor/properties-sidebar-content.tsx",
+      "baselineSha": "f7f6d560948513c97e040906e6c0031768c57003",
+      "currentSha": "565a6766eae755b2414b5616360775ed384ea670",
+      "baselineSize": 33469,
+      "currentSize": 43484
+    },
+    {
+      "path": "src/components/editor/properties-sidebar-fields.tsx",
+      "baselineSha": "30fa086e57558105a86cf7237cc9391497d0c86e",
+      "currentSha": "0c3167aa83cacc1526a5b99241ecec245757f94d",
+      "baselineSize": 14361,
+      "currentSize": 16999
+    },
+    {
+      "path": "src/components/editor/properties-sidebar-utils.ts",
+      "baselineSha": "35f68f46d3b76fbcb35b7c5ab0f8eb7bf9fbde5c",
+      "currentSha": "1f9c3586161bd114f07aae82baa89ed930c72426",
+      "baselineSize": 5671,
+      "currentSize": 7055
+    },
+    {
+      "path": "src/components/editor/properties-sidebar.tsx",
+      "baselineSha": "47114d777d63838b6df5613bcf9d0735b1ef3d2f",
+      "currentSha": "f80fcb7a3453c6a1f403493f93ed8fe8dc8f6e18",
+      "baselineSize": 23649,
+      "currentSize": 35245
+    },
+    {
+      "path": "src/components/editor/scene-config-content.tsx",
+      "baselineSha": "c96f21430be994b470881b83e6fc1fe9c7f112d1",
+      "currentSha": "acfeced5c548394892179cd94bca2c417083ef03",
+      "baselineSize": 11707,
+      "currentSize": 15364
+    },
+    {
+      "path": "src/components/editor/timeline/audio-envelope-backdrop.tsx",
+      "baselineSha": "a8af28ee41c878eecbfdab8cba4c4684e4ce8696",
+      "currentSha": "16858698087f724d71a9cc660c86d8176d3d49c3",
+      "baselineSize": 1846,
+      "currentSize": 1918
+    },
+    {
+      "path": "src/components/editor/use-bottom-offset-above-timeline.ts",
+      "baselineSha": "57f587912537a8a7e71e4e0fc640839498b35930",
+      "currentSha": "8bc37f33a3057e96a000a55855342922321d0666",
+      "baselineSize": 1030,
+      "currentSize": 1768
+    },
+    {
+      "path": "src/components/pages/shader-lab-page.tsx",
+      "baselineSha": "03d22f597bde7dc5dae5841e1e805399b396845e",
+      "currentSha": "f335a3303390862825cac88c8fd1956ed2de1de4",
+      "baselineSize": 4447,
+      "currentSize": 3740
+    },
+    {
+      "path": "src/components/ui/button/index.tsx",
+      "baselineSha": "f8a232847ae4067748814f1e135a54ee348a734b",
+      "currentSha": "76b372790f502923f11befe5a3bc65b15d2e2388",
+      "baselineSize": 1621,
+      "currentSize": 1688
+    },
+    {
+      "path": "src/components/ui/button/link.tsx",
+      "baselineSha": "25d30a087f7d50261a3fabd6447c919bc848083f",
+      "currentSha": "0863fd11fe16590187346b6e17233376b2751ee2",
+      "baselineSize": 594,
+      "currentSize": 661
+    },
+    {
+      "path": "src/components/ui/glass-panel/index.tsx",
+      "baselineSha": "579b69cefdbf89a8df3b1dd0e1a6ad84f6fcdfaf",
+      "currentSha": "2d79ce03987e44af95c98626f594974679d9658e",
+      "baselineSize": 1308,
+      "currentSize": 1374
+    },
+    {
+      "path": "src/components/ui/gradient-ramp/index.tsx",
+      "baselineSha": "2301cbf747e7795cb398553b8af3ef5b06ea36d4",
+      "currentSha": "6fa89a5c542a032c04cbee1b848993489aa4ff51",
+      "baselineSize": 6182,
+      "currentSize": 6512
+    },
+    {
+      "path": "src/components/ui/icon-button/index.tsx",
+      "baselineSha": "6423c96571eb2fe492b9716ce9efab0bef272046",
+      "currentSha": "5b665c3f1e36ababc4e1b1a866d80e20b1108df3",
+      "baselineSize": 1885,
+      "currentSize": 1955
+    },
+    {
+      "path": "src/components/ui/icon-button/link.tsx",
+      "baselineSha": "19a9f4e40c3defb86da5af6539668829975a2155",
+      "currentSha": "7fe86606ae53828b71871efb982d6c1c81a747bd",
+      "baselineSize": 611,
+      "currentSize": 681
+    },
+    {
+      "path": "src/components/ui/menu/index.tsx",
+      "baselineSha": "323c706bd79461e1aece0d90354a10823d91cc02",
+      "currentSha": "19ff0057d390e3fe5803fe3a181665e484573248",
+      "baselineSize": 2679,
+      "currentSize": 2811
+    },
+    {
+      "path": "src/components/ui/select/index.tsx",
+      "baselineSha": "4974a21666d94ae5e2388f30e8053dcd906bc93e",
+      "currentSha": "9d309db5ea23f470b29516575a475029cf1c3656",
+      "baselineSize": 6754,
+      "currentSize": 6980
+    },
+    {
+      "path": "src/components/ui/slider/index.tsx",
+      "baselineSha": "99d30d5acff66bfea5ef0ebe47cfe1bf5f89a4f2",
+      "currentSha": "ceee13ba8991ad2fc0bd819d79ee2672f066dc68",
+      "baselineSize": 12841,
+      "currentSize": 13137
+    },
+    {
+      "path": "src/components/ui/toggle/index.tsx",
+      "baselineSha": "ac1c6dfae75db7c63ecdd0be8a4b1b8d1a9b461b",
+      "currentSha": "a101685f9b1d6f7aee8b13085b109776089abf11",
+      "baselineSize": 2086,
+      "currentSize": 2167
+    },
+    {
+      "path": "src/components/ui/tooltip/index.tsx",
+      "baselineSha": "492f7edd5f3d927a5207fe8d609f1635768a3687",
+      "currentSha": "5f1d6d57eee2a62983a69ec5e20b84ec4638a9bb",
+      "baselineSize": 1961,
+      "currentSize": 1991
+    },
+    {
+      "path": "src/components/ui/xy-pad/index.tsx",
+      "baselineSha": "2b59592ad4f6a315e2d94d8efd82cc25ad60f206",
+      "currentSha": "de483d4beacfeea1308deb8e7cb65bb0e05f349e",
+      "baselineSize": 7546,
+      "currentSize": 7667
+    },
+    {
+      "path": "src/hooks/use-editor-renderer.ts",
+      "baselineSha": "9a2d2d4278e0d0b1c3cbf57d5080ea3deb18ab64",
+      "currentSha": "29b9f8bb728c7993e0cfb2b7a26af98c2b232029",
+      "baselineSize": 14373,
+      "currentSize": 16750
+    },
+    {
+      "path": "src/lib/agent-bridge/commands.ts",
+      "baselineSha": "dea16a2bdaf41f90418a38ce506a1dfd1de4042b",
+      "currentSha": "cecfcb630501f61ac027efd370c80183f71f3ab9",
+      "baselineSize": 23667,
+      "currentSize": 25323
+    },
+    {
+      "path": "src/lib/app.ts",
+      "baselineSha": "a69f617651d93b21fec02c23635a613147d61b1e",
+      "currentSha": "91163b513eaa676cc9051d0ca0e0904075369782",
+      "baselineSize": 1392,
+      "currentSize": 1753
+    },
+    {
+      "path": "src/lib/blob-tracking/tracker.ts",
+      "baselineSha": "a56a6867de93e800f6b6e487229565467a314bd3",
+      "currentSha": "5cc702ec25344d404ff72e6d2aec83be11abde37",
+      "baselineSize": 13444,
+      "currentSize": 15175
+    },
+    {
+      "path": "src/lib/cn.ts",
+      "baselineSha": "b0daf4958eefeafde3668d4321ca9d40a87613fa",
+      "currentSha": "c5988c51c8c1b33f1d891a9eb6e661294ccc7839",
+      "baselineSize": 230,
+      "currentSize": 431
+    },
+    {
+      "path": "src/lib/community/publish-client.ts",
+      "baselineSha": "fcc483ef37fd58ed54c45b31a05b2d454b9513fc",
+      "currentSha": "c078ee2bf309a128fde9d0b69e330a8b895edc91",
+      "baselineSize": 14012,
+      "currentSize": 14241
+    },
+    {
+      "path": "src/lib/community/publish.ts",
+      "baselineSha": "864d6d83a6b470717d9ade20c94af24b9ba51df2",
+      "currentSha": "f5c9aaebafb5fdd1808e9b67a3ab26e1e5f7fbae",
+      "baselineSize": 14748,
+      "currentSize": 14971
+    },
+    {
+      "path": "src/lib/community/scene-effect-filter.ts",
+      "baselineSha": "5f6bbaa26ff68df7b29ae923b863651f1fb806f1",
+      "currentSha": "71a10578175e96ad743232aba67e9dd98641abe8",
+      "baselineSize": 1059,
+      "currentSize": 1527
+    },
+    {
+      "path": "src/lib/community/upload-limits.ts",
+      "baselineSha": "84759ccfb921334f7629348490c8156c8ba9db57",
+      "currentSha": "83196fbf41262d9f6aeb92738f44f4b8c1d54ab4",
+      "baselineSize": 1288,
+      "currentSize": 1325
+    },
+    {
+      "path": "src/lib/editor/audio/links.ts",
+      "baselineSha": "b9907532d7f2669a07ec12ac4d18b99268a5a64d",
+      "currentSha": "bd049c0c8f5da2cd8b1424cc685fcf7d10c68f8a",
+      "baselineSize": 6566,
+      "currentSize": 6782
+    },
+    {
+      "path": "src/lib/editor/autosave/record.ts",
+      "baselineSha": "e98152f154b65fdf9e28cac26a2c4a9287ca950f",
+      "currentSha": "81f4304d5c491ddfc0f64676e6dad9d1049ae20d",
+      "baselineSize": 2239,
+      "currentSize": 2242
+    },
+    {
+      "path": "src/lib/editor/autosave/suppress.ts",
+      "baselineSha": "8a89db88bcf1dae2c5d6b9ed5ae21c1d0fa640a3",
+      "currentSha": "e51cd9e0f60a2c1abd1d154c8bc7da38d7163d99",
+      "baselineSize": 490,
+      "currentSize": 927
+    },
+    {
+      "path": "src/lib/editor/composition.ts",
+      "baselineSha": "582816869e1bba4cda900a8bb480670582c307a8",
+      "currentSha": "064c752744673908515fe5b44c0e0636b301a249",
+      "baselineSize": 2431,
+      "currentSize": 6260
+    },
+    {
+      "path": "src/lib/editor/config/layer-catalog.ts",
+      "baselineSha": "1c813bcf655255ad50183d20d568b7a026a69c47",
+      "currentSha": "95d6df9b4dedeb339da0f3c60e896294aadd765f",
+      "baselineSize": 5735,
+      "currentSize": 11795
+    },
+    {
+      "path": "src/lib/editor/config/layer-registry.ts",
+      "baselineSha": "908a949047220877878bda4d757ba1b52c14dde5",
+      "currentSha": "264b9158f3ec48e64842a12e347e34adbca3da48",
+      "baselineSize": 74868,
+      "currentSize": 171901
+    },
+    {
+      "path": "src/lib/editor/crt-ab-harness.ts",
+      "baselineSha": "ef32cdb1648f2d7c0035df1a925a4fd345b67fe4",
+      "currentSha": "1333796790afe1ec1e969c60aa5f9ea433c0eb2a",
+      "baselineSize": 11699,
+      "currentSize": 11934
+    },
+    {
+      "path": "src/lib/editor/duplicate-layers.ts",
+      "baselineSha": "2e6bacd943afaf7fb4a05d7dfee6149ce5d88b77",
+      "currentSha": "f204d551dc6af10a2f1331baa7547a922ad091a1",
+      "baselineSize": 823,
+      "currentSize": 1633
+    },
+    {
+      "path": "src/lib/editor/export.ts",
+      "baselineSha": "b3da7770818126dd6425e8f48cc1c40572ae1b27",
+      "currentSha": "5b6de591e356f091a29f9b143e41d37a41705991",
+      "baselineSize": 23341,
+      "currentSize": 23342
+    },
+    {
+      "path": "src/lib/editor/history.ts",
+      "baselineSha": "7f6a9702c712c8b85540e72ce11ac1c3a59b8cb2",
+      "currentSha": "476e5eeb81878c3d43c9dcbd21efcf3b519c4999",
+      "baselineSize": 3059,
+      "currentSize": 3778
+    },
+    {
+      "path": "src/lib/editor/layers.ts",
+      "baselineSha": "ecfb3e175a8abbdffacd21fe1992d78e24b4184c",
+      "currentSha": "3b85821d02093994213ef3ed5b56176bb4d146ed",
+      "baselineSize": 2180,
+      "currentSize": 2284
+    },
+    {
+      "path": "src/lib/editor/media-file.ts",
+      "baselineSha": "b18fc7caed6e730f177868bab976cd6214e484b8",
+      "currentSha": "9335976e4a1e01f23af2cfb8a454006e8ed1b6ca",
+      "baselineSize": 1997,
+      "currentSize": 3370
+    },
+    {
+      "path": "src/lib/editor/parameter-schema.ts",
+      "baselineSha": "6ba57cd1fe77bfcb2bdf5145f878d43c4362e1a6",
+      "currentSha": "d163fb7da1c0946f083416e8a3b9cb53ab615734",
+      "baselineSize": 2371,
+      "currentSize": 2737
+    },
+    {
+      "path": "src/lib/editor/project-file.ts",
+      "baselineSha": "82937213cf0a08d12b1c3879eb235f52ca31adba",
+      "currentSha": "fc4f01e55b17a22fbb09ceb16e9ccd1c5d6f9b62",
+      "baselineSize": 17600,
+      "currentSize": 25699
+    },
+    {
+      "path": "src/lib/editor/shader-export.ts",
+      "baselineSha": "13e459356d4f16a770ee981d96f2683a61868966",
+      "currentSha": "62fbe7ffecf623c68ad747da6bd88e85584c1cbd",
+      "baselineSize": 8228,
+      "currentSize": 10491
+    },
+    {
+      "path": "src/lib/editor/timeline-duration.ts",
+      "baselineSha": "30ef821bcdd902e16540f79d5bec1ac7f2935cf2",
+      "currentSha": "671a1c55f52b5015e40afba6e7e84e27181377cf",
+      "baselineSize": 1448,
+      "currentSize": 1474
+    },
+    {
+      "path": "src/lib/editor/timeline/evaluate.ts",
+      "baselineSha": "b78075e9a02d9d56803de3c2af419480dec510a6",
+      "currentSha": "181f392b6987fe3cdf57e70c0417711477297c3b",
+      "baselineSize": 6179,
+      "currentSize": 6481
+    },
+    {
+      "path": "src/renderer/ascii-pass.ts",
+      "baselineSha": "0f090aaceee264d236aed3494bf1f052fcab8a20",
+      "currentSha": "5f42ec7776b60edecc895a0406938bd17247aa09",
+      "baselineSize": 24388,
+      "currentSize": 24474
+    },
+    {
+      "path": "src/renderer/blend-modes.ts",
+      "baselineSha": "9a67bc744edaa75985db88bf549c2c73783f3a99",
+      "currentSha": "50e4ccc8d642982b9f41e16f5a5dd30f4b10bf24",
+      "baselineSize": 6908,
+      "currentSize": 8867
+    },
+    {
+      "path": "src/renderer/blob-label-atlas.ts",
+      "baselineSha": "999148ffa7426600942607bcea1bc454718834d2",
+      "currentSha": "124bb6234580bed049a205ad2e28a97bea0d55a8",
+      "baselineSize": 1696,
+      "currentSize": 1731
+    },
+    {
+      "path": "src/renderer/blob-tracking-pass.ts",
+      "baselineSha": "516faac1c0319d58c9b6b8de4924caaa56ad3581",
+      "currentSha": "8ac1335b668aaa0f0c2ca4122bc034ea110e303e",
+      "baselineSize": 57923,
+      "currentSize": 69548
+    },
+    {
+      "path": "src/renderer/contracts.ts",
+      "baselineSha": "e14fb539b47bca7159f91e4c87de3c0359a216cc",
+      "currentSha": "e90b5fc750b475efc6c78221a189be6fcfa7deee",
+      "baselineSize": 4217,
+      "currentSize": 5304
+    },
+    {
+      "path": "src/renderer/create-webgpu-renderer.ts",
+      "baselineSha": "98580c3233a4a0cf6f41e0d15eb47f2fc62cafd4",
+      "currentSha": "868e8770fc4943532acfdfedc70f9406d10dc471",
+      "baselineSize": 5864,
+      "currentSize": 5992
+    },
+    {
+      "path": "src/renderer/gradient-pass.ts",
+      "baselineSha": "6ed9c9a97468161cc6322736efbad6ef91887de4",
+      "currentSha": "49df54f4da5a403cb76101517d365dcbd3a5e3f8",
+      "baselineSize": 16421,
+      "currentSize": 20189
+    },
+    {
+      "path": "src/renderer/halftone-pass.ts",
+      "baselineSha": "202f64aebf53cf1e694af5b19ba72e88a6839b98",
+      "currentSha": "26bd566ef95fca71e42a71608b30769e5bf3e43f",
+      "baselineSize": 27814,
+      "currentSize": 27900
+    },
+    {
+      "path": "src/renderer/layer-media-error.ts",
+      "baselineSha": "582cd1e362a1ef342d8336ed60984078de8e116b",
+      "currentSha": "09de6b84d898e1bcccd08bb79482d663d0bc68d8",
+      "baselineSize": 980,
+      "currentSize": 2354
+    },
+    {
+      "path": "src/renderer/media-pass.ts",
+      "baselineSha": "73e3255ccb1ea5b507ebf5e2fc522a2421fdf736",
+      "currentSha": "436debe74fcf43e9dd3bb3865740eccb937dc703",
+      "baselineSize": 6871,
+      "currentSize": 20395
+    },
+    {
+      "path": "src/renderer/pass-failure.ts",
+      "baselineSha": "766e0513e3becd9dcb07a3066389393077ba13c6",
+      "currentSha": "5279c6dba07aa0d39402028ba2cca4319ab9b64e",
+      "baselineSize": 2460,
+      "currentSize": 2470
+    },
+    {
+      "path": "src/renderer/pass-node-factory.ts",
+      "baselineSha": "69e193280a0b55993e69f37c132915581c2387c6",
+      "currentSha": "ba510c35a09c3cdd223afdb336329d3725274ddd",
+      "baselineSize": 3042,
+      "currentSize": 4968
+    },
+    {
+      "path": "src/renderer/pass-node.ts",
+      "baselineSha": "ace5a7859ea47ab311c81fcc1be5550005bfa1c8",
+      "currentSha": "a5e908d7c7e86a0ec450027dd23d5222771a9f0c",
+      "baselineSize": 10041,
+      "currentSize": 12286
+    },
+    {
+      "path": "src/renderer/pattern-atlas.ts",
+      "baselineSha": "8114e11c00cb807746efd4cc5671e9bb7585c1a9",
+      "currentSha": "431ab034bcd8c641bd609add00c7c08d3afb02df",
+      "baselineSize": 3084,
+      "currentSize": 5735
+    },
+    {
+      "path": "src/renderer/pattern-pass.ts",
+      "baselineSha": "0e778b5853deeb9f79c7d57e1ea6a473b07d8f75",
+      "currentSha": "a08ed68e2104bcebb4b41c6f0546736b7e52f924",
+      "baselineSize": 16529,
+      "currentSize": 21545
+    },
+    {
+      "path": "src/renderer/pipeline-manager.ts",
+      "baselineSha": "e51831d67d0e55ce9078ae7fd5aabc02c6741989",
+      "currentSha": "eb4fa17cdbf66b1b82c3297a2f3ba2ab032be127",
+      "baselineSize": 19849,
+      "currentSize": 33644
+    },
+    {
+      "path": "src/renderer/plotter-pass.ts",
+      "baselineSha": "9055a0decfef0d1db779bdf517f0c2f39825ad70",
+      "currentSha": "ac0d3c7ef33e5595a86a28a267f7d5c7d90deac0",
+      "baselineSize": 6612,
+      "currentSize": 18824
+    },
+    {
+      "path": "src/renderer/scene-post-process.ts",
+      "baselineSha": "d2d09e49328203dce672ea0be00e0b92a34ce401",
+      "currentSha": "40c8bc6a351de7a2ce620ab13993f5bbe04647da",
+      "baselineSize": 16580,
+      "currentSize": 14947
+    },
+    {
+      "path": "src/renderer/text-pass.ts",
+      "baselineSha": "b595eac9533910e26a09d25fe70c932fc90e39c9",
+      "currentSha": "7f78cde9b3b3e0416ae1786e510005a17db534b9",
+      "baselineSize": 12652,
+      "currentSize": 11235
+    },
+    {
+      "path": "src/renderer/threshold-pass.ts",
+      "baselineSha": "7d64828309981ed56493313de2a9bd5a529595e3",
+      "currentSha": "72fe81fd24f9eddb844e888d14cbe6e1e3243381",
+      "baselineSize": 2866,
+      "currentSize": 3581
+    },
+    {
+      "path": "src/store/asset-store.ts",
+      "baselineSha": "bcba434ea7d1304b0c59920042675857099db098",
+      "currentSha": "b0e1ecbca96daf0913a345614897ae89806b985d",
+      "baselineSize": 5942,
+      "currentSize": 6729
+    },
+    {
+      "path": "src/store/audio-store.ts",
+      "baselineSha": "c990a5816cf8e91a266dcc3d77439d532d6c1854",
+      "currentSha": "e3c77aec2f15dbd0792bef29417abdf3c90ae90b",
+      "baselineSize": 9338,
+      "currentSize": 9356
+    },
+    {
+      "path": "src/store/editor-store.ts",
+      "baselineSha": "de066acd5356f58a896a3af65c118fe7150c4b11",
+      "currentSha": "945063c67d679ba5e0eefe1a9c1089d4bd850946",
+      "baselineSize": 9901,
+      "currentSize": 10054
+    },
+    {
+      "path": "src/store/layer-store.ts",
+      "baselineSha": "b43b45bfdfba564bc755de27dfca81a218ec7771",
+      "currentSha": "c07fd9bcbf3d375f4bb6956d69685f8a7d6d3f10",
+      "baselineSize": 27416,
+      "currentSize": 25537
+    },
+    {
+      "path": "src/store/timeline-store.ts",
+      "baselineSha": "ba988bd2f810f2d659e13101f5f29a87dfdcf449",
+      "currentSha": "92b3136583246cb4d3ce9c9be4db3deed4907e28",
+      "baselineSize": 28361,
+      "currentSize": 28314
+    },
+    {
+      "path": "src/types/editor.ts",
+      "baselineSha": "4d4c46ca349d2991199761f685cb6095a8f09268",
+      "currentSha": "3424b7ee7183f4867b68b83c6d10b75317c3db2d",
+      "baselineSize": 12006,
+      "currentSize": 13944
+    },
+    {
+      "path": "src/types/three-tsl.d.ts",
+      "baselineSha": "de8f35c0ae1942857edd384749f577a648529eb3",
+      "currentSha": "4a4869770c80f037eea758e9cf5589016fed893f",
+      "baselineSize": 4893,
+      "currentSize": 6232
+    },
+    {
+      "path": "src/types/three-webgpu.d.ts",
+      "baselineSha": "8740a73745dc52a90854cb9843d29ff2c412a8a7",
+      "currentSha": "fe9578ac8b1e406b6b31365013a65c48101f9ea6",
+      "baselineSize": 2090,
+      "currentSize": 2695
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "motion-lab",
+  "main": "cloudflare/worker.mjs",
+  "account_id": "5a7bad2d20791d7a49f809fe9e2c3274",
+  "compatibility_date": "2026-10-18",
+  "compatibility_flags": ["strict_compression_checks"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "upload_source_maps": false,
+  "assets": {
+    "directory": "./_cloudflare/assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": ["/", "/llms.txt", "/repository", "/repository/", "/dist/index.html", "/dist/library.html", "/dist/repository.html", "/api/*", "/__bulk/*", "/dist/catalog.json", "/dist/collections/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "motion-lab-ee23edde8ded",
+      "database_id": "14b0082d-5968-4346-b4d9-4dec01c7fc03"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "API_RATE_LIMITER",
+      "namespace_id": "20261019",
+      "simple": {"limit": 120, "period": 60}
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {"enabled": true, "invocation_logs": false}
+  }
+}

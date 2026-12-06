@@ -1,0 +1,3022 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-21",
+  "range": [
+    201,
+    300
+  ],
+  "reviewedThrough": 300,
+  "status": "complete-source-review-awaiting-root-final-adoption",
+  "revision": "7e339faa1cc5e87496cb7ce556a5b22aadbe76f8",
+  "originalsExecuted": false,
+  "previewLicense": "CC0-1.0",
+  "reviews": [
+    {
+      "number": 201,
+      "id": "lucian-uxui-201-automation-flow",
+      "originalSha256": "0c9fdad709f6f1045537f89ecfebe253e64139959ea7a22e6db027c0c4b3361c",
+      "sourceBytes": 11156,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u201-sp"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-done",
+        "is-on",
+        "is-run"
+      ],
+      "previewSha256": "bcaab39d1fc9a09c30d735176769ce0351b33728d8ec1567ee7e82bd0d217b99",
+      "previewGeometricNodes": 15,
+      "relatedExistingIds": [
+        "lucian-uxui-132-rule-builder"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A timed demo runs a classification node then forks moving path markers into two completion nodes.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Runs a timed branching workflow; earlier 132 edits branch conditions rather than visualizing sequential execution."
+    },
+    {
+      "number": 202,
+      "id": "lucian-uxui-202-iso-data-blocks",
+      "originalSha256": "3a437c4899b0bb7004e98f19ddced50ad104a62109c17276252bab0f2b280661",
+      "sourceBytes": 9767,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-line",
+        "is-on",
+        "u202-dim"
+      ],
+      "previewSha256": "18c42f9324e7b456ef02cdd09296df59c50b903159f429a7d874e2ab09885533",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [
+        "lucian-uxui-095-bar-chart-hover"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A 4 by 6 SVG block field interpolates heights with diagonal delays and highlights the hovered row and column.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Uses 4 by 6 depth-sorted isometric prisms and row/column focus; 095 is a flat bar-hover layout."
+    },
+    {
+      "number": 203,
+      "id": "lucian-uxui-203-product-hotspots",
+      "originalSha256": "99eb231b41788a157db82ccf2d284f817125e6ac1a8fe883e168222f8f00043b",
+      "sourceBytes": 19819,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u203-kn",
+        "u203-wv",
+        "u203-cs",
+        "u203-p"
+      ],
+      "events": [
+        "blur",
+        "click",
+        "focus",
+        "keydown",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-a",
+        "is-act",
+        "is-on"
+      ],
+      "previewSha256": "7a10778be876ea028d9e668095212dc95004c9ff1bca38ab11047993280654e8",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Product hotspots draw a connector into an annotation card, dim other parts and coordinate color swatches.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 204,
+      "id": "lucian-uxui-204-regroup-bubbles",
+      "originalSha256": "ba3d38586a95f23499d48be8d0aace3fc5a23129e50df3b1ea72a64cd6b4258a",
+      "sourceBytes": 10727,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "pointerdown",
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [
+        "is-on"
+      ],
+      "previewSha256": "abbe4cdffa43c2e4db8332285a3d344a3aacf242926227c4cad30bb7ecd7e52d",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Canvas bubbles move toward selected group centers with damped forces and pairwise collision separation.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 205,
+      "id": "lucian-uxui-205-wave-letters",
+      "originalSha256": "93beb6cfd185b2a6e64ce48c9370c28727279335289e411e0a1bdb45bf9ae005",
+      "sourceBytes": 6308,
+      "domain": "motion",
+      "assetType": "typography",
+      "keyframes": [],
+      "events": [
+        "click",
+        "input",
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [],
+      "previewSha256": "609f86e3612cb857043d5feef274bcca440d0a45edec73cbc680ee1150ba8423",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Per-letter spring displacement follows pointer distance, changes color and shadow, and supports a traveling wave.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 206,
+      "id": "lucian-uxui-206-force-network",
+      "originalSha256": "1323b80ee0b1cb07b6353c68793b2a1c73321c42e9cbb5f8914224ce79cbcbca",
+      "sourceBytes": 10400,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "keydown",
+        "pointercancel",
+        "pointerdown",
+        "pointermove",
+        "pointerup"
+      ],
+      "stateClasses": [
+        "is-drag"
+      ],
+      "previewSha256": "d6cbc9f9fb5938c362618a5b7767623699fb2ef775dd85b92127a3940ba35624",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A draggable network combines repulsion, spring links and center attraction; selection isolates immediate neighbors.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 207,
+      "id": "lucian-uxui-207-testimonial-columns",
+      "originalSha256": "7690f92ea26b96fdd5cf9426e2cf571ceaa52cd863694449476bc89a92a12c1b",
+      "sourceBytes": 9819,
+      "domain": "motion",
+      "assetType": "background",
+      "keyframes": [
+        "u207-up"
+      ],
+      "events": [
+        "focusin",
+        "focusout",
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [
+        "is-hl",
+        "is-hold",
+        "is-off"
+      ],
+      "previewSha256": "c81a8cfd47790ff786fa43b47f99a6e50d31bb93a7d3db3e0de5811379cce984",
+      "previewGeometricNodes": 28,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Duplicated review columns loop in opposite directions with masked ends and independent hover or focus pauses.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        234
+      ],
+      "compositionComparison": "Counterflow duplicated vertical review tracks with independent pause differ from one-tile logo replacement."
+    },
+    {
+      "number": 208,
+      "id": "lucian-uxui-208-magnify-dock",
+      "originalSha256": "352a4aca3758f27badacf324f8db4214aa074a3b1774301b045bb873ff0ab81d",
+      "sourceBytes": 9035,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u208-hop"
+      ],
+      "events": [
+        "blur",
+        "click",
+        "focus",
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [
+        "is-hop",
+        "is-on",
+        "is-run"
+      ],
+      "previewSha256": "891461ca4842508e15465f156b3fb96800fb157a794831ca2bfd2f4b74737ba2",
+      "previewGeometricNodes": 10,
+      "relatedExistingIds": [
+        "lucian-uxui-178-bulk-selection-dock"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A dock uses Gaussian proximity to resize and space icons, then adds a launch bounce and running indicator.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        296
+      ],
+      "compositionComparison": "Distance controls icon widths and neighbor spacing; 296 scrubs a categorical list with index labels."
+    },
+    {
+      "number": 209,
+      "id": "lucian-uxui-209-phone-country-input",
+      "originalSha256": "84eaef711e53e661b93383ec1dc80b72c2af0ea71cf7722168882d49279bed77",
+      "sourceBytes": 11393,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "blur",
+        "click",
+        "input",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-bad",
+        "is-ok",
+        "is-open",
+        "is-spin"
+      ],
+      "previewSha256": "a1126262d3898757cdb25ae4e413e49315c12796d2db8d9e117d13ecd796138f",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [
+        "lucian-uxui-137-card-format"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A searchable country selector remasks existing digits, checks expected length and updates local input feedback.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 210,
+      "id": "lucian-uxui-210-avatar-stack-join",
+      "originalSha256": "77ce643a1af62d58321e485ff2989d707a71d3b5e497e408f931b947bcebaa83",
+      "sourceBytes": 11119,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u210-lv",
+        "u210-ring",
+        "u210-sp"
+      ],
+      "events": [
+        "click",
+        "pointerenter",
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [
+        "is-busy",
+        "is-done",
+        "is-fan",
+        "is-gone",
+        "is-hl",
+        "is-new",
+        "is-on"
+      ],
+      "previewSha256": "a4cdd43548b2338452d6fba77b9cfc6f63500fb13c433f95770d9d0d890c53c9",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [
+        "lucian-uxui-069-avatar-crop-upload"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Simulated arrivals prepend avatars, roll the attendance digits and fan the stack on hover.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        285
+      ],
+      "compositionComparison": "Simulated avatars prepend into a fanning stack and roll digits; 285 inserts role-bearing membership rows."
+    },
+    {
+      "number": 211,
+      "id": "lucian-uxui-211-glow-border-cta",
+      "originalSha256": "6c217e7af3cbd791372c8cbc4d5d70ea2831fc4919bffd9f5bd14252643a4b95",
+      "sourceBytes": 12221,
+      "domain": "motion",
+      "assetType": "background",
+      "keyframes": [
+        "u211-b",
+        "u211-g",
+        "u211-r",
+        "u211-d",
+        "u211-w"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-done",
+        "is-load"
+      ],
+      "previewSha256": "ddb81a1746f2251b3be73b470d072b86c624a4e1066c231b2ea4f4a01bd877e8",
+      "previewGeometricNodes": 21,
+      "relatedExistingIds": [
+        "lucian-uxui-001-liquid-glass-button"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A glowing CTA coordinates rotating borders, loading dots, a success check, a ring and rolling social count.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        274
+      ],
+      "compositionComparison": "A complete CTA scene coordinates border glow, loading dots and team count. Related buttons morph their own width/form state."
+    },
+    {
+      "number": 212,
+      "id": "lucian-uxui-212-hide-on-scroll-header",
+      "originalSha256": "85946f9b968169b431b45ffed83ba8b11d92741cde7aa1837ecf9dd674a58fb2",
+      "sourceBytes": 7009,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [
+        "is-hide",
+        "is-solid"
+      ],
+      "previewSha256": "eddfc763931d6dfe06c9c87cac06f2d97bbfe2c20bd9385ff35fd12476eaeef3",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Scroll direction hides or reveals a compact header while reading progress and a transparent top state stay synchronized.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 213,
+      "id": "lucian-uxui-213-auto-feature-tabs",
+      "originalSha256": "02d72f20b751634846a7f84963b8f394b7984f4402500418200bcab1089fd610",
+      "sourceBytes": 13566,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "focusin",
+        "focusout",
+        "keydown",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-on",
+        "is-play"
+      ],
+      "previewSha256": "838b6ec8954e4350de7a9b2faf0f4e1d45c018f55acf16d85f1cff7fa01b9521",
+      "previewGeometricNodes": 19,
+      "relatedExistingIds": [
+        "lucian-uxui-039-sliding-tabs-pill"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Timed tabs coordinate calendar, document and chart scenes; hover, focus and visibility pause the clock.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Elapsed-time tabs orchestrate three separate scenes with visibility pause; 039 is manual sliding tab selection."
+    },
+    {
+      "number": 214,
+      "id": "lucian-uxui-214-bento-features",
+      "originalSha256": "3dfdefd26964bb956d9db60cab26d8fe2918a70b913ea25c5bc7ecf95a26d8c7",
+      "sourceBytes": 10499,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u214-p",
+        "u214-m"
+      ],
+      "events": [
+        "blur",
+        "focus",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-on"
+      ],
+      "previewSha256": "7c86ea857e61e58c21653af034dd99c7aa7aa2c64ddaeb62e47155f222db3897",
+      "previewGeometricNodes": 23,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A bento grid gives each tile a distinct hover scene: avatars, typing, bars, shield pulses or integration marquee.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        251
+      ],
+      "compositionComparison": "Each bento tile has a different hover scene; 251 provides uniform viewport entrance orchestration."
+    },
+    {
+      "number": 215,
+      "id": "lucian-uxui-215-support-chat-widget",
+      "originalSha256": "2579cde3f30cff01b9a01abeba79838625b8c904ba63b9d5540b20e57cd79316",
+      "sourceBytes": 11907,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u215-in",
+        "u215-dt"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-open"
+      ],
+      "previewSha256": "ab19b9100b2a1fb66f7a9383624314fde15f6ada33e9dfc9f61c33f243801495",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A launcher opens a chat panel; canned questions trigger typing dots, answer cards or a simulated agent arrival.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 216,
+      "id": "lucian-uxui-216-hero-stagger-intro",
+      "originalSha256": "b407bf606bc101beae7a558ba154202edde1b7a5f909dc22748783e27308a115",
+      "sourceBytes": 9002,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-in",
+        "is-snap"
+      ],
+      "previewSha256": "b71629635f4792f7cb77c61caef9985413f6b9d9b719ea91b869f365d5189cda",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A viewport-triggered hero staggers navigation, masked words, copy, actions and a blurred tilted product panel.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 217,
+      "id": "lucian-uxui-217-plan-compare-table",
+      "originalSha256": "b6e096684fca4ba6ccf49352473418f952ad4a6bedb1cb41b88831b705b4f2f0",
+      "sourceBytes": 10248,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "pointerleave",
+        "pointermove",
+        "pointerover"
+      ],
+      "stateClasses": [
+        "is-off"
+      ],
+      "previewSha256": "9329894e8fb0b8bcdb148b8f8538de7f77f37c4edfa80802044cf28f2baabdfe",
+      "previewGeometricNodes": 18,
+      "relatedExistingIds": [
+        "lucian-uxui-056-pricing-toggle"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Plan columns highlight on pointer movement; identical feature rows and empty groups collapse in difference-only mode.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        293
+      ],
+      "compositionComparison": "Feature equality filters rows and whole groups. 056 switches billing totals; 293 builds a bounded chosen-product comparison."
+    },
+    {
+      "number": 218,
+      "id": "lucian-uxui-218-docking-mini-player",
+      "originalSha256": "47b4df60566bb20fef686c027f04d5a3dac5ecb9544fdd30a29c5c0aa0eef86b",
+      "sourceBytes": 11113,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u218-wv"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-dock",
+        "is-play"
+      ],
+      "previewSha256": "344d9eebbd86484f4540ba772ecbd2c170ee3316a93b2932f335f3632df323ba",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A visibility observer docks a mini player while both views share the same simulated playback clock and progress.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 219,
+      "id": "lucian-uxui-219-circular-theme-switch",
+      "originalSha256": "d02e1696e936d985d32e90dfa5d6674736212a26e93cb6a2aa956ed315f4ad0a",
+      "sourceBytes": 6859,
+      "domain": "motion",
+      "assetType": "transition",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-on"
+      ],
+      "previewSha256": "2bdeb7347e210d766018a39f7c38cf54b3c166dbbecb4ef32db1f89b423e941d",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A button-centered circular clip reveals a second themed page and updates active controls and focus.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        263
+      ],
+      "compositionComparison": "Button coordinates drive circular page clipping rather than color changes confined to gradient text."
+    },
+    {
+      "number": 220,
+      "id": "lucian-uxui-220-quote-share-tooltip",
+      "originalSha256": "5adc2ed5fdb8a66acbb3abbe39ebcd2d915129ad6a12de4ff434d5d8720e090d",
+      "sourceBytes": 9793,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "mouseup"
+      ],
+      "stateClasses": [
+        "is-hl",
+        "is-ok",
+        "is-on",
+        "is-sel"
+      ],
+      "previewSha256": "d2365c086d0be38f0176188ce8ff5cfd42856ff36e71f09504a5e9bb704d9bfd",
+      "previewGeometricNodes": 13,
+      "relatedExistingIds": [
+        "lucian-uxui-076-tooltip-arrow"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A toolbar follows the selected sentence or text range and offers highlight, clipboard or share feedback.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        224
+      ],
+      "compositionComparison": "A user-selected text range drives toolbar placement and highlight/copy/share; 224 cross-references fixed citation badges."
+    },
+    {
+      "number": 221,
+      "id": "lucian-uxui-221-sticky-buy-sheet",
+      "originalSha256": "0de8406440fb4b5e7ce63660637190226cd3cc9780ffe9ccbff8a335d8e7cc7a",
+      "sourceBytes": 12417,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-bar",
+        "is-ok",
+        "is-sheet"
+      ],
+      "previewSha256": "a829cad5fc2b908a6d702e213ad4d677d8a25a2b185a6f6136a0e4258fc6712a",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A visibility-controlled buy bar expands into an option sheet and gates the local add action on size selection.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 222,
+      "id": "lucian-uxui-222-repo-star-button",
+      "originalSha256": "747abc3c65f5d2c1f0f6d7bd28ca34bdd03fcd4ed1ffe045bc46f3e3d08a4080",
+      "sourceBytes": 13083,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u222-br",
+        "u222-rg",
+        "u222-sp"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-drawn",
+        "is-on",
+        "is-pop",
+        "is-spin"
+      ],
+      "previewSha256": "dea46d4065c8f301f4b4d70d61dc1a31248d2b6f5ed35949efb2a697f671cfaf",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A drawn star-history curve coordinates a reversible star toggle, rolling digits and endpoint ripple.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 223,
+      "id": "lucian-uxui-223-sticky-stack-cards",
+      "originalSha256": "244e8bcff66e1dfad3a00bd3dbf253a0a6c32dd8b3ee8dca8c921304493199d4",
+      "sourceBytes": 5806,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [],
+      "previewSha256": "eaa6a3c0aaa713ad4e197706a4ce178498f74d2808c51adc68202a20af4c54fc",
+      "previewGeometricNodes": 13,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Scroll progress scales and darkens covered sticky cards to build a stepped depth stack.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 224,
+      "id": "lucian-uxui-224-cited-ai-answer",
+      "originalSha256": "80858fe88369ce9911d41e309d7f2cb87cb14fb0e98b132462cb366ad02759e1",
+      "sourceBytes": 11365,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "blur",
+        "focus",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-below",
+        "is-hl",
+        "is-on"
+      ],
+      "previewSha256": "c4b594e50bfeb8955a55cb33a9527a7135db12dff432ab4a816cef4589bdc4db",
+      "previewGeometricNodes": 15,
+      "relatedExistingIds": [
+        "lucian-uxui-148-citation-formatter"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Citation badges and source cards cross-highlight related sentences and position a bounded source tooltip.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 225,
+      "id": "lucian-uxui-225-cookie-consent",
+      "originalSha256": "4806f3f721bf20b888b704f0a18385731221fcc73a1ba2e347e5914e4b7d5c4e",
+      "sourceBytes": 10836,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u225-cr"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-bite",
+        "is-fab",
+        "is-on",
+        "is-x"
+      ],
+      "previewSha256": "fd921c9e8dc227c6f8d6491ea620da8640db7ff454051c15aea51ea28bc2ec6d",
+      "previewGeometricNodes": 18,
+      "relatedExistingIds": [
+        "lucian-uxui-068-terms-scroll-consent"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "An illustrative consent banner expands preferences, then bites a masked cookie, drops crumbs and keeps a reopen button.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Preference expansion, cookie bite mask and reopen state differ from a scroll-to-read agreement gate. No consent compliance claim."
+    },
+    {
+      "number": 226,
+      "id": "lucian-uxui-226-grid-beam-hero",
+      "originalSha256": "7089a83520425fed68ccc07454238142b82e8312e6dd73df523e425d95885f1d",
+      "sourceBytes": 7229,
+      "domain": "motion",
+      "assetType": "background",
+      "keyframes": [],
+      "events": [
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [],
+      "previewSha256": "92b1c41b3c079c204ad5951f7a9495c8e7d805084811cae2898b5cc16fe47ed3",
+      "previewGeometricNodes": 25,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Canvas beams spawn along grid lines while pointer coordinates control a local grid spotlight.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 227,
+      "id": "lucian-uxui-227-live-orders-table",
+      "originalSha256": "76fd618d85893d44424b0d543c44f329efbcfca460f2a87c9a4d00e3644b8253",
+      "sourceBytes": 9884,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u227-lv",
+        "u227-gl"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-new",
+        "is-pause"
+      ],
+      "previewSha256": "c50dbe9ff856424c0b51624d448dd5212e7bb6bb0c6eff2c22249c8ffbbab183",
+      "previewGeometricNodes": 18,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Simulated order rows enter and slide into sorted positions; paused arrivals accumulate for a batched release.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        248
+      ],
+      "compositionComparison": "Timed arrivals and queued pause release differ from user-vote triggered ranking changes."
+    },
+    {
+      "number": 228,
+      "id": "lucian-uxui-228-glow-border-cards",
+      "originalSha256": "0d3624379cad1ac6dadb672d596f90b5a9fe7874b66d35df6ac3538df33c88bc",
+      "sourceBytes": 5821,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [],
+      "previewSha256": "4006a45b79ba1370ddcc1b5241de7e07993673d755e55af8c298741176b96f95",
+      "previewGeometricNodes": 9,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Each card receives local pointer coordinates so one smoothed spotlight illuminates neighboring borders.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 229,
+      "id": "lucian-uxui-229-terminal-demo",
+      "originalSha256": "ef53c67d2768e56356ceafb1e0de439ebbfdb1653af6fb129bb4b4caedd08af7",
+      "sourceBytes": 9733,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u229-bl",
+        "u229-gw"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-bw"
+      ],
+      "previewSha256": "9a356a929f22db735ff6a5c55eef87923dda8a5f8b275a89a1ccb7600c572337",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A staged terminal types commands, advances simulated install checks and reveals an inline browser panel.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 230,
+      "id": "lucian-uxui-230-promo-code-summary",
+      "originalSha256": "e477d2f909207ce3a8c166090029e62c83b8dcfe4ca535424c28b587381dbe29",
+      "sourceBytes": 14182,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u230-sh",
+        "u230-sp",
+        "u230-in"
+      ],
+      "events": [
+        "click",
+        "input",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-bad",
+        "is-busy",
+        "is-on",
+        "is-open"
+      ],
+      "previewSha256": "6c7abc9f5b4153912400ae38e1057f3dd5c4dbede680c83970808e39ec088e92",
+      "previewGeometricNodes": 12,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A demo promo field shakes for invalid input or folds into a removable discount chip while the total interpolates.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 231,
+      "id": "lucian-uxui-231-tilt-to-flat-screen",
+      "originalSha256": "0af624a610c6de39c25c4280c768f16032f5bc23100ac247ba2c0d59df8f66e8",
+      "sourceBytes": 8187,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [
+        "u231-b"
+      ],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [],
+      "previewSha256": "24f932acfe1e7f51a26f1d91875fdbdadc2fea71532ae1db099001a63c264650",
+      "previewGeometricNodes": 10,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Scroll progress straightens and enlarges a perspective product screen while darkening its shadow and revealing bars.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        247,
+        294
+      ],
+      "compositionComparison": "Scroll straightens a whole product plane; 247 changes a media frame width; 294 joins independent device layers."
+    },
+    {
+      "number": 232,
+      "id": "lucian-uxui-232-passkey-signin",
+      "originalSha256": "cad3fc4a1a47ff72fa6742c8234e43ebb00d91a411c3d22331b5e2d6e7021839",
+      "sourceBytes": 8827,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-in",
+        "is-ok",
+        "is-on",
+        "is-sheet"
+      ],
+      "previewSha256": "bfbca5ca13fd10ae0bac0eb7d13f005674071fa7e5ac0c7a9938dd4828eb58e6",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A simulated device sheet lights fingerprint rings in sequence before switching to a check and welcome state.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        290
+      ],
+      "compositionComparison": "Mock fingerprint scan and cancel transitions differ from a notification permission-priming mock."
+    },
+    {
+      "number": 233,
+      "id": "lucian-uxui-233-ai-prompt-hero",
+      "originalSha256": "586b5b87087bcafe31a5d55b333c634bf3d747f144aaf365f8a771022ac1c59d",
+      "sourceBytes": 12075,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u233-spin",
+        "u233-cur",
+        "u233-rot",
+        "u233-pl",
+        "u233-sh"
+      ],
+      "events": [
+        "click",
+        "input",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-done",
+        "is-run"
+      ],
+      "previewSha256": "3117f6c83ac947874b9fd76ae4382b28cfb1087f408396fff50652089075dff4",
+      "previewGeometricNodes": 10,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A prompt hero cycles typed placeholders, types selected suggestions and expands a simulated generation shell.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 234,
+      "id": "lucian-uxui-234-logo-wall-cycle",
+      "originalSha256": "5958b2abe1f8fe7df28f2291b5e04f9ed10c0c1dc7ce401c4f45c4f4c3df259e",
+      "sourceBytes": 8731,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "blur",
+        "focus",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-in",
+        "is-out"
+      ],
+      "previewSha256": "f4334119e181a04441c168244f9dd4f9ad52cc1e939fc51e862f2b8eded0fdcc",
+      "previewGeometricNodes": 20,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A fictional logo wall replaces one idle tile at a time without simultaneous duplicates and exposes hover links.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 235,
+      "id": "lucian-uxui-235-ai-tldr",
+      "originalSha256": "7d6896fdb59f3af341e3af27903226724486758a3aaa3e85e0237725ae36979a",
+      "sourceBytes": 11399,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u235-bl"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-hl",
+        "is-sum",
+        "u235-cu"
+      ],
+      "previewSha256": "30372aca8e99249a6adb04e0df359180a7dc183fbd7ec9b9635cd37972826b3e",
+      "previewGeometricNodes": 29,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A scan line highlights chosen sentences before collapsing the document into three typed preset summary bullets.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        260,
+        281
+      ],
+      "compositionComparison": "Scan-selected source sentences collapse into typed summary bullets rather than continuous reading fill or replayed marker strokes."
+    },
+    {
+      "number": 236,
+      "id": "lucian-uxui-236-reveal-footer",
+      "originalSha256": "e98606648629211a9b77a3d2820c8633795ad9b3b5d6b630b2faf16ba3749b1f",
+      "sourceBytes": 7776,
+      "domain": "motion",
+      "assetType": "transition",
+      "keyframes": [],
+      "events": [
+        "scroll",
+        "submit"
+      ],
+      "stateClasses": [
+        "is-ok"
+      ],
+      "previewSha256": "4014edcd73b1dddb460b16b450ebcc2948a61753945f835e9d6bbe07999a54e5",
+      "previewGeometricNodes": 18,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Scrolling lifts the body curtain to expose a fixed footer whose scale, brightness and brand mark follow reveal progress.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 237,
+      "id": "lucian-uxui-237-line-mask-reveal",
+      "originalSha256": "5894d8f03c11633dc706979a42f496561d3f66afb5330be589c54f4188a7b626",
+      "sourceBytes": 7179,
+      "domain": "motion",
+      "assetType": "typography",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-drawn",
+        "is-in",
+        "is-out"
+      ],
+      "previewSha256": "2c50326c950d9a7a77eb3ef84110ea69a88234a77f7ff300d956e23f048eff8d",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Masked headline lines enter with staggered delays, exchange vertically and finish with a drawn underline.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 238,
+      "id": "lucian-uxui-238-status-page",
+      "originalSha256": "529983cdf140a4788e8f6679c6fcb1a7082b19e291ec59bbfdc4a2093c9dc814",
+      "sourceBytes": 10608,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u238-p"
+      ],
+      "events": [
+        "click",
+        "pointerleave",
+        "pointermove",
+        "pointerover"
+      ],
+      "stateClasses": [
+        "is-hl",
+        "is-in",
+        "is-on",
+        "is-open"
+      ],
+      "previewSha256": "6af0ec512e13d0b4cb268f0198629f361959786c890f3dc46757213dfeefc980",
+      "previewGeometricNodes": 76,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Simulated uptime strips grow in sequence and connect day tooltips with expandable incident histories.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 239,
+      "id": "lucian-uxui-239-api-playground",
+      "originalSha256": "5c3fa77697bd81816f1a69d7d2cf7724d8e5388f3f37fd6ba55abe591fd5e417",
+      "sourceBytes": 10403,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-ok",
+        "is-res",
+        "is-sw"
+      ],
+      "previewSha256": "1bab173b28f47bc8b1a2eca054fdd079210bdfa6d513fd9335baee6b09427284",
+      "previewGeometricNodes": 12,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A language-tab playground copies sample requests and stages a moving request marker followed by a preset JSON response.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 240,
+      "id": "lucian-uxui-240-cart-drawer",
+      "originalSha256": "eac5e53652576b1eb90933b4836f8d2042af35816f07ead2ae277b654e4a32dd",
+      "sourceBytes": 13656,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u240-fl"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-fl",
+        "is-gone",
+        "is-ok",
+        "is-open"
+      ],
+      "previewSha256": "c754aef24c558a68d7af6f4b4d55aca30bbb3018d0c32ea8269a854b64a19d87",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A cart drawer coordinates quantity changes, rolling totals, free-shipping progress and collapsing removal rows.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 241,
+      "id": "lucian-uxui-241-horizontal-pin-track",
+      "originalSha256": "c7cfba4442879f2bef1e9acb716462b0c7582a63e211ba69dfd181cf5516e384",
+      "sourceBytes": 7514,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [
+        "on"
+      ],
+      "previewSha256": "55150ac8762d45bcb058b2c982c507267287007fb3419152747902224ffc8707",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Vertical scroll drives a pinned horizontal strip, slower inner parallax elements and synchronized progress dots.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        275
+      ],
+      "compositionComparison": "Pinned scroll maps vertical movement into horizontal panels, not section-to-TOC visibility."
+    },
+    {
+      "number": 242,
+      "id": "lucian-uxui-242-category-chip-scrollspy",
+      "originalSha256": "7d929604b653b98b7772089de8df9c7065dbdc5ab519f692c5e0450c90d87122",
+      "sourceBytes": 9516,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "scroll"
+      ],
+      "stateClasses": [
+        "is-stuck"
+      ],
+      "previewSha256": "5a58e09d640c66138c1500fa7465edc47a660a1d2b3bd3aca2503587aea558c4",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [
+        "lucian-uxui-048-scroll-underline-tabs"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Section positions drive the active category underline and horizontal chip alignment; clicks scroll to the section.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 243,
+      "id": "lucian-uxui-243-trust-badges",
+      "originalSha256": "1e1d07660961c9e23e3ac4f2ac8343db501300ff302c48ec904b0e66a8bcbfe3",
+      "sourceBytes": 8352,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u243-sh",
+        "u243-sp"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-busy",
+        "is-flip",
+        "is-ok"
+      ],
+      "previewSha256": "ee8c04b4b043987e88fb50488dfcc6e2cd1f6ceda0247f4cdb8012c79a6f7eff",
+      "previewGeometricNodes": 12,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Flipping badges expose illustrative certification details and stamp a simulated verification time after a wait.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 244,
+      "id": "lucian-uxui-244-form-error-jump",
+      "originalSha256": "9dda684d90309578636a8f2ed193c3ec8d631d422386661a385e13d004ebc814",
+      "sourceBytes": 11993,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u244-sh"
+      ],
+      "events": [
+        "click",
+        "input",
+        "submit"
+      ],
+      "stateClasses": [
+        "is-bad",
+        "is-done",
+        "is-err",
+        "is-fixed",
+        "is-good",
+        "is-shake"
+      ],
+      "previewSha256": "72ab5160e0f789c51fd9c7e7d18dc9a6abe3bff4ea7ba355112bd005118c8d6e",
+      "previewGeometricNodes": 13,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A form links error summaries to shaken inputs, jumps to the first error and marks corrected fields locally.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        209,
+        264
+      ],
+      "compositionComparison": "Multiple field validation errors are summarized and linked to scroll/focus; the others handle a specialized input."
+    },
+    {
+      "number": 245,
+      "id": "lucian-uxui-245-text-scramble-decode",
+      "originalSha256": "a0a7d654ef25a706ab136e193954f050d061dc82a62a5b9f65d23a85bbb65bc3",
+      "sourceBytes": 9387,
+      "domain": "motion",
+      "assetType": "typography",
+      "keyframes": [
+        "u245-ping"
+      ],
+      "events": [
+        "click",
+        "pointerenter"
+      ],
+      "stateClasses": [
+        "f",
+        "is-run"
+      ],
+      "previewSha256": "5a2df269b699f31a4ff53d699d056e1006705044cebb3149da909924eca4d184",
+      "previewGeometricNodes": 23,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Random symbols overlay fixed final glyph slots and settle left to right, preserving layout while decoding.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        205
+      ],
+      "compositionComparison": "Random-symbol settling in stable final-glyph slots differs from distance-based spring letter movement."
+    },
+    {
+      "number": 246,
+      "id": "lucian-uxui-246-bar-chart-race",
+      "originalSha256": "1264e69e1277e9e624952ac5f50504ca0e7122529c9e0b91f2cd3de196dc342c",
+      "sourceBytes": 9985,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "keydown",
+        "pointercancel",
+        "pointerdown",
+        "pointermove",
+        "pointerup"
+      ],
+      "stateClasses": [
+        "is-paused"
+      ],
+      "previewSha256": "4b18ce8a7613626c2376e54d45dca7af4e711f5ecb9a3c4cc48682eda3c83acc",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [
+        "lucian-uxui-095-bar-chart-hover"
+      ],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Interpolated sample values drive bar lengths, rank positions and year labels with pause and timeline scrubbing.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        227,
+        248
+      ],
+      "compositionComparison": "Continuously interpolated yearly values control ranked bars and manual scrubbing rather than discrete row insertions/votes."
+    },
+    {
+      "number": 247,
+      "id": "lucian-uxui-247-scroll-expand-video",
+      "originalSha256": "86dc836b1eed520481736130e6e5db6b644ff9416cca1254d3f530c2f62283ab",
+      "sourceBytes": 8323,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [
+        "u247-m",
+        "u247-bob"
+      ],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [
+        "is-play"
+      ],
+      "previewSha256": "385ea207b974f98f564aba5a80fa09c8f18e4bde854c9f5ec45537d9816ace17",
+      "previewGeometricNodes": 8,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A rounded media card expands with scroll and activates a simulated playback progress and caption at full size.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 248,
+      "id": "lucian-uxui-248-feature-vote-board",
+      "originalSha256": "ce75f0b51a9a0e7c86e9c9a80d2e1f7ecaccd736b2ac614fe939e371efb5ab78",
+      "sourceBytes": 9302,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u248-hop",
+        "u248-pl"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-mv",
+        "is-on",
+        "is-pop"
+      ],
+      "previewSha256": "6ea15ff8f71546e2aad401c163468994c1688d0e2ceb57834f3c9b0ae308202b",
+      "previewGeometricNodes": 18,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Reversible votes roll their numbers and use before-after position offsets to animate reordered request rows.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 249,
+      "id": "lucian-uxui-249-seo-preview",
+      "originalSha256": "0cb7b4835bdd92eb05895f1d6e31cd139a3cd387b5fae20d64f5baa8e4ff9644",
+      "sourceBytes": 8836,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "input"
+      ],
+      "stateClasses": [
+        "is-mid",
+        "is-og",
+        "is-over"
+      ],
+      "previewSha256": "22c7d507d7b104486c6985a2b8dff21f2b4665e38e77a277f23d160c7991b072",
+      "previewGeometricNodes": 19,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Width-weighted title lengths update live search-result meters and text truncation, alongside a share-card tab.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 250,
+      "id": "lucian-uxui-250-unsaved-changes-bar",
+      "originalSha256": "76a00ae7540e7bc7b62a652baee3e571bf1095744bef5475523c48bfb2956572",
+      "sourceBytes": 10142,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u250-fl",
+        "u250-sh",
+        "u250-sp"
+      ],
+      "events": [
+        "click",
+        "input"
+      ],
+      "stateClasses": [
+        "is-busy",
+        "is-dirty",
+        "is-flash",
+        "is-ok",
+        "is-warn"
+      ],
+      "previewSha256": "43f45520c34b7c3f43ffbb127927d2cdfc05f66bbb4dc64f7c8fc1108c3afd09",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism overlap candidates only; root must compare complete state flow and geometry before adopting.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A local saved-value comparison drives a dirty-count bar with navigation warning, simulated save and rollback states.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        285
+      ],
+      "compositionComparison": "Dirty saved-value comparison, navigation warning and rollback differ from inserting and accepting members."
+    },
+    {
+      "number": 251,
+      "id": "lucian-uxui-251-stagger-reveal-grid",
+      "originalSha256": "921b4d28de228b4e56947d599d7a6d2d31c1984527be0734263552ba55d83ebe",
+      "sourceBytes": 7846,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [],
+      "events": [],
+      "stateClasses": [
+        "is-in"
+      ],
+      "previewSha256": "a32baf17fdef7ff51e46c54da8f6aa7806a7cc2bc165d9ea3af7820ef9b1614a",
+      "previewGeometricNodes": 26,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Visibility observers trigger column-staggered cards and icon entrances, resetting below the viewport for replay.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 252,
+      "id": "lucian-uxui-252-announcement-pill",
+      "originalSha256": "472a5725b43342d3e79bc25ae41edca5ba2edac0f30b94079f5054a4efc1f05b",
+      "sourceBytes": 9339,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u252-sh"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-open",
+        "is-shine"
+      ],
+      "previewSha256": "d9662afe0540adcc119f11e2c712bc9a81203406e1f7e6a643cf9678803e347a",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A pill cycles vertical announcement text and sheen, then expands update rows while pausing its clock.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 253,
+      "id": "lucian-uxui-253-recent-purchase-toast",
+      "originalSha256": "1c7c13569f715eb3e6698f4911771c241d0f025915dc4a274034cf57cfd7a567",
+      "sourceBytes": 9524,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "focusin",
+        "focusout",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-on",
+        "is-shut"
+      ],
+      "previewSha256": "61da42fcf0be3368055badcecb116f3a97808ed0a5e2b80928dbee13c97a0f4b",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A simulated purchase toast shares one waiting, visible and dismissal clock with hover or focus pauses and an opt-out affordance.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 254,
+      "id": "lucian-uxui-254-share-dialog",
+      "originalSha256": "7a57beab2ac4b9072ab6552fd05ab7f21cb9d5aa251782b2ca06f7f69cbf25be",
+      "sourceBytes": 11967,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u254-fl"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-dd",
+        "is-fl",
+        "is-ok",
+        "is-pub",
+        "is-tg"
+      ],
+      "previewSha256": "f7e315356188e6ae88cf4821de926e313e4e2032e867deb0f60076bf4fe7b117",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A sharing dialog coordinates scope icons, explanatory labels, clipboard feedback and staggered share actions.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 255,
+      "id": "lucian-uxui-255-kanban-drag",
+      "originalSha256": "b22fc7c32d8656e0b5adf77083745e69da78548b1125dcaa31cfef0a6ef44da9",
+      "sourceBytes": 10032,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u255-pop"
+      ],
+      "events": [
+        "keydown",
+        "pointercancel",
+        "pointerdown",
+        "pointermove",
+        "pointerup"
+      ],
+      "stateClasses": [
+        "is-land",
+        "is-lift",
+        "is-over",
+        "is-pop"
+      ],
+      "previewSha256": "d79037adb04b1bacf3d22f6194f70e31f5b3606a142cf62eb3c2bf390c799010",
+      "previewGeometricNodes": 28,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A Kanban drag creates a position-aware insertion gap, settles the card on drop and updates column counts and completion.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        297
+      ],
+      "compositionComparison": "Pointer position determines a live insertion gap across columns; block builder uses explicit up/down reorder controls."
+    },
+    {
+      "number": 256,
+      "id": "lucian-uxui-256-site-preloader",
+      "originalSha256": "84f5209938f6dc17444074e4dd1a59b60710e0e9c9e8930668c7304885fc16e5",
+      "sourceBytes": 7145,
+      "domain": "motion",
+      "assetType": "transition",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-open",
+        "is-snap"
+      ],
+      "previewSha256": "c854801f077fd0f260a2b9f1c05efa6030a0aaba8b934bf5e643faf99f06283c",
+      "previewGeometricNodes": 10,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Uneven simulated loading percentages reach completion before split curtains lift and staggered hero elements enter.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        216
+      ],
+      "compositionComparison": "A simulated percentage gate splits two curtains before entrance; 216 directly staggers initial hero content."
+    },
+    {
+      "number": 257,
+      "id": "lucian-uxui-257-responsive-preview",
+      "originalSha256": "479def8709cea30bb1ea4ac7d71fbb02822d46eae4187aac828e10524db91c04",
+      "sourceBytes": 10293,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u257-fl"
+      ],
+      "events": [
+        "click",
+        "keydown",
+        "pointercancel",
+        "pointerdown",
+        "pointermove",
+        "pointerup"
+      ],
+      "stateClasses": [
+        "is-drag",
+        "is-flash"
+      ],
+      "previewSha256": "911c8175d92fa0ef25a39643e9bad52158e1eae79064bed4f01236b8ccf4677f",
+      "previewGeometricNodes": 24,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A resizable preview maps real width to virtual device width and changes card columns and navigation at breakpoints.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        247
+      ],
+      "compositionComparison": "Draggable virtual-width mapping changes breakpoints and card columns, not media presentation size alone."
+    },
+    {
+      "number": 258,
+      "id": "lucian-uxui-258-blur-up-gallery",
+      "originalSha256": "c62ef063673b41fc545a512415e03611980466fe1a85fe6d3c02c5d54c7af818",
+      "sourceBytes": 11299,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [
+        "u258-sh"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-lq",
+        "is-spin"
+      ],
+      "previewSha256": "48f8502c7b30bccaaf5403ebcd7fce64250b5fde6d89a843b3dfc7d16caed620",
+      "previewGeometricNodes": 22,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Per-tile simulated download progress removes blur and reveals authored landscape art and captions, including a slow replay mode.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        280
+      ],
+      "compositionComparison": "Separate loading bars control blur of fixed authored landscapes; 280 synthesizes seed variations and removes noise per tile."
+    },
+    {
+      "number": 259,
+      "id": "lucian-uxui-259-article-paywall",
+      "originalSha256": "264cd541ee5eae0b159d39dc3c0ff91a13926191608510edc37a7261cdcf3f17",
+      "sourceBytes": 11803,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u259-sp"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-busy",
+        "is-on",
+        "is-open",
+        "is-yr"
+      ],
+      "previewSha256": "a37b9d3fb13e976831477ef5d10fd164e68c4a3384f0a58e9940947187a27b02",
+      "previewGeometricNodes": 13,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A demo paywall switches rolling billing prices and opens blurred article content after a simulated start action.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        288
+      ],
+      "compositionComparison": "Billing and simulated unlock remove a paywall overlay; 288 expands measured product detail height and returns scroll position."
+    },
+    {
+      "number": 260,
+      "id": "lucian-uxui-260-word-fill-paragraph",
+      "originalSha256": "475073e97b8e1474f176e2c37b754bc8c3befa29f294a4e920fda2630640ea0b",
+      "sourceBytes": 5073,
+      "domain": "motion",
+      "assetType": "typography",
+      "keyframes": [],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [
+        "is-done",
+        "on"
+      ],
+      "previewSha256": "de5add27d3fbadce39ba7f2d98c6fd0126743aae2543dc14a48da2d2dfae00ba",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Scroll progress fills words in reading order, colors emphasis words and reveals a completion action.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        281
+      ],
+      "compositionComparison": "Reversible scroll position fills individual words; 281 times marker strokes across measured phrases."
+    },
+    {
+      "number": 261,
+      "id": "lucian-uxui-261-rating-breakdown",
+      "originalSha256": "671d0c65d949c7973df25145192dc402dafe8bb548e2d10ea82482a68c6ad028",
+      "sourceBytes": 9524,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u261-in"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-f",
+        "is-on"
+      ],
+      "previewSha256": "a4d459c8dcfe54e7f593d865a89ddafcd8b89c9b90709b5d8eb05f146187d692",
+      "previewGeometricNodes": 22,
+      "relatedExistingIds": [
+        "lucian-uxui-016-star-rating"
+      ],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Fractional star fill and distribution bars lead into rating-filtered reviews and reversible helpful counts.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Full rating distribution filters review rows and helpful counts; 016 only selects a star rating."
+    },
+    {
+      "number": 262,
+      "id": "lucian-uxui-262-store-locator",
+      "originalSha256": "5f82ab84a01a33534b3f5dd57de344875f1c564faa96f9d2572ea5f4c6d2b980",
+      "sourceBytes": 11011,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u262-bop",
+        "u262-fl"
+      ],
+      "events": [
+        "click",
+        "pointerenter",
+        "pointerleave"
+      ],
+      "stateClasses": [
+        "is-bop",
+        "is-flash",
+        "is-hl",
+        "is-off",
+        "is-on"
+      ],
+      "previewSha256": "f12b19961949954009ec6ae8b72551f23d45a889bbe3273da8b23f39e49b189d",
+      "previewGeometricNodes": 19,
+      "relatedExistingIds": [
+        "lucian-uxui-104-minimap"
+      ],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Map pins and a store list cross-link hover bounces, bounded panning, info cards and list scrolling.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Map pins and store rows cross-select and pan; minimap 104 maps a large artboard viewport."
+    },
+    {
+      "number": 263,
+      "id": "lucian-uxui-263-shimmer-gradient-text",
+      "originalSha256": "aef2142ee760d544f61b280a32c97d3fc64a14b62c18a70d103452c134ebdff1",
+      "sourceBytes": 6707,
+      "domain": "motion",
+      "assetType": "typography",
+      "keyframes": [
+        "u263-flow",
+        "u263-sh"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-chat",
+        "is-on"
+      ],
+      "previewSha256": "70d53aed9b71ec036c18852e58348980ddbef4daf7beee1001755107ba162244",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Flowing headline gradients share selectable palettes with a thinking shimmer that resolves to a preset answer.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 264,
+      "id": "lucian-uxui-264-email-typo-fix",
+      "originalSha256": "74cefb6e45fb619fb3ee2034b986cc8b6de436b4c8ea406fb7aab2652f3593b5",
+      "sourceBytes": 9122,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u264-fx"
+      ],
+      "events": [
+        "click",
+        "input"
+      ],
+      "stateClasses": [
+        "is-at",
+        "is-fix",
+        "is-ok",
+        "is-typo"
+      ],
+      "previewSha256": "8a24d3ea48dd06802d8580db7da91f766484bcecbc515d1446e63dd5e7128355",
+      "previewGeometricNodes": 12,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Domain chips and edit-distance suggestions mark likely email typos, then correct the local value with check feedback.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        209
+      ],
+      "compositionComparison": "Email domain editing distance and typo replacement differ from country-specific digit grouping."
+    },
+    {
+      "number": 265,
+      "id": "lucian-uxui-265-delivery-cutoff",
+      "originalSha256": "dd95f0ef21ad76f4f06e914a265b74e28d6fc657e98f48f76bfa1a048bd406ac",
+      "sourceBytes": 11878,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u265-bob"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-done",
+        "is-in",
+        "is-l",
+        "is-late",
+        "is-off",
+        "is-open",
+        "is-out",
+        "is-x"
+      ],
+      "previewSha256": "f4f28cb0ba62dc7f66f7dcabf9d741326bd485dcddcb240191bf8a54bb2ced64",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A local cutoff countdown coordinates delivery labels, optional ferry steps and repositioned route progress.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 266,
+      "id": "lucian-uxui-266-palette-generator",
+      "originalSha256": "b42ff06dbaf763606e5144c390b52a6da298a6385f025fa62ca1992d3049567f",
+      "sourceBytes": 9530,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-on",
+        "is-spin"
+      ],
+      "previewSha256": "3518c642770a113bd3aa088d3b7cad4b882cfd8a9b931738ae015cd35ca256ce",
+      "previewGeometricNodes": 15,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A palette tool preserves locked swatches, staggers regenerated colors and applies them to a sample UI and clipboard actions.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Interactive swatch locking/regeneration and mock UI application constitute a tool component; static palette arrays are not counted as new outputs."
+    },
+    {
+      "number": 267,
+      "id": "lucian-uxui-267-locale-switch",
+      "originalSha256": "520dc20d6d6e2cd9f861b92aa15721b4f6d04fe5925bf3c102c823f7a32eff28",
+      "sourceBytes": 9065,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u267-out",
+        "u267-in"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-go",
+        "is-in",
+        "is-on",
+        "is-open"
+      ],
+      "previewSha256": "b9fa1007b615ffedaa338420f10b254e30204d52f6ee7f8d909ba0bc39133330",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A locale menu staggers old strings out and new strings in while interpolating action widths to fit translated text.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        272
+      ],
+      "compositionComparison": "Whole-page localized strings enter in staggered order with width fitting; 272 replaces only command prefixes."
+    },
+    {
+      "number": 268,
+      "id": "lucian-uxui-268-mention-comment",
+      "originalSha256": "4ed730ed6f20fab50e42490bf1536f6d36c7ab87b3c43cdfc320b0b3b4bc34cd",
+      "sourceBytes": 11641,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u268-in"
+      ],
+      "events": [
+        "blur",
+        "click",
+        "input",
+        "keydown",
+        "mousedown",
+        "scroll"
+      ],
+      "stateClasses": [
+        "is-on",
+        "is-pop"
+      ],
+      "previewSha256": "b4a086b5580b27e1881d61e09f1ed2564d0303365bce4cb2f327df8fca7b8a6f",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [
+        "lucian-uxui-028-autogrow-textarea-counter"
+      ],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A mirrored text layer positions mention suggestions at the caret and connects inserted names to recipient avatars.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Mirrored text computes caret anchor and mention insertion rather than textarea height and length alone."
+    },
+    {
+      "number": 269,
+      "id": "lucian-uxui-269-type-to-delete",
+      "originalSha256": "39e5e0bb3d6405f4c5caf54a0d1c8b9eca940566c685de88a02ec478cce777cb",
+      "sourceBytes": 12095,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u269-sh"
+      ],
+      "events": [
+        "click",
+        "input",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-gone",
+        "is-m",
+        "is-ok",
+        "is-on",
+        "is-shake"
+      ],
+      "previewSha256": "ec6cbfe0f7b67b7023ecc490ec3d48b76027a81dd219fc8a676ed7ac03450764",
+      "previewGeometricNodes": 16,
+      "relatedExistingIds": [
+        "lucian-uxui-060-image-compare-slider"
+      ],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A typed-name gate colors matching prefixes, shatters the local project card and exposes a timed undo state.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Matching typed-name prefix gates a shattering deletion scene and timed undo, beyond an ordinary confirmation modal."
+    },
+    {
+      "number": 270,
+      "id": "lucian-uxui-270-floating-ui-hero",
+      "originalSha256": "11e2d429d099c4e2ca2147e831eb7f301decfc07a73c466c16cc0ae2a13ed0af",
+      "sourceBytes": 7096,
+      "domain": "motion",
+      "assetType": "background",
+      "keyframes": [
+        "u270-f"
+      ],
+      "events": [
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [],
+      "previewSha256": "ac26c720e17536a6cd36527bc37d6ba9e4c5e51556b3c6c207b495368f0d9c15",
+      "previewGeometricNodes": 21,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Floating UI fragments apply depth-weighted reverse pointer parallax and cycle fictional payment amounts.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 271,
+      "id": "lucian-uxui-271-changelog-filter",
+      "originalSha256": "97e2a80d463b2aa84e509921d5d77133557d3b3f513ff180d7d4f681f622db77",
+      "sourceBytes": 11306,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u271-p"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-off",
+        "is-on"
+      ],
+      "previewSha256": "e88f2000d391485b38ddab0b5ac7f939fe65cfe35d8cdb3e6265c747a02ba951",
+      "previewGeometricNodes": 18,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Changelog type chips move a shared pill while unmatched timeline entries collapse into the remaining flow.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        292
+      ],
+      "compositionComparison": "Vertical timeline entries collapse in normal flow; gallery tiles move to explicitly numbered compacted slots."
+    },
+    {
+      "number": 272,
+      "id": "lucian-uxui-272-install-command-tabs",
+      "originalSha256": "0db4a85217f153e0e59fa2482f990ff025c7b44a20ad1f0dd07ea3a89dcc3cfb",
+      "sourceBytes": 9576,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u272-in"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-in",
+        "is-next",
+        "is-ok",
+        "is-out"
+      ],
+      "previewSha256": "61f4e00805617014745f03214dba6ebf4d8c7d9ab5f3957eec8d016cac9a9694",
+      "previewGeometricNodes": 14,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Package tabs replace only the changing command fragment and coordinate stored preference, copy feedback and next-step code.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 273,
+      "id": "lucian-uxui-273-detail-side-panel",
+      "originalSha256": "5153d8157b16a5866ac8777a44010532f91c35c4a0393e189f8a32ddf41bb0cb",
+      "sourceBytes": 11602,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-in",
+        "is-on",
+        "is-open"
+      ],
+      "previewSha256": "52f057fba8acfafb7f6663745bae3f1f82a4c3fa77ddc8473f22c08a8c966f30",
+      "previewGeometricNodes": 21,
+      "relatedExistingIds": [
+        "lucian-uxui-178-bulk-selection-dock"
+      ],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A side panel keeps list selection synchronized and exchanges detail content vertically according to previous or next navigation.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Directional record navigation updates a master-detail pane; bulk-selection dock operates on a selected group."
+    },
+    {
+      "number": 274,
+      "id": "lucian-uxui-274-morphing-button-form",
+      "originalSha256": "116392cbf171ca230558b7274d8529f3cb2e1c8920492af5774ee77583d2b6f1",
+      "sourceBytes": 8258,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u274-rot",
+        "u274-no"
+      ],
+      "events": [
+        "animationend",
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-bad"
+      ],
+      "previewSha256": "02c6744634e7adbb9fe0800d01ef7ec44845562f60d16cf7654d4a3c8a8e9cc6",
+      "previewGeometricNodes": 11,
+      "relatedExistingIds": [
+        "lucian-uxui-001-liquid-glass-button"
+      ],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "A button expands into a form, compresses to a spinner, draws a check and reopens as a success pill.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Button expands into an editable email form, compresses to a spinner and reopens as a success pill; root should compare against the glass-button loading/success flow."
+    },
+    {
+      "number": 275,
+      "id": "lucian-uxui-275-scrollspy-toc",
+      "originalSha256": "ff0ccf2ca02c1bd753b09358014f337a141c24a40fedcfed3e5b903fd37faf68",
+      "sourceBytes": 7371,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "scroll"
+      ],
+      "stateClasses": [
+        "on"
+      ],
+      "previewSha256": "d4a8c610b4e7e134d7469e2ad87ee6d4d87fcdb55916d834eb71de5168f52560",
+      "previewGeometricNodes": 17,
+      "relatedExistingIds": [],
+      "duplicateReview": "Mechanism-overlap screening is pending root comparison of complete state flow and geometry.",
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "compositionMechanism": "Visible section fractions stretch a table-of-contents indicator across current headings and connect clicks to scroll position.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 276,
+      "id": "lucian-uxui-276-hover-preview-list",
+      "originalSha256": "b33b9456921a1dcb9afcf0fb4339ed22e5bd429e758f554e10b13dc21de6420a",
+      "sourceBytes": 8052,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "blur",
+        "focus",
+        "pointerenter",
+        "pointerleave",
+        "pointermove"
+      ],
+      "stateClasses": [
+        "is-hov",
+        "is-on"
+      ],
+      "previewSha256": "bff421428519e04a004d1370048b719ca21a3eff829bd58abcd74103c3f1d8dd",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 13,
+      "compositionMechanism": "A selected image strip follows the pointer with spring lag and velocity tilt.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 277,
+      "id": "lucian-uxui-277-speed-gauge",
+      "originalSha256": "c36b86ade5906c89e6bab2b867caea7b3f57a85b32b7584e955aa53a5278c889",
+      "sourceBytes": 12195,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u277-pu"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-act",
+        "is-done",
+        "is-idle",
+        "is-run"
+      ],
+      "previewSha256": "52a9ec59470e8e2601fb2bfde573aef454b194c5a84e0880a6b6f18c41f0f717",
+      "relatedExistingIds": [
+        "lucian-uxui-198-network-hop-test"
+      ],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 7,
+      "compositionMechanism": "A segmented gauge stages fictional ping, download and upload with a jittered needle and sparklines.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Segmented gauge stages fabricated bandwidth phases rather than sequential network-hop failure/recovery."
+    },
+    {
+      "number": 278,
+      "id": "lucian-uxui-278-seat-price-calculator",
+      "originalSha256": "a5461c5080a9e91b0ea6b05c6fce75c89a0e0ed30b76cdf847e5e8b7867fca17",
+      "sourceBytes": 13393,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u278-gl"
+      ],
+      "events": [
+        "click",
+        "keydown",
+        "pointercancel",
+        "pointerdown",
+        "pointermove",
+        "pointerup"
+      ],
+      "stateClasses": [
+        "is-drag",
+        "is-new",
+        "is-on",
+        "is-yr"
+      ],
+      "previewSha256": "08567edeed63dad9f4135b1b2fe455805df3d621d04f3fcf834c6aab11dbce56",
+      "relatedExistingIds": [
+        "lucian-uxui-056-pricing-toggle",
+        "lucian-uxui-017-range-slider-bubble"
+      ],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 14,
+      "compositionMechanism": "Seat and billing controls coordinate rolling totals, tier names and feature thresholds.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Seat thresholds change tier, enabled features and total together; root should compare broader state flow with pricing-toggle and slider primitives."
+    },
+    {
+      "number": 279,
+      "id": "lucian-uxui-279-slot-booking",
+      "originalSha256": "495718516de4e5b079012c1e74cc7e1ae33ebdcc252217ef2a7b5ac01d3ef3b2",
+      "sourceBytes": 9045,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u279-in"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-done",
+        "is-on"
+      ],
+      "previewSha256": "000b8420099ae4e95535b95439fc7b03721662235eed20a20466b103ad610af9",
+      "relatedExistingIds": [
+        "lucian-uxui-106-seat-map"
+      ],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 18,
+      "compositionMechanism": "Date selection staggers slots; a selected slot splits into confirmation and a local booking summary.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Day-dependent slots split into a confirm action; seat map 106 handles spatial multi-seat choice."
+    },
+    {
+      "number": 280,
+      "id": "lucian-uxui-280-ai-image-generate",
+      "originalSha256": "a4ef89ef8e1ed66b7234569a153b91c597c5bf2dceb226c4e85c0a82cce474ce",
+      "sourceBytes": 10700,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [
+        "u280-jit"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-pick",
+        "is-run"
+      ],
+      "previewSha256": "cdffe14ee0ac1a0bab375c4fad24c3242bd031271a308f5092dc98b5d4ae411a",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 47,
+      "compositionMechanism": "Procedural landscapes emerge from noise and blur at independent rates and retain selected colors for simulated variations.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 281,
+      "id": "lucian-uxui-281-marker-highlight",
+      "originalSha256": "e6b8b21ec2cec712dcec57d51b7719672abc10d4702a22915a33c0fa090b67f2",
+      "sourceBytes": 6363,
+      "domain": "motion",
+      "assetType": "typography",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-off",
+        "is-on"
+      ],
+      "previewSha256": "1ed6f147f2933fa15400928aec216514872a0f480352c744106da49dca2f938c",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 14,
+      "compositionMechanism": "Phrase lengths set sequential marker durations across wrapped lines with color and replay controls.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 282,
+      "id": "lucian-uxui-282-clip-reveal-photos",
+      "originalSha256": "c9c65701716f86f16ea929d2b9c96db98a56c68a8f9134bae65fca7a79db0b8a",
+      "sourceBytes": 5069,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [],
+      "previewSha256": "2858dff6df11f768afad3c51c55393193b9f407edd8fc10e2ff2b1dcbdb63491",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 8,
+      "compositionMechanism": "Scroll opens a centered slit with inverse image scaling and delayed captions.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 283,
+      "id": "lucian-uxui-283-cancel-save-offer",
+      "originalSha256": "39efa66257a7289a9f68a4aae963ff3a04ea938ff7a9adce54e278b0073f062b",
+      "sourceBytes": 13439,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u283-gl"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-m",
+        "is-on",
+        "is-x"
+      ],
+      "previewSha256": "df71f4687ceacbb99dd78da57fc42ed654ea5cddcd8d8fa336de12388e1412b5",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 11,
+      "compositionMechanism": "A reason step slides in a discount or pause offer and updates illustrative subscription labels.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        259
+      ],
+      "compositionComparison": "A reason-to-offer branch alters subscription labels; paywall 259 performs simulated content unlock."
+    },
+    {
+      "number": 284,
+      "id": "lucian-uxui-284-domain-connect",
+      "originalSha256": "9cc55cff12e6b7ecb052bc6a67a6b9e4719bdac2a68f7b5bac865b0e556e40b9",
+      "sourceBytes": 9765,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u284-sp",
+        "u284-pop"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-done",
+        "is-ok",
+        "is-on",
+        "is-run"
+      ],
+      "previewSha256": "464c7ef97f6eb1dc175213d79e206134986f156844573d1e9c20acb05a94ff37",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 21,
+      "compositionMechanism": "A connection walkthrough stages DNS copy actions, propagation dots and simulated secure-address completion.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        201,
+        287
+      ],
+      "compositionComparison": "DNS record copy and regional propagation dots form a domain-specific simulated status sequence; 201 branches workflow execution, 287 shows render filmstrips."
+    },
+    {
+      "number": 285,
+      "id": "lucian-uxui-285-team-invite",
+      "originalSha256": "beba6e96ec3c91961501ce9b85ff8811d834ed406249062f0a525befda2ce151",
+      "sourceBytes": 9551,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u285-bl",
+        "u285-pop"
+      ],
+      "events": [
+        "click",
+        "input",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-fl",
+        "is-new"
+      ],
+      "previewSha256": "715d7f93db90fed7b0b6b3f00f719888935fcdc562b168c114177e7e5dd32703",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 19,
+      "compositionMechanism": "An invitation inserts a pending row, colors its avatar after simulated acceptance and exposes local role toggles.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 286,
+      "id": "lucian-uxui-286-mobile-drill-menu",
+      "originalSha256": "30017fe1f83fced30f8d200e7bbbb54fe240c0b8db10f1b9c4a287d1cef4946b",
+      "sourceBytes": 9533,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-in",
+        "is-open",
+        "is-out"
+      ],
+      "previewSha256": "7033329a38f9ed95d85aa6cc608e858da9ed41460727374848787170b3b61ef5",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 15,
+      "compositionMechanism": "Hamburger state coordinates directional nested-list entry and matching back navigation.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        273
+      ],
+      "compositionComparison": "Nested menu depth changes the entire directional list and back label; side panel 273 navigates sibling records."
+    },
+    {
+      "number": 287,
+      "id": "lucian-uxui-287-page-speed-audit",
+      "originalSha256": "f2c348ef0f0878ba4ddde94d3d7d66ae158b77e36c3bbd7af53c214a5b33b32e",
+      "sourceBytes": 9961,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-on"
+      ],
+      "previewSha256": "9df90eb9c9f0a21a748d1eac72b3b48cc791d288112ccfc23c69e68c0029c6d0",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 31,
+      "compositionMechanism": "A render filmstrip marks a fictional content event before score rings and metrics fill to preset values.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        238
+      ],
+      "compositionComparison": "Prescribed render milestones, a filmstrip and score rings differ from 30-day uptime strips and incident tooltips."
+    },
+    {
+      "number": 288,
+      "id": "lucian-uxui-288-detail-expand",
+      "originalSha256": "683c4f62b85b2d3de1ec4a3007557eb6361e30aeee35c64367ef40e05ec3d60c",
+      "sourceBytes": 9919,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-open"
+      ],
+      "previewSha256": "98f13ce51dd53f53a1f60be5d24f38c49f2ca9dc7054b22fc717a99c71b10ecd",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 13,
+      "compositionMechanism": "Measured content height drives expansion and collapse returns the reader to the detail heading.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 289,
+      "id": "lucian-uxui-289-a11y-panel",
+      "originalSha256": "2446051ae569f86a531b6a591662fd020f28be06cc771057dc13e660dd4ad14a",
+      "sourceBytes": 9306,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-open"
+      ],
+      "previewSha256": "8e2eb0c5ded0c60825a061e7fa39cd3aef18cf99466debc3cab73d5fa5f5e172",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 12,
+      "compositionMechanism": "A viewing panel coordinates CSS-variable changes to font size, spacing, contrast and link emphasis.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "CSS-variable viewing preferences alter the demo canvas, without claiming certified accessibility or global OS settings."
+    },
+    {
+      "number": 290,
+      "id": "lucian-uxui-290-notification-priming",
+      "originalSha256": "83a5e294c670acc440ecdaae899c1dd46337f0423ee1014f9d19fe9c2c9c4435",
+      "sourceBytes": 9932,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u290-ring",
+        "u290-pt"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-ask",
+        "is-later",
+        "is-on"
+      ],
+      "previewSha256": "10ac2aaf808284f0c69497a960673f4544d4b36946d82c9e3a272b00633e9055",
+      "relatedExistingIds": [
+        "lucian-uxui-074-notification-bell"
+      ],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 13,
+      "compositionMechanism": "A priming card leads to a mocked browser permission panel before a check and sample notification.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "A permission-priming state sequence differs from a dropdown of existing notifications."
+    },
+    {
+      "number": 291,
+      "id": "lucian-uxui-291-link-shortener",
+      "originalSha256": "2fe3a9696e656124e6a4778af37b2a4d5705b78df28a04a0479fdba107fa8ac2",
+      "sourceBytes": 10223,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u291-fl"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-fl",
+        "is-in",
+        "is-new",
+        "is-ok",
+        "is-short"
+      ],
+      "previewSha256": "4aa93a0e38af08886fc362a7e77efa6bbb42f63540304ca0d1e97efb1b06703c",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 26,
+      "compositionMechanism": "Long-link glyphs collapse centrally before a fictional short link, copy feedback and recent-history row appear.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        239
+      ],
+      "compositionComparison": "Long-link glyph collapse exposes a fictional short link and history; API demo 239 stages a code-to-response exchange."
+    },
+    {
+      "number": 292,
+      "id": "lucian-uxui-292-filter-shuffle-grid",
+      "originalSha256": "793025c3f3ebd8e4062b5d3ee8f100e905990dde3d4037802e3605b64bf29e1f",
+      "sourceBytes": 5274,
+      "domain": "motion",
+      "assetType": "transition",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "out"
+      ],
+      "previewSha256": "d543d46491fe980e7621fabb5c20fcac16bdde59b2e9976554c2ad7a0cf12185",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 14,
+      "compositionMechanism": "Filtering compacts retained tiles, scales removals in place and grows returning tiles into their slots.",
+      "previewMotion": "static independent explanatory diagram",
+      "compositionComparison": "Reviewed as one whole component with its documented state flow and host dependencies; root screening remains authoritative for adoption."
+    },
+    {
+      "number": 293,
+      "id": "lucian-uxui-293-compare-tray",
+      "originalSha256": "d793f188204c40c7ee3dc2f2f1992e561899dda7ddb350ef9e120e9c7c1ed0ec",
+      "sourceBytes": 11902,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u293-sh"
+      ],
+      "events": [
+        "click",
+        "keydown"
+      ],
+      "stateClasses": [
+        "is-cmp",
+        "is-on",
+        "is-shake",
+        "is-tray"
+      ],
+      "previewSha256": "82b3af05712bc4479de24e29bb1c41784c4a667d5ab60dd9a8fa942edc38cf06",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 20,
+      "compositionMechanism": "A three-item tray enables a comparison table after two selections and marks best sample specs.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        217
+      ],
+      "compositionComparison": "Bounded item selection constructs a comparison and marks best values; 217 filters equal rows in an existing plan table."
+    },
+    {
+      "number": 294,
+      "id": "lucian-uxui-294-exploded-assembly",
+      "originalSha256": "51d7e07279a2c997f9cd782b6802513b3793209b7c4b6e910507c674a1ccc431",
+      "sourceBytes": 6370,
+      "domain": "motion",
+      "assetType": "animation",
+      "keyframes": [],
+      "events": [
+        "scroll"
+      ],
+      "stateClasses": [],
+      "previewSha256": "84e3f8076c907445e401339bb8f036e153501ed3ecb5aecc30749ddf4c420529",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 13,
+      "compositionMechanism": "Scroll assembles exploded device layers, retracts annotations and activates the final display.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        231
+      ],
+      "compositionComparison": "Individually separated product layers assemble in sequence, not a single plane straightening."
+    },
+    {
+      "number": 295,
+      "id": "lucian-uxui-295-conditional-contact",
+      "originalSha256": "7c82ada0a1f1e6d077e1da4d81fa1bec7e8265bda89db0d1a6eb6949d1d28436",
+      "sourceBytes": 14252,
+      "domain": "design",
+      "assetType": "interaction",
+      "keyframes": [
+        "u295-in"
+      ],
+      "events": [
+        "click",
+        "input"
+      ],
+      "stateClasses": [
+        "is-file",
+        "is-on",
+        "is-sent"
+      ],
+      "previewSha256": "f93d79448244b2ff0b92bc8345f5a468e8f1590e9ccec6af07d0f31d9e3b979d",
+      "relatedExistingIds": [
+        "lucian-uxui-131-repeat-form"
+      ],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 13,
+      "compositionMechanism": "Contact categories exchange field groups with simulated attachment progress and a character-count ring.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [],
+      "compositionComparison": "Category-dependent field groups, attachment simulation and count ring differ from adding repeated companion rows."
+    },
+    {
+      "number": 296,
+      "id": "lucian-uxui-296-index-scrubber",
+      "originalSha256": "eab112185c984b02c924cf8b199195f1e0546f54a778c057217855d48be0b868",
+      "sourceBytes": 9217,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click",
+        "pointercancel",
+        "pointerdown",
+        "pointerleave",
+        "pointermove",
+        "pointerup"
+      ],
+      "stateClasses": [
+        "is-fast",
+        "is-on"
+      ],
+      "previewSha256": "1a4218ba5323d9e0e7b119c27185a36a4dc9fcf6a900315e5aa2ae42bdbf3a3e",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 22,
+      "compositionMechanism": "Pointer height maps a letter rail to list groups while nearby glyphs curve, magnify and expose an index bubble.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        208
+      ],
+      "compositionComparison": "Pointer height maps a vertical initial index to list groups; dock 208 magnifies independent launch icons."
+    },
+    {
+      "number": 297,
+      "id": "lucian-uxui-297-block-page-builder",
+      "originalSha256": "a067db8f93a0523e5b983eba35c5f29c632d16c9204b14aa1bf0a89048b2b8e0",
+      "sourceBytes": 11536,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u297-bl"
+      ],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-blink",
+        "is-gone",
+        "is-new"
+      ],
+      "previewSha256": "151372b220549cdcf0952bf3d1be3a32c38287e37e6cb225e2ba8eaadca2fc3e",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 21,
+      "compositionMechanism": "A local builder inserts typed skeleton blocks, animates before-after reorder offsets and collapses removals.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        255
+      ],
+      "compositionComparison": "Typed skeleton blocks plus explicit order controls differ from gap-aware cross-column pointer dragging."
+    },
+    {
+      "number": 298,
+      "id": "lucian-uxui-298-coupon-tear",
+      "originalSha256": "8b2002516be2e6d26484480fdf2650f04d28b84bff7c84caaab8234a435442b7",
+      "sourceBytes": 9024,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-got",
+        "is-on"
+      ],
+      "previewSha256": "edc3abe9f4d1465f0c13ec8405598e84b15bead43d48b95fd642709d3c1aa31e",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 11,
+      "compositionMechanism": "A perforated coupon tab tilts away to expose a code and copy feedback alongside a local expiry countdown.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        230
+      ],
+      "compositionComparison": "Tearing a perforated coupon reveals a code; promo code 230 folds a validated input into a removable discount chip."
+    },
+    {
+      "number": 299,
+      "id": "lucian-uxui-299-usage-meter",
+      "originalSha256": "d7b0326608ef6be774947a05fe370216f8d9d724ffe39da155083bf731b1fd52",
+      "sourceBytes": 10331,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [],
+      "events": [
+        "click"
+      ],
+      "stateClasses": [
+        "is-fc",
+        "is-hi",
+        "is-max",
+        "is-on",
+        "is-warn"
+      ],
+      "previewSha256": "9fc7798902ff5484e194a0edd126ad7f973cf2abcfe3232db03b6409026b1eab",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 15,
+      "compositionMechanism": "Simulated usage meters change warning colors at thresholds and append dotted end-of-month forecasts.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        238
+      ],
+      "compositionComparison": "Usage forecasts append dotted end-of-period excess to quota bars, rather than historical uptime strips."
+    },
+    {
+      "number": 300,
+      "id": "lucian-uxui-300-domain-search",
+      "originalSha256": "ab5f1c035803fff38859e46563941815ea4347f2476c5fc8e5956047f72c95eb",
+      "sourceBytes": 9153,
+      "domain": "motion",
+      "assetType": "interaction",
+      "keyframes": [
+        "u300-bp",
+        "u300-in",
+        "u300-sp",
+        "u300-fd"
+      ],
+      "events": [
+        "click",
+        "input"
+      ],
+      "stateClasses": [
+        "is-bump",
+        "is-on",
+        "is-taken"
+      ],
+      "previewSha256": "9c1c6d5c1b923b0c18cda19a73b1af69cd464089c6ef9eb23b9d1f3f90be65e9",
+      "relatedExistingIds": [],
+      "sourceExecution": false,
+      "makeSourceItemValidation": "passed",
+      "previewGeometricNodes": 18,
+      "compositionMechanism": "Debounced input stages fictional domain checks at staggered times and updates local add states and cart count.",
+      "previewMotion": "static independent explanatory diagram",
+      "relatedCandidateNumbers": [
+        284
+      ],
+      "compositionComparison": "Input debounce stages per-suffix availability and local cart states; domain connection 284 progresses through mock DNS/SSL stages."
+    }
+  ],
+  "count": 100,
+  "domains": {
+    "motion": 78,
+    "design": 22
+  },
+  "assetTypes": {
+    "interaction": 76,
+    "typography": 6,
+    "background": 4,
+    "animation": 10,
+    "transition": 4
+  },
+  "distinctPreviewHashes": 100,
+  "allOriginalCodeAndNoticeValidation": "passed",
+  "reviewMethod": "Static per-file review of metadata, CSS keyframes/transitions/properties, DOM composition, JavaScript comments, named functions, event bindings, state classes and browser APIs; source bytes were never evaluated. Independent diagrams summarize mechanisms and do not claim original playback.",
+  "security": "Only bounded independent CC0 SVG is previewed. Original scripts, external images, fonts, models and videos are not executed or copied. Account, permission, payment, measurement and network simulations are qualified.",
+  "brandArtworkReview": {
+    "222": "Inspected every source SVG: generic book-shaped repository, star, branch circles/lines and graph; no Octocat or GitHub brand mark.",
+    "234": "Source explicitly declares fictional company logos; inspected authored simple geometry and fictional names such as Lumen, northwind, Pebble, HEXA, tandem and Fernway.",
+    "272": "Package manager names are text only; two SVGs are generic copy rectangles and a check."
+  },
+  "rootScreenEvidence": {
+    "exactOriginalIdentityMatches": 0,
+    "baselineOriginalIdentities": 12245,
+    "newOriginalCandidates": 200,
+    "comparison": "Root reported all preserved originals and variants included; whole-source SHA256 exact comparison and common-helper-excluded five-token JavaScript shingle candidate screening found no threshold candidates.",
+    "limitations": "Source similarity screening and these conceptual diagrams do not prove identical or different rendering for every frame or every existing worldwide source."
+  }
+}

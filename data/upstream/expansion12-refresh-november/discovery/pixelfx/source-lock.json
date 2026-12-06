@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "repo": "patch-gg/pixelfx",
+  "sha": "a84159688af3ca37a4be05a0d422b94451b2e24e",
+  "date": "2026-10-31T08:41:17Z",
+  "tree": "fde7fcee54199a5d310f62fb81ba3d827d5d24c0",
+  "message": "pixelfx 0.3.0: give the effects a body that performs them",
+  "license": "MIT",
+  "sourceProgramsExecuted": false,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1093,
+      "gitBlobSha1": "74eff5d22b4195a2b1690d1c769fd5f2537e7cf6"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 620,
+      "gitBlobSha1": "bd049df57f92b448b6b106e0fc01fc71cbdb8dd2"
+    },
+    {
+      "path": "src/core/color.js",
+      "bytes": 5283,
+      "gitBlobSha1": "60cdedd3352b3a682ef0391f4b3957918b5756d3"
+    },
+    {
+      "path": "src/core/index.js",
+      "bytes": 908,
+      "gitBlobSha1": "14b3144cb33068271221f1766994b627660d5d93"
+    },
+    {
+      "path": "src/core/math.js",
+      "bytes": 6102,
+      "gitBlobSha1": "90356680e4696072b6fc8faedcc9ac15ef42ae9d"
+    },
+    {
+      "path": "src/core/particles.js",
+      "bytes": 3242,
+      "gitBlobSha1": "345c67fbea7cfa5f03e1591bb428a18abdd0263b"
+    },
+    {
+      "path": "src/core/poses.js",
+      "bytes": 2236,
+      "gitBlobSha1": "c6a9daa3b945405b53d7d49ff072bb0a8499f1e8"
+    },
+    {
+      "path": "src/core/shapes.js",
+      "bytes": 2225,
+      "gitBlobSha1": "a59200b40f137b5852b1f8917dc6c7209f6ffe45"
+    },
+    {
+      "path": "src/core/sim.js",
+      "bytes": 19530,
+      "gitBlobSha1": "68f1a7097a6cf263b03d61a5144cfdb3938e4850"
+    },
+    {
+      "path": "src/fx/lightning/_lib.js",
+      "bytes": 10421,
+      "gitBlobSha1": "0d41c83b5f154235588d80143f2d4fd7537c4886"
+    },
+    {
+      "path": "src/fx/lightning/chain-lightning.js",
+      "bytes": 9704,
+      "gitBlobSha1": "3600eb2a1e914fe08e478758092f95d28c70086e"
+    },
+    {
+      "path": "src/fx/spawn/egg-hatch.js",
+      "bytes": 15875,
+      "gitBlobSha1": "960bba8ae71947f0cfca35e45af4aa85626d0fb8"
+    },
+    {
+      "path": "src/fx/ui/_lib.js",
+      "bytes": 9311,
+      "gitBlobSha1": "86cbc0d222a52738e693aa14d750eb34182403f2"
+    },
+    {
+      "path": "src/fx/ui/health-bar-hit.js",
+      "bytes": 5356,
+      "gitBlobSha1": "14c43a3c6f6b7f46b0827798ccb27c8aed5e23ce"
+    }
+  ],
+  "retiredRejectedFiles": {
+    "files": [
+      {
+        "path": "src/fx/critters/_lib.js",
+        "bytes": 16187,
+        "gitBlobSha1": "4505e39fe72adae06dcb3f36e195ddb6f7f6ab7c"
+      },
+      {
+        "path": "src/fx/critters/jellyfish.js",
+        "bytes": 10758,
+        "gitBlobSha1": "4b4ae31b79407a7054ea105af99e7affba32b61a"
+      }
+    ],
+    "reason": "Near-family jellyfish candidate was not admitted. Captured source and unused critter helper resolve through the private evidence index.",
+    "archive": ".review-evidence/source-refresh-final-20261103.zip"
+  }
+}

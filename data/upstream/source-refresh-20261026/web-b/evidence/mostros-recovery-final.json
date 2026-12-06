@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "id": "ref-mostros",
+  "verifiedAt": "2026-10-26",
+  "originalSourceSha256": "b450f1ee66ddce8e6c87e0e8cde7219b5132a26db7107688cb828e92b777e9f8",
+  "originalScope": {
+    "resourceType": "portfolio",
+    "targetDomain": "motion",
+    "sourceUrl": "https://mostros.co/work/audiovisual-portfolio/",
+    "previousReviewScope": "An audiovisual studio-practice/portfolio overview, not one identified film."
+  },
+  "checks": [
+    {
+      "url": "https://mostros.co/projects/",
+      "httpStatus": 200,
+      "finalUrl": "https://mostros.co/projects/",
+      "checkedAt": "2026-10-26T14:27:15.524413+00:00",
+      "bytes": 52502,
+      "documentSha256": "f3c4ef6fa2129a550e553a8018c62f98dda2cb0433c5c325cdc6e8c51a1ba9b7",
+      "privateBody": ".cache/source-refresh-20261026/web-b/mostros-projects.html",
+      "privateReceipt": ".cache/source-refresh-20261026/web-b/mostros-projects.html.receipt.json",
+      "programsExecuted": false
+    },
+    {
+      "url": "https://mostros.co/motion-animation/",
+      "httpStatus": 200,
+      "finalUrl": "https://mostros.co/motion-animation/",
+      "checkedAt": "2026-10-26T14:27:25.713374+00:00",
+      "bytes": 16500,
+      "documentSha256": "1a7b59dc5baaf836f792f0d604dfd246f6678ffcbdeb9d4b3d2b84a8f9de9d5a",
+      "privateBody": ".cache/source-refresh-20261026/web-b/mostros-motion-animation.html",
+      "privateReceipt": ".cache/source-refresh-20261026/web-b/mostros-motion-animation.html.receipt.json",
+      "programsExecuted": false
+    },
+    {
+      "url": "https://mostros.co/work/audiovisual-portfolio/",
+      "httpStatus": 404,
+      "finalUrl": "https://mostros.co/work/audiovisual-portfolio/",
+      "checkedAt": "2026-10-26T14:29:43.546620+00:00",
+      "bytes": 10674,
+      "documentSha256": "9936ab46d8a01cb3c9c65902509909fd58199cb7ac9033ffebeaf1097ac847cc",
+      "privateBody": ".cache/source-refresh-20261026/web-b/mostros-original-exact.html",
+      "privateReceipt": ".cache/source-refresh-20261026/web-b/mostros-original-exact.html.receipt.json",
+      "programsExecuted": false
+    }
+  ],
+  "officialAlternatives": [
+    {
+      "url": "https://mostros.co/projects/",
+      "scope": "All-disciplines studio portfolio",
+      "visibleProjectCount": 61,
+      "exactFormerAudiovisualPortfolioIdentityEstablished": false
+    },
+    {
+      "url": "https://mostros.co/motion-animation/",
+      "scope": "Motion and animation service/category overview with six selected works and a linked reel",
+      "visibleSelectedWorkCount": 6,
+      "exactFormerAudiovisualPortfolioIdentityEstablished": false
+    }
+  ],
+  "decision": "The exact registered public permalink remains HTTP 404. Current generic portfolio/category pages are available, but no explicit canonical move or exact equivalent former audiovisual-portfolio identity was established. Prepare removal of the hash-bound broken reference; do not assert that the whole studio disappeared and do not silently substitute a generic category.",
+  "after": {
+    "plannedAction": "remove-reference-from-published-catalogue",
+    "rawImportedRecordModified": false,
+    "genericCategorySubstitution": false
+  },
+  "policyBasis": "User standing instruction: delete inaccessible references, including broken original links. Root specifically requested a removal receipt if an exact published replacement cannot be established.",
+  "runtime": {
+    "browserOpened": false,
+    "sourceProgramsExecuted": false,
+    "portfolioPresentationActivated": false,
+    "showreelPlayed": false
+  }
+}

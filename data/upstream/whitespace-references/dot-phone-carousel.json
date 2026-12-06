@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/dot-phone-carousel",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "carousel selection"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/dot-phone-carousel",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/dot-phone-carousel",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 16432,
+    "documentSha256": "7bef9caebf4becbd0d17fb6980ae09c7340db06fccbceede8564f84b3390f359",
+    "title": "Dot Phone Carousel — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "휴대폰 뒤로 화면들이 미끄러져 이동하고 선택한 화면이 점 스캔을 거쳐 기기 안으로 들어오는 캐러셀입니다.",
+    "summaryEN": "Screens move behind a phone while a dotted scanning transfer brings the selected view into its display.",
+    "input": "carousel selection",
+    "effects": [
+      "slide",
+      "mask",
+      "pixel"
+    ],
+    "components": [
+      "layer",
+      "image",
+      "particles",
+      "shape"
+    ],
+    "useCases": [
+      "scene-change",
+      "attention",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "vector-sds-motion-forge-sds-card-carousel-step",
+      "title": "Carousel Step",
+      "descriptionCompared": "Cycles through four yaw poses (0°, −30°, −60°, −90°) with held pauses — mimics a rotating carousel.",
+      "sourceUrl": "https://github.com/salkomdesignstudio/SDS-Motion-Forge/blob/e10005175c50a9b2a6bc757539b6fd9e30e8e53a/dist/motion.css"
+    }
+  ],
+  "distinctCompositionKO": "기존 회전 각도만 단계적으로 바꾸는 Carousel Step과 달리 기기 뒤 슬라이드·점 스캔·화면 전송을 결합합니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

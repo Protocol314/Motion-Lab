@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "completedAt": "2026-10-26T23:14:56.796557+00:00",
+  "scope": "Only ownership/hash-verified regenerable _cloudflare staging and the four archived one-shot QA files. Source data, accepted originals/full notices, dist, SQLite, node_modules, generated Worker imports and existing backups preserved.",
+  "stageRemoved": true,
+  "allOwnershipPathsAndHashesVerifiedBeforeRemoval": true,
+  "stagingManifestSha256": "1bc7223f023f3bb2315ce2c7c81ceb9c68a51d927e7ac9b67169914d2029da4b",
+  "stagedFileBytesReclaimed": 1064588193,
+  "stagedFileCount": 1706,
+  "catalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+  "counts": {
+    "sourceFiles": 1662,
+    "assetFiles": 1704,
+    "items": 13418,
+    "aliases": 243,
+    "bulkRoutes": 5,
+    "bulkParts": 44
+  },
+  "privateArchive": {
+    "path": ".review-evidence/source-refresh-deployment-20261027.zip",
+    "bytes": 213714,
+    "sha256": "b23f6987931b8d275b6d0ec788f0084914a560b9283e0b9b9c7f18c93d55a3e0",
+    "manifestSha256": "ea906cd975c15830324fdf2bb090c1294b27b85e179c68621d0359807f19aa3e",
+    "memberRule": "objects/<sha256 first 2>/<sha256>",
+    "fileIndexColumns": [
+      "originalPath",
+      "sha256",
+      "bytes"
+    ],
+    "files": [
+      [
+        ".review-evidence/verify-source-refresh-live-20261027.py",
+        "586216429d96922a26fa61f46d4e45e79a66db6f3ffc3d95c3eddd0e411d94e5",
+        14302
+      ],
+      [
+        ".review-evidence/source-refresh-live-svg-20261027.png",
+        "4bcd8bc8e203832422225bb2052e36710ea887efc9ddcf551c8854dfcf4b76dd",
+        46409
+      ],
+      [
+        ".review-evidence/source-refresh-live-material-20261027.png",
+        "1431d7a2ac7e204f7726f95d88ede4fdd232500ee5686270c235b4154ffa9dba",
+        56517
+      ],
+      [
+        ".review-evidence/source-refresh-live-openmoji-20261027.png",
+        "a0e8163151f20d3efd287f1f649f64ef0f99b47647cbb0a70d41024fa86b5553",
+        45377
+      ],
+      [
+        "_cloudflare/manifest.json",
+        "1bc7223f023f3bb2315ce2c7c81ceb9c68a51d927e7ac9b67169914d2029da4b",
+        321261
+      ]
+    ],
+    "originalFileCount": 5,
+    "originalBytes": 483866,
+    "uniqueObjects": 5,
+    "uniqueObjectBytes": 483866,
+    "everyObjectReadBackAndSha256Verified": true,
+    "scope": {
+      "sourceRefreshDeploymentVerification": true,
+      "privateHelperAndScreenshots": true,
+      "stageManifestRetained": true,
+      "publicSiteOverviewKeptLoose": true
+    }
+  },
+  "catalogAndRebuildInputsPreserved": true,
+  "regenerationCommand": "python -B -X utf8 scripts/build_cloudflare.py",
+  "githubPushed": false
+}

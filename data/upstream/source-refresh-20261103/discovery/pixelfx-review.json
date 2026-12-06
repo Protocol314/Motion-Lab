@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-03",
+  "repository": "https://github.com/patch-gg/pixelfx",
+  "revision": "a84159688af3ca37a4be05a0d422b94451b2e24e",
+  "license": "MIT",
+  "accepted": 3,
+  "sourceBlobChecks": 16,
+  "originalProgramsExecuted": false,
+  "artifactsExcluded": [
+    "gallery/fonts",
+    "GIFs",
+    "videos",
+    "audio",
+    "external game assets"
+  ],
+  "duplicatePolicy": "244 upstream effects were not expanded into 244 entries. Only four distinct retained mechanisms are proposed; recolor/mirrored/seed variants are not separate entries.",
+  "records": [
+    {
+      "id": "refresh-20261103-pixelfx-egg-hatch",
+      "mechanism": "Three damped rocks open crack stages; POP=1.98 releases lit rotating shell fragments, then CRUMBLE breaks the remaining cup. No creature is rendered."
+    },
+    {
+      "id": "refresh-20261103-pixelfx-chain-lightning",
+      "mechanism": "A hand charge leaps through three HOPS; keyed link-strength flashes, two-frame bolt shapes, target sparks and floor-grounding arcs hold and then break."
+    },
+    {
+      "id": "refresh-20261103-pixelfx-health-bar-hit",
+      "mechanism": "At HIT=.2 the main bar drops from .8 to .45; the pale ghost chunk holds until .62, drains by 1.05, and emits chips and a moving-edge spark."
+    }
+  ],
+  "excludedNearFamilies": [
+    {
+      "id": "refresh-20261103-pixelfx-jellyfish",
+      "existingIds": [
+        "motion-exp12-radiant-bioluminescence",
+        "discovery-motion-015-klein-jelly"
+      ],
+      "reason": "Pixel-grid construction differs from 3D raymarching, but bell contraction, propulsion and phase-lag trailing tentacles already form an existing family. Excluded conservatively rather than count an engine/style variant.",
+      "originalSourceReviewed": true,
+      "sourceProgramsExecuted": false
+    }
+  ]
+}

@@ -1,0 +1,3464 @@
+{
+  "version": 13,
+  "verifiedAt": "2026-11-03T18:36:53.275176+00:00",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "dbae68e8-2769-4975-a354-9e2dab782aeb",
+    "sourceCommitBeforeDeployment": "9ba65d3e9a9e73aedf2350ad23747d78b2f9cbdc",
+    "databaseName": "motion-lab-1d59eb767ac7",
+    "databaseId": "0d371965-3c2c-4626-b815-cb844282194e",
+    "databaseBytes": 79380480,
+    "databaseQuickCheck": "ok",
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1704,
+    "sqlSha256": "c19898c8ce02e8a54e7502cc4b377efcb1a6f65d97d8de9105a8e3782cd8d00d",
+    "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+    "generatedBulkSha256": "f932fe186588f16381206522d4ceedeed3ae2ecf1269fd7e4bc39e38fc42dc6c",
+    "databaseUpdateMode": "new-version-database-full-import",
+    "databaseSeedCatalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "databaseDeltaApplied": false,
+    "d1ImportAttempts": 2,
+    "databaseRestoreExecuted": false,
+    "databaseQuickCheckVerifiedAt": "2026-11-03T18:36:53.275176+00:00",
+    "databaseQuickCheckCarriedForward": false,
+    "importDiagnostic": "Polling returned 10000; subsequent read-only query observed an empty 12288-byte snapshot. The next execute reused the uploaded SQL and finished successfully.",
+    "siteDeploymentAttempts": 2,
+    "siteOnlyCorrectionApplied": true,
+    "sameDatabaseReusedForSiteOnlyRedeployment": true,
+    "intermediateWorkerVersionId": "ad9c8d6a-a991-4fb8-b8e4-3023680382d2",
+    "nativeAuditCommit": "123319757f4e15e54296a1fc3705d3a5d134caad",
+    "stageManifestSha256": "12eac861ab41f41e7f60c75b331c56d450f83affc67ef07a5710dbb090d47079",
+    "initialStageManifestSha256": "4dce10db4f0c81e31e7366934e6e498a7b4eb2398fd05bce16e2df4b712c6d87",
+    "siteOnlyRebuildPreservedSql": true
+  },
+  "previousDeployment": {
+    "workerVersionId": "8780d218-4ce3-4742-9256-0f74a115e229",
+    "databaseName": "motion-lab-87f90f9d7e4d",
+    "databaseId": "3c6c1068-f5ca-4053-8a89-d1da65b917a0",
+    "catalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+    "catalogTotal": 13461,
+    "databaseResourcePreserved": true,
+    "catalogSnapshotPreservedInPlace": true,
+    "catalogSnapshotMatchesCurrentData": false,
+    "databaseRollbackNeeded": false,
+    "releaseReport": "data/cloudflare-release-20261104.json",
+    "releaseReportSha256": "c224b82595e29db7228da58de299226d5abf0a2317a30cc95aa9af925fce1cd2",
+    "verificationCarriedForwardFrom": "2026-11-03T16:01:04.586939+00:00",
+    "presenceRecheckedAfterDeployment": false,
+    "reason": "The prior v12 Worker and untouched D1 remain a matched rollback pair. This release used a new database and did not mutate or delete the old one."
+  },
+  "supersededDeployments": [
+    {
+      "workerVersionId": "6d7c30fa-cb28-4a88-8c1c-a964c09b90a8",
+      "databaseName": "motion-lab-4e5d6ce723de",
+      "databaseId": "6b7384e9-c268-42d2-9ac8-932bbdc2312c",
+      "catalogSha256": "4e5d6ce723def15c62d465ab33d2de2b8c045748753a07a56a5ae9eb4b66c25e",
+      "reason": "Live browser review found a circular-progress reference rendered as a linear bar. Fixed the mechanism sketch and republished all matching data exports.",
+      "databasePreserved": true
+    },
+    {
+      "workerVersionId": "b0507cb8-a0e5-458f-9878-dcb999093499",
+      "databaseName": "motion-lab-88293a8f0751",
+      "databaseId": "6ba80bab-f41a-484d-ab99-cf5ee2466e45",
+      "catalogSha256": "88293a8f07511860a70e3082080a81805d598173fa3ada01fbff3e0dac8f2442",
+      "catalogTotal": 12621,
+      "databasePreserved": true,
+      "reason": "Earlier pre-Takayu catalog retained for rollback."
+    },
+    {
+      "workerVersionId": "80aeb27a-2d69-491a-a172-85d8736a8555",
+      "databaseName": "motion-lab-32d15e856191",
+      "databaseId": "9c4b7b92-7049-4c53-ae29-0b4eeb002c90",
+      "catalogSha256": "32d15e856191fb23259f2563a5c4a0a10b2c1d2ffbd6f77ce4fa11447759b12b",
+      "databasePreserved": true,
+      "reason": "Intermediate reviewed catalog; two clipPath content-model errors were corrected before final publication."
+    },
+    {
+      "workerVersionId": "84ad6601-634f-4da2-b530-6b3848965cf1",
+      "databaseName": "motion-lab-ac117e471bdf",
+      "databaseId": "fa3e3711-51fe-454e-91c7-0d0c04be7d27",
+      "catalogSha256": "ac117e471bdf6728dc42281988c3def72a9a1cb44aaaa9df5139db552de2d3d7",
+      "catalogTotal": 13149,
+      "databasePreserved": true
+    },
+    {
+      "workerVersionId": "d51da201-9b48-4dce-b265-f96c01b3921b",
+      "databaseName": "motion-lab-5fcf1e2e6c3f",
+      "databaseId": "b45f7cc8-1375-4538-8731-601e393bdc57",
+      "catalogSha256": "5fcf1e2e6c3f5d82ff0ad855cca7618e0ae56701ad2635bc52e0adf2345e6281",
+      "catalogTotal": 13149,
+      "databasePreserved": true,
+      "reason": "Previous verified static-source-review deployment preserved for rollback; superseded by full original playback review."
+    },
+    {
+      "workerVersionId": "e4149698-baee-4a21-b0e3-82c33366c5ae",
+      "databaseName": "motion-lab-4d8d66c4c4ee",
+      "databaseId": "f4669c61-9230-4331-8bfd-d1e97b0df818",
+      "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+      "catalogTotal": 13143,
+      "databasePreserved": true,
+      "reason": "Superseded by seven licensed source refreshes and reviewed directional consolidation. Previous verified version remains available for rollback."
+    },
+    {
+      "workerVersionId": "e261cac6-0b77-4f05-a7a1-46b52d6ff43b",
+      "databaseName": "motion-lab-c16e8474b7b8",
+      "databaseId": "099a6fe6-0bcb-44d2-b863-0d21500e7f0d",
+      "catalogSha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+      "catalogTotal": 12971,
+      "databasePreserved": true,
+      "presenceRecheckedAfterDeployment": true,
+      "reason": "Prior verified live catalog retained for rollback after source refresh."
+    },
+    {
+      "workerVersionId": "42a4dcfc-0e37-4fc5-9121-2d12f43fb499",
+      "databaseName": "motion-lab-d7d88b40bc46",
+      "databaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+      "catalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+      "catalogTotal": 13418,
+      "databaseResourcePreserved": true,
+      "catalogSnapshotPreservedInPlace": true,
+      "catalogSnapshotMatchesCurrentData": false,
+      "databaseRollbackNeeded": false,
+      "reason": "Previous Worker and its unchanged D1 remain a matched rollback pair. No old database was modified or deleted."
+    },
+    {
+      "workerVersionId": "03ba8e7b-c585-4310-bbcd-0095801648e5",
+      "databaseName": "motion-lab-c255ca7604cf",
+      "databaseId": "08ae87e5-4948-4ada-ad18-6a28ead63a8b",
+      "catalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+      "catalogTotal": 13461,
+      "databaseResourcePreserved": true,
+      "catalogSnapshotPreservedInPlace": true,
+      "catalogSnapshotMatchesCurrentData": false,
+      "databaseRollbackNeeded": false,
+      "releaseReport": "data/cloudflare-release-20261103.json",
+      "reason": "The previous Worker and its untouched D1 remain a matching rollback pair; no old database was modified or deleted."
+    },
+    {
+      "workerVersionId": "ad9c8d6a-a991-4fb8-b8e4-3023680382d2",
+      "databaseName": "motion-lab-1d59eb767ac7",
+      "databaseId": "0d371965-3c2c-4626-b815-cb844282194e",
+      "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+      "catalogTotal": 13461,
+      "databaseResourcePreserved": true,
+      "sharesFinalDeploymentDatabase": true,
+      "independentDatabaseRollback": false,
+      "sourceCommitBeforeDeployment": "123319757f4e15e54296a1fc3705d3a5d134caad",
+      "httpVerification": {
+        "allPassed": true,
+        "passed": 53,
+        "failed": 0,
+        "fullRecordComparisons": 12,
+        "searchComparisons": 12,
+        "fullCatalogDownloads": 1,
+        "catalogBytesAndSha256Exact": true,
+        "all13461OriginalSourcesAndRightsPreserved": true,
+        "report": "data/upstream/cloudflare-original-runtime-release-20261104/http-verification-initial.json"
+      },
+      "supersededAfterUiFinding": true,
+      "reason": "Initial data/API deployment passed53HTTP checks. UI inspection found two brand anchors targeting a404directory. The final deployment corrects those links using the same unchanged D1; this intermediate Worker is retained as a site-version record, not an independent data rollback snapshot."
+    }
+  ],
+  "previousVerifiedDeployment": {
+    "workerVersionId": "8780d218-4ce3-4742-9256-0f74a115e229",
+    "databaseName": "motion-lab-87f90f9d7e4d",
+    "databaseId": "3c6c1068-f5ca-4053-8a89-d1da65b917a0",
+    "catalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+    "catalogTotal": 13461,
+    "databaseResourcePreserved": true,
+    "catalogSnapshotPreservedInPlace": true,
+    "catalogSnapshotMatchesCurrentData": false,
+    "databaseRollbackNeeded": false,
+    "releaseReport": "data/cloudflare-release-20261104.json",
+    "releaseReportSha256": "c224b82595e29db7228da58de299226d5abf0a2317a30cc95aa9af925fce1cd2",
+    "verificationCarriedForwardFrom": "2026-11-03T16:01:04.586939+00:00",
+    "presenceRecheckedAfterDeployment": false,
+    "reason": "The prior v12 Worker and untouched D1 remain a matched rollback pair. This release used a new database and did not mutate or delete the old one."
+  },
+  "verificationHistory": [
+    {
+      "version": 5,
+      "verifiedAt": "2026-10-23T00:32:23.075Z",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "b08fe6f2-9ca8-402e-af27-8d4934a74112",
+        "wrangler": "4.151.1",
+        "databaseName": "motion-lab-2e1c5f0a15e2",
+        "databaseId": "9f505fac-48bf-43bc-bcd2-3347fe2df828",
+        "databaseBytes": 75853824,
+        "databaseQuickCheck": "ok",
+        "databaseRestoreExecuted": false,
+        "stagedAssetFiles": 1656,
+        "workerSha256": "4bd0f214fb08b55f5ffbcd5ffd8157acae4e546bd2e8160c7c314c5ef4f621bc",
+        "sourceCommitBeforeDeployment": "4fdac7290d86799ae97a43792c2d8eda140bfc84"
+      },
+      "catalog": {
+        "total": 13149,
+        "motion": 3943,
+        "design": 8344,
+        "references": 862,
+        "storedAssets": 12287,
+        "sources": 273,
+        "aliases": 34,
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        },
+        "bytes": 135122482,
+        "sha256": "2e1c5f0a15e282a7cafe2fc3338eeec8157bfcbe0bcb00d0c0aeb9120b819b1b"
+      },
+      "verification": {
+        "http": {
+          "version": 1,
+          "startedAt": "2026-10-23T00:26:06.965845+00:00",
+          "baseUrl": "https://motion-lab.jtech-co.workers.dev",
+          "scope": "Public HTTP/API byte and object equality. This helper does not verify browser playback.",
+          "gitPushPerformed": false,
+          "checks": [
+            {
+              "name": "local catalog, SQLite, detail shards and staging preflight",
+              "passed": true,
+              "details": {
+                "stagingMatchesLocal": true,
+                "sqliteMatchesSelectedShardsAndPinnedPreviewContracts": true
+              },
+              "elapsedSeconds": 0.897
+            },
+            {
+              "name": "root redirects to main page",
+              "passed": true,
+              "details": {
+                "status": 307,
+                "location": "/dist/index.html"
+              },
+              "elapsedSeconds": 0.34
+            },
+            {
+              "name": "public static /dist/index.html",
+              "passed": true,
+              "details": {
+                "bytes": 12182,
+                "sha256": "fe0c6c10b436fa4b99ae715286c1ec2b79172c7337ff34272c42d5db04643e83"
+              },
+              "elapsedSeconds": 0.24
+            },
+            {
+              "name": "public static /dist/library.html",
+              "passed": true,
+              "details": {
+                "bytes": 7986,
+                "sha256": "2a8174ee12ee66670e8fe1c39e4801a017310f4fb658742914348bfd243663f4"
+              },
+              "elapsedSeconds": 0.353
+            },
+            {
+              "name": "public static /dist/app.js",
+              "passed": true,
+              "details": {
+                "bytes": 95654,
+                "sha256": "903ecbdef81b5d4ae24782a379317ef99e61553028e314d263da69a98353885b"
+              },
+              "elapsedSeconds": 0.303
+            },
+            {
+              "name": "public static /dist/preview.js",
+              "passed": true,
+              "details": {
+                "bytes": 53416,
+                "sha256": "94e4d910b0af5d9c00a7ac6f1f7a8304db2ffc1222d62ef9f9a72b0489197b99"
+              },
+              "elapsedSeconds": 2.542
+            },
+            {
+              "name": "public static /dist/home.js",
+              "passed": true,
+              "details": {
+                "bytes": 30929,
+                "sha256": "2fac8c9f170ede41ded7d830c04f44a15dd1f5df42f7e7b7f5ac766d72d6381e"
+              },
+              "elapsedSeconds": 0.233
+            },
+            {
+              "name": "public static /dist/performance.js",
+              "passed": true,
+              "details": {
+                "bytes": 2272,
+                "sha256": "e67e377e4ff644e13c5d31d56ec43decf5188382019cf9f46cf5a39b825061eb"
+              },
+              "elapsedSeconds": 0.209
+            },
+            {
+              "name": "public static /dist/navigation.js",
+              "passed": true,
+              "details": {
+                "bytes": 10868,
+                "sha256": "bee005eb8c2a94433cc42b9e6872d8380e55b808074975a23c0f066a167fac5b"
+              },
+              "elapsedSeconds": 0.198
+            },
+            {
+              "name": "public static /dist/preview.css",
+              "passed": true,
+              "details": {
+                "bytes": 4261,
+                "sha256": "7dc8b526294d93107f23385635d10bcd68121ec082815874c19f19ece436c9be"
+              },
+              "elapsedSeconds": 0.216
+            },
+            {
+              "name": "public static /dist/home.css",
+              "passed": true,
+              "details": {
+                "bytes": 12039,
+                "sha256": "7e1cce346ae4dad96d620be775c3b5f1720a00e136b1d8e5f9e46da4beeaaffc"
+              },
+              "elapsedSeconds": 0.264
+            },
+            {
+              "name": "public static /dist/styles.css",
+              "passed": true,
+              "details": {
+                "bytes": 21392,
+                "sha256": "3885410ba21bc24fcd2bd9e28e228f5f12c445c97a53faa2f1ed702dfd242432"
+              },
+              "elapsedSeconds": 0.217
+            },
+            {
+              "name": "public static /dist/catalog-browse.json",
+              "passed": true,
+              "details": {
+                "bytes": 17802955,
+                "sha256": "a11a310f589739c34717002f3cab050f19023471ca10014ba70384954b41684c"
+              },
+              "elapsedSeconds": 5.475
+            },
+            {
+              "name": "public static /dist/catalog-stats.json",
+              "passed": true,
+              "details": {
+                "bytes": 2496,
+                "sha256": "4a1ee58ae542ae7bf4d892c4e73e688836e69290aacc61b512714500b49ad66d"
+              },
+              "elapsedSeconds": 0.673
+            },
+            {
+              "name": "API statistics equal local catalog",
+              "passed": true,
+              "details": {
+                "total": 13149,
+                "storedAssets": 12287,
+                "sha256": "d2aaf1c58b16c50138643173ba5c2386b6ee624c18e8b44be9ab5270f7e66116"
+              },
+              "elapsedSeconds": 0.222
+            },
+            {
+              "name": "Takayu search-index count and discovery metadata",
+              "passed": true,
+              "details": {
+                "total": 528,
+                "ids": [
+                  "ref-takayu-wobble-dfa8aa75",
+                  "ref-takayu-zigzag-travel-8278626e",
+                  "ref-takayu-collapse-away-97a3fd35",
+                  "ref-takayu-waypoint-hop-c725b538",
+                  "ref-takayu-recoil-554805d4",
+                  "ref-takayu-counter-rotate-ae57a318",
+                  "ref-takayu-orbit-4fa1a13a",
+                  "ref-takayu-aurora-glow-597cdf73",
+                  "ref-takayu-focus-plane-exchange-ff10dada",
+                  "ref-takayu-ink-reveal-97b590d9",
+                  "ref-takayu-scan-line-f4102c7b",
+                  "ref-takayu-simple-turn-62533cfb"
+                ]
+              },
+              "elapsedSeconds": 0.351
+            },
+            {
+              "name": "Takayu full search decodes exact original payload",
+              "passed": true,
+              "details": {
+                "total": 528,
+                "ids": [
+                  "ref-takayu-wobble-dfa8aa75"
+                ]
+              },
+              "elapsedSeconds": 0.491
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-staggered-fade-slide-e1647b73",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-staggered-fade-slide-e1647b73",
+                "itemSha256": "cf2bcf9596dd86ed219d26449913c66fc4d9ef057350b2aaf26bf111bf921fab",
+                "previewCodeSha256": {
+                  "tx-fade-up-chars": "e8d991da03531564a72fdb43f63cdb4c3def40cd02f55544fe083ee5684dc36a",
+                  "tx-fade-up-words": "e8ee60d05c6fd0bbd26682ce7ac596400d3640160856d08036ab07e70d635097",
+                  "tx-slide-down-chars": "2799486e550b3944001bc30599919effdf700de75bf3a82b6c900f5560ceecf0",
+                  "tx-view-timeline-words": "790bafec538ec71e576ee17ec71be7092cce07c29ef474dde623f61dd5593375"
+                }
+              },
+              "elapsedSeconds": 0.249
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-spring-scale-pop-5e3f1bf3",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-spring-scale-pop-5e3f1bf3",
+                "itemSha256": "78a3ff5df970dcc1df294e1abec56b89b7197f0bdc73f9c2f2bfbe23dbab9f10",
+                "previewCodeSha256": {
+                  "tx-caption-spring-pop": "8cb63132e46e0f7b0758f5f1e060ce18fb848348eb86973e79675f3f83ee7b39",
+                  "tx-emoji-grapheme-pop": "957e65f9b37b67edccfa8ca6aeac51915573004595142ca32fe42515c92b7812",
+                  "tx-scale-pop-in": "92437810f1ad5195ad829baa3067be7c83380f0d7d74d685ec62faf355739208",
+                  "tx-telop-pop-outline": "67fb8f67c338f97c6f2b0835c9e10b353480d94dadb34c7fb940c0780f51214d"
+                }
+              },
+              "elapsedSeconds": 0.48
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-strike-and-correct-5e41fc51",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-strike-and-correct-5e41fc51",
+                "itemSha256": "6d597deac4e6f43e150c989093ecb3eaab71b0ddc20f82b6d1d9ff217b88a932",
+                "previewCodeSha256": {
+                  "tx-strike-correct": "bc632f923c836f78c8066720bf135d5b5f25d84eaae7f8bf2a70fc79709fb377"
+                }
+              },
+              "elapsedSeconds": 0.282
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-text-on-changing-curve-79bd79ce",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-text-on-changing-curve-79bd79ce",
+                "itemSha256": "218de5648d5c87e5e1df42dfa878d5ce091c93e889b76dce677267a0ccdbc335",
+                "previewCodeSha256": {
+                  "tx-curved-loop-marquee": "9234d12a0a08d7a84adcabc1c58e4b7306a07de3b0df93d4ce67509f1c52da63",
+                  "tx-morphing-path-ride": "203ea3b5c06a946f8009f208731966076662abd1e7a209fb4cbef48afa09d805",
+                  "tx-path-inertia": "7568f0f3dab9ff452c0e335274dedd11cd0e2adaff92836f635970bdfa681ad8",
+                  "tx-text-along-path": "11d3accbddb1aa6337839549cc42dcb8ee578e6d97523e8722a606ff3959d6dd"
+                }
+              },
+              "elapsedSeconds": 0.339
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-per-unit-masked-entry-1c46d1c0",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-per-unit-masked-entry-1c46d1c0",
+                "itemSha256": "5144b4b86a3c2735f910f823a75de881b7f44a5c68ca28c6175b480747aab3df",
+                "previewCodeSha256": {
+                  "tx-char-mask-rise": "6f75298081e2c81f119f96b0afb7d54c2bcf65cf3f7b3b5a513d55239972f748",
+                  "tx-line-mask-rise": "c72b0bd7804ed6d295996ab7b1b8a671fba2989c46fb060051c39e8c9b3619d9",
+                  "tx-slide-x-mask": "28f93f4ae1f4639147c795a5e1eaad7c57e609e0694cc367eaad1d298ac385f0"
+                }
+              },
+              "elapsedSeconds": 0.269
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-staggered-focus-arrival-0d940673",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-staggered-focus-arrival-0d940673",
+                "itemSha256": "bbc591802654cae693519f91c26d5fc781276810f750deecc35ccacb1042a727",
+                "previewCodeSha256": {
+                  "tx-blur-in-3step": "53634f292d94c7410217c58dc397e0e012b26117715485b2b8bc99fcd678abea",
+                  "tx-blur-in-chars": "360e8870cefe5e7cd214f622c3c3a4f0d389a9479f95d14d6256da4fb994d78d",
+                  "tx-blur-random-in": "4d4d4d296aa9c1320ee66e05461824e797e08e18aa9fc6ab54e8a87419135f6e",
+                  "tx-scale-blur-zoom": "ab1d39127b4f4a2bccd23900b5712e9a21da18f35c14b040ab2891a2736cbe1e",
+                  "tx-text-generate": "2fe1c37f680543253f13f6a3a473a8fe87c092b4053c35374d9f4c3e2f23c066"
+                }
+              },
+              "elapsedSeconds": 0.301
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-shaped-aperture-reveal-017e9403",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-shaped-aperture-reveal-017e9403",
+                "itemSha256": "38368066cbe18c2de080540d2a9d2a12b985442397a635e0f7361e9c22232c07",
+                "previewCodeSha256": {
+                  "tr-shapeiris": "990656d424b3a21e976a3dce0f4cd4dfe59e12117381aba6f407f32640f82748"
+                }
+              },
+              "elapsedSeconds": 0.269
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-zoom-through-glyph-window-3d2bfe4a",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-zoom-through-glyph-window-3d2bfe4a",
+                "itemSha256": "825128ab6c8d948f49991795d84c294b1fa0009da1eabdc447f4c00970370f81",
+                "previewCodeSha256": {
+                  "tx-text-window-zoom": "32bd2548e7dcc873a71f231d08176f7d83c3ba2a53d956d5e1e783fb97577b8e"
+                }
+              },
+              "elapsedSeconds": 0.256
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-resource-threshold-101451d2",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-resource-threshold-101451d2",
+                "itemSha256": "1ba63efdb7b884ca9a78214ed9c8db19d4b35789627b527284206ad83959e8b0",
+                "previewCodeSha256": {
+                  "catalog-data-story-threshold-wave": "4eb0919764c8dc8504b0fe2765e73cfa9d46723c33e2da29ff19ec958159646d",
+                  "catalog-game-hud-resource-cap": "1e971ca6f6b066ff40685217536f041c2e6d66ca8e7f053a69e3d85d8c14fcd3",
+                  "catalog-game-hud-stamina-pulse": "368ac7b5380b82764e2723debdcbff81b3e312c8e854f83da38ca20e40739959"
+                }
+              },
+              "elapsedSeconds": 0.415
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-particle-celebration-a1ee2abe",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-particle-celebration-a1ee2abe",
+                "itemSha256": "78c70b985a2ba232c1ecfec7edf834474defa89de27a3cf3bd8f29df48d86c44",
+                "previewCodeSha256": {
+                  "catalog-game-impact-fx-element-burst": "daad00b300496bf437b310caf3b736bf245fb4aaee3673def1312ef7209d4c45",
+                  "catalog-game-reward-level-up": "6e1d11f34bda87dc01b0a5046a6c146aa4479bf6f4ee61bd3e242e12a42728f1",
+                  "catalog-ui-button-confetti-burst": "7116f9e0c9db6264b5be6814e3b3233001302abac152009ecc5007856da32be1",
+                  "catalog-ui-control-heart-like": "aa898a8f2466d8b6de92956057f4a3477e9a6f8a793ef5e8c7fc7acbb8bd0c1f",
+                  "catalog-ui-feedback-confetti-rain": "1ff328f252b075b1aadb13230ac8cc953afc1fe7edbe188b211d7791bd8e7747",
+                  "catalog-ui-feedback-heart-burst": "4035a8baac800b3742f974010bcfba92de0bba8b7a9c3376d0be127c82becf95"
+                }
+              },
+              "elapsedSeconds": 0.939
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-result-stamp-4b4ce5b8",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-result-stamp-4b4ce5b8",
+                "itemSha256": "91ed582dc9fa94f6b4e399b46bd9f1cf3d0d825ebb241dae6723251a1c949ff0",
+                "previewCodeSha256": {
+                  "catalog-game-impact-fx-mission-stamp": "7e529901faa7c00bfd7f9bc39f2eb01dba9655d12a6377a5b09dc9f8ef69bfdd",
+                  "catalog-game-reward-new-record": "4194aff08249555e6d1bec409ed081ce4cf79836480c07ec96003628d62edc7c"
+                }
+              },
+              "elapsedSeconds": 0.696
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-toggle-thumb-transfer-abde6e82",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-toggle-thumb-transfer-abde6e82",
+                "itemSha256": "c8372d65010c540d542164930559a682243035de5423400176eb29174a844774",
+                "previewCodeSha256": {
+                  "catalog-ui-control-day-night": "27b0521463ea4b21d551ce0d653f2816b85e1f4247d9c83daf55085c43748673",
+                  "catalog-ui-control-liquid-stretch": "1b3c6dc2c7b07b22331c869b1baa7d7d6ebac044fee5d477b2432de92e4e3c99",
+                  "catalog-ui-control-spring-switch": "282db1024a4ff5b44f825dfd50180f302daa3260944854e5343f2b185609cdb0",
+                  "catalog-ui-material-soft-body-toggle": "8310c742b40bfbc843f747b7c2010c793d07393bff990d6452b3da962d56af84"
+                }
+              },
+              "elapsedSeconds": 0.262
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-tab-selection-transfer-b42556c9",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-tab-selection-transfer-b42556c9",
+                "itemSha256": "c753097a5c8323555cd1b3947588337ac696494cbb98725284d2a13e0ce53c37",
+                "previewCodeSha256": {
+                  "catalog-ui-control-jumping-dot": "ec636edfc6886f5c2994ea28716b9ceb59221da8019be5b20d6fe0424ef5042e",
+                  "catalog-ui-control-liquid-blob": "d24fa6640c89a23b8ea80ed2ac57b0d5423b3497eeb3b3f32686a5c70f61736f",
+                  "catalog-ui-control-pill-indicator": "17abea2225a67b1bd0005df52ce4c69729c8b8ddaad3cfe78b826df3fcd11e7a",
+                  "catalog-ui-control-sliding-underline": "9a7319f5e9277e383fa4330e3fa43e2306ff10afed33b06e3552668d977bebe0",
+                  "catalog-ui-control-tint-shift": "2fc460fda72184f8b217833e62f31e37a6a04b289e5fcef8c8a51a30fa45e19f",
+                  "catalog-ui-material-liquid-tab-bridge": "8ed228fd5c6feb9f9a96c7a99d727052552c754545b2bc79dc38e04758e975fe"
+                }
+              },
+              "elapsedSeconds": 0.332
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-anchored-wave-location-d2b47870",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-anchored-wave-location-d2b47870",
+                "itemSha256": "443a3b532b890454d49b6e87e9717e2342e56d0d5e83e129a714126715519d51",
+                "previewCodeSha256": {
+                  "catalog-data-story-signal-pulse-map": "f0d061f02dafa501adc571efd716ef9fc2da7068054a983176f75a5b82e29b50",
+                  "catalog-game-hud-minimap-ping": "df57767a4720b09a60e1847132f0ec047fd46b06c3c26e7bb4a3d0e0c415f63e",
+                  "catalog-ui-material-chrome-ripple": "af5b552f4bef2bdd50bd125fa75ad86d9a4ffe1a29df6282ade622b8ee94b94f",
+                  "catalog-ui-spatial-spatial-audio-locator": "2d5be87c0067d6273bb3e421c6aa8b4b78cc3ec11fc416ac42152c237148d651"
+                }
+              },
+              "elapsedSeconds": 0.363
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-moving-magnification-window-dc28b09c",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-moving-magnification-window-dc28b09c",
+                "itemSha256": "52618d2e943cd1e570b6bda422b8d10f4f13ad8915877b6b1af24541e5192e24",
+                "previewCodeSha256": {
+                  "catalog-ui-material-glass-refraction": "f64421a4f595d3b1ee8062f1549fce5e198007854aa4dba8886dd1272b880a3d",
+                  "catalog-ui-spatial-depth-lens": "38d40a8446f81e6b833c3b3e3a5e32b7a366c7d3a6d036353089c3257602c8f4"
+                }
+              },
+              "elapsedSeconds": 0.305
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-soft-merge-1b1bf025",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-soft-merge-1b1bf025",
+                "itemSha256": "ce0a6ce9b871ca4da82f27aac4181bc90bc51ccfbbb298ad4d2156ca453fb1eb",
+                "previewCodeSha256": {
+                  "catalog-ui-material-bubble-merge": "ea1881a5e206dab801830138dc7d2f9a6b96d3fa49d0d193524f561861b57bfd",
+                  "catalog-ui-material-ink-adhesion": "892df2ce8e3bfd5bb066cbb3bbe2b7eefacd8f8edbdf2aa1f161356ae5d20714"
+                }
+              },
+              "elapsedSeconds": 0.287
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-ui-material-oil-slick-5e4aa41b",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-ui-material-oil-slick-5e4aa41b",
+                "itemSha256": "0fe2cc716fdf1a9d84e707c53ba8d52e8e07cd1e5aa6f8c36ac0e7f2351338d3",
+                "previewCodeSha256": {
+                  "catalog-ui-material-oil-slick": "f1a443fb61192644dffe0f735644996b25218560c3c3a08d187ff4d3f626a8ba"
+                }
+              },
+              "elapsedSeconds": 0.316
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-perspective-layer-separation-5f06adc4",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-perspective-layer-separation-5f06adc4",
+                "itemSha256": "67761d9f86a95e552877a2c2cba40f3c5a274a4a53dc881e3922f858c06cf7bd",
+                "previewCodeSha256": {
+                  "catalog-ui-spatial-parallax-inspector": "db72c65a63bdf54e4848bbdafc45bba59e43863d57c6d6f106d591a0a09947fc",
+                  "catalog-ui-spatial-spatial-breadcrumb": "90687b6339891ae806ab26a3b89dbefe4f92ef604c8a6c435fb8c46e27573fa3",
+                  "catalog-ui-spatial-volumetric-menu": "1c7cea0dc9d45e423c6a08a87e93c335e0c19b5a76c42d9e1a07708f8e6eeb41"
+                }
+              },
+              "elapsedSeconds": 0.267
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-linear-boundary-reveal-0e765cc6",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-linear-boundary-reveal-0e765cc6",
+                "itemSha256": "598acc6a9f780190dbcdca709623f7e8dfe9dcf22bbc494128f4c3ad3db74f8f",
+                "previewCodeSha256": {
+                  "diagonal-wipe": "0ae46fede9d2730253dca24a87b4747d3ca2f44292e3923be47002e34abc4bef",
+                  "image-clip-scrub": "578ec3a083199b59ceec3d9851769cf3e7376d4042f3f42f90a9bb1eb3b5bd3c",
+                  "mask-wipe": "ddc52ec289fcbd2d59605581e5cf0178c55436c6ab78cd5c38f3dd8063445889",
+                  "svg-mask-reveal": "b77692db9c43d3e58dbb4e1c774d4eb78444f456a20e7109cd907baab8066d6f",
+                  "tr-wipe": "1a1469033b1de18645776b5fd41571dd23dc0e52307e85b3df90dc62a2af5399"
+                }
+              },
+              "elapsedSeconds": 0.778
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-perceptual-scale-speed-8cc57d74",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-perceptual-scale-speed-8cc57d74",
+                "itemSha256": "b2a15457a80d98c79ff97d9c2f2ae8942ade9df4117ffccb18a8d1e66ab0a5c4",
+                "previewCodeSha256": {
+                  "e-expo-scale": "df93c886d2da2bbd71152aa3b7a9343a6e68294e78f2ee9aeaf7896136a0bb2d"
+                }
+              },
+              "elapsedSeconds": 0.227
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-anticipation-move-ef4d3b62",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-anticipation-move-ef4d3b62",
+                "itemSha256": "d3876935abc99698236b0a15583a14b75359eca24a37ffcac2f6564c23691c10",
+                "previewCodeSha256": {
+                  "anticipation": "134ac9d87b7b5649344c1faf1bb8fb60ef2bbbb62bc9d265d828e94e7f6edfe8",
+                  "anticipation-move": "90318518b3f93e8edd9586bbce6512fd30ce692be8625088e6ba3ee2aa473044",
+                  "e-inback": "c61373af9e19e5cf963426427c349f2a376f747406b64a1f8aba7e879ae56f65"
+                }
+              },
+              "elapsedSeconds": 0.187
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-position-easing-curves-c9d967cb",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-position-easing-curves-c9d967cb",
+                "itemSha256": "8d97acb99a5c29b8b46dc9bae9929d7eabf5cdd30a98eca82c0d77fff5083c65",
+                "previewCodeSha256": {
+                  "e-apple": "6a7037a8022d068b1a3d4be9c899b0f90e491ee2f79d63079d269d0fb2ab86e3",
+                  "e-circ": "1992cf4c5f0eac811095db50de22a0910d47696a3ae089ccde2377812ba692d7",
+                  "e-glide": "48762b1f91bb6350e00cd63c4f9037499240db519a5b1cd59afa02b15a9c947a",
+                  "e-house": "55b5fe39fed48bd40ed5e82201d4b709e717145e320c7420f82c50b3e6196631",
+                  "e-inexpo": "c61e1d50e04870ba9bb72c7c708b33706a2a8b85ac3e49281d7d065afa1c4667",
+                  "e-inout": "7cdfb8035661f7d10301bf1eb45f1bdcc3562cd6c9af99592d8c6408ac2fa60c",
+                  "e-linear": "31c27bedcc13847bed8dbbf9d61de33854a631f58a25d538ad4a20cb82a1a90d",
+                  "e-md3": "9f98cc55fbfef6aebe210ea795fde993ac41f9c735b5a89e592d04e32784f728",
+                  "e-md3a": "ddacd6c34884282c8e3fd6d7299d15480d89b4c2ac25ab40d5532571d7d7efaa",
+                  "e-md3e": "2e0a95192faa20098b6d62410d0ce3b285290a6708a994b4cec0a04cff66123c",
+                  "e-outexpo": "9bf316a034399c2429d461e65dbb9971ae7c40f849dd3a8510169e03ce9dfbd4",
+                  "e-quint": "d1001a8ae394c271c16950e3e749c3d19a19689e8927cebae785939fb8aba281",
+                  "e-sine": "709844c8272fd4bc740c2a990b57929ba52f3573eaefac869d19b44b8bd7906c",
+                  "e-whip": "2a3c3f3e5844345beffc0496f9453ae4621a84c2ffe08b29c01812e1db4fec0a",
+                  "slowinout": "d89614b659f66a131fa635b44936440e6669e77992522fd1705503c46a5645f4"
+                }
+              },
+              "elapsedSeconds": 0.336
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-semantic-shape-bridge-11c98fc7",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-semantic-shape-bridge-11c98fc7",
+                "itemSha256": "7fc9113dc3a4beb6420d3bd5d7ff92a6200231b2e9acd57c773c347efce9fa25",
+                "previewCodeSha256": {
+                  "tr-morph": "3ddbd60c48c0fda267bcb486c2b669c1aa1de0c6c5f811e59d7396f5aa8a83cd"
+                }
+              },
+              "elapsedSeconds": 0.258
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-handwritten-static-film-caption-689effe8",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-handwritten-static-film-caption-689effe8",
+                "itemSha256": "9c53b3d233fb3bd505cf7f63d5308709faed3d71f6252cd037b49ae16bfa2b7b",
+                "previewCodeSha256": {
+                  "tx-cinema-handwritten-subtitle": "ff64831a14b53b16abce993459b45cc5040da90ec6b6d2e5d7e39f486d0e41fd"
+                }
+              },
+              "elapsedSeconds": 0.272
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-vertical-word-roll-ff7df642",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-vertical-word-roll-ff7df642",
+                "itemSha256": "9b0578f419a5e5bdbbdb34d190eb68c56aa91575e28326274e978347fa446a90",
+                "previewCodeSha256": {
+                  "tx-clone-roll-hover": "b51d12089796d83a953cf221801cefb37ca0ce2beff91524f18751172dfa5f46",
+                  "tx-letter-cascade-swap": "a4519821e471479b14927d93777bf88b3a1850a570c438f752e237d128b762a3",
+                  "tx-rotating-letters-spring": "6b3946d2f4a23460efd82e10f503358e0cbd5c519690142bfdbe14270886ee80",
+                  "tx-vertical-word-roll": "d0fff02843d01d68bba56cea4a28ec2c0669916b2c450c123fd4a390be758bbc"
+                }
+              },
+              "elapsedSeconds": 0.234
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-hard-cut-title-cards-82856cc7",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-hard-cut-title-cards-82856cc7",
+                "itemSha256": "f2e67af0620be049bc77963016596ac142eb76008028f3bffcdcea7d49537f97",
+                "previewCodeSha256": {
+                  "tx-eva-mincho-card": "03f074869181e10d768b1bc04636e90f24ce661a1a86ab2cec231cf5b88e7398",
+                  "tx-flash-frame-cut": "3fc2bafc8fdaf11448d344d283127fc6bf871dd9d4b631e822666ea49f594882"
+                }
+              },
+              "elapsedSeconds": 0.278
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-japanese-subtitle-budget-8d086bc2",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-japanese-subtitle-budget-8d086bc2",
+                "itemSha256": "e3b5db17a99ff22ea38cea733983a865f94a0f363c73700358b47f77a85e1d73",
+                "previewCodeSha256": {
+                  "tx-jp-subtitle-timing": "aa1abb97b6d44db9b34ec9be484f89c6176454e9448de70325e7c3afc50df80b"
+                }
+              },
+              "elapsedSeconds": 0.332
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-hard-cut-caption-page-a76492fa",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-hard-cut-caption-page-a76492fa",
+                "itemSha256": "149394a701346838c5ed62316a2a12db5379d50ca75b4732a85a5638b3cc63a2",
+                "previewCodeSha256": {
+                  "tx-live-caption-block": "47b5fb7cf127a4a785110b2d70c987ee54a7554f2b30a54a4b3b584f3978c824",
+                  "tx-pop-on-subtitle": "18c36ae419d047e78bb158d016b0ef07f73bc3ee020fc938b9ff2c668ed10c66"
+                }
+              },
+              "elapsedSeconds": 0.226
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-stepped-mosaic-resolution-d5bfdd8b",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-stepped-mosaic-resolution-d5bfdd8b",
+                "itemSha256": "095c6eb6b68c7924946379baaf376aeaaa300d2250d69fc8d69d06b9cd2a88b3",
+                "previewCodeSha256": {
+                  "tx-pixel-mosaic": "7065509eacd44e990b455a7520eb33b5691aca5c99ac5e94bbeba2d165eaa330"
+                }
+              },
+              "elapsedSeconds": 0.341
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-justified-word-stack-104798fa",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-justified-word-stack-104798fa",
+                "itemSha256": "51ca2d37ab83cb64ea75a2a9c4ade2f6c4971a2a15f11b08367318da11be3889",
+                "previewCodeSha256": {
+                  "tx-stacked-justified": "091799859dca8e9fe46cf3288b5a60123e74121be6a7c3e6ab420ac699a916b9"
+                }
+              },
+              "elapsedSeconds": 0.379
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-printed-step-pop-23067f0d",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-printed-step-pop-23067f0d",
+                "itemSha256": "bcc17c5e38111cd9ebe4c78c59ae0ac51889b22be3a17ed26b3b72745d92f750",
+                "previewCodeSha256": {
+                  "tx-comic-pop": "0e17fea0619bf4cbbfdcc78ff3e315e737e989829133a41ca1c6636ac20bd892",
+                  "tx-stamp-cutout": "e6fc976ace087428e0b294b83cc406250c3e9a9aaf79264b5da0037180a8e7dd"
+                }
+              },
+              "elapsedSeconds": 1.254
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-speaker-keyed-summary-caption-e4523e2f",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-speaker-keyed-summary-caption-e4523e2f",
+                "itemSha256": "bfdb4af5cf3f370db0097d6070d70299d7c3c30068c08f909446007957695bcd",
+                "previewCodeSha256": {
+                  "tx-telop-comment-follow": "31844ece1cd9f58fa46cdb1363e449c3eb872ea9dc9a7bc5768e669b9ee00449"
+                }
+              },
+              "elapsedSeconds": 0.226
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-impact-slam-caption-565a2c8e",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-impact-slam-caption-565a2c8e",
+                "itemSha256": "764c9be7ff1f9aecb9e5add07ecfeee0c8a996409f19839f79e0772ceda615f5",
+                "previewCodeSha256": {
+                  "tx-onomatopoeia-impact": "26047bc542d0cc1ebbef431b7f9bf0fbbcdc32fe865c185347521f13addf3807",
+                  "tx-slam-in-title": "779cf4ed72e621bd69cc9527bf6cff6b704c01a904508efed53779f6ec6fab59",
+                  "tx-telop-tsukkomi": "7b10f421388cafc9f5c77084518e6c6e55ce50ddee173a8b0c6da78817bd0af9"
+                }
+              },
+              "elapsedSeconds": 11.826
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-plate-led-caption-wipe-d8c6ce16",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-plate-led-caption-wipe-d8c6ce16",
+                "itemSha256": "e3d5f71677f9e4147d5693af77fb0332a5d82b06b48cc8decccbaa3dc1c6cf86",
+                "previewCodeSha256": {
+                  "tx-bar-wipe-reveal": "3e9e9663618c82543a77eaf29e07ed896fdcbc0ac52b1a0ac81e3bb9ad8bf32e",
+                  "tx-telop-zabuton": "63857859a50dd7e11c816a63e9043d5955c8defdeae8790dea0e52d86b25462a"
+                }
+              },
+              "elapsedSeconds": 4.627
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-moving-reading-focus-a7c8baa4",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-moving-reading-focus-a7c8baa4",
+                "itemSha256": "8a2f6e6006d6da0f85f6f743870969f14f191ed1f1543437de2a9c38d6a14183",
+                "previewCodeSha256": {
+                  "tx-true-focus": "b19fe5c96bc71cb7f5fbc56dadbaaf386f19b28b5b62c1287932cbc89e07ac78"
+                }
+              },
+              "elapsedSeconds": 0.33
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-turbulent-glyph-outline-30716fee",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-turbulent-glyph-outline-30716fee",
+                "itemSha256": "2953e032db293a8cdddaed15ab1128bf336f1610ead93ad5f8609e582b5c09ae",
+                "previewCodeSha256": {
+                  "tx-turbulence-wobble": "91c2b83ae7755b57005226189170d2c981a90e76c2d41006681092ab1a0ba9cf"
+                }
+              },
+              "elapsedSeconds": 0.407
+            },
+            {
+              "name": "API item and all member preview hashes: ref-takayu-sequential-typing-9c91cf83",
+              "passed": true,
+              "details": {
+                "id": "ref-takayu-sequential-typing-9c91cf83",
+                "itemSha256": "860e87332dbefefbd1a8050479ee06ff076db09f5b0b33d679ac7539e6b45201",
+                "previewCodeSha256": {
+                  "tx-caret-typewriter": "072419eb0b7e33975189b9d7923cd64eb6f0998a12d61825cca4805cc3edcfd7",
+                  "tx-human-typewriter": "c6e8a2953b76d6e3abd78a56f4359d15a8bcc12713876b76d56ff3763edf6137",
+                  "tx-paint-on-caption": "5934f9fd676b6669bd1236c9c02c391de8b2eaefa058b442b7bcd9c42474b5ab",
+                  "tx-placeholder-replace": "eb31eb20b2bde996e73f3078a5d267e339e5ff316d37ffb16bef447605878d7d",
+                  "tx-typewriter": "a46069dd4f7c5998397077398056efdd60b6d7f7ac54efe05c46e7e2590b6a76",
+                  "tx-typewriter-loop": "ede122de072b673d8e342857d5569120ea1b7b5aa3cba94251d7713d805b08a9",
+                  "tx-yakumono-pause": "cdc9ef41f679bfb7a93860cb9fffdc516041a39758aa5a88518abd24a3f1dd4d"
+                }
+              },
+              "elapsedSeconds": 0.275
+            },
+            {
+              "name": "public detail shard catalog-details/0e7e157d92c87b056614cee9527442d6c0a8f798a0b629fab06e85d2eb56fca8.json",
+              "passed": true,
+              "details": {
+                "bytes": 518846,
+                "sha256": "0e7e157d92c87b056614cee9527442d6c0a8f798a0b629fab06e85d2eb56fca8"
+              },
+              "elapsedSeconds": 1.173
+            },
+            {
+              "name": "public detail shard catalog-details/27211d5f6e918f231541f3c1929625510d023417dac9122953e3246a199ff263.json",
+              "passed": true,
+              "details": {
+                "bytes": 514255,
+                "sha256": "27211d5f6e918f231541f3c1929625510d023417dac9122953e3246a199ff263"
+              },
+              "elapsedSeconds": 0.915
+            },
+            {
+              "name": "public detail shard catalog-details/3f289975824c79e6db5a7379c949d2eaccbd967b2e68b3c85a4bcaa63ec79d1b.json",
+              "passed": true,
+              "details": {
+                "bytes": 516453,
+                "sha256": "3f289975824c79e6db5a7379c949d2eaccbd967b2e68b3c85a4bcaa63ec79d1b"
+              },
+              "elapsedSeconds": 0.704
+            },
+            {
+              "name": "public detail shard catalog-details/4fa68ce69e4b6025b2c6ab2b237f4d7514a24441dc208223d90edae8b54dd1bb.json",
+              "passed": true,
+              "details": {
+                "bytes": 520627,
+                "sha256": "4fa68ce69e4b6025b2c6ab2b237f4d7514a24441dc208223d90edae8b54dd1bb"
+              },
+              "elapsedSeconds": 0.788
+            },
+            {
+              "name": "public detail shard catalog-details/57155e932d5dca34dffbbf3bc685e9b8e3249a18fdd4d9252a3e635fdb04242d.json",
+              "passed": true,
+              "details": {
+                "bytes": 422154,
+                "sha256": "57155e932d5dca34dffbbf3bc685e9b8e3249a18fdd4d9252a3e635fdb04242d"
+              },
+              "elapsedSeconds": 0.856
+            },
+            {
+              "name": "public detail shard catalog-details/5bf02f4bde34a8457db91299c271f67ac673bf49484534404d6361a9cf110806.json",
+              "passed": true,
+              "details": {
+                "bytes": 509595,
+                "sha256": "5bf02f4bde34a8457db91299c271f67ac673bf49484534404d6361a9cf110806"
+              },
+              "elapsedSeconds": 1.105
+            },
+            {
+              "name": "public detail shard catalog-details/6bb2199dce8807e0efafa281dd7e7ca8efc0fb978e9fa1c2ba16a635414211d4.json",
+              "passed": true,
+              "details": {
+                "bytes": 497076,
+                "sha256": "6bb2199dce8807e0efafa281dd7e7ca8efc0fb978e9fa1c2ba16a635414211d4"
+              },
+              "elapsedSeconds": 0.804
+            },
+            {
+              "name": "public detail shard catalog-details/6bf265e825df6b9ddda48ae2ac65fbeaf09cf2546145b1f6ab8a753bff4606f6.json",
+              "passed": true,
+              "details": {
+                "bytes": 524062,
+                "sha256": "6bf265e825df6b9ddda48ae2ac65fbeaf09cf2546145b1f6ab8a753bff4606f6"
+              },
+              "elapsedSeconds": 0.969
+            },
+            {
+              "name": "public detail shard catalog-details/88a03c3844b172628fd6c2d6c4b3826c2af88d68a6ac826e115c4eb2ad2510ad.json",
+              "passed": true,
+              "details": {
+                "bytes": 466463,
+                "sha256": "88a03c3844b172628fd6c2d6c4b3826c2af88d68a6ac826e115c4eb2ad2510ad"
+              },
+              "elapsedSeconds": 0.892
+            },
+            {
+              "name": "public detail shard catalog-details/b36da67b062694e6a6e82bb5acd431ce564d5ef010f8538a632eb90f44498b1e.json",
+              "passed": true,
+              "details": {
+                "bytes": 498182,
+                "sha256": "b36da67b062694e6a6e82bb5acd431ce564d5ef010f8538a632eb90f44498b1e"
+              },
+              "elapsedSeconds": 0.813
+            },
+            {
+              "name": "public detail shard catalog-details/c9fcb42069a038ca60f1619da2c84f90e4b8c0451bd746f2dad81d4aac27d6ab.json",
+              "passed": true,
+              "details": {
+                "bytes": 519768,
+                "sha256": "c9fcb42069a038ca60f1619da2c84f90e4b8c0451bd746f2dad81d4aac27d6ab"
+              },
+              "elapsedSeconds": 0.796
+            },
+            {
+              "name": "public detail shard catalog-details/e8c8cfbf00cacf35ba85652ae7f91aeb972d82d562f70c4746a17b597e5cb390.json",
+              "passed": true,
+              "details": {
+                "bytes": 515606,
+                "sha256": "e8c8cfbf00cacf35ba85652ae7f91aeb972d82d562f70c4746a17b597e5cb390"
+              },
+              "elapsedSeconds": 0.988
+            },
+            {
+              "name": "catalog HEAD byte length and content hash ETag",
+              "passed": true,
+              "details": {
+                "bytes": 135122482,
+                "etag": "\"2e1c5f0a15e282a7cafe2fc3338eeec8157bfcbe0bcb00d0c0aeb9120b819b1b\""
+              },
+              "elapsedSeconds": 0.304
+            },
+            {
+              "name": "full catalog streamed once and SHA-256 verified",
+              "passed": true,
+              "details": {
+                "bytes": 135122482,
+                "sha256": "2e1c5f0a15e282a7cafe2fc3338eeec8157bfcbe0bcb00d0c0aeb9120b819b1b",
+                "httpGetCount": 1,
+                "downloadSaved": false
+              },
+              "elapsedSeconds": 27.264
+            },
+            {
+              "name": "catalog conditional ETag returns 304",
+              "passed": true,
+              "details": {
+                "status": 304,
+                "bodyBytes": 0,
+                "etag": "\"2e1c5f0a15e282a7cafe2fc3338eeec8157bfcbe0bcb00d0c0aeb9120b819b1b\""
+              },
+              "elapsedSeconds": 0.209
+            },
+            {
+              "name": "API rejects malformed arguments limit=0",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.206
+            },
+            {
+              "name": "API rejects malformed arguments limit=101",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.214
+            },
+            {
+              "name": "API rejects malformed arguments offset=-1",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.193
+            },
+            {
+              "name": "API rejects malformed arguments q=one&q=two",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.184
+            },
+            {
+              "name": "API rejects malformed arguments unexpected=1",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.19
+            },
+            {
+              "name": "API rejects malformed arguments q=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.208
+            },
+            {
+              "name": "API rejects malformed arguments q=%00",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.21
+            },
+            {
+              "name": "API rejects malformed arguments kind=unknown",
+              "passed": true,
+              "details": {
+                "status": 400
+              },
+              "elapsedSeconds": 0.21
+            },
+            {
+              "name": "POST rejected by read-only API",
+              "passed": true,
+              "details": {
+                "status": 405,
+                "allow": "GET, HEAD"
+              },
+              "elapsedSeconds": 0.195
+            },
+            {
+              "name": "unknown API item returns 404",
+              "passed": true,
+              "details": {
+                "status": 404
+              },
+              "elapsedSeconds": 0.339
+            },
+            {
+              "name": "private path blocked /data/motionlab.sqlite",
+              "passed": true,
+              "details": {
+                "status": 404,
+                "bytes": 21
+              },
+              "elapsedSeconds": 0.203
+            },
+            {
+              "name": "private path blocked /scripts/build.py",
+              "passed": true,
+              "details": {
+                "status": 404,
+                "bytes": 21
+              },
+              "elapsedSeconds": 0.199
+            },
+            {
+              "name": "private path blocked /.git/config",
+              "passed": true,
+              "details": {
+                "status": 404,
+                "bytes": 21
+              },
+              "elapsedSeconds": 0.198
+            },
+            {
+              "name": "private path blocked /__bulk/private.bin",
+              "passed": true,
+              "details": {
+                "status": 404,
+                "bytes": 21
+              },
+              "elapsedSeconds": 0.201
+            }
+          ],
+          "local": {
+            "catalog": {
+              "bytes": 135122482,
+              "sha256": "2e1c5f0a15e282a7cafe2fc3338eeec8157bfcbe0bcb00d0c0aeb9120b819b1b"
+            },
+            "total": 13149,
+            "takayuStudies": 528,
+            "originalMembers": 782,
+            "selectedOriginals": [
+              "tx-fade-up-words",
+              "tx-emoji-grapheme-pop",
+              "tx-strike-correct",
+              "tx-curved-loop-marquee",
+              "tx-text-along-path",
+              "tx-path-inertia",
+              "tx-line-mask-rise",
+              "tx-text-generate",
+              "tx-blur-in-3step",
+              "tx-scale-blur-zoom",
+              "tr-shapeiris",
+              "tx-text-window-zoom",
+              "catalog-game-hud-stamina-pulse",
+              "catalog-game-reward-level-up",
+              "catalog-game-reward-new-record",
+              "catalog-ui-control-day-night",
+              "catalog-ui-control-liquid-blob",
+              "catalog-ui-control-pill-indicator",
+              "catalog-ui-material-chrome-ripple",
+              "catalog-ui-material-glass-refraction",
+              "catalog-ui-material-ink-adhesion",
+              "catalog-ui-material-liquid-tab-bridge",
+              "catalog-ui-material-oil-slick",
+              "catalog-ui-spatial-spatial-audio-locator",
+              "catalog-ui-spatial-volumetric-menu",
+              "diagonal-wipe",
+              "e-expo-scale",
+              "e-inback",
+              "slowinout",
+              "tr-morph",
+              "tx-caption-spring-pop",
+              "tx-cinema-handwritten-subtitle",
+              "tx-clone-roll-hover",
+              "tx-eva-mincho-card",
+              "tx-flash-frame-cut",
+              "tx-jp-subtitle-timing",
+              "tx-live-caption-block",
+              "tx-pixel-mosaic",
+              "tx-pop-on-subtitle",
+              "tx-stacked-justified",
+              "tx-stamp-cutout",
+              "tx-telop-comment-follow",
+              "tx-telop-pop-outline",
+              "tx-telop-tsukkomi",
+              "tx-telop-zabuton",
+              "tx-true-focus",
+              "tx-turbulence-wobble",
+              "tx-view-timeline-words",
+              "tx-yakumono-pause"
+            ],
+            "selectedApiItems": [
+              "ref-takayu-staggered-fade-slide-e1647b73",
+              "ref-takayu-spring-scale-pop-5e3f1bf3",
+              "ref-takayu-strike-and-correct-5e41fc51",
+              "ref-takayu-text-on-changing-curve-79bd79ce",
+              "ref-takayu-per-unit-masked-entry-1c46d1c0",
+              "ref-takayu-staggered-focus-arrival-0d940673",
+              "ref-takayu-shaped-aperture-reveal-017e9403",
+              "ref-takayu-zoom-through-glyph-window-3d2bfe4a",
+              "ref-takayu-resource-threshold-101451d2",
+              "ref-takayu-particle-celebration-a1ee2abe",
+              "ref-takayu-result-stamp-4b4ce5b8",
+              "ref-takayu-toggle-thumb-transfer-abde6e82",
+              "ref-takayu-tab-selection-transfer-b42556c9",
+              "ref-takayu-anchored-wave-location-d2b47870",
+              "ref-takayu-moving-magnification-window-dc28b09c",
+              "ref-takayu-soft-merge-1b1bf025",
+              "ref-takayu-ui-material-oil-slick-5e4aa41b",
+              "ref-takayu-perspective-layer-separation-5f06adc4",
+              "ref-takayu-linear-boundary-reveal-0e765cc6",
+              "ref-takayu-perceptual-scale-speed-8cc57d74",
+              "ref-takayu-anticipation-move-ef4d3b62",
+              "ref-takayu-position-easing-curves-c9d967cb",
+              "ref-takayu-semantic-shape-bridge-11c98fc7",
+              "ref-takayu-handwritten-static-film-caption-689effe8",
+              "ref-takayu-vertical-word-roll-ff7df642",
+              "ref-takayu-hard-cut-title-cards-82856cc7",
+              "ref-takayu-japanese-subtitle-budget-8d086bc2",
+              "ref-takayu-hard-cut-caption-page-a76492fa",
+              "ref-takayu-stepped-mosaic-resolution-d5bfdd8b",
+              "ref-takayu-justified-word-stack-104798fa",
+              "ref-takayu-printed-step-pop-23067f0d",
+              "ref-takayu-speaker-keyed-summary-caption-e4523e2f",
+              "ref-takayu-impact-slam-caption-565a2c8e",
+              "ref-takayu-plate-led-caption-wipe-d8c6ce16",
+              "ref-takayu-moving-reading-focus-a7c8baa4",
+              "ref-takayu-turbulent-glyph-outline-30716fee",
+              "ref-takayu-sequential-typing-9c91cf83"
+            ],
+            "detailShards": 12,
+            "allDetailShardsRequested": false,
+            "previewHashes": {
+              "ref-takayu-staggered-fade-slide-e1647b73": {
+                "tx-fade-up-chars": "e8d991da03531564a72fdb43f63cdb4c3def40cd02f55544fe083ee5684dc36a",
+                "tx-fade-up-words": "e8ee60d05c6fd0bbd26682ce7ac596400d3640160856d08036ab07e70d635097",
+                "tx-slide-down-chars": "2799486e550b3944001bc30599919effdf700de75bf3a82b6c900f5560ceecf0",
+                "tx-view-timeline-words": "790bafec538ec71e576ee17ec71be7092cce07c29ef474dde623f61dd5593375"
+              },
+              "ref-takayu-spring-scale-pop-5e3f1bf3": {
+                "tx-caption-spring-pop": "8cb63132e46e0f7b0758f5f1e060ce18fb848348eb86973e79675f3f83ee7b39",
+                "tx-emoji-grapheme-pop": "957e65f9b37b67edccfa8ca6aeac51915573004595142ca32fe42515c92b7812",
+                "tx-scale-pop-in": "92437810f1ad5195ad829baa3067be7c83380f0d7d74d685ec62faf355739208",
+                "tx-telop-pop-outline": "67fb8f67c338f97c6f2b0835c9e10b353480d94dadb34c7fb940c0780f51214d"
+              },
+              "ref-takayu-strike-and-correct-5e41fc51": {
+                "tx-strike-correct": "bc632f923c836f78c8066720bf135d5b5f25d84eaae7f8bf2a70fc79709fb377"
+              },
+              "ref-takayu-text-on-changing-curve-79bd79ce": {
+                "tx-curved-loop-marquee": "9234d12a0a08d7a84adcabc1c58e4b7306a07de3b0df93d4ce67509f1c52da63",
+                "tx-morphing-path-ride": "203ea3b5c06a946f8009f208731966076662abd1e7a209fb4cbef48afa09d805",
+                "tx-path-inertia": "7568f0f3dab9ff452c0e335274dedd11cd0e2adaff92836f635970bdfa681ad8",
+                "tx-text-along-path": "11d3accbddb1aa6337839549cc42dcb8ee578e6d97523e8722a606ff3959d6dd"
+              },
+              "ref-takayu-per-unit-masked-entry-1c46d1c0": {
+                "tx-char-mask-rise": "6f75298081e2c81f119f96b0afb7d54c2bcf65cf3f7b3b5a513d55239972f748",
+                "tx-line-mask-rise": "c72b0bd7804ed6d295996ab7b1b8a671fba2989c46fb060051c39e8c9b3619d9",
+                "tx-slide-x-mask": "28f93f4ae1f4639147c795a5e1eaad7c57e609e0694cc367eaad1d298ac385f0"
+              },
+              "ref-takayu-staggered-focus-arrival-0d940673": {
+                "tx-blur-in-3step": "53634f292d94c7410217c58dc397e0e012b26117715485b2b8bc99fcd678abea",
+                "tx-blur-in-chars": "360e8870cefe5e7cd214f622c3c3a4f0d389a9479f95d14d6256da4fb994d78d",
+                "tx-blur-random-in": "4d4d4d296aa9c1320ee66e05461824e797e08e18aa9fc6ab54e8a87419135f6e",
+                "tx-scale-blur-zoom": "ab1d39127b4f4a2bccd23900b5712e9a21da18f35c14b040ab2891a2736cbe1e",
+                "tx-text-generate": "2fe1c37f680543253f13f6a3a473a8fe87c092b4053c35374d9f4c3e2f23c066"
+              },
+              "ref-takayu-shaped-aperture-reveal-017e9403": {
+                "tr-shapeiris": "990656d424b3a21e976a3dce0f4cd4dfe59e12117381aba6f407f32640f82748"
+              },
+              "ref-takayu-zoom-through-glyph-window-3d2bfe4a": {
+                "tx-text-window-zoom": "32bd2548e7dcc873a71f231d08176f7d83c3ba2a53d956d5e1e783fb97577b8e"
+              },
+              "ref-takayu-resource-threshold-101451d2": {
+                "catalog-data-story-threshold-wave": "4eb0919764c8dc8504b0fe2765e73cfa9d46723c33e2da29ff19ec958159646d",
+                "catalog-game-hud-resource-cap": "1e971ca6f6b066ff40685217536f041c2e6d66ca8e7f053a69e3d85d8c14fcd3",
+                "catalog-game-hud-stamina-pulse": "368ac7b5380b82764e2723debdcbff81b3e312c8e854f83da38ca20e40739959"
+              },
+              "ref-takayu-particle-celebration-a1ee2abe": {
+                "catalog-game-impact-fx-element-burst": "daad00b300496bf437b310caf3b736bf245fb4aaee3673def1312ef7209d4c45",
+                "catalog-game-reward-level-up": "6e1d11f34bda87dc01b0a5046a6c146aa4479bf6f4ee61bd3e242e12a42728f1",
+                "catalog-ui-button-confetti-burst": "7116f9e0c9db6264b5be6814e3b3233001302abac152009ecc5007856da32be1",
+                "catalog-ui-control-heart-like": "aa898a8f2466d8b6de92956057f4a3477e9a6f8a793ef5e8c7fc7acbb8bd0c1f",
+                "catalog-ui-feedback-confetti-rain": "1ff328f252b075b1aadb13230ac8cc953afc1fe7edbe188b211d7791bd8e7747",
+                "catalog-ui-feedback-heart-burst": "4035a8baac800b3742f974010bcfba92de0bba8b7a9c3376d0be127c82becf95"
+              },
+              "ref-takayu-result-stamp-4b4ce5b8": {
+                "catalog-game-impact-fx-mission-stamp": "7e529901faa7c00bfd7f9bc39f2eb01dba9655d12a6377a5b09dc9f8ef69bfdd",
+                "catalog-game-reward-new-record": "4194aff08249555e6d1bec409ed081ce4cf79836480c07ec96003628d62edc7c"
+              },
+              "ref-takayu-toggle-thumb-transfer-abde6e82": {
+                "catalog-ui-control-day-night": "27b0521463ea4b21d551ce0d653f2816b85e1f4247d9c83daf55085c43748673",
+                "catalog-ui-control-liquid-stretch": "1b3c6dc2c7b07b22331c869b1baa7d7d6ebac044fee5d477b2432de92e4e3c99",
+                "catalog-ui-control-spring-switch": "282db1024a4ff5b44f825dfd50180f302daa3260944854e5343f2b185609cdb0",
+                "catalog-ui-material-soft-body-toggle": "8310c742b40bfbc843f747b7c2010c793d07393bff990d6452b3da962d56af84"
+              },
+              "ref-takayu-tab-selection-transfer-b42556c9": {
+                "catalog-ui-control-jumping-dot": "ec636edfc6886f5c2994ea28716b9ceb59221da8019be5b20d6fe0424ef5042e",
+                "catalog-ui-control-liquid-blob": "d24fa6640c89a23b8ea80ed2ac57b0d5423b3497eeb3b3f32686a5c70f61736f",
+                "catalog-ui-control-pill-indicator": "17abea2225a67b1bd0005df52ce4c69729c8b8ddaad3cfe78b826df3fcd11e7a",
+                "catalog-ui-control-sliding-underline": "9a7319f5e9277e383fa4330e3fa43e2306ff10afed33b06e3552668d977bebe0",
+                "catalog-ui-control-tint-shift": "2fc460fda72184f8b217833e62f31e37a6a04b289e5fcef8c8a51a30fa45e19f",
+                "catalog-ui-material-liquid-tab-bridge": "8ed228fd5c6feb9f9a96c7a99d727052552c754545b2bc79dc38e04758e975fe"
+              },
+              "ref-takayu-anchored-wave-location-d2b47870": {
+                "catalog-data-story-signal-pulse-map": "f0d061f02dafa501adc571efd716ef9fc2da7068054a983176f75a5b82e29b50",
+                "catalog-game-hud-minimap-ping": "df57767a4720b09a60e1847132f0ec047fd46b06c3c26e7bb4a3d0e0c415f63e",
+                "catalog-ui-material-chrome-ripple": "af5b552f4bef2bdd50bd125fa75ad86d9a4ffe1a29df6282ade622b8ee94b94f",
+                "catalog-ui-spatial-spatial-audio-locator": "2d5be87c0067d6273bb3e421c6aa8b4b78cc3ec11fc416ac42152c237148d651"
+              },
+              "ref-takayu-moving-magnification-window-dc28b09c": {
+                "catalog-ui-material-glass-refraction": "f64421a4f595d3b1ee8062f1549fce5e198007854aa4dba8886dd1272b880a3d",
+                "catalog-ui-spatial-depth-lens": "38d40a8446f81e6b833c3b3e3a5e32b7a366c7d3a6d036353089c3257602c8f4"
+              },
+              "ref-takayu-soft-merge-1b1bf025": {
+                "catalog-ui-material-bubble-merge": "ea1881a5e206dab801830138dc7d2f9a6b96d3fa49d0d193524f561861b57bfd",
+                "catalog-ui-material-ink-adhesion": "892df2ce8e3bfd5bb066cbb3bbe2b7eefacd8f8edbdf2aa1f161356ae5d20714"
+              },
+              "ref-takayu-ui-material-oil-slick-5e4aa41b": {
+                "catalog-ui-material-oil-slick": "f1a443fb61192644dffe0f735644996b25218560c3c3a08d187ff4d3f626a8ba"
+              },
+              "ref-takayu-perspective-layer-separation-5f06adc4": {
+                "catalog-ui-spatial-parallax-inspector": "db72c65a63bdf54e4848bbdafc45bba59e43863d57c6d6f106d591a0a09947fc",
+                "catalog-ui-spatial-spatial-breadcrumb": "90687b6339891ae806ab26a3b89dbefe4f92ef604c8a6c435fb8c46e27573fa3",
+                "catalog-ui-spatial-volumetric-menu": "1c7cea0dc9d45e423c6a08a87e93c335e0c19b5a76c42d9e1a07708f8e6eeb41"
+              },
+              "ref-takayu-linear-boundary-reveal-0e765cc6": {
+                "diagonal-wipe": "0ae46fede9d2730253dca24a87b4747d3ca2f44292e3923be47002e34abc4bef",
+                "image-clip-scrub": "578ec3a083199b59ceec3d9851769cf3e7376d4042f3f42f90a9bb1eb3b5bd3c",
+                "mask-wipe": "ddc52ec289fcbd2d59605581e5cf0178c55436c6ab78cd5c38f3dd8063445889",
+                "svg-mask-reveal": "b77692db9c43d3e58dbb4e1c774d4eb78444f456a20e7109cd907baab8066d6f",
+                "tr-wipe": "1a1469033b1de18645776b5fd41571dd23dc0e52307e85b3df90dc62a2af5399"
+              },
+              "ref-takayu-perceptual-scale-speed-8cc57d74": {
+                "e-expo-scale": "df93c886d2da2bbd71152aa3b7a9343a6e68294e78f2ee9aeaf7896136a0bb2d"
+              },
+              "ref-takayu-anticipation-move-ef4d3b62": {
+                "anticipation": "134ac9d87b7b5649344c1faf1bb8fb60ef2bbbb62bc9d265d828e94e7f6edfe8",
+                "anticipation-move": "90318518b3f93e8edd9586bbce6512fd30ce692be8625088e6ba3ee2aa473044",
+                "e-inback": "c61373af9e19e5cf963426427c349f2a376f747406b64a1f8aba7e879ae56f65"
+              },
+              "ref-takayu-position-easing-curves-c9d967cb": {
+                "e-apple": "6a7037a8022d068b1a3d4be9c899b0f90e491ee2f79d63079d269d0fb2ab86e3",
+                "e-circ": "1992cf4c5f0eac811095db50de22a0910d47696a3ae089ccde2377812ba692d7",
+                "e-glide": "48762b1f91bb6350e00cd63c4f9037499240db519a5b1cd59afa02b15a9c947a",
+                "e-house": "55b5fe39fed48bd40ed5e82201d4b709e717145e320c7420f82c50b3e6196631",
+                "e-inexpo": "c61e1d50e04870ba9bb72c7c708b33706a2a8b85ac3e49281d7d065afa1c4667",
+                "e-inout": "7cdfb8035661f7d10301bf1eb45f1bdcc3562cd6c9af99592d8c6408ac2fa60c",
+                "e-linear": "31c27bedcc13847bed8dbbf9d61de33854a631f58a25d538ad4a20cb82a1a90d",
+                "e-md3": "9f98cc55fbfef6aebe210ea795fde993ac41f9c735b5a89e592d04e32784f728",
+                "e-md3a": "ddacd6c34884282c8e3fd6d7299d15480d89b4c2ac25ab40d5532571d7d7efaa",
+                "e-md3e": "2e0a95192faa20098b6d62410d0ce3b285290a6708a994b4cec0a04cff66123c",
+                "e-outexpo": "9bf316a034399c2429d461e65dbb9971ae7c40f849dd3a8510169e03ce9dfbd4",
+                "e-quint": "d1001a8ae394c271c16950e3e749c3d19a19689e8927cebae785939fb8aba281",
+                "e-sine": "709844c8272fd4bc740c2a990b57929ba52f3573eaefac869d19b44b8bd7906c",
+                "e-whip": "2a3c3f3e5844345beffc0496f9453ae4621a84c2ffe08b29c01812e1db4fec0a",
+                "slowinout": "d89614b659f66a131fa635b44936440e6669e77992522fd1705503c46a5645f4"
+              },
+              "ref-takayu-semantic-shape-bridge-11c98fc7": {
+                "tr-morph": "3ddbd60c48c0fda267bcb486c2b669c1aa1de0c6c5f811e59d7396f5aa8a83cd"
+              },
+              "ref-takayu-handwritten-static-film-caption-689effe8": {
+                "tx-cinema-handwritten-subtitle": "ff64831a14b53b16abce993459b45cc5040da90ec6b6d2e5d7e39f486d0e41fd"
+              },
+              "ref-takayu-vertical-word-roll-ff7df642": {
+                "tx-clone-roll-hover": "b51d12089796d83a953cf221801cefb37ca0ce2beff91524f18751172dfa5f46",
+                "tx-letter-cascade-swap": "a4519821e471479b14927d93777bf88b3a1850a570c438f752e237d128b762a3",
+                "tx-rotating-letters-spring": "6b3946d2f4a23460efd82e10f503358e0cbd5c519690142bfdbe14270886ee80",
+                "tx-vertical-word-roll": "d0fff02843d01d68bba56cea4a28ec2c0669916b2c450c123fd4a390be758bbc"
+              },
+              "ref-takayu-hard-cut-title-cards-82856cc7": {
+                "tx-eva-mincho-card": "03f074869181e10d768b1bc04636e90f24ce661a1a86ab2cec231cf5b88e7398",
+                "tx-flash-frame-cut": "3fc2bafc8fdaf11448d344d283127fc6bf871dd9d4b631e822666ea49f594882"
+              },
+              "ref-takayu-japanese-subtitle-budget-8d086bc2": {
+                "tx-jp-subtitle-timing": "aa1abb97b6d44db9b34ec9be484f89c6176454e9448de70325e7c3afc50df80b"
+              },
+              "ref-takayu-hard-cut-caption-page-a76492fa": {
+                "tx-live-caption-block": "47b5fb7cf127a4a785110b2d70c987ee54a7554f2b30a54a4b3b584f3978c824",
+                "tx-pop-on-subtitle": "18c36ae419d047e78bb158d016b0ef07f73bc3ee020fc938b9ff2c668ed10c66"
+              },
+              "ref-takayu-stepped-mosaic-resolution-d5bfdd8b": {
+                "tx-pixel-mosaic": "7065509eacd44e990b455a7520eb33b5691aca5c99ac5e94bbeba2d165eaa330"
+              },
+              "ref-takayu-justified-word-stack-104798fa": {
+                "tx-stacked-justified": "091799859dca8e9fe46cf3288b5a60123e74121be6a7c3e6ab420ac699a916b9"
+              },
+              "ref-takayu-printed-step-pop-23067f0d": {
+                "tx-comic-pop": "0e17fea0619bf4cbbfdcc78ff3e315e737e989829133a41ca1c6636ac20bd892",
+                "tx-stamp-cutout": "e6fc976ace087428e0b294b83cc406250c3e9a9aaf79264b5da0037180a8e7dd"
+              },
+              "ref-takayu-speaker-keyed-summary-caption-e4523e2f": {
+                "tx-telop-comment-follow": "31844ece1cd9f58fa46cdb1363e449c3eb872ea9dc9a7bc5768e669b9ee00449"
+              },
+              "ref-takayu-impact-slam-caption-565a2c8e": {
+                "tx-onomatopoeia-impact": "26047bc542d0cc1ebbef431b7f9bf0fbbcdc32fe865c185347521f13addf3807",
+                "tx-slam-in-title": "779cf4ed72e621bd69cc9527bf6cff6b704c01a904508efed53779f6ec6fab59",
+                "tx-telop-tsukkomi": "7b10f421388cafc9f5c77084518e6c6e55ce50ddee173a8b0c6da78817bd0af9"
+              },
+              "ref-takayu-plate-led-caption-wipe-d8c6ce16": {
+                "tx-bar-wipe-reveal": "3e9e9663618c82543a77eaf29e07ed896fdcbc0ac52b1a0ac81e3bb9ad8bf32e",
+                "tx-telop-zabuton": "63857859a50dd7e11c816a63e9043d5955c8defdeae8790dea0e52d86b25462a"
+              },
+              "ref-takayu-moving-reading-focus-a7c8baa4": {
+                "tx-true-focus": "b19fe5c96bc71cb7f5fbc56dadbaaf386f19b28b5b62c1287932cbc89e07ac78"
+              },
+              "ref-takayu-turbulent-glyph-outline-30716fee": {
+                "tx-turbulence-wobble": "91c2b83ae7755b57005226189170d2c981a90e76c2d41006681092ab1a0ba9cf"
+              },
+              "ref-takayu-sequential-typing-9c91cf83": {
+                "tx-caret-typewriter": "072419eb0b7e33975189b9d7923cd64eb6f0998a12d61825cca4805cc3edcfd7",
+                "tx-human-typewriter": "c6e8a2953b76d6e3abd78a56f4359d15a8bcc12713876b76d56ff3763edf6137",
+                "tx-paint-on-caption": "5934f9fd676b6669bd1236c9c02c391de8b2eaefa058b442b7bcd9c42474b5ab",
+                "tx-placeholder-replace": "eb31eb20b2bde996e73f3078a5d267e339e5ff316d37ffb16bef447605878d7d",
+                "tx-typewriter": "a46069dd4f7c5998397077398056efdd60b6d7f7ac54efe05c46e7e2590b6a76",
+                "tx-typewriter-loop": "ede122de072b673d8e342857d5569120ea1b7b5aa3cba94251d7713d805b08a9",
+                "tx-yakumono-pause": "cdc9ef41f679bfb7a93860cb9fffdc516041a39758aa5a88518abd24a3f1dd4d"
+              }
+            }
+          },
+          "passed": true,
+          "finishedAt": "2026-10-23T00:27:31.412972+00:00"
+        },
+        "database": {
+          "items": 13149,
+          "searchRows": 13149,
+          "aliases": 34,
+          "takayuStudies": 528,
+          "quickCheck": "ok",
+          "sqlImportStatements": 26340,
+          "sqlSha256": "c09678bad8969e330f25c6e1d383780189c0f57ca87ad4f304c55e8df65a570e"
+        },
+        "fullCatalog": {
+          "verifiedAt": "2026-10-23",
+          "total": 13149,
+          "storedAssets": 12287,
+          "domains": {
+            "motion": 3943,
+            "design": 8344
+          },
+          "minimumStored": 12287,
+          "originalIdentities": 13183,
+          "mergedGroups": 20,
+          "aliases": 34,
+          "variantRecords": 54,
+          "repairedCompositions": 3,
+          "added": 10456,
+          "inputCounts": {
+            "css-wave-items.json": 644,
+            "vector-wave-items.json": 1857,
+            "color-wave-items.json": 1454,
+            "phase2-motion-items.json": 510,
+            "phase2-design-items.json": 3157,
+            "phase2-material-items.json": 494,
+            "phase2-game-design-items.json": 54,
+            "expansion12-motion-items.json": 54,
+            "expansion12-pattern-items.json": 119,
+            "expansion12-vector-items.json": 82,
+            "expansion12-material-items.json": 784,
+            "expansion12-shape-items.json": 367,
+            "expansion12-openmoji-items.json": 116,
+            "expansion12-ctrlv-items.json": 19,
+            "expansion12-motion-reserve-items.json": 0,
+            "expansion12-grok-items.json": 21,
+            "expansion12-promptfilm-items.json": 40,
+            "expansion12-discovery-items.json": 77,
+            "expansion12-lucian-items.json": 196,
+            "expansion12-lucian-update-items.json": 199,
+            "expansion12-lucian-icons-items.json": 211,
+            "whitespace-source-items.json": 1
+          },
+          "excluded": 0,
+          "kinds": {
+            "code": 8584,
+            "image": 1274,
+            "palette": 2429,
+            "reference": 862
+          },
+          "codeLanguages": {
+            "css": 2307,
+            "glsl": 189,
+            "svg": 5381,
+            "javascript": 270,
+            "processing": 3,
+            "kotlin": 1,
+            "typescript": 27,
+            "json": 1,
+            "ruby": 1,
+            "python": 2,
+            "metal": 2,
+            "rust": 2,
+            "wgsl": 2,
+            "html": 396
+          },
+          "checks": [
+            "minimum",
+            "stored-minimum-and-domain-counts",
+            "schema",
+            "unique-ids",
+            "full-source-fields-and-notices",
+            "stored-source-ranges-and-independent-preview-rights",
+            "palette-code-equals-colors",
+            "all-original-input-identities",
+            "reviewed-consolidation-policy",
+            "pinned-source-component-repairs",
+            "full-web-json",
+            "homepage-statistics",
+            "compact-index",
+            "static-alias-map",
+            "bounded-browser-source-shards",
+            "browser-search-and-facet-equivalence",
+            "homepage-transition-source",
+            "all-category-collections",
+            "domain-collections",
+            "image-files-and-digests",
+            "read-only-sqlite-records",
+            "sqlite-aliases",
+            "legacy-get-preserves-original-source",
+            "sqlite-integrity",
+            "search-last-page",
+            "domain-search"
+          ],
+          "browserExports": {
+            "browseBytes": 17802955,
+            "detailBytes": 135058107,
+            "detailShards": 307,
+            "maximumDetailBytes": 524199,
+            "homeTransitionBytes": 41394
+          },
+          "catalogSha256": "2e1c5f0a15e282a7cafe2fc3338eeec8157bfcbe0bcb00d0c0aeb9120b819b1b"
+        },
+        "previewReviewReport": "data/takayu-preview-verification.json",
+        "browser": {
+          "verifiedAt": "2026-10-23T00:32:23.058Z",
+          "baseUrl": "https://motion-lab.jtech-co.workers.dev/",
+          "workerVersion": "b08fe6f2-9ca8-402e-af27-8d4934a74112",
+          "main": {
+            "loaded": true,
+            "total": 13149,
+            "motion": 3943,
+            "design": 8344,
+            "references": 862,
+            "donutVisible": true
+          },
+          "library": {
+            "enteredFromMain": true,
+            "loaded": true,
+            "takayuSearchCount": 528,
+            "localSvgCardsVisible": true
+          },
+          "correctedPreview": {
+            "sourceId": "tr-morph",
+            "playbackStartedFromUi": true,
+            "observed": [
+              "left circle in A scene",
+              "right rounded square in B scene"
+            ]
+          },
+          "memberPicker": {
+            "studyId": "ref-takayu-hard-cut-caption-page-a76492fa",
+            "options": [
+              "Live Caption Block",
+              "Pop-On Subtitle"
+            ],
+            "selected": "Pop-On Subtitle",
+            "livePlaybackObserved": [
+              "empty hold",
+              "NEXT BLOCK complete subtitle page"
+            ],
+            "originalLinkMatchesSelection": true
+          },
+          "consoleErrors": [],
+          "screenshotEvidence": "Frames emitted and visually inspected through CUA; no saved screenshot path claimed",
+          "temporaryQaServerStopped": true,
+          "finalLibraryState": {
+            "search": "takayu",
+            "results": 528,
+            "motionControl": "▶모션 재생",
+            "allPreviewMotionPaused": true,
+            "restoredAfterQa": true
+          }
+        },
+        "originalPlayback": {
+          "verified": true,
+          "sourceExamples": 782,
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "audit": "data/upstream/takayu-reference/preview-audit.json"
+        },
+        "stagingSafety": {
+          "manifestFiles": 1656,
+          "actualFiles": 1656,
+          "directories": 12,
+          "unlistedFiles": 0,
+          "missingFiles": 0,
+          "links": 0,
+          "privateOrConfigFiles": 0,
+          "explanation": "Wrangler initially counts recursive directory entries:1656files+12directories=1668; directories are excluded from upload."
+        }
+      },
+      "cleanup": {
+        "completedAt": "2026-10-23T00:34:25.982656+00:00",
+        "targets": [
+          {
+            "path": "_cloudflare",
+            "bytes": 1009292578,
+            "files": 1658
+          },
+          {
+            "path": ".cache/takayu-live-review",
+            "bytes": 16800851,
+            "files": 81
+          }
+        ],
+        "totalBytesRemoved": 1026093429,
+        "linkedOrSpecialFiles": 0,
+        "stagingOwnershipAndAllHashesVerified": true,
+        "qaServerStopped": {
+          "sessionId": 35647,
+          "port": 8876,
+          "bind": "127.0.0.1",
+          "confirmedExited": true
+        },
+        "evidenceConsolidatedBeforeRemoval": true,
+        "preserved": [
+          "Production corpus",
+          "dist exports",
+          "SQLite database",
+          "Rebuild and deploy tools",
+          "Other caches and node_modules",
+          "All remote databases"
+        ]
+      },
+      "previousVerifiedDeployment": {
+        "workerVersionId": "d51da201-9b48-4dce-b265-f96c01b3921b",
+        "databaseName": "motion-lab-5fcf1e2e6c3f",
+        "databaseId": "b45f7cc8-1375-4538-8731-601e393bdc57",
+        "catalogSha256": "5fcf1e2e6c3f5d82ff0ad855cca7618e0ae56701ad2635bc52e0adf2345e6281",
+        "catalogTotal": 13149,
+        "databasePreserved": true,
+        "reason": "Previous verified static-source-review deployment preserved for rollback; superseded by full original playback review."
+      }
+    },
+    {
+      "version": 6,
+      "verifiedAt": "2026-10-25T09:38:23.844Z",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "e4149698-baee-4a21-b0e3-82c33366c5ae",
+        "wrangler": "4.151.1",
+        "databaseName": "motion-lab-4d8d66c4c4ee",
+        "databaseId": "f4669c61-9230-4331-8bfd-d1e97b0df818",
+        "databaseBytes": 76079104,
+        "databaseQuickCheck": "ok",
+        "databaseRestoreExecuted": false,
+        "stagedAssetFiles": 1658,
+        "workerSha256": "4bd0f214fb08b55f5ffbcd5ffd8157acae4e546bd2e8160c7c314c5ef4f621bc",
+        "sourceCommitBeforeDeployment": "01a174cb0bd6208b2b2e75c083c71214683e3c17"
+      },
+      "catalog": {
+        "total": 13143,
+        "motion": 3943,
+        "design": 8344,
+        "references": 856,
+        "storedAssets": 12287,
+        "sources": 271,
+        "aliases": 34,
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        },
+        "bytes": 136197077,
+        "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e"
+      },
+      "verification": {
+        "http": {
+          "version": 1,
+          "by": "/root",
+          "tool": "bounded-sequential-python-urllib-post-deploy-smoke",
+          "startedAt": "2026-10-25T09:27:13.816042+00:00",
+          "completedAt": "2026-10-25T09:28:04.821801+00:00",
+          "base": "https://motion-lab.jtech-co.workers.dev",
+          "passed": true,
+          "requestCount": 35,
+          "requestHardCap": 39,
+          "streamAttempts": 1,
+          "jsonBodyCapBytes": 2097152,
+          "timeoutSeconds": 25,
+          "bulkTotalTimeCapSeconds": 180,
+          "inputHashes": {
+            "stats": "e1c2bf9b8119c70d6f49b3389fa4ae96ef3a7d1f81609202720a3a24d64dda08",
+            "stage": "6e7e2fc61dc5118c3c86171a9a54b6de8ec26ef012a69d9990f7ace7bfda5acb",
+            "audit": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+            "selection": "69d4506cc7b2a8f41051eaed3a6ad8645ed088bca136122cc5f2953d16fb231e",
+            "builtReceipt": "7b5de8de456a4cfa7affd46aa0e5705d859997225d3cf134171c1395b501324d",
+            "indexHtml": "f525fc18a9bf22ebffb3f18ccbd101a2ab69504158c23c59240092868a13c876",
+            "libraryHtml": "b8739fc78d8bd2326c5a8c2c3ecac4b4beb3f114ded0f0ff11c72bf9f5b56283"
+          },
+          "checks": [
+            {
+              "name": "local-release-prerequisites",
+              "passed": true,
+              "details": {
+                "total": 13143,
+                "referenceCount": 856,
+                "selectedIds": [
+                  "ref-bounshy",
+                  "ref-mat-voyce-case-study"
+                ],
+                "removedCount": 6,
+                "assetHeadCount": 8,
+                "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+                "catalogBytes": 136197077
+              },
+              "requests": 0,
+              "seconds": 0.056
+            },
+            {
+              "name": "stats-exact",
+              "passed": true,
+              "details": {
+                "exactMatch": true,
+                "bytes": 2447,
+                "total": 13143
+              },
+              "requests": 1,
+              "seconds": 0.31
+            },
+            {
+              "name": "metadata-search-bounshy",
+              "passed": true,
+              "details": {
+                "total": 1,
+                "items": 1,
+                "bytes": 782
+              },
+              "requests": 1,
+              "seconds": 0.355
+            },
+            {
+              "name": "full-search-bounshy",
+              "passed": true,
+              "details": {
+                "total": 1,
+                "items": 1,
+                "bytes": 56500
+              },
+              "requests": 1,
+              "seconds": 0.229
+            },
+            {
+              "name": "item-ref-bounshy",
+              "passed": true,
+              "details": {
+                "id": "ref-bounshy",
+                "sourceSha256": "74045fd99fb65ff247cfa5fc2d79d0abf41c8b671064bdfe3e345e1bf7bd051a",
+                "fullPreviewSha256": "88f7a134d8900b1b9c31bcb7f5061ee54b0fd70d0149a4d5562af0e1053d549a",
+                "previewRenderSha256": "5100d9408938121449e79b3269fd868bc4579adcbed0b549f2a1ee1c823a1275",
+                "classificationExact": true,
+                "bytes": 56457
+              },
+              "requests": 1,
+              "seconds": 0.325
+            },
+            {
+              "name": "item-ref-mat-voyce-case-study",
+              "passed": true,
+              "details": {
+                "id": "ref-mat-voyce-case-study",
+                "sourceSha256": "50c1d465211e236739346954c94906e1ab2d223b4e9b27535514f3cbd5e3ecd7",
+                "fullPreviewSha256": "e0984a2224f43d832ce2b1d45939a1f07c96f767a33a8258715f2c31c30fa1af",
+                "previewRenderSha256": "2e50e64daebdc9bd46ae5ceafc3dc279d6cbe02df74c6b92ca7cc2d00779c29c",
+                "classificationExact": true,
+                "bytes": 15658
+              },
+              "requests": 1,
+              "seconds": 0.34
+            },
+            {
+              "name": "removed-jtech-dji",
+              "passed": true,
+              "details": {
+                "path": "/api/items/jtech-dji",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.343
+            },
+            {
+              "name": "removed-jtech-genesis",
+              "passed": true,
+              "details": {
+                "path": "/api/items/jtech-genesis",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.257
+            },
+            {
+              "name": "removed-jtech-loopfield",
+              "passed": true,
+              "details": {
+                "path": "/api/items/jtech-loopfield",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.222
+            },
+            {
+              "name": "removed-jtech-spacex",
+              "passed": true,
+              "details": {
+                "path": "/api/items/jtech-spacex",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.345
+            },
+            {
+              "name": "removed-ref-jtech-co-motiongraphic",
+              "passed": true,
+              "details": {
+                "path": "/api/items/ref-jtech-co-motiongraphic",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.298
+            },
+            {
+              "name": "removed-ref-rakuten-variable-font",
+              "passed": true,
+              "details": {
+                "path": "/api/items/ref-rakuten-variable-font",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.393
+            },
+            {
+              "name": "unchanged-public-alias-semantics",
+              "passed": true,
+              "details": {
+                "alias": "color-wave-cartocolor-tealrose-2",
+                "canonicalId": "color-wave-cartocolor-temps-2",
+                "variantExactMatch": true,
+                "bytes": 23967
+              },
+              "requests": 1,
+              "seconds": 0.406
+            },
+            {
+              "name": "invalid-limit101",
+              "passed": true,
+              "details": {
+                "path": "/api/search-index?limit=101",
+                "method": "GET",
+                "status": 400
+              },
+              "requests": 1,
+              "seconds": 0.233
+            },
+            {
+              "name": "invalid-duplicate-q",
+              "passed": true,
+              "details": {
+                "path": "/api/search-index?q=x&q=y",
+                "method": "GET",
+                "status": 400
+              },
+              "requests": 1,
+              "seconds": 0.268
+            },
+            {
+              "name": "invalid-stats-query",
+              "passed": true,
+              "details": {
+                "path": "/api/stats?q=x",
+                "method": "GET",
+                "status": 400
+              },
+              "requests": 1,
+              "seconds": 0.197
+            },
+            {
+              "name": "post-read-only405",
+              "passed": true,
+              "details": {
+                "path": "/api/stats",
+                "method": "POST",
+                "status": 405
+              },
+              "requests": 1,
+              "seconds": 0.281
+            },
+            {
+              "name": "private404-/.env",
+              "passed": true,
+              "details": {
+                "path": "/.env",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.207
+            },
+            {
+              "name": "private404-/.git/config",
+              "passed": true,
+              "details": {
+                "path": "/.git/config",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.188
+            },
+            {
+              "name": "private404-/data/motionlab.sqlite",
+              "passed": true,
+              "details": {
+                "path": "/data/motionlab.sqlite",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.192
+            },
+            {
+              "name": "private404-/scripts/build.py",
+              "passed": true,
+              "details": {
+                "path": "/scripts/build.py",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.205
+            },
+            {
+              "name": "private404-/__bulk/4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e/0.bin",
+              "passed": true,
+              "details": {
+                "path": "/__bulk/4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e/0.bin",
+                "method": "GET",
+                "status": 404
+              },
+              "requests": 1,
+              "seconds": 0.177
+            },
+            {
+              "name": "bulk-head",
+              "passed": true,
+              "details": {
+                "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+                "bytes": 136197077
+              },
+              "requests": 1,
+              "seconds": 0.269
+            },
+            {
+              "name": "bulk304",
+              "passed": true,
+              "details": {
+                "status": 304,
+                "bytes": 0
+              },
+              "requests": 1,
+              "seconds": 0.166
+            },
+            {
+              "name": "bulk-single-get-stream",
+              "passed": true,
+              "details": {
+                "bytes": 136197077,
+                "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+                "singleStreamAttempt": true,
+                "maximumReadChunk": 1048576,
+                "catalogStoredOrParsed": false
+              },
+              "requests": 1,
+              "seconds": 38.238
+            },
+            {
+              "name": "static-head-/dist/index.html",
+              "passed": true,
+              "details": {
+                "path": "/dist/index.html",
+                "status": 200,
+                "stagedBytes": 12334,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.442
+            },
+            {
+              "name": "static-head-/dist/library.html",
+              "passed": true,
+              "details": {
+                "path": "/dist/library.html",
+                "status": 200,
+                "stagedBytes": 8119,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 1.001
+            },
+            {
+              "name": "static-head-/dist/app.js?v=903ecbdef81b5d4a",
+              "passed": true,
+              "details": {
+                "path": "/dist/app.js?v=903ecbdef81b5d4a",
+                "status": 200,
+                "stagedBytes": 95654,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.176
+            },
+            {
+              "name": "static-head-/dist/home.css?v=7e1cce346ae4dad9",
+              "passed": true,
+              "details": {
+                "path": "/dist/home.css?v=7e1cce346ae4dad9",
+                "status": 200,
+                "stagedBytes": 12039,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.34
+            },
+            {
+              "name": "static-head-/dist/home.js?v=2fac8c9f170ede41",
+              "passed": true,
+              "details": {
+                "path": "/dist/home.js?v=2fac8c9f170ede41",
+                "status": 200,
+                "stagedBytes": 30929,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.273
+            },
+            {
+              "name": "static-head-/dist/navigation.js?v=bee005eb8c2a9443",
+              "passed": true,
+              "details": {
+                "path": "/dist/navigation.js?v=bee005eb8c2a9443",
+                "status": 200,
+                "stagedBytes": 10868,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.278
+            },
+            {
+              "name": "static-head-/dist/performance.js?v=e67e377e4ff644e1",
+              "passed": true,
+              "details": {
+                "path": "/dist/performance.js?v=e67e377e4ff644e1",
+                "status": 200,
+                "stagedBytes": 2272,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.167
+            },
+            {
+              "name": "static-head-/dist/preview.css?v=7dc8b526294d9310",
+              "passed": true,
+              "details": {
+                "path": "/dist/preview.css?v=7dc8b526294d9310",
+                "status": 200,
+                "stagedBytes": 4261,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.169
+            },
+            {
+              "name": "static-head-/dist/preview.js?v=5890c3bf521d2a5d",
+              "passed": true,
+              "details": {
+                "path": "/dist/preview.js?v=5890c3bf521d2a5d",
+                "status": 200,
+                "stagedBytes": 56940,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.226
+            },
+            {
+              "name": "static-head-/dist/styles.css?v=3885410ba21bc24f",
+              "passed": true,
+              "details": {
+                "path": "/dist/styles.css?v=3885410ba21bc24f",
+                "status": 200,
+                "stagedBytes": 21392,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 0.247
+            },
+            {
+              "name": "static-head-/dist/catalog-browse.json",
+              "passed": true,
+              "details": {
+                "path": "/dist/catalog-browse.json",
+                "status": 200,
+                "stagedBytes": 17794721,
+                "reportedContentLength": null
+              },
+              "requests": 1,
+              "seconds": 3.185
+            }
+          ],
+          "browserCalls": 0,
+          "motionExecutions": 0,
+          "mediaDownloadedOrStored": false,
+          "parallelRequests": 0,
+          "productionWrites": 0,
+          "limits": [
+            "HEAD checks prove reachability/headers/available length, not browser rendering or JS/CSS body hash.",
+            "Browse index is HEAD-only; its approximately17MB body is never loaded.",
+            "Only two selected references and one unchanged alias are API detail spot-checks; the separate complete334 audit remains authoritative.",
+            "No rate-limit stress, source playback, screenshots or image decoding is performed."
+          ]
+        },
+        "database": {
+          "quickCheck": "ok",
+          "items": 13143,
+          "references": 856,
+          "aliases": 34,
+          "ftsRows": 13143,
+          "allStatsExactlyMatchLocal": true,
+          "databaseBytes": 76079104,
+          "sqlSha256": "f4f8fd14492ffa503c1b3c5a423cf895a6058abaaad220518639e03d5f0a34fe",
+          "sqlBytes": 116354867
+        },
+        "fullCatalog": {
+          "name": "bulk-single-get-stream",
+          "passed": true,
+          "details": {
+            "bytes": 136197077,
+            "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+            "singleStreamAttempt": true,
+            "maximumReadChunk": 1048576,
+            "catalogStoredOrParsed": false
+          },
+          "requests": 1,
+          "seconds": 38.238
+        },
+        "previewReviewReport": {
+          "path": "data/reference-preview-verification.json",
+          "auditPath": "data/upstream/reference-live-review/20261023/audit.json",
+          "auditSha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+          "selected": 334,
+          "survivors": 328,
+          "removed": 6
+        },
+        "browser": {
+          "version": 1,
+          "reviewedBy": "/root",
+          "reviewedAt": "2026-10-25T09:35:41.059Z",
+          "passed": true,
+          "tool": "mcp__cua_repl",
+          "newOriginalSourcePlayback": 0,
+          "maximumOwnPreviewsPlayingConcurrently": 1,
+          "home": {
+            "rootUrlResolvedTo": "/dist/index.html",
+            "koAndEnChecked": true,
+            "counts": {
+              "motion": 3943,
+              "design": 8344,
+              "references": 856,
+              "total": 13143
+            },
+            "percentages": {
+              "motion": "30.0%",
+              "design": "63.5%",
+              "references": "6.5%"
+            },
+            "lowSpecCanvasElementsObserved": 0,
+            "highModeToggleAndCurrentTabGithubLabelChecked": true,
+            "lowModeToggleAndNewTabGithubLabelChecked": true
+          },
+          "navigation": {
+            "highModeHomeToLibraryCompleted": true,
+            "lowModeHomeToLibraryCompleted": true,
+            "libraryToHomeBrandLinkCompleted": true,
+            "completedLibraryUrl": "/dist/index.html#library",
+            "exactTransitionDurationMeasured": false
+          },
+          "library": {
+            "directLibraryHtmlRouteLoaded": true,
+            "compatibilityIndexHashRouteLoaded": true,
+            "defaultCards": 20,
+            "globalPausedAriaPressed": "true",
+            "lowSpecCanvasElementsObserved": 0,
+            "referenceTabCount": 856,
+            "searchBounshyResultCount": 1,
+            "searchVoyceResultCount": 1
+          },
+          "previews": {
+            "bounshy": {
+              "playedIndividually": true,
+              "actualSavedImageViewed": true,
+              "observation": "The independently drawn MOTION letters and cue dot rendered with visibly tilted/displaced lettering, and CURSOR / SPRING LETTERS remained readable. The modal button changed to Stop during playback and returned to Play after explicit stop.",
+              "stoppedBeforeNextPreview": true
+            },
+            "mat": {
+              "pausedPosterActualSavedImageViewed": true,
+              "observation": "All six MOTION outline letters were readable and aligned above the 2D TYPE / PORTFOLIO / GSAP caption in the default paused modal.",
+              "authoredPosterTimeMsVerifiedByApi": 2500,
+              "exactSvgClockRead": false
+            }
+          },
+          "browserErrorLogsObserved": [],
+          "cleanup": {
+            "temporaryQaTabClosed": true,
+            "userExistingTabReloadedOnlyAfterEmptySearchConfirmed": true,
+            "userExistingTabPreserved": true,
+            "userExistingTabCountsUpdated": true,
+            "originalLowSpecAndKoreanPreferencesRestored": true,
+            "userExistingTabGlobalMotionPaused": true
+          },
+          "screenshots": [
+            {
+              "path": ".cache/reference-live-review-20261023/live-home-20261025.png",
+              "sha256": "84071a55b6bc90c675ef9eea6bd11eb37830d64e45b64d47279bc90efa85258a",
+              "bytes": 208792,
+              "savedAt": "2026-10-25T09:27:58.359Z"
+            },
+            {
+              "path": ".cache/reference-live-review-20261023/live-home-full-20261025.png",
+              "sha256": "c55d50142edae465f7e10ff475f574dde793b27188f125ecd65ca5e96af1eb00",
+              "bytes": 195230,
+              "savedAt": "2026-10-25T09:31:09.214Z"
+            },
+            {
+              "path": ".cache/reference-live-review-20261023/live-bounshy-playing-20261025.png",
+              "sha256": "7772c97671fd19d534d3e3d6f744f72fcbeb1b6d67748bc63611d8f3238d224d",
+              "bytes": 40419,
+              "savedAt": "2026-10-25T09:29:35.564Z"
+            },
+            {
+              "path": ".cache/reference-live-review-20261023/live-mat-paused-20261025.png",
+              "sha256": "05a2fdbe74cb259b3918052b0d8ad880b7308cfed2e0e3a719c29340d900f376",
+              "bytes": 45551,
+              "savedAt": "2026-10-25T09:30:30.086Z"
+            }
+          ],
+          "limits": [
+            "This release smoke check does not replay the completed334 source audit or the earlier782 Takayu examples.",
+            "SVG SMIL timing methods are not exposed by this read-only browser inspection, so no new exact-pixel or exact-clock timing claim is made.",
+            "Zero canvas elements is a DOM observation, not an independent numerical GPU-context measurement."
+          ]
+        },
+        "originalPlayback": {
+          "takayuPriorCompletedReviewRetained": true,
+          "newTakayuReplayPerformed": false,
+          "takayuSourceExamples": 782,
+          "takayuStudies": 528,
+          "nonTakayuScope": "The separate334 per-record audit distinguishes actual source recordings/programs, official content overviews and static designs."
+        },
+        "stagingSafety": {
+          "allOwnedPathsAndHashesVerified": true,
+          "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+          "stagedCounts": {
+            "sourceFiles": 1620,
+            "assetFiles": 1658,
+            "items": 13143,
+            "aliases": 34,
+            "bulkRoutes": 5,
+            "bulkParts": 40
+          },
+          "manifestSha256": "6e7e2fc61dc5118c3c86171a9a54b6de8ec26ef012a69d9990f7ace7bfda5acb",
+          "largestPublicAssetBytes": 17794721
+        }
+      },
+      "cleanup": {
+        "version": 1,
+        "target": "_cloudflare",
+        "manifestSha256": "6e7e2fc61dc5118c3c86171a9a54b6de8ec26ef012a69d9990f7ace7bfda5acb",
+        "files": 1660,
+        "bytes": 1012993216,
+        "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+        "allOwnershipPathsAndHashesVerifiedBeforeRemoval": true,
+        "scope": "Only regenerable local Cloudflare staging, after successful deployment and live checks. Source corpus, dist, SQLite, private audit evidence, node_modules and remote databases stay in place.",
+        "completedAt": "2026-10-25T09:36:40.712971+00:00",
+        "removed": true,
+        "qaServer8877ListenerRemaining": false,
+        "regenerationCommand": "python -B scripts/build_cloudflare.py --replace"
+      }
+    },
+    {
+      "version": 7,
+      "verifiedAt": "2026-10-26T08:10:55.057191+00:00",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "e261cac6-0b77-4f05-a7a1-46b52d6ff43b",
+        "wrangler": "4.151.1",
+        "databaseName": "motion-lab-c16e8474b7b8",
+        "databaseId": "099a6fe6-0bcb-44d2-b863-0d21500e7f0d",
+        "databaseBytes": 75313152,
+        "databaseQuickCheck": "ok",
+        "databaseRestoreExecuted": false,
+        "stagedAssetFiles": 1659,
+        "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+        "sourceCommitBeforeDeployment": "4cfc9ae09118ea919518e1ee9578fd49972b51e8"
+      },
+      "catalog": {
+        "total": 12971,
+        "motion": 3777,
+        "design": 8338,
+        "references": 856,
+        "storedAssets": 12115,
+        "sources": 271,
+        "aliases": 206,
+        "bytes": 137512078,
+        "sha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        }
+      },
+      "verification": {
+        "http": {
+          "checks": [
+            {
+              "path": "/api/stats",
+              "method": "GET",
+              "status": 200,
+              "bytes": 2451,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-005-paper-plane-send",
+              "method": "GET",
+              "status": 200,
+              "bytes": 23822,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-116-bezier",
+              "method": "GET",
+              "status": 200,
+              "bytes": 25230,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-170-incident-timeline",
+              "method": "GET",
+              "status": 200,
+              "bytes": 26441,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-177-history-undo-redo",
+              "method": "GET",
+              "status": 200,
+              "bytes": 25429,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-186-device-pairing",
+              "method": "GET",
+              "status": 200,
+              "bytes": 23744,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-191-event-replay",
+              "method": "GET",
+              "status": 200,
+              "bytes": 28042,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-uxui-197-guided-spotlight",
+              "method": "GET",
+              "status": 200,
+              "bytes": 27116,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-icons-undo",
+              "method": "GET",
+              "status": 200,
+              "bytes": 38325,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/lucian-icons-redo",
+              "method": "GET",
+              "status": 200,
+              "bytes": 12600,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/design-tabler-player-track-prev",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4653,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/animate-slideinleft",
+              "method": "GET",
+              "status": 200,
+              "bytes": 4691,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/search-index?q=lucian-uxui-197-guided-spotlight&limit=12",
+              "method": "GET",
+              "status": 200,
+              "bytes": 679,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/search-index?q=lucian-icons-redo&limit=12",
+              "method": "GET",
+              "status": 200,
+              "bytes": 709,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/search-index?q=design-tabler-player-track-prev&limit=12",
+              "method": "GET",
+              "status": 200,
+              "bytes": 778,
+              "securityHeaders": true
+            },
+            {
+              "path": "/",
+              "method": "GET",
+              "status": 200,
+              "bytes": 12334,
+              "securityHeaders": true
+            },
+            {
+              "path": "/dist/library.html",
+              "method": "GET",
+              "status": 200,
+              "bytes": 8119,
+              "securityHeaders": true
+            },
+            {
+              "path": "/dist/index.html",
+              "method": "GET",
+              "status": 200,
+              "bytes": 12334,
+              "securityHeaders": true
+            },
+            {
+              "path": "/dist/catalog-stats.json",
+              "method": "GET",
+              "status": 200,
+              "bytes": 2499,
+              "securityHeaders": true
+            },
+            {
+              "path": "/dist/catalog-aliases.json",
+              "method": "GET",
+              "status": 200,
+              "bytes": 13541,
+              "securityHeaders": true
+            },
+            {
+              "path": "/.env",
+              "method": "GET",
+              "status": 404,
+              "bytes": 21,
+              "securityHeaders": true
+            },
+            {
+              "path": "/.git/config",
+              "method": "GET",
+              "status": 404,
+              "bytes": 21,
+              "securityHeaders": true
+            },
+            {
+              "path": "/data/motionlab.sqlite",
+              "method": "GET",
+              "status": 404,
+              "bytes": 21,
+              "securityHeaders": true
+            },
+            {
+              "path": "/scripts/build.py",
+              "method": "GET",
+              "status": 404,
+              "bytes": 21,
+              "securityHeaders": true
+            },
+            {
+              "path": "/.review-evidence/lucian-dedup-review-20261026.zip",
+              "method": "GET",
+              "status": 404,
+              "bytes": 21,
+              "securityHeaders": true
+            },
+            {
+              "path": "/_cloudflare/catalog.sql",
+              "method": "GET",
+              "status": 404,
+              "bytes": 21,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/search?limit=101",
+              "method": "GET",
+              "status": 400,
+              "bytes": 37,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/search",
+              "method": "POST",
+              "status": 405,
+              "bytes": 29,
+              "securityHeaders": true
+            },
+            {
+              "path": "/api/items/nonexistent-release-test",
+              "method": "GET",
+              "status": 404,
+              "bytes": 26,
+              "securityHeaders": true
+            },
+            {
+              "path": "/dist/catalog.json",
+              "method": "HEAD",
+              "status": 200,
+              "bytes": 0,
+              "securityHeaders": true
+            },
+            {
+              "path": "/dist/catalog.json",
+              "method": "GET",
+              "status": 304,
+              "bytes": 0,
+              "securityHeaders": true
+            }
+          ],
+          "report": "data/upstream/lucian-review-20261026/live-http-verification.json"
+        },
+        "database": {
+          "quickCheck": "ok",
+          "items": 12971,
+          "searchRows": 12971,
+          "aliases": 206,
+          "statsMatchLocal": true,
+          "sqlSha256": "713720b620796dc3273f737a6bab692e8c9f223144972aa17bab4f349b49764c",
+          "bytes": 75313152
+        },
+        "fullCatalog": {
+          "bytes": 137512078,
+          "sha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+          "streamBufferBytes": 1048576
+        },
+        "browser": {
+          "verifiedAt": "2026-10-26T08:06:50.849Z",
+          "url": "https://motion-lab.jtech-co.workers.dev/dist/index.html#library",
+          "homeCounts": {
+            "motion": 3777,
+            "design": 8338,
+            "references": 856,
+            "total": 12971
+          },
+          "highModeLibraryEntry": true,
+          "lowModeLibraryEntry": true,
+          "redoAliasFound": true,
+          "redoVariantSelected": true,
+          "redoOriginalLink": "https://lucianlabs.dev/icons/#redo",
+          "updatedSpotlightTourFound": true,
+          "updatedSpotlightPreviewVisible": true,
+          "maximumConcurrentAssetPreviews": 1,
+          "originalJavaScriptExecuted": false,
+          "consoleErrors": [],
+          "observedFinal": {
+            "bodyClass": "",
+            "modeLabel": "고사양 모드로 변경",
+            "motionLabel": "▶모션 재생",
+            "motionPressed": "true"
+          },
+          "screenshots": [
+            "live-home.png",
+            "live-variants.png",
+            "live-updated-tour.png"
+          ],
+          "settingsRestoredToInitialLowMode": true
+        },
+        "preservation": {
+          "catalogSha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+          "catalogBytes": 137512078,
+          "before": 13143,
+          "after": 12971,
+          "originalIdentitiesPreserved": 13177,
+          "unchangedOriginalObjects": 13170,
+          "changedRecords": [
+            "lucian-uxui-005-paper-plane-send",
+            "lucian-uxui-116-bezier",
+            "lucian-uxui-170-incident-timeline",
+            "lucian-uxui-177-history-undo-redo",
+            "lucian-uxui-186-device-pairing",
+            "lucian-uxui-191-event-replay",
+            "lucian-uxui-197-guided-spotlight"
+          ],
+          "lostOriginalIdentities": [],
+          "aliases": 206
+        },
+        "sourceRefresh": "data/upstream/expansion12-lucian-uxui/refresh-20261026.json",
+        "duplicateReview": "data/catalog-deduplication-20261026.json",
+        "localVerification": "data/lucian-release-verification-20261026.json",
+        "historicalOriginalPlayback": {
+          "nonTakayu": "data/reference-preview-verification.json",
+          "takayu": "data/takayu-preview-verification.json",
+          "sourcePlaybackRepeatedInThisRelease": false
+        },
+        "stagingSafety": {
+          "manifest": "data/upstream/lucian-review-20261026/deployment-stage-manifest.json",
+          "manifestSha256": "ab63e93871374ceeef165e33119673ce5fdf0b1824bbf95755b03b2652ae5be4",
+          "privateEvidenceOrCredentialsPublished": false
+        }
+      },
+      "cleanup": {
+        "status": "complete",
+        "report": "data/lucian-maintenance-20261026.json",
+        "estimatedNetBytesReclaimed": 1047239625,
+        "catalogAndRebuildInputsPreserved": true,
+        "privateArchiveIndex": "data/review-evidence-index.json",
+        "stageRemovedAfterSuccessfulLiveVerification": true
+      },
+      "gitPushPerformed": false,
+      "redistributionScope": "Seven MIT-licensed source files and independently authored previews were refreshed. Every consolidated original retains its own complete license. No restricted reference media or external original runtime was republished or executed."
+    },
+    {
+      "version": 8,
+      "verifiedAt": "2026-10-26T23:15:57.959107+00:00",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "241b5d9e-e8d0-4b21-9769-2890951c425c",
+        "wrangler": "4.151.1",
+        "databaseName": "motion-lab-d7d88b40bc46",
+        "databaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+        "databaseBytes": 78913536,
+        "databaseQuickCheck": "ok",
+        "databaseRestoreExecuted": false,
+        "stagedAssetFiles": 1704,
+        "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+        "generatedBulkSha256": "3d082e870606040c6461e0a959e62798b46427fc7790cd9c69e9e983a3d20730",
+        "sourceCommitBeforeDeployment": "f6db9d4b",
+        "sourceRefreshCommit": "caac8f627bd7a4513a48ede8fcd2a8f00b30e846"
+      },
+      "catalog": {
+        "total": 13418,
+        "motion": 4106,
+        "design": 8446,
+        "references": 866,
+        "storedAssets": 12552,
+        "sources": 281,
+        "aliases": 243,
+        "bytes": 145646308,
+        "sha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+        "updatedAt": "2026-10-27",
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        }
+      },
+      "verification": {
+        "http": {
+          "report": {
+            "path": "data/upstream/source-refresh-20261026/integration/live-http-check.json",
+            "sha256": "638d8f93be7699998d140255688763c068faf5dec3720271bdca16b79d85b6d2",
+            "bytes": 14825
+          },
+          "checks": 44,
+          "status": "passed",
+          "sequentialRequests": true,
+          "securityHeadersVerifiedOnAllResponses": true,
+          "sourceAndFullNoticeObjectsMatchLocal": true
+        },
+        "database": {
+          "report": {
+            "path": "data/upstream/source-refresh-20261026/integration/d1-publication-20261027.json",
+            "sha256": "5497aac6bf363a2650527544ceade05121c127057a62a35ce74b9eb78604b043",
+            "bytes": 2622
+          },
+          "quickCheck": "ok",
+          "items": 13418,
+          "searchRows": 13418,
+          "aliases": 243,
+          "statsMatchLocal": true,
+          "sqlSha256": "74e0cccc1bb93e46cd942c6332ce2d2a73fa16415b603c4fa0884ca678ca8d64",
+          "bytes": 78913536
+        },
+        "fullCatalog": {
+          "bytes": 145646308,
+          "sha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+          "streamBufferBytes": 1048576,
+          "headLengthAndEtagVerified": true,
+          "conditionalGet304Verified": true
+        },
+        "browser": {
+          "version": 1,
+          "verifiedAt": "2026-10-26T23:12:29.014Z",
+          "target": "https://motion-lab.jtech-co.workers.dev/dist/index.html#library",
+          "catalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+          "homeCounts": {
+            "motion": 4106,
+            "design": 8446,
+            "references": 866,
+            "total": 13418
+          },
+          "homePercentages": [
+            30.6,
+            62.9,
+            6.5
+          ],
+          "koEnMainStatistics": true,
+          "highModeLibraryNavigation": true,
+          "lowModeLibraryNavigation": true,
+          "meteoconsNativeLightSurfaceVisuallyConfirmed": true,
+          "materialAtoBImageAndDownloadAndSourceChanged": true,
+          "nxuiSourceTextSha256": "525d2fbc1c89695c6a3919b3e1fd86cbb4d3c9434b409cfa0109297c4b6e6978",
+          "nxuiSourceShownInert": true,
+          "referenceConceptClearlyDistinguishedFromOriginal": true,
+          "openmojiNativeSvgAndFullLicenseVisibleInLowMode": true,
+          "libraryRemainedPaused": true,
+          "bulkMotionPlayback": false,
+          "maximumConcurrentPreviewScenesPlaying": 0,
+          "maximumConcurrentHomeTransitionScenes": 1,
+          "collectedHostProgramsExecuted": false,
+          "consoleErrors": [],
+          "initialSettings": {
+            "language": "ko",
+            "performance": "low"
+          },
+          "settingsRestored": true,
+          "finalObserved": {
+            "bodyClass": "",
+            "canvasElements": 0,
+            "mode": "저사양 모드. 고사양 모드로 변경",
+            "paused": "true"
+          },
+          "ownQaTabClosed": true,
+          "userExistingTabUntouched": true,
+          "screenshots": [
+            {
+              "path": "data/upstream/source-refresh-20261026/integration/live-home-20261027.png",
+              "bytes": 189017,
+              "sha256": "c6a8c8502c525e7b687b6502b398a3691989a7535da0693d3c21abb81262b196"
+            },
+            {
+              "path": ".review-evidence/source-refresh-live-svg-20261027.png",
+              "bytes": 46409,
+              "sha256": "4bcd8bc8e203832422225bb2052e36710ea887efc9ddcf551c8854dfcf4b76dd"
+            },
+            {
+              "path": ".review-evidence/source-refresh-live-material-20261027.png",
+              "bytes": 56517,
+              "sha256": "1431d7a2ac7e204f7726f95d88ede4fdd232500ee5686270c235b4154ffa9dba"
+            },
+            {
+              "path": ".review-evidence/source-refresh-live-openmoji-20261027.png",
+              "bytes": 45377,
+              "sha256": "a0e8163151f20d3efd287f1f649f64ef0f99b47647cbb0a70d41024fa86b5553"
+            }
+          ],
+          "report": {
+            "path": "data/upstream/source-refresh-20261026/integration/live-ui-check-20261027.json",
+            "sha256": "c8bd5a35ccf1ce59591941487dbef551a6a6e0ddec7115de5c19a24971ae457f",
+            "bytes": 2198
+          }
+        },
+        "sourceRefresh": "data/source-refresh-report.json",
+        "localVerification": {
+          "path": "data/upstream/source-refresh-20261026/integration/code-checks.json",
+          "sha256": "3bac614d2e5c9af06a2c9b7ac1dac484ddbc3ae39f3e9f2c8b1f9f9440342704",
+          "bytes": 1144
+        },
+        "historicalOriginalPlayback": {
+          "nonTakayu": "data/reference-preview-verification.json",
+          "takayu": "data/takayu-preview-verification.json",
+          "sourcePlaybackRepeatedInThisDeployment": false
+        },
+        "stagingSafety": {
+          "archivedManifestSha256": "1bc7223f023f3bb2315ce2c7c81ceb9c68a51d927e7ac9b67169914d2029da4b",
+          "counts": {
+            "sourceFiles": 1662,
+            "assetFiles": 1704,
+            "items": 13418,
+            "aliases": 243,
+            "bulkRoutes": 5,
+            "bulkParts": 44
+          },
+          "allOwnershipPathsAndHashesVerified": true,
+          "privateEvidenceOrCredentialsPublished": false
+        },
+        "securityChangeScope": "Only the verified D1 binding changed. Bound read-only queries, response/input limits, inert source display, rate limiter and restrictive headers remain in place; actual public headers and private-path404 responses passed."
+      },
+      "cleanup": {
+        "status": "complete",
+        "report": {
+          "path": "data/upstream/source-refresh-20261026/integration/deployment-cleanup-20261027.json",
+          "sha256": "f195805a56cd0590f7f2d925824343b6d28ff8983160781a1fbce2727c358648",
+          "bytes": 2600
+        },
+        "stagedBytesReclaimed": 1064588193,
+        "stageRemovedAfterSuccessfulLiveVerification": true,
+        "oneShotQaFilesArchivedAndRemoved": true,
+        "privateArchive": ".review-evidence/source-refresh-deployment-20261027.zip",
+        "privateArchiveIndex": "data/review-evidence-index.json",
+        "catalogAndRebuildInputsPreserved": true
+      },
+      "databaseRetirement": {
+        "userApproved": true,
+        "report": {
+          "path": "data/upstream/source-refresh-20261026/integration/d1-publication-20261027.json",
+          "sha256": "5497aac6bf363a2650527544ceade05121c127057a62a35ce74b9eb78604b043",
+          "bytes": 2622
+        },
+        "deletedDatabase": {
+          "name": "motion-lab-1ecffae1040a",
+          "id": "3c5fe59a-0b2d-45f3-b4d4-062f3fd3e210",
+          "deleted": true,
+          "backupReceipt": "data/upstream/source-refresh-20261026/integration/d1-rollback-backup.json",
+          "backupSha256": "02925215a5bbc6c23ed3079da3d9199d20b07540a4e069f453fa3ace48e2ba05",
+          "backupHashRecheckedBeforeDeletion": true
+        },
+        "currentPriorAndUnrelatedDatabasesPreserved": true
+      },
+      "gitPushPerformed": false,
+      "redistributionScope": "437 new canonical stored assets (474 retained originals including37 consolidated variants),11 reference-only entries with independent CC0 concept previews,49 existing originals refreshed,1 broken reference removed. Full original licenses/dependencies are preserved; restricted original component code/media were not republished."
+    },
+    {
+      "verifiedAt": "2026-10-27T01:07:21.114498+00:00",
+      "workerVersionId": "7c57a560-8852-40b0-a3cb-fa7b01d6e962",
+      "catalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+      "verification": {
+        "http": {
+          "report": {
+            "path": "data/upstream/source-refresh-preview-review-20261027/live-http-check.json",
+            "sha256": "5ec8d87a77aec0a56966e30e25efd1f434d78e6fed18e2319df0bbf931a80475",
+            "bytes": 49282
+          },
+          "checks": 106,
+          "passed": true,
+          "changedCanonicalRecordsChecked": 36,
+          "legacyAliasesChecked": 3,
+          "searchResponsesMatchLocalExactly": true,
+          "privatePathsAndSecurityHeadersPassed": true
+        },
+        "browser": {
+          "version": 1,
+          "verifiedAt": "2026-10-27T01:01:30.951Z",
+          "url": "https://motion-lab.jtech-co.workers.dev",
+          "workerVersionId": "7c57a560-8852-40b0-a3cb-fa7b01d6e962",
+          "catalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+          "homeCounts": {
+            "motion": 4106,
+            "design": 8446,
+            "references": 866,
+            "total": 13418
+          },
+          "homePercentages": [
+            30.6,
+            62.9,
+            6.5
+          ],
+          "nativeDarkWindmillLargeAndLegible": true,
+          "gearedRatioCorrectedAndSingleDetailPlayback": true,
+          "galleryRemainedPausedDuringDetailPlayback": true,
+          "maximumConcurrentAssetMotions": 1,
+          "originalJsShownAsTextSha256": "e3bfc6b16433918c08ba7865be048ae8b5d4d873bf39fd59fe803c006d6f3f29",
+          "originalJsExecuted": false,
+          "language": "ko",
+          "performanceModePreserved": "저사양 모드. 고사양 모드로 변경",
+          "consoleErrors": [],
+          "ownQaTabClosed": true,
+          "userExistingTabUntouched": true,
+          "screenshot": "data/upstream/source-refresh-preview-review-20261027/live-corrected-mechanism.png",
+          "report": {
+            "path": "data/upstream/source-refresh-preview-review-20261027/live-ui-check.json",
+            "sha256": "36a5acb57f3fbf3be40cbf98c76b34dcac09d7cae09dad139e325809e1fa78f8",
+            "bytes": 1031
+          }
+        },
+        "database": {
+          "report": {
+            "path": "data/upstream/source-refresh-preview-review-20261027/d1-release.json",
+            "sha256": "5b19df5506330d11c33a69faf7807b0cd0789f39818d7e451964c6db5fe05432",
+            "bytes": 1095
+          },
+          "items": 13418,
+          "searchRows": 13418,
+          "aliases": 243,
+          "metadataMatchesLocal": true,
+          "quickCheck": "ok",
+          "guardTableRemoved": true,
+          "bytes": 79011840,
+          "updateMode": "guarded-reversible-in-place-delta",
+          "rollbackExecuted": false
+        },
+        "fullCatalog": {
+          "bytes": 145776632,
+          "sha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+          "streamBufferBytes": 1048576,
+          "headAndConditionalGetVerified": true
+        },
+        "previewReview": {
+          "path": "data/source-refresh-preview-verification.json",
+          "sha256": "819c820b4711b160b85ec10e1db3edc365e73e1f7fa50d7f6d10f84533eaac5b",
+          "bytes": 323338
+        },
+        "guardedDelta": {
+          "path": "data/upstream/source-refresh-preview-review-20261027/d1-delta-receipt.json",
+          "sha256": "db6b18dbcea7b5a29073e78094a7f479a42e0666aaf6741f7e90df9aaa8e2f03",
+          "bytes": 4907
+        },
+        "baselineBackup": {
+          "path": "data/upstream/source-refresh-preview-review-20261027/baseline-backup.json",
+          "sha256": "3b48c0c9025c68573c6290d19fa27782b6bb5aca47df2be903ffe374e5ed1641",
+          "bytes": 7203
+        },
+        "localCatalog": {
+          "path": "data/verification-report.json",
+          "sha256": "56a7aaeeded87350cc86e118990917a7990c16a92cb609b4a6967b30d1f1d24d",
+          "bytes": 2741
+        },
+        "stagingSafety": {
+          "manifestSha256": "8b38d4dfea81a63f22636a944436ec9cdeba9461b60fda595d130acd3323564b",
+          "counts": {
+            "sourceFiles": 1662,
+            "assetFiles": 1704,
+            "items": 13418,
+            "aliases": 243,
+            "bulkRoutes": 5,
+            "bulkParts": 44
+          },
+          "allOwnedPathsAndHashesVerified": true,
+          "privateEvidenceOrCredentialsPublished": false
+        },
+        "scope": "Requested437 asset cards plus37 retained variant originals and11 references; original host programs remain inert. Playback and semantic comparison scopes are explicit in the preview review."
+      },
+      "cleanup": {
+        "status": "complete",
+        "report": {
+          "path": "data/upstream/source-refresh-preview-review-20261027/release-cleanup.json",
+          "sha256": "56adce1dae0b1ce5ec1c8756dc43fbf1cf43eb718d8d414046cbac5ecb82e59c",
+          "bytes": 2955
+        },
+        "stagedBytesReclaimed": 1065166997,
+        "baselineWorkingSnapshotBytesReclaimed": 101826560,
+        "catalogAndRebuildInputsPreserved": true,
+        "privateArchiveIndex": "data/review-evidence-index.json",
+        "stageRemovedAfterSuccessfulLiveVerification": true
+      }
+    },
+    {
+      "version": 10,
+      "verifiedAt": "2026-10-28T07:20:47.000551+00:00",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "42a4dcfc-0e37-4fc5-9121-2d12f43fb499",
+        "wrangler": "4.154.0",
+        "databaseName": "motion-lab-d7d88b40bc46",
+        "databaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+        "databaseBytes": 79011840,
+        "databaseQuickCheck": "ok",
+        "databaseRestoreExecuted": false,
+        "stagedAssetFiles": 1702,
+        "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+        "generatedBulkSha256": "ba42490d1de20e8b85e95adff0cc0f6d3eb40a5f551cdc86a693e03b6ed75e06",
+        "sourceCommitBeforeDeployment": "1b52fd0a",
+        "sourceRefreshCommit": "caac8f627bd7a4513a48ede8fcd2a8f00b30e846",
+        "databaseUpdateMode": "none-static-only",
+        "databaseSeedCatalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+        "databaseDeltaApplied": false,
+        "dataCorrectionCommit": "f750190b",
+        "databaseQuickCheckCarriedForward": true,
+        "databaseQuickCheckVerifiedAt": "2026-10-27",
+        "lastCatalogDataCorrectionCommit": "f750190b"
+      },
+      "catalog": {
+        "total": 13418,
+        "motion": 4106,
+        "design": 8446,
+        "references": 866,
+        "storedAssets": 12552,
+        "sources": 281,
+        "aliases": 243,
+        "bytes": 145776632,
+        "sha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+        "updatedAt": "2026-10-27",
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        }
+      },
+      "fullRecordOriginalPath": ".review-evidence/deploy-refresh-20261103/previous-deployment-record.json",
+      "fullRecordSha256": "14343564bdc4ef936ad716a66654c3fb523fda86ae97e5dec838be86b27aaa26",
+      "resolution": "Current release cleanup indexes the original record through data/review-evidence-index.json."
+    },
+    {
+      "version": 11,
+      "verifiedAt": "2026-11-03T14:33:01.856529+00:00",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "03ba8e7b-c585-4310-bbcd-0095801648e5",
+        "sourceCommitBeforeDeployment": "eb566d12",
+        "databaseName": "motion-lab-c255ca7604cf",
+        "databaseId": "08ae87e5-4948-4ada-ad18-6a28ead63a8b",
+        "databaseBytes": 79351808,
+        "databaseQuickCheck": "ok",
+        "wrangler": "4.154.0",
+        "stagedAssetFiles": 1704,
+        "sqlSha256": "98db9bca36289979def229c9eef74f619c0a60e0fa06b3ee84c14276bb7f4351",
+        "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+        "generatedBulkSha256": "84864c1f03fe6bfe9b516f30557dc07bc249003a2a55a3a2b68d8ac5bae26297",
+        "databaseUpdateMode": "new-version-database-full-import",
+        "databaseSeedCatalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+        "existingDatabaseDeleted": false,
+        "existingDatabaseMutated": false,
+        "databaseDeltaApplied": false,
+        "siteDeploymentAttempts": 3,
+        "d1ImportAttempts": 2,
+        "transientConnectionFailures": "Initial D1 metadata GET and two Worker API requests failed before changing the live deployment; same verified commands subsequently succeeded. TLS and proxy protections remained enabled.",
+        "databaseRestoreExecuted": false,
+        "databaseQuickCheckVerifiedAt": "2026-11-03T14:33:01.856529+00:00",
+        "databaseQuickCheckCarriedForward": false
+      },
+      "catalog": {
+        "total": 13461,
+        "motion": 4141,
+        "design": 8454,
+        "references": 866,
+        "storedAssets": 12595,
+        "sources": 283,
+        "sourceUrls": 7378,
+        "aliases": 243,
+        "bytes": 146629215,
+        "sha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+        "updatedAt": "2026-11-03",
+        "originalIdentities": 13704,
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        }
+      },
+      "releaseReport": "data/cloudflare-release-20261103.json",
+      "exactPriorDeploymentRecordInLocalEvidenceArchive": ".review-evidence/preview-review-november-20261104.zip"
+    },
+    {
+      "version": 12,
+      "verifiedAt": "2026-11-03T16:01:04.586939+00:00",
+      "deployment": {
+        "worker": "motion-lab",
+        "versionId": "8780d218-4ce3-4742-9256-0f74a115e229",
+        "sourceCommitBeforeDeployment": "a5d08a51f7f6b7d1dcf3c85a593a09460f7372fc",
+        "databaseName": "motion-lab-87f90f9d7e4d",
+        "databaseId": "3c6c1068-f5ca-4053-8a89-d1da65b917a0",
+        "databaseBytes": 79400960,
+        "databaseQuickCheck": "ok",
+        "wrangler": "4.154.0",
+        "stagedAssetFiles": 1704,
+        "sqlSha256": "1689eec637a642ad08ff2c357c81f136e3265d098e08fc8e545a2cb4f1434eec",
+        "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+        "generatedBulkSha256": "b6cad9617d22c9c93bec232f982aac745b753d8e3b84df1588bb60b56d8317fe",
+        "databaseUpdateMode": "new-version-database-full-import",
+        "databaseSeedCatalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+        "existingDatabaseDeleted": false,
+        "existingDatabaseMutated": false,
+        "databaseDeltaApplied": false,
+        "siteDeploymentAttempts": 1,
+        "d1ImportAttempts": 2,
+        "transientConnectionFailures": "The first D1 command failed during API DNS resolution before import. The same verified command then succeeded. The first browser navigation also hit transient DNS failure; direct HTTPS retry succeeded. No network security settings were changed.",
+        "databaseRestoreExecuted": false,
+        "databaseQuickCheckVerifiedAt": "2026-11-03T16:01:04.586939+00:00",
+        "databaseQuickCheckCarriedForward": false
+      },
+      "catalog": {
+        "total": 13461,
+        "motion": 4141,
+        "design": 8454,
+        "references": 866,
+        "storedAssets": 12595,
+        "sources": 283,
+        "sourceUrls": 7378,
+        "aliases": 243,
+        "bytes": 146667836,
+        "sha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+        "updatedAt": "2026-11-04",
+        "originalIdentities": 13704,
+        "takayuReviewed": {
+          "sourceExamples": 782,
+          "mechanismStudies": 528,
+          "localPreviews": 528,
+          "sourceSpecificPreviews": 782,
+          "additionalMemberPreviews": 254,
+          "fullOriginalPlaybackVerified": true,
+          "originalPlaybackVerdicts": {
+            "pass": 735,
+            "fix": 47
+          },
+          "correctedPreviews": 47,
+          "classificationCorrections": 5,
+          "previousStaticReview": {
+            "beforeCorrectionVerdicts": {
+              "fix": 516,
+              "pass": 12
+            },
+            "classificationAndSummaryCorrectionRecords": 134
+          }
+        },
+        "takayuReviewCarriedForward": true
+      },
+      "releaseReport": "data/cloudflare-release-20261104.json",
+      "releaseReportSha256": "c224b82595e29db7228da58de299226d5abf0a2317a30cc95aa9af925fce1cd2"
+    }
+  ],
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/index.html#library",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "searchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?q=Pixelfx&limit=12",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "exampleItem": "https://motion-lab.jtech-co.workers.dev/api/items/refresh-20261103-gl-transitions-bloomdissolve"
+  },
+  "catalog": {
+    "total": 13461,
+    "motion": 4141,
+    "design": 8454,
+    "references": 866,
+    "storedAssets": 12595,
+    "sources": 283,
+    "sourceUrls": 7378,
+    "aliases": 243,
+    "bytes": 146667897,
+    "sha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+    "updatedAt": "2026-11-04",
+    "originalIdentities": 13704,
+    "takayuReviewed": {
+      "sourceExamples": 782,
+      "mechanismStudies": 528,
+      "localPreviews": 528,
+      "sourceSpecificPreviews": 782,
+      "additionalMemberPreviews": 254,
+      "fullOriginalPlaybackVerified": true,
+      "originalPlaybackVerdicts": {
+        "pass": 735,
+        "fix": 47
+      },
+      "correctedPreviews": 47,
+      "classificationCorrections": 5,
+      "previousStaticReview": {
+        "beforeCorrectionVerdicts": {
+          "fix": 516,
+          "pass": 12
+        },
+        "classificationAndSummaryCorrectionRecords": 134
+      }
+    },
+    "takayuReviewCarriedForward": true
+  },
+  "verification": {
+    "http": {
+      "allPassed": true,
+      "passed": 53,
+      "failed": 0,
+      "fullRecordComparisons": 12,
+      "searchComparisons": 12,
+      "fullCatalogDownloads": 1,
+      "catalogBytesAndSha256Exact": true,
+      "all13461OriginalSourcesAndRightsPreserved": true,
+      "report": "data/upstream/cloudflare-original-runtime-release-20261104/http-verification.json"
+    },
+    "browser": {
+      "main": true,
+      "library": true,
+      "libraryPaused": true,
+      "consoleWarningsAndErrors": 0,
+      "report": "data/upstream/cloudflare-original-runtime-release-20261104/ui-verification.json"
+    },
+    "preDeployment": {
+      "targetedPythonTestsPassed": 28,
+      "workerChecks": 24,
+      "fullCatalogAndSqliteValidation": true,
+      "fullSqlRestoreMatchesAll13461Records": true,
+      "fullFtsPostingsAliasesAndMetadataExact": true,
+      "report": "data/upstream/cloudflare-original-runtime-release-20261104/validation-results.json"
+    },
+    "originalRuntimeAudit": {
+      "report": "data/original-runtime-review-20261104.json",
+      "scopeCount": 12,
+      "nativeProgramsExecutedSuccessfully": 12,
+      "nativeOrAdapterVerificationComplete": 12,
+      "originalFullPresetVerified": 0,
+      "maximumConcurrentMotionScenes": 1,
+      "fullApplicationHostVerificationClaimed": false,
+      "corrections": {
+        "correctedRecords": 2,
+        "correctedPreviews": 1,
+        "bilingualSummaryCorrections": 1,
+        "classificationCorrections": 0,
+        "sourceCodeNoticesAndIdentitiesPreserved": true,
+        "canonicalCountChanged": false,
+        "dataAddedOrDeletedDuringAudit": 0,
+        "runtimeWorkerSourceChanged": false,
+        "changedItemFields": {
+          "refresh-20261103-kansei-distance-fog": [
+            ".sourceReview.preview.code"
+          ],
+          "refresh-20261103-shaders-jpeg-block-compute": [
+            ".analysis.evidence.summaryEN",
+            ".analysis.evidence.summaryKO",
+            ".description",
+            ".sourceReview.evidence.summaryEN",
+            ".sourceReview.evidence.summaryKO"
+          ]
+        },
+        "siteBrandLinksCorrected": 2,
+        "siteBrandLinkChanges": [
+          {
+            "path": "dist/index.html",
+            "beforeSha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+            "afterSha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+            "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+          },
+          {
+            "path": "dist/library.html",
+            "beforeSha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+            "afterSha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+            "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+          }
+        ]
+      }
+    }
+  },
+  "cleanup": {
+    "status": "complete",
+    "cleanedAt": "2026-11-03T18:38:49.417010+00:00",
+    "receipt": "data/original-runtime-cleanup-20261104.json",
+    "receiptSha256": "c169acab2e70026179d8bf41e8cfe2ed3913d775625aa226aae3f16e771049a6",
+    "archive": {
+      "path": ".review-evidence/remaining-runtime-review-20261104.zip",
+      "sha256": "ed8d199ef3189f47ff32224a32af5fb3ed5b596fae1cee05862ad1a2b2c14ec4",
+      "bytes": 5059844,
+      "manifestSha256": "e5f9663e084f32a2cbdbf276d7a079bca4c99da74311d4ca7ab0f8fc69757b80",
+      "memberRule": "objects/<sha256 first 2>/<sha256>",
+      "fileIndexColumns": [
+        "originalPath",
+        "sha256",
+        "bytes"
+      ],
+      "originalFileCount": 294,
+      "originalBytes": 14483926,
+      "uniqueObjects": 275,
+      "uniqueObjectBytes": 14176917,
+      "everyObjectReadBackAndSha256Verified": true,
+      "scope": {
+        "remainingOriginalRuntimeReview20261104": true,
+        "allPrivateAuditBytesRetained": true,
+        "stagingOwnershipManifestRetained": true,
+        "rawReproducibleAssetsAndSqlNotDuplicated": true,
+        "oneShotReviewAndCleanupHelpersRetired": true
+      }
+    },
+    "stageRemovedAfterSuccessfulPublication": true,
+    "stagedFilesRemoved": 1706,
+    "stagedBytesReclaimed": 1069925540,
+    "privateWorkingFilesRemoved": 294,
+    "privateWorkingBytesRemoved": 14483926,
+    "netReclaimedBytes": 1079365028,
+    "emptyWranglerDirectoryRemoved": true,
+    "currentSourcesNoticesCatalogSQLiteGeneratedWorkerMetadataAndDeploymentToolsPreserved": true,
+    "currentAndPreviousRemoteDatabasesPreserved": true,
+    "githubPushPerformed": false,
+    "additionalDeploymentNeeded": false,
+    "compiledPythonCacheFilesRemoved": 8,
+    "compiledPythonCacheBytesRemoved": 61396
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false,
+  "licensedStoredSourceUpdated": false,
+  "redistributionScope": "One existing fog mechanism preview and one existing JPEG bilingual summary corrected, plus two site brand anchors pointing explicitly to index.html. All 13,461 canonical source bodies, notices, identities and aliases are unchanged. The 12 private bounded native/adapter checks do not execute collected programs on the public site.",
+  "databaseRetirement": {
+    "performedInThisRelease": false,
+    "newDatabaseCreated": true,
+    "existingDatabaseDeleted": false,
+    "inPlaceCorrectionPerformed": false,
+    "priorLiveDatabasePreservedUnchanged": true
+  },
+  "olderIndependentRollback": {
+    "workerVersionId": "e261cac6-0b77-4f05-a7a1-46b52d6ff43b",
+    "databaseName": "motion-lab-c16e8474b7b8",
+    "databaseId": "099a6fe6-0bcb-44d2-b863-0d21500e7f0d",
+    "catalogSha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+    "catalogTotal": 12971,
+    "databasePreserved": true,
+    "presenceRecheckedAfterDeployment": false,
+    "reason": "Prior verified live catalog retained for rollback after source refresh.",
+    "verificationCarriedForwardFrom": "2026-10-28T07:20:47.000551+00:00"
+  },
+  "earlierGuardedRollback": {
+    "workerVersionId": "241b5d9e-e8d0-4b21-9769-2890951c425c",
+    "databaseName": "motion-lab-d7d88b40bc46",
+    "databaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+    "catalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+    "catalogTotal": 13418,
+    "databaseResourcePreserved": true,
+    "catalogSnapshotPreservedInPlace": false,
+    "guardedRollbackRequiredBeforeEarlierWorkerRollback": true,
+    "rollbackSqlSha256": "44610b29f06c0de1bb8a280de59baad28ad4fd9119e5ce4e056fab6af7bcd76c",
+    "rollbackArchive": ".review-evidence/source-refresh-preview-review-20261027.zip",
+    "fullRestoreBackup": ".review-evidence/source-refresh-baseline-d7d88b40bc46-20261027.zip",
+    "reason": "The same D1 resource now holds corrected records. Restoring the prior data catalog requires the verified guarded rollback SQL; its resource ID alone is not a data snapshot."
+  },
+  "releaseReport": "data/cloudflare-original-runtime-release-20261104.json",
+  "previewAndClassificationMetadataUpdated": false,
+  "previewAndSummaryMetadataUpdated": true,
+  "classificationMetadataUpdated": false,
+  "releaseReportSha256": "4b7594911825e01fc31e201e45fe47052af9c42afdbf599de4a108e25ff1c0d3"
+}

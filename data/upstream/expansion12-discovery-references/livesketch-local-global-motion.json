@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "researchId": "MSR-20261011-086",
+  "checkedAt": "2026-10-11",
+  "sourceUrl": "https://github.com/yael-vinker/live_sketch",
+  "primaryEvidenceUrls": [
+    "https://github.com/yael-vinker/live_sketch",
+    "https://livesketch.github.io/",
+    "https://arxiv.org/abs/2311.13608"
+  ],
+  "documentAccess": {
+    "researchId": "MSR-20261011-086",
+    "url": "https://github.com/yael-vinker/live_sketch",
+    "checkedAt": "2026-10-11",
+    "status": 200,
+    "finalUrl": "https://github.com/yael-vinker/live_sketch",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 300034,
+    "title": "GitHub - yael-vinker/live_sketch · GitHub",
+    "textCharacters": 7375,
+    "documentSha256": "21aeca0ca598b0c671783b036a3ff73c23d9e2f225d81792cb8be255dc370bcf",
+    "sourceSignals": [
+      "Apache",
+      "LICENSE",
+      "SVG",
+      "license"
+    ]
+  },
+  "licenseEvidence": {
+    "researchId": "MSR-20261011-086",
+    "repository": "yael-vinker/live_sketch",
+    "canonicalFullName": "yael-vinker/live_sketch",
+    "defaultBranch": "main",
+    "licenseSPDX": "Apache-2.0",
+    "licenseUrl": "https://github.com/yael-vinker/live_sketch/blob/main/LICENSE",
+    "licenseBlobSha": "a5d8f28dd6c7881119ae557e5e843e39981b8388",
+    "licenseFullCharacters": 11354
+  },
+  "independentlyWrittenFacts": [
+    "텍스트-영상 모델의 사전지식으로 벡터 스케치의 작은 국소 변형과 전역 affine 이동을 나누어 최적화하고 편집 가능한 스트로크 애니메이션을 만듭니다.",
+    "A text-to-video prior guides small local stroke deformations separately from global affine motion to produce an editable vector sketch animation.",
+    "기존 path morph 시간 보간과 달리 단일 sketch와 동작 설명에서 local/global 두 제어 공간을 최적화합니다. Dynamic Typography의 문자 의미/가독성 문제와는 입력과 제약이 다릅니다."
+  ],
+  "rightsBasis": "Motion Lab stores only independently written factual annotations, a source URL and independently authored CC0 diagram; no source HTML, screenshots, logos, media, fonts, model files, datasets or third-party implementation is redistributed. The diagram is not a substitute licensed copy of the referenced work. Actual repository code license confirmed: Apache-2.0; no code is copied under this reference record.",
+  "existingMechanismsCompared": [
+    "ref-vectormotion",
+    "ref-svgsketch",
+    "ref-moyo"
+  ],
+  "distinctCompositionKO": "기존 path morph 시간 보간과 달리 단일 sketch와 동작 설명에서 local/global 두 제어 공간을 최적화합니다. Dynamic Typography의 문자 의미/가독성 문제와는 입력과 제약이 다릅니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. No primary document content or source media retained."
+}

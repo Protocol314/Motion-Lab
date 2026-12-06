@@ -1,0 +1,27 @@
+{
+  "sourceId": "src-54e0fba28bb3",
+  "title": "Open Doodles",
+  "url": "https://opendoodles.s3-us-west-1.amazonaws.com/loving.svg",
+  "baselineOriginalRecords": 1,
+  "verifiedAt": "2026-10-26T11:21:32.060537+00:00",
+  "method": "sequential bounded HTTPS GET; source programs are never executed",
+  "status": "unchanged-verified",
+  "upstreamCodeExecuted": false,
+  "motionPlayback": false,
+  "robotsPolicy": {
+    "url": "https://opendoodles.s3-us-west-1.amazonaws.com/robots.txt",
+    "checkedAt": "2026-10-26T11:21:31.628677+00:00",
+    "httpStatus": 403,
+    "sha256": "eaa84d02341e8920d72d388827bb1f8fb7067685e87390188ef6891de284b794",
+    "allowed": false,
+    "basis": "Robots policy unavailable; browser review needed",
+    "reviewTextSha256": "eaa84d02341e8920d72d388827bb1f8fb7067685e87390188ef6891de284b794",
+    "artifact": ".cache/source-refresh-20261026/web-a/raw/robots-eaa84d02341e8920d72d388827bb1f8fb7067685e87390188ef6891de284b794.txt"
+  },
+  "error": "Static crawling not permitted or policy could not be checked; no page fetched",
+  "disposition": {
+    "scope": "actual SVG geometry/attributes after browser retrieval",
+    "decision": "Robots policy endpoint was unavailable; root opened the actual public static SVG. Current DOM SVG and stored original have an exactly equal normalized asset_fingerprint; whitespace/attribute order is not a new drawing.",
+    "newEligibleAssets": 0
+  }
+}

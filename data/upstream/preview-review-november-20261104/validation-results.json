@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-04",
+  "pythonUnitTests": {
+    "run": 276,
+    "passed": 274,
+    "skipped": 2,
+    "errors": 0,
+    "failures": 0,
+    "seconds": 86.722,
+    "environment": "Loopback/link tests rerun outside restricted sandbox; earlier sandbox run hit WinError10013, no product failures reproduced."
+  },
+  "node": {
+    "cloudflareWorkerChecks": 24,
+    "referenceUiModel": "passed",
+    "variantUiModel": "passed",
+    "previewPerformanceLifecycle": "passed",
+    "noBrowserMotionExecuted": true
+  },
+  "catalogVerification": {
+    "path": "data/verification-report.json",
+    "sha256": "eabbf6d71984646979f272e33dd68349385651aeefdb89f6a489ec28e7b1d3f9",
+    "passed": true
+  },
+  "catalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+  "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+  "securityBoundary": "Collected source remains inert in production; no new runtime/API/security configuration code introduced by preview-data corrections."
+}

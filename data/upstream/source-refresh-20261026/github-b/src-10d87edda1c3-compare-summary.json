@@ -1,0 +1,209 @@
+{
+  "sourceId": "src-10d87edda1c3",
+  "url": "https://api.github.com/repos/basmilius/meteocons/compare/0ccc40fcff96ac10e325b53d138fed27c4d18afa...70dfb1d6e30dc9e791cfb0e4c5b5e5e60e972aa0",
+  "ok": true,
+  "status": "diverged",
+  "aheadBy": 49,
+  "behindBy": 4,
+  "totalCommits": 49,
+  "comparisonFilesCount": 300,
+  "filesAreBounded": true,
+  "commits": [
+    {
+      "sha": "45da7a090a15dad89f48c6d7a2cd4b1ffe32eed2",
+      "message": "prepare for v3"
+    },
+    {
+      "sha": "0c7e6dd379b30195736f6f855f08b58b109fb93c",
+      "message": "prepare for v3"
+    },
+    {
+      "sha": "7ad7ee1e13203719f08bf1f1a1c30c8ef76751ca",
+      "message": "update copyright years in licenses"
+    },
+    {
+      "sha": "81ec408169d62fe32709d86e29b419c685e4aa88",
+      "message": "feat(figma): add retry logic and concurrency control for SVG downloads"
+    },
+    {
+      "sha": "51a6da4ab09cc0b38b3deba7eb85830a66a493fe",
+      "message": "update(repository): correct Git repository URLs in package.json files"
+    },
+    {
+      "sha": "a55ca7086fb853688071b45dda2a6cc11cdfd4d8",
+      "message": "update(docs): fix GitHub URL for Meteocons links in BaseLayout"
+    },
+    {
+      "sha": "5828f2354139217312916bec84f9c4d4eeba01e9",
+      "message": "feat(exporter): add solar and power animation configs and categories"
+    },
+    {
+      "sha": "cf6017309ef0bf5df2a3a182817072da7d4334c0",
+      "message": "feat(exporter): update animation configs and add syncMask handling in processor"
+    },
+    {
+      "sha": "ed684b68755ca3b24121ddfc916986a5ef145562",
+      "message": "feat(docs): add Lottie preview support to IconBrowser with toggle for SVG/Lottie modes"
+    },
+    {
+      "sha": "281378a09a6a5584c7ef9c02debcd549a9c5c1a1",
+      "message": "feat(exporter): refine animation delays and durations, add solar panel config, and optimize phase calculations"
+    },
+    {
+      "sha": "1378d3c7173d78f8cf8738a0145907627506832c",
+      "message": "feat(exporter): fix rendering issues by switching to subtract mask mode, update package.json with prepare script"
+    },
+    {
+      "sha": "0fde4ee2bfd06bdf4edfc45ceae968e4a023d9eb",
+      "message": "feat(exporter): add rect mask property animations, optimize phase calculation, and refine mask handling"
+    },
+    {
+      "sha": "0e60fec245dc3f1907a3cca26e6d0002b879156d",
+      "message": "update(docs): adjust nav logo size in BaseLayout from 32px to 42px"
+    },
+    {
+      "sha": "d1cc16a254519c9f432531d59d751c4cd272ae9d",
+      "message": "feat(docs): add CDN documentation and integration, update workflows for CDN deployment"
+    },
+    {
+      "sha": "cc58bb2b04ca49912cddb6f270efc971df599ba3",
+      "message": "chore(exporter): move animation definitions to project root."
+    },
+    {
+      "sha": "5f161b344515962ac87ac6cc40ba963015f80fd9",
+      "message": "chore(docs): remove VS Code settings files (extensions.json, launch.json) from the repository"
+    },
+    {
+      "sha": "c068ff0c8e925784b5b1b6b2b94e73b282db3624",
+      "message": "feat(docs): add CDN usage examples and link to CDN documentation in README"
+    },
+    {
+      "sha": "103bf001ac84143d6eff4616599bc460f4bf7315",
+      "message": "chore(package): rename \"prepare\" script to \"animate\" in package.json"
+    },
+    {
+      "sha": "c8006e22957138ef383f1f295986197943034f55",
+      "message": "feat(preview): improve URL syncing for styles, categories, and icons; add category sorting and navigation enhancements"
+    },
+    {
+      "sha": "1382011dbf0c6ee66d2261221b2a5979195ddcf0",
+      "message": "feat(exporter, preview, docs): support null separators in icon management for improved categorization and filtering"
+    },
+    {
+      "sha": "ad059a2f7dc579f71e450ce335f303ed42ece98a",
+      "message": "chore(exporter): reorder and clean up icon listings in categories.json"
+    },
+    {
+      "sha": "15a77bb0d94c1a4169514ff277afa45772d7cfe8",
+      "message": "feat(animations): add alert and motion configs for tornado, cyclone, hurricane, fire, and water"
+    },
+    {
+      "sha": "74e3fdbae2cfdfe3437b623e888326972ae97f44",
+      "message": "feat(exporter): add file watcher for live updates and refactor publishing pipeline"
+    },
+    {
+      "sha": "d2375401d5c4e1e350394fd79f4f5769fd7e4fce",
+      "message": "feat(exporter, preview, docs): add Figma-based incremental updates, improve error messages, and update translations and workflows"
+    },
+    {
+      "sha": "69f1bc3e054b755d8e78d0c0de1deaf523377ea9",
+      "message": "chore(preview): remove preview module, including scripts, styles, components, and composables"
+    },
+    {
+      "sha": "84b2595b40b5a9f97a21c31827d7a3a02a7cdf2c",
+      "message": "feat(docs): update asset paths and improve animation imports for local usage"
+    },
+    {
+      "sha": "b43099ca1aa444f365655a9aba33f9c432b9c14f",
+      "message": "feat(docs, exporter): enhance monochrome icon workflow with `currentColor` support, detailed usage examples, and automated SVG processing"
+    },
+    {
+      "sha": "60650b627be3f740f3ef49e7116afa768e8d8391",
+      "message": "feat(animations): adjust durations and transform values for smoother motion in alert and weather animations"
+    },
+    {
+      "sha": "61f37389c62fd1a6b7e1ee97e54c879676cf976a",
+      "message": "feat(docs): add link to bas.dev with SVG icon in BaseLayout navigation"
+    },
+    {
+      "sha": "26267cfd493792372f9326c585f6a24d381d01bc",
+      "message": "feat(docs, UI): improve responsive layouts and add mobile filter drawer with updated styles and interactions"
+    },
+    {
+      "sha": "2e8fefc0a516826e5b67a1d9144acb9c2c9a5b82",
+      "message": "feat(animations): simplify configs by replacing animation layers with `includes` property for fog, smoke, dust, and alert effects"
+    },
+    {
+      "sha": "799f75ad00fd4407ae0ce940872898a15471b487",
+      "message": "feat(exporter, docs): improve mask handling and transform merging for animations, update IconBrowser preview size to 256px"
+    },
+    {
+      "sha": "a642ed82730380c9491df6711067e50930508236",
+      "message": "refactor(animations, docs): remove unused animation layers, minor formatting improvements in IconBrowser component"
+    },
+    {
+      "sha": "2256c060b5c5f900892feb04dfcc87ca4946c3f2",
+      "message": "feat(docs): increase icon count to 500+, add `useIconBrowser` composable and grid component for improved filtering, and update SVG assets with enhanced designs"
+    },
+    {
+      "sha": "24efb62bba618594adf3d294114365dff2b0326d",
+      "message": "feat(docs, UI): enhance navigation styling with scroll-based transparency and amber highlighting, improve layout responsiveness"
+    },
+    {
+      "sha": "01e8f2d0db5ca2ea235157bd74e77343deefb39b",
+      "message": "refactor(docs, UI): update amber color palette for improved consistency and visual clarity across components and styles"
+    },
+    {
+      "sha": "398957351ba8e7a7e5f227e4033f2bb5a7315a28",
+      "message": "feat(docs, accessibility): add focus-visible styles and trap focus logic for improved keyboard accessibility across components"
+    },
+    {
+      "sha": "44e4138a88815c2d8123d02b7990418339e915d4",
+      "message": "refactor(docs): improve code examples for framework integrations and update asset imports for enhanced maintainability and accuracy across guides"
+    },
+    {
+      "sha": "679b423a65cd0c4114669126d712580feb5a5ed2",
+      "message": "feat(animations, exporter): refactor animation configs, consolidate layers into `includes`, update alert names, fix typos in properties, and reorder category icons"
+    },
+    {
+      "sha": "b57645311fbef1ba1f496be1e5908326ab777766",
+      "message": "refactor(animations): remove unused extreme weather animation configs to streamline assets and improve maintainability"
+    },
+    {
+      "sha": "22b1ae48bdfd064ddf0b97a1070a1ee60d813cb2",
+      "message": "refactor(animations): split pressure animations into a new config and simplify targets in cloud-up config"
+    },
+    {
+      "sha": "57dba0d9b56e7eefb50a769e91a5dce94bfd5162",
+      "message": "feat(animations, exporter): add volcano and waterspout animations with alert configurations and update categories file"
+    },
+    {
+      "sha": "1d821149b94a08f23c85e5042e8a61a3fcd82cf7",
+      "message": "feat(exporter, svg-static): add static SVG support with snapshot transforms, updates to manifests, docs, and workflows"
+    },
+    {
+      "sha": "84509facc5e48c87a43cb0137c19d2a9532b09c3",
+      "message": "feat(workflows): split Figma cache restoration into a new reusable workflow and update action references"
+    },
+    {
+      "sha": "e2330a01211cd1618a4224c15e24038f7d7efffd",
+      "message": "feat(exporter, svg): integrate SVGO optimization for static and animated SVGs to reduce file size while preserving animations, gradients, and structured IDs"
+    },
+    {
+      "sha": "c33ba7aef014999e429c3dfb48d1c42519abce87",
+      "message": "feat(docs, svg-static): update documentation to include static SVG package, installation guides, use cases, and CDN support"
+    },
+    {
+      "sha": "df07b12ce1b4717b21e7ff26b694d63d995d5933",
+      "message": "feat(docs, build): add `--manifest-only` flag to optimize icon build process, update cloud animation config, and refine IconBrowserDetail styles"
+    },
+    {
+      "sha": "8b7356b1c7324c74670ec09f4ce2775059793f04",
+      "message": "feat(workflows): update Figma cache handling to use last-modified timestamp for more accurate caching"
+    },
+    {
+      "sha": "70dfb1d6e30dc9e791cfb0e4c5b5e5e60e972aa0",
+      "message": "feat(workflows): update Figma cache handling to use last-modified timestamp for more accurate caching"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="./favicon.ico?v=3850bbceae1a1029" sizes="16x16 32x32 48x48">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1116">
+  <meta name="description" content="Browse Motion Lab data as a searchable, source-first repository. Inspect original code, attribution and license notices, or retrieve individual records through the read-only API.">
+  <meta property="og:site_name" content="Motion Lab">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Motion Lab / Data Repository">
+  <meta property="og:description" content="Explore motion and design data by category, inspect source and licenses, and retrieve only the records you need.">
+  <meta property="og:url" content="https://motion-lab.jtech-co.workers.dev/repository">
+  <meta property="og:image" content="https://motion-lab.jtech-co.workers.dev/dist/assets/og-site.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Motion Lab / Data Repository</title>
+  <link rel="stylesheet" href="./typography.css?v=71fd60ede2fac159">
+  <link rel="stylesheet" href="./repository.css?v=17181749ceb9b226">
+  <script src="./repository-highlight.js?v=5a07316a98d77b94" defer></script>
+  <script src="./repository.js?v=e5d086b511c3e703" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#repo-main">Skip to file browser</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"></span>Motion Lab</a>
+      <nav class="site-nav" aria-label="Motion Lab">
+        <a href="./library.html">Library</a>
+        <a class="active" href="./repository.html" aria-current="page">Repository</a>
+      </nav>
+      <a class="api-link" href="../api/search-index?limit=12">Search API <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="page-shell" id="repo-main" tabindex="-1" aria-labelledby="repo-title">
+    <header class="repo-heading">
+      <div class="repo-intro">
+        <div class="repo-title-row">
+          <h1 id="repo-title"><span class="repo-owner">Motion Lab</span> <span class="repo-divider" aria-hidden="true">/</span> Catalog</h1>
+          <span class="repo-visibility">Public · Read-only</span>
+        </div>
+        <p class="repo-description">Browse motion code, design assets, and reviewed references. Open a record to inspect its source and license.</p>
+      </div>
+      <p class="repo-meta"><strong id="total-count">—</strong> records<span id="catalog-updated" hidden></span></p>
+    </header>
+    <nav id="tree" class="collections-nav" aria-label="Repository collections"></nav>
+    <div class="toolbar">
+      <nav id="breadcrumbs" class="breadcrumbs" aria-label="Repository path"></nav>
+      <form id="search-form" class="repo-search" role="search">
+        <label class="sr-only" for="query">Search files</label>
+        <input id="query" name="q" type="search" maxlength="200" autocomplete="off" placeholder="Search files">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <section id="content" aria-label="Repository contents" aria-busy="false"></section>
+  </main>
+</body>
+</html>

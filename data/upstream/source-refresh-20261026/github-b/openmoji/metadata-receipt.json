@@ -1,0 +1,18 @@
+{
+  "originRevision": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+  "sourceUrl": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/aeb8bb3a59e2de39c754ac79180c8131c906acea/data/openmoji.csv",
+  "originGitBlobSha": "6e24672f9d99cc5eba0a838a1dd88f33888f9ed3",
+  "sourceBytes": 726106,
+  "sourceSha256": "c9d6aba2dd283b1ed311f5af69e9bddcf06f9369c392426c7c6d69d96703893d",
+  "officialCsvRows": 4565,
+  "selectionRows": 70,
+  "selection": {
+    "path": "data/upstream/source-refresh-20261026/github-b/openmoji/new-metadata.json",
+    "sha256": "10b1c05371caec3293977fb5c6eec28099e4a1737a6564d3a2c7550a75a19a5f"
+  },
+  "stableUpdateMetadata": {
+    "path": "data/upstream/source-refresh-20261026/github-b/openmoji/current-E1D3-metadata.json",
+    "sha256": "920b1bf065f22125af257c99ee4f3aff452b8e71d8ab963275a5a60dbd304c97"
+  },
+  "method": "Official CSV is the equivalent current metadata export; the connector rejected the2.2MB JSON file as oversized. CSV was acquired in full and verified against the official directory blob SHA before selecting all70 delta rows."
+}

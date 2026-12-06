@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "status": "verified",
+  "verifiedAt": "2026-11-03T14:33:01.856529+00:00",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "03ba8e7b-c585-4310-bbcd-0095801648e5",
+    "sourceCommitBeforeDeployment": "eb566d12",
+    "databaseName": "motion-lab-c255ca7604cf",
+    "databaseId": "08ae87e5-4948-4ada-ad18-6a28ead63a8b",
+    "databaseBytes": 79351808,
+    "databaseQuickCheck": "ok",
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1704,
+    "sqlSha256": "98db9bca36289979def229c9eef74f619c0a60e0fa06b3ee84c14276bb7f4351",
+    "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+    "generatedBulkSha256": "84864c1f03fe6bfe9b516f30557dc07bc249003a2a55a3a2b68d8ac5bae26297",
+    "databaseUpdateMode": "new-version-database-full-import",
+    "databaseSeedCatalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "databaseDeltaApplied": false,
+    "siteDeploymentAttempts": 3,
+    "d1ImportAttempts": 2,
+    "transientConnectionFailures": "Initial D1 metadata GET and two Worker API requests failed before changing the live deployment; same verified commands subsequently succeeded. TLS and proxy protections remained enabled.",
+    "databaseRestoreExecuted": false,
+    "databaseQuickCheckVerifiedAt": "2026-11-03T14:33:01.856529+00:00",
+    "databaseQuickCheckCarriedForward": false
+  },
+  "catalog": {
+    "total": 13461,
+    "motion": 4141,
+    "design": 8454,
+    "references": 866,
+    "storedAssets": 12595,
+    "sources": 283,
+    "sourceUrls": 7378,
+    "aliases": 243,
+    "bytes": 146629215,
+    "sha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+    "updatedAt": "2026-11-03",
+    "originalIdentities": 13704,
+    "takayuReviewed": {
+      "sourceExamples": 782,
+      "mechanismStudies": 528,
+      "localPreviews": 528,
+      "sourceSpecificPreviews": 782,
+      "additionalMemberPreviews": 254,
+      "fullOriginalPlaybackVerified": true,
+      "originalPlaybackVerdicts": {
+        "pass": 735,
+        "fix": 47
+      },
+      "correctedPreviews": 47,
+      "classificationCorrections": 5,
+      "previousStaticReview": {
+        "beforeCorrectionVerdicts": {
+          "fix": 516,
+          "pass": 12
+        },
+        "classificationAndSummaryCorrectionRecords": 134
+      }
+    }
+  },
+  "changes": {
+    "added": 43,
+    "updated": 13,
+    "addedIds": [
+      "refresh-20261103-kansei-distance-fog",
+      "refresh-20261103-kansei-screen-space-glass",
+      "refresh-20261103-kansei-particle-sdf-flow",
+      "refresh-20261103-magicui-dither-field",
+      "refresh-20261103-lucide-hot-air-balloon",
+      "refresh-20261103-lucide-ball-wave",
+      "refresh-20261103-lucide-boxes-linked",
+      "refresh-20261103-lucide-chart-bell-curve",
+      "refresh-20261103-tabler-beach-bag",
+      "refresh-20261103-tabler-book-clone",
+      "refresh-20261103-tabler-decagram",
+      "refresh-20261103-gl-transitions-accordion",
+      "refresh-20261103-gl-transitions-ascii",
+      "refresh-20261103-gl-transitions-bokehdissolve",
+      "refresh-20261103-gl-transitions-bloomdissolve",
+      "refresh-20261103-gl-transitions-brushwipe",
+      "refresh-20261103-gl-transitions-cylinderroll",
+      "refresh-20261103-gl-transitions-disintegrate",
+      "refresh-20261103-gl-transitions-filmstrip",
+      "refresh-20261103-gl-transitions-flamewipe",
+      "refresh-20261103-gl-transitions-gooeywipe",
+      "refresh-20261103-gl-transitions-halftone",
+      "refresh-20261103-gl-transitions-inkbleed",
+      "refresh-20261103-gl-transitions-lensflare",
+      "refresh-20261103-gl-transitions-lightrays",
+      "refresh-20261103-gl-transitions-lightstreaks",
+      "refresh-20261103-gl-transitions-papertear",
+      "refresh-20261103-gl-transitions-photodevelop",
+      "refresh-20261103-gl-transitions-pixelstretch",
+      "refresh-20261103-gl-transitions-puzzle",
+      "refresh-20261103-gl-transitions-smokedissolve",
+      "refresh-20261103-gl-transitions-splatterwipe",
+      "refresh-20261103-gl-transitions-tvturnoff",
+      "refresh-20261103-rikiya-20261027",
+      "refresh-20261103-rikiya-20261103",
+      "refresh-20261103-motion-fx-chrome-type",
+      "refresh-20261103-motion-fx-mural",
+      "refresh-20261103-framefields-swarm3d-pipeline",
+      "refresh-20261103-spektral-fragment",
+      "refresh-20261103-pixelfx-egg-hatch",
+      "refresh-20261103-pixelfx-chain-lightning",
+      "refresh-20261103-pixelfx-health-bar-hit",
+      "refresh-20261103-shaders-jpeg-block-compute"
+    ],
+    "updatedIds": [
+      "design-lucide-dollar-sign",
+      "design-lucide-georgian-lari",
+      "design-lucide-indian-rupee",
+      "design-lucide-japanese-yen",
+      "design-lucide-nepali-rupee",
+      "design-lucide-philippine-peso",
+      "design-lucide-pound-sterling",
+      "design-lucide-russian-ruble",
+      "design-lucide-saudi-riyal",
+      "design-lucide-swiss-franc",
+      "design-lucide-turkish-lira",
+      "refresh-20261026-framefields-focus-zoom",
+      "refresh-20261026-motion-fx-lab-clear-drink-sequence"
+    ],
+    "sourceReviewReport": "data/source-refresh-report-20261103.json"
+  },
+  "verification": {
+    "http": {
+      "path": "data/upstream/cloudflare-release-20261103/http-verification.json",
+      "bytes": 121364,
+      "sha256": "04446cfa32140c3e88c57ab736b4fed7e4f804295dbfbe93d50ee1b1a52e5dd6",
+      "checks": 142,
+      "passed": 142,
+      "failed": 0,
+      "newItemsCompared": 43,
+      "updatedItemsCompared": 13,
+      "fullCatalogueDownloads": 1,
+      "fullCatalogSha256Matches": true,
+      "initialDiagnosticsPreserved": true
+    },
+    "browser": {
+      "path": "data/upstream/cloudflare-release-20261103/browser-verification.json",
+      "bytes": 2083,
+      "sha256": "fbf4575c1669c4f9543bde4cf9c519a143f4b7fc921964ba9468f90237a55313",
+      "newPreviewSamples": 7,
+      "updatedSvgSamples": 1,
+      "maximumConcurrentMotionScenes": 1,
+      "consoleErrors": 0,
+      "scope": "Live rendering of seven new previews and one updated SVG; three independent concept animations were played sequentially. Original upstream programs were not executed."
+    },
+    "database": {
+      "path": "data/upstream/cloudflare-release-20261103/d1-verification.json",
+      "bytes": 191,
+      "sha256": "eaa9a41ba589fc9905877a3a2f6e69ee096a27e9a7b920ef97ceb2da4c483d42"
+    },
+    "stagingSafety": {
+      "path": "data/upstream/cloudflare-release-20261103/staging-preflight.json",
+      "bytes": 1209,
+      "sha256": "01937bd3c8de090e3da0a8a3300ef5c0719f97b2e260d32130d3cd16098c2f60"
+    },
+    "fullCatalog": {
+      "bytes": 146629215,
+      "sha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+      "streamedExactlyOnce": true,
+      "matchesLocal": true
+    },
+    "securityAudit": {
+      "path": "data/security-audit-20261028.json",
+      "carriedForwardVerifiedAt": "2026-10-28T07:20:47.000551+00:00",
+      "scope": "Existing runtime source and protections are unchanged. This data-only publication is not a new full security audit. Current staging/path and known-secret checks are recorded separately."
+    },
+    "sourceIngestionTests": {
+      "sourceCommit": "eb566d12",
+      "report": "data/source-refresh-report-20261103.json",
+      "pythonPassed": 274,
+      "pythonSkipped": 2,
+      "rerunForThisDeployment": false
+    },
+    "scope": "Production HTTP checks plus bounded live browser samples; no collected source execution or GitHub push."
+  },
+  "previousDeployment": {
+    "workerVersionId": "42a4dcfc-0e37-4fc5-9121-2d12f43fb499",
+    "databaseName": "motion-lab-d7d88b40bc46",
+    "databaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+    "catalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+    "catalogTotal": 13418,
+    "databaseResourcePreserved": true,
+    "catalogSnapshotPreservedInPlace": true,
+    "catalogSnapshotMatchesCurrentData": false,
+    "databaseRollbackNeeded": false,
+    "reason": "Previous Worker and its unchanged D1 remain a matched rollback pair. No old database was modified or deleted."
+  },
+  "rollback": {
+    "previousWorkerVersionId": "42a4dcfc-0e37-4fc5-9121-2d12f43fb499",
+    "previousDatabaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+    "previousCatalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+    "previousDatabaseUnchanged": true,
+    "dataRestoreRequiredForImmediateRollback": false,
+    "performed": false
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/index.html#library",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "searchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?q=Pixelfx&limit=12",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "exampleItem": "https://motion-lab.jtech-co.workers.dev/api/items/refresh-20261103-pixelfx-health-bar-hit"
+  },
+  "cleanup": {
+    "status": "complete",
+    "cleanedAt": "2026-11-03T14:39:13.131655+00:00",
+    "releaseCommit": "b92513b9",
+    "receipt": "data/upstream/cloudflare-release-20261103/retention.json",
+    "archive": {
+      "path": ".review-evidence/cloudflare-release-20261103.zip",
+      "bytes": 148264,
+      "sha256": "03c5a84f8626ec03f4ef398a61dc631e6125794446f40a49c401a42b761ed33f",
+      "manifestSha256": "2fd8d60d3a1ef3325dbc2ecf16414ec1462f973caa84192c65747bedde800125",
+      "originalFileCount": 12
+    },
+    "stageRemovedAfterSuccessfulPublication": true,
+    "stagedFilesRemoved": 1706,
+    "stagedBytesReclaimed": 1069748544,
+    "privateWorkingFilesRemoved": 15,
+    "privateWorkingBytesRemoved": 99874230,
+    "emptyWranglerDirectoryRemoved": true,
+    "emptyDirectoryGuardFollowUpCompleted": true,
+    "reproduciblePythonCacheFilesRemoved": 0,
+    "bytesReclaimedAfterEvidenceArchive": 1169474510,
+    "currentSourcesNoticesCatalogSQLiteGeneratedWorkerMetadataAndDeploymentToolsPreserved": true,
+    "currentAndPreviousRemoteDatabasesPreserved": true,
+    "githubPushPerformed": false,
+    "additionalDeploymentNeeded": false
+  },
+  "githubPushPerformed": false,
+  "originalCollectedProgramsExecuted": false,
+  "restrictedReferenceMediaRedistributed": false,
+  "localReleaseCommit": "b92513b9"
+}

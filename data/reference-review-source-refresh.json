@@ -1,0 +1,606 @@
+{
+  "version": 1,
+  "reviews": [
+    {
+      "id": "ref-refresh20261026-aceternity-compare-slider",
+      "sourceSha256": "bd086bae9b9e1a0fc52a164759e2f3da615ffbb5f26bdb44b44ed5ea9a4d6555",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "mask",
+        "slide",
+        "blur"
+      ],
+      "components": [
+        "image",
+        "stroke",
+        "mask",
+        "particles"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "이미지 비교 경계가 드래그 위치를 따라 휘며 색상 분리와 흐림이 나타나는 인터랙션입니다.",
+        "summaryEN": "Dragging the comparison boundary bends the split and adds RGB fringes and blur around the image edge.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "The existing Lucian day-night comparison uses a straight split; this study specifically records the curved, chromatic and blurred boundary."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/compare-slider-review.json",
+            "sha256": "51250662e6207ebae24b189d355c1dcf9abadf490d0e357ac591ae2499eef300",
+            "sourceUrl": "https://ui.aceternity.com/interactions/compare-slider"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Curved RGB comparison\"><defs><clipPath id=\"split\"><path d=\"M184,50 C218,88 148,131 180,183H332V50Z\"/></clipPath></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >CURVED RGB COMPARISON</text><rect x=\"28\" y=\"51\" width=\"304\" height=\"132\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"246.88\" cy=\"81.36\" r=\"14.52\" fill=\"#75ced4\" /><path d=\"M28,183 L125.28,95.88 L198.24,147.36 L256.0,117.0 L332,183Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M28,183 L164.8,134.16 L225.6,165.84 L332,140.76 L332,183Z\" fill=\"#76b5b5\" stroke=\"none\" /><g clip-path=\"url(#split)\"><rect x=\"28\" y=\"51\" width=\"304\" height=\"132\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"246.88\" cy=\"81.36\" r=\"14.52\" fill=\"#75ced4\" /><path d=\"M28,183 L125.28,95.88 L198.24,147.36 L256.0,117.0 L332,183Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M28,183 L164.8,134.16 L225.6,165.84 L332,140.76 L332,183Z\" fill=\"#76b5b5\" stroke=\"none\" /><path d=\"M174,51 C206,87 146,133 174,183\" fill=\"none\" stroke=\"#65e6ff\" stroke-width=\"4\" opacity=\".7\"/><path d=\"M181,51 C213,87 153,133 181,183\" fill=\"none\" stroke=\"#f29bdf\" stroke-width=\"4\" opacity=\".7\"/><path d=\"M188,51 C220,87 160,133 188,183\" fill=\"none\" stroke=\"#aaf3c8\" stroke-width=\"4\" opacity=\".7\"/></g><path d=\"M184,51 C218,88 148,131 180,183\" fill=\"none\" stroke=\"#edfaff\" stroke-width=\"2\"/><circle cx=\"183\" cy=\"118\" r=\"15\" fill=\"#e4f7fb\" /><text x=\"174\" y=\"123\" fill=\"#10222c\" font-size=\"10\" font-family=\"monospace\" >&lt; &gt;</text><text x=\"42\" y=\"72\" fill=\"#dce8ec\" font-size=\"11\" font-family=\"monospace\" >BEFORE</text><text x=\"269\" y=\"72\" fill=\"#dce8ec\" font-size=\"11\" font-family=\"monospace\" >AFTER</text><g><path d=\"M163,190h40m-40,0 6,-4m-6,4 6,4m34,-4 -6,-4m6,4 -6,4\" fill=\"none\" stroke=\"#59e3ef\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"-7 0;7 0;-7 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-gooey-waitlist",
+      "sourceSha256": "977dd326cbbf195825b3c6cd2f29c3ac9ea0d41d6355be7c4822970f3f1b3c7e",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "slide"
+      ],
+      "components": [
+        "shape",
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "대기 명단 버튼을 누르면 점성 연결을 가진 이메일 입력 영역과 전송 버튼으로 확장됩니다.",
+        "summaryEN": "A waitlist button opens into an email field and a separate submit area connected by a gooey shape.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "Existing gooey merging studies do not contain the button-to-email-field form transformation."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/gooey-waitlist-review.json",
+            "sha256": "3e478bc0cf2378d56b6d6dbca1a0b3726d92cc383ad7d16eda1269a2a83e2239",
+            "sourceUrl": "https://ui.aceternity.com/interactions/gooey-waitlist"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Gooey button to field\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >GOOEY BUTTON TO FIELD</text><rect x=\"100\" y=\"52\" width=\"160\" height=\"38\" fill=\"#59e3ef\" rx=\"19\" /><text x=\"118\" y=\"76\" fill=\"#10222c\" font-size=\"12\" font-family=\"monospace\" >Join the waitlist</text><path d=\"M179,99v23m-5,-6 5,6 5,-6\" fill=\"none\" stroke=\"#6c939f\" stroke-width=\"2\"/><rect x=\"53\" y=\"139\" width=\"220\" height=\"40\" fill=\"#122330\" rx=\"20\" stroke=\"#4a7a88\"/><text x=\"69\" y=\"164\" fill=\"#dce8ec\" font-size=\"12\" font-family=\"monospace\" >you@company.com</text><g opacity=\".7\"><path d=\"M263,146Q279,160 263,174H284Q271,160 284,146Z\" fill=\"#59e3ef\" stroke=\"none\" /><animate attributeName=\"opacity\" values=\".7;.25;.7\" dur=\"3.6s\" repeatCount=\"indefinite\" /></g><circle cx=\"291\" cy=\"159\" r=\"21\" fill=\"#59e3ef\" /><path d=\"M283,159h15m-6,-6 6,6 -6,6\" fill=\"none\" stroke=\"#10222c\" stroke-width=\"2\"/><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "Only opening the empty input state was exercised; no email was entered and no form was submitted or invalid-input shake tested."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-disintegrating-gallery",
+      "sourceSha256": "ce34159815b3cc997d9f2e9e133514415dea381b5fbec5fd87003577c146ef48",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "slide",
+        "mask"
+      ],
+      "components": [
+        "image",
+        "particles",
+        "grid",
+        "mask"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "medium",
+        "status": "source-reviewed",
+        "summaryKO": "가로 사진 띠의 가장자리에서 이미지가 작은 셀 조각으로 흩어지는 갤러리입니다.",
+        "summaryEN": "A horizontally arranged photo gallery breaks into small square fragments at its outer edges.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "Edge-localized image disintegration differs from whole-card clipping or ordinary carousel translation."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/disintegrating-gallery-review.json",
+            "sha256": "cb4263e03ec93230cad39ca0395c66e5dce2a4c0969c1c3ccf6bf53d7d6345a8",
+            "sourceUrl": "https://ui.aceternity.com/interactions/disintegrating-gallery"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Gallery edge disintegration\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >GALLERY EDGE DISINTEGRATION</text><rect x=\"26\" y=\"63\" width=\"92\" height=\"113\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"92.24\" cy=\"88.99000000000001\" r=\"12.43\" fill=\"#75ced4\" /><path d=\"M26,176 L55.44,101.42 L77.52000000000001,145.49 L95.0,119.5 L118,176Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M26,176 L67.4,134.19 L85.80000000000001,161.31 L118,139.84 L118,176Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"135\" y=\"63\" width=\"92\" height=\"113\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"201.24\" cy=\"88.99000000000001\" r=\"12.43\" fill=\"#75ced4\" /><path d=\"M135,176 L164.44,101.42 L186.52,145.49 L204.0,119.5 L227,176Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M135,176 L176.4,134.19 L194.8,161.31 L227,139.84 L227,176Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"244\" y=\"63\" width=\"92\" height=\"113\" fill=\"#214742\" rx=\"5\" /><circle cx=\"310.24\" cy=\"88.99000000000001\" r=\"12.43\" fill=\"#75ced4\" /><path d=\"M244,176 L273.44,101.42 L295.52,145.49 L313.0,119.5 L336,176Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M244,176 L285.4,134.19 L303.8,161.31 L336,139.84 L336,176Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"26\" y=\"63\" width=\"18\" height=\"113\" fill=\"#080e14\" rx=\"0\" /><rect x=\"318\" y=\"63\" width=\"18\" height=\"113\" fill=\"#080e14\" rx=\"0\" /><g><rect x=\"28\" y=\"67\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"33\" y=\"96\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -1;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"38\" y=\"125\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 0;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"43\" y=\"154\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 1;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"28\" y=\"78\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"33\" y=\"107\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -2;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"38\" y=\"136\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -1;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"43\" y=\"165\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 0;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"28\" y=\"89\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 1;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"33\" y=\"118\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 2;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"38\" y=\"147\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -2;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"43\" y=\"71\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -1;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"28\" y=\"100\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 0;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"33\" y=\"129\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 1;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"38\" y=\"158\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 2;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"43\" y=\"82\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -2;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"28\" y=\"111\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 -1;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"33\" y=\"140\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 0;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"38\" y=\"169\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 1;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"43\" y=\"93\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-7 2;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"313\" y=\"67\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"319\" y=\"96\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -1;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"325\" y=\"125\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 0;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"331\" y=\"154\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 1;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"313\" y=\"78\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"319\" y=\"107\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -2;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"325\" y=\"136\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -1;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"331\" y=\"165\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 0;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"313\" y=\"89\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 1;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"319\" y=\"118\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 2;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"325\" y=\"147\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -2;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"331\" y=\"71\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -1;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"313\" y=\"100\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 0;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"319\" y=\"129\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 1;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"325\" y=\"158\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 2;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"331\" y=\"82\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -2;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"313\" y=\"111\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 -1;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><g><rect x=\"319\" y=\"140\" width=\"6\" height=\"6\" fill=\"#b5dde0\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 0;0 0\" dur=\"3.2s\" repeatCount=\"indefinite\"/></g><g><rect x=\"325\" y=\"169\" width=\"4\" height=\"4\" fill=\"#33727a\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 1;0 0\" dur=\"3.4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"331\" y=\"93\" width=\"5\" height=\"5\" fill=\"#76b5b5\" rx=\"0\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;7 2;0 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><path d=\"M156,188h48m-48,0 7,-4m-7,4 7,4\" fill=\"none\" stroke=\"#59e3ef\" /><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "The original edge fragmentation was seen; the attempted manual gallery drag selected page text, so successful dragging is not asserted."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-infinite-card-grid",
+      "sourceSha256": "e012ccf4ebe79a7c46b5cfe122528780ee95b5374bd0bd67d949648758794484",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "scale"
+      ],
+      "components": [
+        "image",
+        "grid",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "medium",
+        "status": "source-reviewed",
+        "summaryKO": "사진 카드 평면을 이동하여 탐색하고 카드를 선택하면 상세 오버레이가 열리는 무한 그리드입니다.",
+        "summaryEN": "A pannable image-card plane opens a selected card into a detail overlay.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "An image-card detail overlay is coupled to spatial panning, rather than a generic infinite canvas or coordinate jump."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/infinite-card-grid-review.json",
+            "sha256": "c13342a8f3ea38c1e98a5ef5dc60bd068460855880ed143c20d30b450aceb984",
+            "sourceUrl": "https://ui.aceternity.com/interactions/infinite-card-grid"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Pan grid to selected detail\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >PAN GRID TO SELECTED DETAIL</text><g opacity=\".46\"><g><rect x=\"11\" y=\"49\" width=\"62\" height=\"38\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"55.64\" cy=\"57.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M11,87 L30.84,61.92 L45.720000000000006,76.74 L57.5,68.0 L73,87Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M11,87 L38.900000000000006,72.94 L51.300000000000004,82.06 L73,74.84 L73,87Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"83\" y=\"49\" width=\"62\" height=\"38\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"127.64\" cy=\"57.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M83,87 L102.84,61.92 L117.72,76.74 L129.5,68.0 L145,87Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M83,87 L110.9,72.94 L123.30000000000001,82.06 L145,74.84 L145,87Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"155\" y=\"49\" width=\"62\" height=\"38\" fill=\"#214742\" rx=\"5\" /><circle cx=\"199.64\" cy=\"57.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M155,87 L174.84,61.92 L189.72,76.74 L201.5,68.0 L217,87Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M155,87 L182.9,72.94 L195.3,82.06 L217,74.84 L217,87Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"227\" y=\"49\" width=\"62\" height=\"38\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"271.64\" cy=\"57.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M227,87 L246.84,61.92 L261.72,76.74 L273.5,68.0 L289,87Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M227,87 L254.9,72.94 L267.3,82.06 L289,74.84 L289,87Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"299\" y=\"49\" width=\"62\" height=\"38\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"343.64\" cy=\"57.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M299,87 L318.84,61.92 L333.72,76.74 L345.5,68.0 L361,87Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M299,87 L326.9,72.94 L339.3,82.06 L361,74.84 L361,87Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"11\" y=\"95\" width=\"62\" height=\"38\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"55.64\" cy=\"103.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M11,133 L30.84,107.92 L45.720000000000006,122.74 L57.5,114.0 L73,133Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M11,133 L38.900000000000006,118.94 L51.300000000000004,128.06 L73,120.84 L73,133Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"83\" y=\"95\" width=\"62\" height=\"38\" fill=\"#214742\" rx=\"5\" /><circle cx=\"127.64\" cy=\"103.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M83,133 L102.84,107.92 L117.72,122.74 L129.5,114.0 L145,133Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M83,133 L110.9,118.94 L123.30000000000001,128.06 L145,120.84 L145,133Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"155\" y=\"95\" width=\"62\" height=\"38\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"199.64\" cy=\"103.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M155,133 L174.84,107.92 L189.72,122.74 L201.5,114.0 L217,133Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M155,133 L182.9,118.94 L195.3,128.06 L217,120.84 L217,133Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"227\" y=\"95\" width=\"62\" height=\"38\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"271.64\" cy=\"103.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M227,133 L246.84,107.92 L261.72,122.74 L273.5,114.0 L289,133Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M227,133 L254.9,118.94 L267.3,128.06 L289,120.84 L289,133Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"299\" y=\"95\" width=\"62\" height=\"38\" fill=\"#214742\" rx=\"5\" /><circle cx=\"343.64\" cy=\"103.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M299,133 L318.84,107.92 L333.72,122.74 L345.5,114.0 L361,133Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M299,133 L326.9,118.94 L339.3,128.06 L361,120.84 L361,133Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"11\" y=\"141\" width=\"62\" height=\"38\" fill=\"#214742\" rx=\"5\" /><circle cx=\"55.64\" cy=\"149.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M11,179 L30.84,153.92000000000002 L45.720000000000006,168.74 L57.5,160.0 L73,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M11,179 L38.900000000000006,164.94 L51.300000000000004,174.06 L73,166.84 L73,179Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"83\" y=\"141\" width=\"62\" height=\"38\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"127.64\" cy=\"149.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M83,179 L102.84,153.92000000000002 L117.72,168.74 L129.5,160.0 L145,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M83,179 L110.9,164.94 L123.30000000000001,174.06 L145,166.84 L145,179Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"155\" y=\"141\" width=\"62\" height=\"38\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"199.64\" cy=\"149.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M155,179 L174.84,153.92000000000002 L189.72,168.74 L201.5,160.0 L217,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M155,179 L182.9,164.94 L195.3,174.06 L217,166.84 L217,179Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"227\" y=\"141\" width=\"62\" height=\"38\" fill=\"#214742\" rx=\"5\" /><circle cx=\"271.64\" cy=\"149.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M227,179 L246.84,153.92000000000002 L261.72,168.74 L273.5,160.0 L289,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M227,179 L254.9,164.94 L267.3,174.06 L289,166.84 L289,179Z\" fill=\"#76b5b5\" stroke=\"none\" /><rect x=\"299\" y=\"141\" width=\"62\" height=\"38\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"343.64\" cy=\"149.74\" r=\"4.18\" fill=\"#75ced4\" /><path d=\"M299,179 L318.84,153.92000000000002 L333.72,168.74 L345.5,160.0 L361,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M299,179 L326.9,164.94 L339.3,174.06 L361,166.84 L361,179Z\" fill=\"#76b5b5\" stroke=\"none\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-12 -6;0 0\" dur=\"5s\" repeatCount=\"indefinite\"/></g></g><rect x=\"104\" y=\"71\" width=\"159\" height=\"110\" fill=\"#0d1d29\" rx=\"9\" stroke=\"#6ee6ee\"/><rect x=\"114\" y=\"81\" width=\"139\" height=\"65\" fill=\"#214742\" rx=\"5\" /><circle cx=\"214.07999999999998\" cy=\"95.95\" r=\"7.15\" fill=\"#75ced4\" /><path d=\"M114,146 L158.48000000000002,103.1 L191.84,128.45 L218.25,113.5 L253,146Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M114,146 L176.55,121.95 L204.35000000000002,137.55 L253,125.2 L253,146Z\" fill=\"#76b5b5\" stroke=\"none\" /><text x=\"119\" y=\"165\" fill=\"#e1f4f5\" font-size=\"12\" font-family=\"monospace\" >SELECTED CARD</text><path d=\"M80,139Q86,104 104,100\" fill=\"none\" stroke=\"#59e3ef\" stroke-dasharray=\"3 4\"/><circle cx=\"247\" cy=\"84\" r=\"7\" fill=\"#e8f6f7\" /><text x=\"243\" y=\"88\" fill=\"#142b36\" font-size=\"11\" font-family=\"monospace\" >x</text><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "Panning and opening the detail dialog were exercised; the complete center flight and close-return path were not measured."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-hover-image-links",
+      "sourceSha256": "d7748bd5ecbda1f57fe688bcfa3b43fc7e4dc0819ff20ce4bc8ea0af215798c2",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "rotate",
+        "spring"
+      ],
+      "components": [
+        "text",
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "텍스트 링크에 포인터를 올리면 기울어진 이미지가 포인터 주변을 따라다니는 메뉴입니다.",
+        "summaryEN": "Hovering a text link reveals a tilted image that follows the pointer near the active row.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "A row-selected photographic follower is not a cursor-dot trail or a static hover thumbnail."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/hover-image-links-review.json",
+            "sha256": "00b18766114aec100ad034d3017a9ef8343eac1b81610b29620e06923a07821c",
+            "sourceUrl": "https://ui.aceternity.com/interactions/hover-image-links"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Hover link image follower\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >HOVER LINK IMAGE FOLLOWER</text><text x=\"38\" y=\"68\" fill=\"#59e3ef\" font-size=\"21\" font-family=\"monospace\" >Components</text><path d=\"M37,79H193\" fill=\"none\" stroke=\"#233944\" /><text x=\"38\" y=\"102\" fill=\"#b3c2cb\" font-size=\"21\" font-family=\"monospace\" >Pages</text><path d=\"M37,113H193\" fill=\"none\" stroke=\"#233944\" /><text x=\"38\" y=\"136\" fill=\"#b3c2cb\" font-size=\"21\" font-family=\"monospace\" >Sections</text><path d=\"M37,147H193\" fill=\"none\" stroke=\"#233944\" /><text x=\"38\" y=\"170\" fill=\"#b3c2cb\" font-size=\"21\" font-family=\"monospace\" >Templates</text><path d=\"M37,181H193\" fill=\"none\" stroke=\"#233944\" /><g><g transform=\"rotate(-10 269 110)\"><rect x=\"220\" y=\"70\" width=\"99\" height=\"80\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"291.28\" cy=\"88.4\" r=\"8.8\" fill=\"#75ced4\" /><path d=\"M220,150 L251.68,97.2 L275.44,128.4 L294.25,110.0 L319,150Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M220,150 L264.55,120.4 L284.35,139.6 L319,124.4 L319,150Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;4 -5;0 0\" dur=\"3s\" repeatCount=\"indefinite\"/></g><path d=\"M213,130l18,11 -9,3 -4,10Z\" fill=\"#effcfd\" stroke=\"#101e2a\" /><path d=\"M190,141Q204,129 210,127\" fill=\"none\" stroke=\"#59e3ef\" stroke-dasharray=\"3 4\"/><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-gravity-trail",
+      "sourceSha256": "5f67a92b87e521bde1615bd0452bd9b58f908961c1a1a6d73b33311d72a82f62",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "rotate",
+        "stagger"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터 경로에 생성된 여러 이미지가 회전한 채 중력 방향으로 떨어지는 트레일입니다.",
+        "summaryEN": "Pointer movement spawns tilted photos that fall downward along separate gravity trajectories.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "Existing Lucian 323 source 58fbfacb364f0754f0c1d3bd76a1d45708e1e8b382b18cad1246dca68ec9b254 spawns stationary rotated cards, then scales/fades with a 14px exit offset; it has no continuous gravity trajectory. The new source has ongoing downward fall."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/gravity-trail-review.json",
+            "sha256": "5368fd000d750a96292a77f5fd45b6aad2d1165de672fc0e8762290db1cbdc3a",
+            "sourceUrl": "https://ui.aceternity.com/interactions/gravity-trail"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Gravity dropped photo trail\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >GRAVITY DROPPED PHOTO TRAIL</text><path d=\"M42,62Q160,42 307,83\" fill=\"none\" stroke=\"#346270\" stroke-dasharray=\"4 5\"/><g><g><g transform=\"rotate(-16 71 91)\"><rect x=\"47\" y=\"68\" width=\"48\" height=\"46\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"81.56\" cy=\"78.58\" r=\"5.06\" fill=\"#75ced4\" /><path d=\"M47,114 L62.36,83.64 L73.88,101.58 L83.0,91.0 L95,114Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M47,114 L68.6,96.98 L78.2,108.02000000000001 L95,99.28 L95,114Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -8;0 8;0 8\" dur=\"4.8s\" repeatCount=\"indefinite\"/></g><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"4.8s\" repeatCount=\"indefinite\" keyTimes=\"0;.8;1\"/></g><path d=\"M71,55v-15m-4,10 4,5 4,-5\" fill=\"none\" stroke=\"#60919e\" /><g><g><g transform=\"rotate(11 143 105)\"><rect x=\"119\" y=\"82\" width=\"48\" height=\"46\" fill=\"#26384b\" rx=\"5\" /><circle cx=\"153.56\" cy=\"92.58\" r=\"5.06\" fill=\"#75ced4\" /><path d=\"M119,128 L134.36,97.64 L145.88,115.58 L155.0,105.0 L167,128Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M119,128 L140.6,110.98 L150.2,122.02000000000001 L167,113.28 L167,128Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -8;0 12;0 12\" dur=\"4.8s\" repeatCount=\"indefinite\"/></g><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"4.8s\" repeatCount=\"indefinite\" keyTimes=\"0;.8;1\"/></g><path d=\"M143,69v-15m-4,10 4,5 4,-5\" fill=\"none\" stroke=\"#60919e\" /><g><g><g transform=\"rotate(-8 216 127)\"><rect x=\"192\" y=\"104\" width=\"48\" height=\"46\" fill=\"#214742\" rx=\"5\" /><circle cx=\"226.56\" cy=\"114.58\" r=\"5.06\" fill=\"#75ced4\" /><path d=\"M192,150 L207.36,119.64 L218.88,137.57999999999998 L228.0,127.0 L240,150Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M192,150 L213.6,132.98 L223.2,144.02 L240,135.28 L240,150Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -8;0 16;0 16\" dur=\"4.8s\" repeatCount=\"indefinite\"/></g><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"4.8s\" repeatCount=\"indefinite\" keyTimes=\"0;.8;1\"/></g><path d=\"M216,91v-15m-4,10 4,5 4,-5\" fill=\"none\" stroke=\"#60919e\" /><g><g><g transform=\"rotate(19 284 148)\"><rect x=\"260\" y=\"125\" width=\"48\" height=\"46\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"294.56\" cy=\"135.58\" r=\"5.06\" fill=\"#75ced4\" /><path d=\"M260,171 L275.36,140.64 L286.88,158.57999999999998 L296.0,148.0 L308,171Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M260,171 L281.6,153.98 L291.2,165.02 L308,156.28 L308,171Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -8;0 20;0 20\" dur=\"4.8s\" repeatCount=\"indefinite\"/></g><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"4.8s\" repeatCount=\"indefinite\" keyTimes=\"0;.8;1\"/></g><path d=\"M284,112v-15m-4,10 4,5 4,-5\" fill=\"none\" stroke=\"#60919e\" /><text x=\"42\" y=\"187\" fill=\"#59e3ef\" font-size=\"11\" font-family=\"monospace\" >spawn along pointer / fall downward</text><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "Motion is downward gravity with card rotation; this sketch has no bounce or wall collision. Its illustrative loop fades before resetting rather than simulating the source physics."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-grid-zoom-image",
+      "sourceSha256": "85820507668d176702d014f4a0f44a8acbaf05fab3c031cb209b5a02f646f3fe",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "pixel"
+      ],
+      "components": [
+        "image",
+        "grid",
+        "mask"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "하나의 이미지가 셀별로 나뉘고 포인터 주변 셀의 확대와 위치가 따로 반응합니다.",
+        "summaryEN": "An image is divided into cells whose local magnification and offset respond independently near the pointer.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "This enlarges sampled image cells; a plain colored pixel-pointer trail does not use per-cell image magnification."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/grid-zoom-image-review.json",
+            "sha256": "f46adc90f00c84286473321667577b9cbea1025cc44ebea968c88f36b5131d6c",
+            "sourceUrl": "https://ui.aceternity.com/interactions/grid-zoom-image"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Per cell image magnification\"><defs><clipPath id=\"z00\"><rect x=\"34\" y=\"58\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z01\"><rect x=\"93\" y=\"58\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z02\"><rect x=\"152\" y=\"58\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z03\"><rect x=\"211\" y=\"58\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z04\"><rect x=\"270\" y=\"58\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z10\"><rect x=\"34\" y=\"99\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z11\"><rect x=\"93\" y=\"99\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z12\"><rect x=\"152\" y=\"99\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z13\"><rect x=\"211\" y=\"99\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z14\"><rect x=\"270\" y=\"99\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z20\"><rect x=\"34\" y=\"140\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z21\"><rect x=\"93\" y=\"140\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z22\"><rect x=\"152\" y=\"140\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z23\"><rect x=\"211\" y=\"140\" width=\"57\" height=\"39\"/></clipPath><clipPath id=\"z24\"><rect x=\"270\" y=\"140\" width=\"57\" height=\"39\"/></clipPath></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >PER CELL IMAGE MAGNIFICATION</text><g clip-path=\"url(#z00)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z01)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z02)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z03)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z04)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z10)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z11)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z12)\"><g transform=\"translate(181 119) scale(1.5) translate(-181 -119)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g></g><g clip-path=\"url(#z13)\"><g transform=\"translate(240 119) scale(1.5) translate(-240 -119)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g></g><g clip-path=\"url(#z14)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z20)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z21)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><g clip-path=\"url(#z22)\"><g transform=\"translate(181 160) scale(1.5) translate(-181 -160)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g></g><g clip-path=\"url(#z23)\"><g transform=\"translate(240 160) scale(1.5) translate(-240 -160)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g></g><g clip-path=\"url(#z24)\"><rect x=\"34\" y=\"58\" width=\"293\" height=\"121\" fill=\"#163b4b\" rx=\"5\" /><circle cx=\"244.95999999999998\" cy=\"85.83\" r=\"13.31\" fill=\"#75ced4\" /><path d=\"M34,179 L127.76,99.14 L198.08,146.32999999999998 L253.75,118.5 L327,179Z\" fill=\"#33727a\" stroke=\"none\" /><path d=\"M34,179 L165.85,134.23000000000002 L224.45000000000002,163.26999999999998 L327,140.28 L327,179Z\" fill=\"#76b5b5\" stroke=\"none\" /></g><circle cx=\"212\" cy=\"125\" r=\"26\" fill=\"none\" stroke=\"#63e9f4\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><path d=\"M210,121l18,12 -10,2 -3,10Z\" fill=\"#f6ffff\" stroke=\"#16323d\" /><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-image-particles",
+      "sourceSha256": "30d1cc1fcce3537621d5ba6c6aa93911e87acd5ec0705c0f9b5051ba3202f9ee",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "spring",
+        "slide"
+      ],
+      "components": [
+        "image",
+        "particles",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "사진을 이루는 색상 입자가 포인터 주변에서 밀려난 뒤 다시 이미지 형태로 정렬됩니다.",
+        "summaryEN": "Colored image particles move away from the pointer and settle back into the image arrangement.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "The source image is sampled into colored particles; prior phone assembly or repelled text glyphs use different represented geometry and interaction."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/image-particles-review.json",
+            "sha256": "7fe17428a6fa17c01b572f0705ddef1d81e96209a59be4bc357e9df2650defd1",
+            "sourceUrl": "https://ui.aceternity.com/interactions/image-particles"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Image dots repel and settle\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >IMAGE DOTS REPEL AND SETTLE</text><circle cx=\"44\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"68\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"80\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"92\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"104\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"116\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"128\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"140\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"152\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"164\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"176\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"188\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"200\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"212\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"224\" cy=\"55\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"236\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"248\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"260\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"272\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"284\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"296\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"308\" cy=\"55\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"44\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"68\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"80\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"92\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"104\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"116\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"128\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"140\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"152\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"164\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"176\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"188\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"200\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"212\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><g><circle cx=\"224\" cy=\"65\" r=\"2.4\" fill=\"#37536c\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"236\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"248\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"260\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"272\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"284\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"296\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"308\" cy=\"65\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"44\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"68\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"80\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"92\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"104\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"116\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"128\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"140\" cy=\"75\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"75\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"75\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"188\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"200\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><g><circle cx=\"212\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"224\" cy=\"75\" r=\"2.4\" fill=\"#37536c\" /><g><circle cx=\"236\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"248\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"260\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"272\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"284\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"296\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"308\" cy=\"75\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"44\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"68\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"80\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"92\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"104\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"116\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"188\" cy=\"85\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"200\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"212\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><g><circle cx=\"224\" cy=\"85\" r=\"2.4\" fill=\"#37536c\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"236\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><g><circle cx=\"248\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"260\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"272\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"284\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"296\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"308\" cy=\"85\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"44\" cy=\"95\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"95\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"68\" cy=\"95\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"80\" cy=\"95\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"92\" cy=\"95\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"104\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"188\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"200\" cy=\"95\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"205.0\" cy=\"81.0\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"225.8\" cy=\"77.2\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"243.8\" cy=\"83.9\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"248\" cy=\"95\" r=\"2.4\" fill=\"#4e6686\" /><g><circle cx=\"260\" cy=\"95\" r=\"2.4\" fill=\"#4e6686\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"272\" cy=\"95\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"284\" cy=\"95\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"296\" cy=\"95\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"308\" cy=\"95\" r=\"2.4\" fill=\"#4e6686\" /><circle cx=\"44\" cy=\"105\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"105\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"68\" cy=\"105\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"80\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"176\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"188\" cy=\"105\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"187.4\" cy=\"99.3\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"195.1\" cy=\"88.1\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"229.5\" cy=\"77.7\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"252.9\" cy=\"92.9\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"257.5\" cy=\"101.4\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"260\" cy=\"105\" r=\"2.4\" fill=\"#e0b9c8\" /><g><circle cx=\"272\" cy=\"105\" r=\"2.4\" fill=\"#e0b9c8\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"284\" cy=\"105\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"105\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"105\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"44\" cy=\"115\" r=\"2.4\" fill=\"#37536c\" /><circle cx=\"56\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"68\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"80\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"188\" cy=\"115\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"184.0\" cy=\"115.0\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"184.0\" cy=\"115.0\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"260.0\" cy=\"115.0\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"260.0\" cy=\"115.0\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"260.0\" cy=\"115.0\" r=\"2.4\" fill=\"#e0b9c8\" /><g><circle cx=\"260\" cy=\"115\" r=\"2.4\" fill=\"#e0b9c8\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"272\" cy=\"115\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"284\" cy=\"115\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"115\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"115\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"44\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"56\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"68\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"80\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"176\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"188\" cy=\"125\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"187.4\" cy=\"130.7\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"195.1\" cy=\"141.9\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"229.5\" cy=\"152.3\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"252.9\" cy=\"137.1\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"257.5\" cy=\"128.6\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"260\" cy=\"125\" r=\"2.4\" fill=\"#e0b9c8\" /><g><circle cx=\"272\" cy=\"125\" r=\"2.4\" fill=\"#e0b9c8\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"284\" cy=\"125\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"125\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"125\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"44\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"56\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"68\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"80\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"188\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"200\" cy=\"135\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"205.0\" cy=\"149.0\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"225.8\" cy=\"152.8\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"243.8\" cy=\"146.1\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"248\" cy=\"135\" r=\"2.4\" fill=\"#e0b9c8\" /><g><circle cx=\"260\" cy=\"135\" r=\"2.4\" fill=\"#e0b9c8\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"272\" cy=\"135\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"284\" cy=\"135\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"135\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"135\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"44\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"56\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"68\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"80\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"188\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"200\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"212\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"224\" cy=\"145\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"236\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><g><circle cx=\"248\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"260\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"272\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"284\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"145\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"44\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"56\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"68\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"80\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"188\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"200\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"212\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"224\" cy=\"155\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"236\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.25s\" repeatCount=\"indefinite\"/></g><circle cx=\"248\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"260\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"272\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"284\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"155\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"44\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"56\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"68\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"80\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"92\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"104\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"116\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"128\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"140\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"152\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"164\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"176\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"188\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"200\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><circle cx=\"212\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><g><circle cx=\"224\" cy=\"165\" r=\"2.4\" fill=\"#79c7cf\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;2 -2;0 0\" dur=\"3.5s\" repeatCount=\"indefinite\"/></g><circle cx=\"236\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"248\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"260\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"272\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"284\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"296\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"308\" cy=\"165\" r=\"2.4\" fill=\"#e0b9c8\" /><circle cx=\"222\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#b9f9fd\" stroke-dasharray=\"3 3\"/><path d=\"M219,110l17,11 -9,2 -4,9Z\" fill=\"#f5fcfd\" stroke=\"#1e3841\" /><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-matrix-trail",
+      "sourceSha256": "4a3bd97399b249fbd16f81d222eea96bfa401e5f3c86c1bf007a8707db71abef",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [
+        "text",
+        "fade",
+        "slide"
+      ],
+      "components": [
+        "text",
+        "stroke",
+        "grid",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "ambient"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "희미한 문자 필드와 가느다란 낙하선 위에서 포인터 경로의 글리프가 밝아진 뒤 잔상처럼 사라집니다.",
+        "summaryEN": "Thin falling lines cross a dim glyph field; characters brighten along the pointer path and fade back to the field.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-25",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "The interaction lights existing character cells along a pointer route; a scrolling dot-matrix marquee is a different trigger and composition."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/matrix-trail-review.json",
+            "sha256": "c44ebd32c80c13307fb2d2701a11ac7652f351b1bbb3653dd105323334c1456f",
+            "sourceUrl": "https://ui.aceternity.com/interactions/matrix-trail"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Pointer lit glyph trail over subtle falling matrix lines\"><defs><clipPath id=\"matrix-field-clip\"><rect x=\"18\" y=\"43\" width=\"324\" height=\"143\" /></clipPath></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><g clip-path=\"url(#matrix-field-clip)\" opacity=\".35\"><path d=\"M57,45v34\" fill=\"none\" stroke=\"#45747f\" stroke-width=\"1\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -36;0 145\" dur=\"3.8s\" begin=\"-0.5s\" repeatCount=\"indefinite\" /></path><path d=\"M118,45v34\" fill=\"none\" stroke=\"#45747f\" stroke-width=\"1\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -36;0 145\" dur=\"4.6s\" begin=\"-1.8s\" repeatCount=\"indefinite\" /></path><path d=\"M247,45v34\" fill=\"none\" stroke=\"#45747f\" stroke-width=\"1\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -36;0 145\" dur=\"4.1s\" begin=\"-2.6s\" repeatCount=\"indefinite\" /></path><path d=\"M306,45v34\" fill=\"none\" stroke=\"#45747f\" stroke-width=\"1\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -36;0 145\" dur=\"5.2s\" begin=\"-3.9s\" repeatCount=\"indefinite\" /></path></g><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\">POINTER LIT MATRIX CHARACTERS</text><text x=\"23\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"46\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><g opacity=\"1\"><text x=\"69\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.80s\" repeatCount=\"indefinite\" /></text></g><text x=\"92\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"115\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"138\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"161\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"184\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"207\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"230\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"253\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"276\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"299\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"322\" y=\"57\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"23\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"46\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><g opacity=\"1\"><text x=\"69\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.69s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"92\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.58s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"115\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.47s\" repeatCount=\"indefinite\" /></text></g><text x=\"138\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"161\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"184\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"207\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"230\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"253\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"276\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"299\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"322\" y=\"74\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"23\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"46\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"69\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><g opacity=\"1\"><text x=\"92\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.36s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"115\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.25s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"138\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.14s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"161\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-4.03s\" repeatCount=\"indefinite\" /></text></g><text x=\"184\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"207\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"230\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"253\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"276\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"299\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"322\" y=\"91\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"23\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"46\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"69\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"92\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"115\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"138\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><g opacity=\"1\"><text x=\"161\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.92s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"184\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.81s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"207\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.70s\" repeatCount=\"indefinite\" /></text></g><text x=\"230\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"253\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"276\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"299\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"322\" y=\"108\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"23\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"46\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"69\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"92\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"115\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"138\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"161\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"184\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><g opacity=\"1\"><text x=\"207\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.59s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"230\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.48s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"253\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.37s\" repeatCount=\"indefinite\" /></text></g><text x=\"276\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"299\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"322\" y=\"125\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"23\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"46\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"69\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"92\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"115\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"138\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"161\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"184\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"207\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"230\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><g opacity=\"1\"><text x=\"253\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.26s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"276\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.15s\" repeatCount=\"indefinite\" /></text></g><g opacity=\"1\"><text x=\"299\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-3.04s\" repeatCount=\"indefinite\" /></text></g><text x=\"322\" y=\"142\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"23\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"46\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"69\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"92\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"115\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"138\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"161\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"184\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"207\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"230\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"253\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"276\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><g opacity=\"1\"><text x=\"299\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#<animate attributeName=\"fill\" values=\"#28434b;#59e3ef;#28434b;#28434b\" keyTimes=\"0;.08;.5;1\" dur=\"4.8s\" begin=\"-2.93s\" repeatCount=\"indefinite\" /></text></g><text x=\"322\" y=\"159\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"23\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"46\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"69\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"92\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"115\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"138\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><text x=\"161\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">1</text><text x=\"184\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">#</text><text x=\"207\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">L</text><text x=\"230\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">+</text><text x=\"253\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">*</text><text x=\"276\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">0</text><text x=\"299\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">x</text><text x=\"322\" y=\"176\" fill=\"#28434b\" font-size=\"12\" font-family=\"monospace\">M</text><path d=\"M283,139l15,12 -8,1 -3,9Z\" fill=\"#eafcfd\" stroke=\"#18313b\" /><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\">INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "A scripted sample path lights glyphs in sequence while thin background lines descend; the trail fades back to the dim field. This concept loop does not track the real pointer or reproduce the original timing."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-liquid-glass",
+      "sourceSha256": "9c10bd49b3b45fed84ba0ff44103183a625ada8d3dc3b2c201335c1e1e4d0beb",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "blur",
+        "mask"
+      ],
+      "components": [
+        "shape",
+        "text",
+        "stroke",
+        "layer",
+        "mask"
+      ],
+      "useCases": [
+        "reference",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "드래그하는 원형 유리 렌즈가 뒤의 글자와 선을 확대·굴절시키고 테두리에 색상 분리를 만듭니다.",
+        "summaryEN": "A draggable circular glass lens magnifies and refracts background text and lines, with chromatic edge fringes.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-20",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "A background-sampling lens is distinct from static glassmorphism CSS cards; no separate App Chrome or Hero card is added."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/liquid-glass-review.json",
+            "sha256": "27172e67c7d207b7a0475367bb6af2516ad342b1e058394f822f1c8ca917e471",
+            "sourceUrl": "https://ui.aceternity.com/components/liquid-glass"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Draggable refracting glass lens\"><defs><clipPath id=\"lens\"><circle cx=\"229\" cy=\"113\" r=\"56\"/></clipPath></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >DRAGGABLE REFRACTING GLASS LENS</text><path d=\"M25,52H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,69H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,86H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,103H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,120H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,137H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,154H334\" fill=\"none\" stroke=\"#22454f\" /><path d=\"M25,171H334\" fill=\"none\" stroke=\"#22454f\" /><text x=\"45\" y=\"117\" fill=\"#b3c3cf\" font-size=\"25\" font-family=\"monospace\" >BEND THE LIGHT</text><circle cx=\"229\" cy=\"113\" r=\"59\" fill=\"#102f3c\" stroke=\"#71cde0\" stroke-width=\"1.5\" opacity=\".8\"/><g clip-path=\"url(#lens)\"><path d=\"M167,52Q230,63 292,52\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,69Q230,80 292,69\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,86Q230,97 292,86\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,103Q230,114 292,103\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,120Q230,131 292,120\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,137Q230,148 292,137\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,154Q230,165 292,154\" fill=\"none\" stroke=\"#49899a\" /><path d=\"M167,171Q230,182 292,171\" fill=\"none\" stroke=\"#49899a\" /><text x=\"19\" y=\"122\" fill=\"#f1fbff\" font-size=\"33\" font-family=\"monospace\" >BEND THE LIGHT</text></g><circle cx=\"227\" cy=\"113\" r=\"56\" fill=\"none\" stroke=\"#78ebf1\" opacity=\".7\"/><path d=\"M187,73A56,56 0 0 1 270,78\" fill=\"none\" stroke=\"#dda2ff\" stroke-width=\"3\" opacity=\".75\"/><path d=\"M187,153A56,56 0 0 0 270,148\" fill=\"none\" stroke=\"#77ffe7\" stroke-width=\"3\" opacity=\".75\"/><g><path d=\"M199,184h58m-58,0 7,-4m-7,4 7,4m44,-4 -7,-4m7,4 -7,4\" fill=\"none\" stroke=\"#59e3ef\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"-3 0;3 0;-3 0\" dur=\"3.6s\" repeatCount=\"indefinite\"/></g><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "Only the circular lens was played. The drawing shows vector magnification and edge fringes; it does not sample the DOM or perform true optical refraction."
+        ]
+      }
+    },
+    {
+      "id": "ref-refresh20261026-aceternity-background-cubes-grid",
+      "sourceSha256": "048a87e227935d8c8dd7b8c416ca1927a33ce3145abdde7503f2e5f25a519755",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [
+        "wave",
+        "stagger"
+      ],
+      "components": [
+        "shape",
+        "grid",
+        "layer"
+      ],
+      "useCases": [
+        "reference",
+        "ambient"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "세 면이 보이는 입방 타일 격자에서 일부 셀이 위로 솟고 포인터 주변의 높이가 반응합니다.",
+        "summaryEN": "An isometric field of three-faced cube tiles raises selected regions and responds around the pointer.",
+        "signals": [
+          "public-original-demo-reviewed",
+          "released:2026-10-15",
+          "max-concurrent-asset-scenes:1",
+          "original-source-and-media-not-redistributed",
+          "This reference records elevation of extruded isometric tiles, not a flat grid, color-only pattern or perspective variant."
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/source-refresh-20261026/web-a/aceternity/background-cubes-grid-review.json",
+            "sha256": "cad24eca746cab8ed64fbbac58d50ae9c3549997ed5d679bf15e6e1e12f146db",
+            "sourceUrl": "https://ui.aceternity.com/components/background-cubes-grid"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "illustration",
+        "language": "svg",
+        "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\" role=\"img\" aria-label=\"Isometric cube elevation field\"><defs></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#080e14\" rx=\"12\" /><text x=\"18\" y=\"36\" fill=\"#59e3ef\" font-size=\"12\" font-family=\"monospace\" >ISOMETRIC CUBE ELEVATION FIELD</text><g><path d=\"M83,37l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M83,37l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M99,43l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M108,52l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M108,52l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M124,58l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M133,59l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M133,59l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M149,65l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M158,66l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M158,66l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M174,72l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M183,73l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M183,73l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M199,79l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M208,80l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M208,80l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M224,86l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M233,87l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M233,87l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M249,93l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M71,61l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M71,61l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M87,67l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M96,68l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M96,68l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M112,74l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><g><path d=\"M121,67l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M121,67l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M137,73l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M146,74l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M146,74l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M162,80l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M171,81l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M171,81l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M187,87l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M196,96l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M196,96l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M212,102l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M221,103l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M221,103l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M237,109l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M59,77l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M59,77l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M75,83l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M84,84l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M84,84l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M100,90l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><g><path d=\"M109,83l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M109,83l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M125,89l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M134,90l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M134,90l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M150,96l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M159,97l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M159,97l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M175,103l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M184,112l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M184,112l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M200,118l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><g><path d=\"M209,111l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M209,111l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M225,117l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M47,93l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M47,93l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M63,99l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M72,100l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M72,100l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M88,106l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><g><path d=\"M97,99l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M97,99l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M113,105l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M122,106l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M122,106l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M138,112l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M147,113l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M147,113l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M163,119l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><g><path d=\"M172,120l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M172,120l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M188,126l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M197,135l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M197,135l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M213,141l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M35,109l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M35,109l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M51,115l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M60,116l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M60,116l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M76,122l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M85,123l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M85,123l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M101,129l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M110,130l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M110,130l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M126,136l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><g><path d=\"M135,129l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M135,129l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M151,135l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M160,144l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M160,144l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M176,150l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M185,151l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M185,151l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M201,157l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M23,125l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M23,125l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M39,131l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M48,132l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M48,132l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M64,138l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M73,139l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M73,139l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M89,145l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><g><path d=\"M98,138l16,-6 16,6 -16,6Z\" fill=\"#58c1cd\" stroke=\"#081621\" /><path d=\"M98,138l16,6v20l-16,-6Z\" fill=\"#256473\" stroke=\"#081621\" /><path d=\"M114,144l16,-6v20l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -3;0 0\" dur=\"4.2s\" repeatCount=\"indefinite\"/></g><path d=\"M123,153l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M123,153l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M139,159l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M148,160l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M148,160l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M164,166l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><path d=\"M173,167l16,-6 16,6 -16,6Z\" fill=\"#284c5c\" stroke=\"#081621\" /><path d=\"M173,167l16,6v12l-16,-6Z\" fill=\"#193541\" stroke=\"#081621\" /><path d=\"M189,173l16,-6v12l-16,6Z\" fill=\"#173f50\" stroke=\"#081621\" /><circle cx=\"192\" cy=\"102\" r=\"25\" fill=\"none\" stroke=\"#b1f5fa\" stroke-dasharray=\"3 4\" opacity=\".8\"/><text x=\"42\" y=\"187\" fill=\"#59e3ef\" font-size=\"11\" font-family=\"monospace\" >pointer region lifts neighboring cubes</text><text x=\"18\" y=\"207\" fill=\"#8399a6\" font-size=\"10\" font-family=\"monospace\" >INDEPENDENT MECHANISM STUDY</text></svg>",
+        "license": "CC0-1.0",
+        "attribution": "Motion Lab",
+        "notice": "Independently authored Motion Lab vector mechanism illustration, dedicated to the public domain under CC0-1.0. It contains no Aceternity source code, photographs, logos or copied media.",
+        "limitations": [
+          "Independent vector mechanism study, not a reproduction of the original component, photography, code or measured timing.",
+          "The local SVG loop illustrates the interaction stages automatically; it does not implement the original pointer interaction or GPU renderer.",
+          "Only the base isometric example was played. The reduced vector field does not recreate the original 44 by 44 cube renderer or its perspective variant."
+        ]
+      }
+    }
+  ]
+}

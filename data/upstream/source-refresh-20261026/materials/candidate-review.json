@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "method": "Reuse only SHA-bound feature data. Check all new-to-existing coarse/colour-independent D4 hashes, then normalized positional correlation over D4 orientations and periodic shifts. Inspect every new-to-new structural pair. No automatic deletion/admission.",
+  "coverage": {
+    "baselineImages": 1274,
+    "newImages": 26,
+    "oldToOldComparisons": 0,
+    "newToExistingPairs": 33124,
+    "newToNewPairs": 325,
+    "baselineFileHashesVerified": 1274,
+    "structurePairs": 1195,
+    "coarseReasons": {
+      "texture-statistics": 57,
+      "low-contrast-surface-family": 813
+    }
+  },
+  "confirmedPixelNearPairs": 0,
+  "originalsRetained": 26,
+  "canonicalNewMaterialCards": 18,
+  "aliases": 8,
+  "decisions": [
+    {
+      "id": "refresh-20261026-material-polyhaven-gravel-embedded-concrete-02",
+      "sourceUrl": "https://polyhaven.com/a/gravel_embedded_concrete_02",
+      "sourceSha256": "d90580bd8b4370826a65c23a69a4b257e214490426aa5f11eeffb805109d0e46",
+      "displaySha256": "c6a0a4fa72c10e99f5ba5ab93e484e72c34f1ec128daffe28738f9708c430482",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-polyhaven-raw-wooden-floor-01",
+      "sourceUrl": "https://polyhaven.com/a/raw_wooden_floor_01",
+      "sourceSha256": "178c135596828bec6f3f8e531f6cb7994ff3ade2a2cc128da9c066e19e08ef15",
+      "displaySha256": "5af2c0d5646a116fd188af7266383c96c4ea10ff48480e093accb14ea82aaa6d",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks106a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks106A",
+      "sourceSha256": "ff1aff5355db979438f01e7565277f0ef03c2a037da12e9fa2932ddc7682d4e7",
+      "displaySha256": "2834be5d024d8db839c665e4f188e318fea15bf62cff92cdfbc0d94866b2056f",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-106",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks106b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks106B",
+      "sourceSha256": "b2e025a8b456cda039919e8630ee9b64f96d9e3a188e8cd8f0cc11a31f35cfb0",
+      "displaySha256": "44f199adc61cbdea042015422cbfdc6457edaac00dca7e0aae040c6e9b02d27b",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-106",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks107a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks107A",
+      "sourceSha256": "d08a18ac87deb52a6fa4c7e687795e384f9672dba73e9b88d415935d44c7b3fc",
+      "displaySha256": "d7749f6e54d3b52e32459b3f485a773224781fb6d11075ff0623f6bd82998c86",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-107",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks107b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks107B",
+      "sourceSha256": "1b739dfa838541b72a0f2e4aad548700c58e369ed1909f74743ccc32d9134aab",
+      "displaySha256": "d098d89acc911993380c5d00e618b0ae753f3d35d0e421da00f3d4bbe744ee14",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-107",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks108a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks108A",
+      "sourceSha256": "f7b60cea9d10fa1fab9ff8b94904de690c0e1b2293465d56027f7c1f27cb0810",
+      "displaySha256": "4cd612a19b4bb8bcca5d8a46bed66050a2d6979ca24d649c99696355cbe77337",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-108",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks108b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks108B",
+      "sourceSha256": "f96bebb3da4ad7bafe1ef398ba5a74810e479d245b213cc58a43822f92ecb983",
+      "displaySha256": "51dad912dea4206410db41a859c95ccdf786a3f3b7f71386e5aecca6ef658824",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-108",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks109a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks109A",
+      "sourceSha256": "6817d6e7129aab209a768fe6e88aac00ba5ccc0270b87c256b9148e461d69081",
+      "displaySha256": "ba24856798ffe88aced41dfd3eff48f80ca7e6e54ec363b5f906bdba819baa51",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-109",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks109b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks109B",
+      "sourceSha256": "fa88bbeda22bcb4c35643bfd9c204edf83954638ed925cb4767ce43fcfdbd325",
+      "displaySha256": "0d0bdef21c20ce38f92622a02fe8c44122dffb271fedeba5a2104f721f15a7c4",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-109",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks110a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks110A",
+      "sourceSha256": "2ce2889e101fa20df5a43283ca069215f290522c656956cca21f8a1dbb173418",
+      "displaySha256": "1e70129d2f912928579c8972d4e63806c942879ec351bee0d2b7b61c2ca74de1",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-110",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks110b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks110B",
+      "sourceSha256": "6fcd9e0585abf92a092e1b14000e71135dd78a3f153adca0bc7bca39b85eaf37",
+      "displaySha256": "1bbd4c70eafce91111b7309817843058a7487f59b850acf3bf867ee3363ab5dd",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-110",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks111a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks111A",
+      "sourceSha256": "4b76f68500529eaa0afa694c7d4f4a45280b81831b97d6f97bc362a200580925",
+      "displaySha256": "aeefe023a87d285d6cbb8653e6ba1e5b700aac99a4151eccccf731e537445973",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-111",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks111b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks111B",
+      "sourceSha256": "f94a64290bc973181e03455723b9bf92ff2b025d1cb0617730f3043556275d3c",
+      "displaySha256": "a52279abe22a88e9acf91b68101e3670ffe0a0b7dfb1298b405113542464173c",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-111",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks112a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks112A",
+      "sourceSha256": "5c54cd35badb20c2471d8b209dcdd1211cc4679ae43211b11191e0b6286c4457",
+      "displaySha256": "b74c226c4701c29f9f599db86649ddd189966486f7cf19a00df4fa385f787f8f",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-112",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks112b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks112B",
+      "sourceSha256": "9462a570ca15d470db8390afdd5b4e26da71fa20d0054abb3207d39f50c77ba1",
+      "displaySha256": "08627d1092ddb898ab4fdb2bee82a32b142dba6232f497ef497f5f9320fef8e2",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-112",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks113a",
+      "sourceUrl": "https://ambientcg.com/a/Bricks113A",
+      "sourceSha256": "56047916663759402e8081c9d2dd743c56be2b95339e562c7adbe8ebe9e62b27",
+      "displaySha256": "233203d96860dec81392f90a769f8146182c3f2fa36d7c3bcd8dcf18d5a58354",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-113",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-bricks113b",
+      "sourceUrl": "https://ambientcg.com/a/Bricks113B",
+      "sourceSha256": "498c1afbfcc03cf14777e7a9ea1aa57116828fc46591d72352cad34a7de07d9c",
+      "displaySha256": "ce998a1fb2d9bb884336c73c81525a57ba635a3456fa4016129281a73bc77e88",
+      "decision": "retain-original",
+      "family": "ambientcg-bricks-113",
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-clay005",
+      "sourceUrl": "https://ambientcg.com/a/Clay005",
+      "sourceSha256": "310d82e36fa6899a1f4d741b261cd2ba950aec498ab3c16b36599777da805407",
+      "displaySha256": "cf785edf2367f8ac5a77761f0b85dce9281f506e9978c6f24a81b76ca7ce2cc1",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-clay006",
+      "sourceUrl": "https://ambientcg.com/a/Clay006",
+      "sourceSha256": "623ac464883b6066a950a4b4e366ec7f8635d53256413793400f4dd295cdc40b",
+      "displaySha256": "d2f9cb41a743dfa4ba732b0a18f6a9b6b8c381034f37dd2a018321ffa74cc54b",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-clay007",
+      "sourceUrl": "https://ambientcg.com/a/Clay007",
+      "sourceSha256": "5d8aa5beb80bd7822469826e0e0258aa42a6f60fbae3362149e74604651c662d",
+      "displaySha256": "7a31d8106c2e29788745f46b58a54d68baa86829246b270508d3b047f652d7ea",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-clay008",
+      "sourceUrl": "https://ambientcg.com/a/Clay008",
+      "sourceSha256": "b370d5045d0e897a87892a8a5ddec41a80c775e7645161cb63d528332d237063",
+      "displaySha256": "1077e3712d3f2c6e40193aee025f1f7b655ff3d3d7253236afd1d9f5caa67f8d",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-clay009",
+      "sourceUrl": "https://ambientcg.com/a/Clay009",
+      "sourceSha256": "4c734677fe1a01c348b5ec95e92321c8f30c7e297e9b89098dac0a8107af5635",
+      "displaySha256": "953b276a70ca9f2bedee6154636693968f09020773c092ea33ced2806e52cbe3",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-fabric085",
+      "sourceUrl": "https://ambientcg.com/a/Fabric085",
+      "sourceSha256": "947aafce65e34469ee69ae076dd122f8cfb1ed212c21e612f5a27f1f84aac57a",
+      "displaySha256": "0ba0083c91c4dbef4781aad08950f608bff3eda9c7d013a4ed271f13035e78a2",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-ambientcg-fabric086",
+      "sourceUrl": "https://ambientcg.com/a/Fabric086",
+      "sourceSha256": "0027f3c952058c492a353ab424260805584b7753c9249a57d24c44ea2273ba2c",
+      "displaySha256": "514284ed516880e46be2fb1300e0732d1f4120f6e23ea361a09720e17ae04aac",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    },
+    {
+      "id": "refresh-20261026-material-3dtextures-wood-base-ipe-001",
+      "sourceUrl": "https://3dtextures.me/2026/10/21/wood-base-ipe-001/",
+      "sourceSha256": "5feb215fa86f6e42e50fcb78a8d13a2e76de1ec8710d8d6720e108c3ffbd5407",
+      "displaySha256": "1098f4fccd1e1c180e4d906a43a39d2d2950648b1e80bd1af64682f26b60ebc9",
+      "decision": "retain-original",
+      "family": null,
+      "reason": "Source publication is new; all existing image hashes/positions screened; visible geometry reviewed. A/B masonry recolours are grouped, not separate cards."
+    }
+  ],
+  "variantGroupHints": [
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks106a",
+        "refresh-20261026-material-ambientcg-bricks106b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks106",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks107a",
+        "refresh-20261026-material-ambientcg-bricks107b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks107",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks108a",
+        "refresh-20261026-material-ambientcg-bricks108b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks108",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks109a",
+        "refresh-20261026-material-ambientcg-bricks109b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks109",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks110a",
+        "refresh-20261026-material-ambientcg-bricks110b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks110",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks111a",
+        "refresh-20261026-material-ambientcg-bricks111b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks111",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks112a",
+        "refresh-20261026-material-ambientcg-bricks112b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks112",
+        "reviewedAt": "2026-10-26"
+      }
+    },
+    {
+      "ids": [
+        "refresh-20261026-material-ambientcg-bricks113a",
+        "refresh-20261026-material-ambientcg-bricks113b"
+      ],
+      "mode": "design",
+      "reason": "Same stone positions and grout contours; weathering/moss and colour differ. Source-declared A/B variants and sequential static colour-map review; not a claim of pixel identity.",
+      "evidence": {
+        "sourceFamily": "Bricks113",
+        "reviewedAt": "2026-10-26"
+      }
+    }
+  ],
+  "limitations": [
+    "Noise, crop, scale or changed material grain can evade positional equivalence. Source-declared families and manual quality review remain required.",
+    "A coarse colour/texture alert alone is not a duplicate. Low-information colour maps need separate quality review."
+  ],
+  "privateContactSheetSha256": {
+    "review-bricks.png": "3f70763c88f3d2b0e3f84dd30fa2c17e3d7bdd2b564da4283f8d872deb6b3131",
+    "review-other.png": "7718dbdb82fbe86a5f1de6bb19675ccb1061b825c36c6dfd3d73941b73e975d2"
+  },
+  "incrementalAudit": {
+    "path": "data/upstream/source-refresh-20261026/materials/incremental-audit.json.gz",
+    "sha256": "c8913b452725db69eca86ff457110104556fb09ffe3e748c5b86461aefa9f9fa",
+    "expandedSha256": "21401d161c86a0eda57daef947ae34f1f2b4a37431e6f4802e6ccdd7ef41fe11",
+    "bytes": 61407
+  }
+}

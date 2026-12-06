@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/action-wheel",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "pointer press, directional movement and release"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/action-wheel",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/action-wheel",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 18848,
+    "documentSha256": "2f2ff97d2a6d79ab0ff96b0556220e53ded4912ede626bf5707b28119de07fe5",
+    "title": "Action Wheel — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "버튼을 누른 채 원형 메뉴를 열고 방향으로 밀어 항목을 고른 뒤 놓아서 실행하는 게임형 선택 방식입니다.",
+    "summaryEN": "A hold-to-open radial selector uses pointer direction to choose a sector and release to commit the action.",
+    "input": "pointer press, directional movement and release",
+    "effects": [
+      "scale",
+      "rotate",
+      "spring"
+    ],
+    "components": [
+      "shape",
+      "layer",
+      "text"
+    ],
+    "useCases": [
+      "feedback",
+      "status",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "gl-transitions-radial",
+      "title": "Radial",
+      "descriptionCompared": "GL Transitions의 원본 GLSL 전환 함수입니다. 두 텍스처(from/to)를 progress 값으로 전환합니다. Motion Lab 미리보기는 로컬에서 만든 테스트 이미지 A/B에 원본 셰이더를 적용합니다. 원작품의 이미지나 영상은 포함하지 않으며, 다른 프로젝트에서는 WebGL 호스트의 함수·uniform 연결이 필요합니다.",
+      "sourceUrl": "https://github.com/gl-transitions/gl-transitions/blob/902218a1b63773ac0d0d9f491951da3392365bfe/transitions/Radial.glsl"
+    }
+  ],
+  "distinctCompositionKO": "기존 원형 화면 마스크 전환과 달리 누름 유지·방향 선택·놓기 실행이라는 입력 상태 순서가 중심입니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

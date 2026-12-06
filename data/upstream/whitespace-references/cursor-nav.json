@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/cursor-nav",
+  "primaryEvidenceUrls": [
+    "https://experiments.thisiswhitespace.com/",
+    "https://experiments.thisiswhitespace.com/cursor-nav"
+  ],
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/cursor-nav",
+    "finalUrl": "https://experiments.thisiswhitespace.com/cursor-nav",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 17375,
+    "documentSha256": "ecdd2f94085116b3d71589a5e852df580823a6c00c7598023527729f134e09a1",
+    "title": "Cursor Nav — Zsolt Kacso",
+    "descriptionObserved": true,
+    "sourceDescriptionSha256": "a429f360beca30697e2c0834567e8ed45cff008dbe107e000eece68604446bad"
+  },
+  "reviewMethod": {
+    "basis": "author-reported-page-metadata",
+    "visualInteractionIndependentlyObserved": false,
+    "notes": "Official index and individual-page descriptive metadata were reviewed. Live output was not independently validated for this record. No GPU implementation, physics technique or browser support is inferred."
+  },
+  "independentlyWrittenFacts": [
+    "제작자 공개 설명에 따르면, 클릭으로 포인터 부근에 입체 탐색 메뉴를 펼친 뒤 세로 이동으로 항목을 고르는 방식입니다.",
+    "According to the author's public description, a click opens a spatial menu at the pointer, and vertical movement steers the current choice."
+  ],
+  "rightsReview": {
+    "redistributionGrantVerified": false,
+    "decision": "reference-only",
+    "observation": "A public demo and author description do not grant permission to redistribute the implementation, images, fonts, models or media.",
+    "retained": "Own factual annotations and own CC0 SVG concept only. Original page HTML, images, media and JavaScript bundles are not retained."
+  },
+  "existingMechanismsCompared": [
+    "vector-sds-motion-forge-sds-loader-cursor"
+  ],
+  "distinctCompositionKO": "반복 포인터 로더와 달리 클릭 개방과 세로 항목 선택을 결합한 탐색 상태 구성입니다."
+}

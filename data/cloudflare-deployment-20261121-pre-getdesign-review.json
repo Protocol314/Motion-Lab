@@ -1,0 +1,79 @@
+{
+  "version": 15,
+  "verifiedAt": "2026-11-21T08:29:38Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "f93380e6-1beb-4452-bbfe-305d47318aa8",
+    "sourceCommitBeforeDeployment": "90707bdc21b677598820933e63633a41abdff235",
+    "databaseName": "motion-lab-9664c775f9ed",
+    "databaseId": "0b8b197b-5c34-4a08-acf1-d52778489fca",
+    "databaseBytes": 80855040,
+    "databaseQuickCheck": "ok (local SQLite before export)",
+    "databaseUpdateMode": "new-versioned-database",
+    "databaseSeedCatalogSha256": "9664c775f9edf9912dcb3d7d0d12aefe0c1bd46006266343c1a2b0efb7fe3f1c",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1717,
+    "sqlSha256": "e2149a438ddbd684e144d12e2b2f99777028689435c2a5fc2c66e4c49733f2ce",
+    "stageManifestSha256": "bc54225da659c7bd25aac72e909a0703edbcd9240c7a2ec8f1b0f7a0fdc0a2cd"
+  },
+  "previousDeployment": {
+    "workerVersionId": "dd33f9f4-a82b-4897-9f16-fd74f44c7f8b",
+    "sourceCommitBeforeDeployment": "016aa44c1e4bc9275c678f4796e44e5e577ea451",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261121-pre-getdesign.json",
+    "fullRecordSha256": "3fa9720ee721c930f71588d3d7d3a137646c2625ff3ab54767e33f6329cdac39"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md"
+  },
+  "catalog": {
+    "total": 13578,
+    "motion": 4170,
+    "design": 8538,
+    "references": 870,
+    "designSystems": 84,
+    "sourceProjects": 289,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 150481530,
+    "sha256": "9664c775f9edf9912dcb3d7d0d12aefe0c1bd46006266343c1a2b0efb7fe3f1c",
+    "updatedAt": "2026-11-21"
+  },
+  "verification": {
+    "sourceEvidence": "data/upstream/expansion12-getdesign/review.json",
+    "deployedSearch": "All 84 expected design-system IDs by filter; Apple query returned the Apple document",
+    "deployedItems": [
+      "getdesign-apple-design-md",
+      "getdesign-vercel-design-md",
+      "getdesign-stripe-design-md"
+    ],
+    "deployedItemContents": "All selected original source and MIT notice bytes matched",
+    "deployedDesignCollection": "HTTP 200; all 84 Markdown documents and notices matched",
+    "deployedFullCatalogSha256": "9664c775f9edf9912dcb3d7d0d12aefe0c1bd46006266343c1a2b0efb7fe3f1c",
+    "deployedSkillZipSha256": "08e5ee7865c1730f2f1279d1c23b4c082e6933132a3f0049608a2c7777bd6ce5",
+    "deployedLlmsGuidance": true,
+    "deployedLegacyAlias": "vivify-fadein resolved to animate-fadein with its original code",
+    "publicPages": "Home, library, repository and document shards returned HTTP 200 and matched the build. DOM regression checks passed.",
+    "tests": "Whole catalog verification; 50 Python checks (1 skipped); 25 Worker checks; reference, repository and variant DOM checks",
+    "securityReview": "Focused VSF medium-or-higher pattern scan found no findings in the importer, source validator and changed UI files. Plain-text rendering and pinned source hashes verified. Production headers and internal path rejection checked."
+  },
+  "reviewEvidence": "data/upstream/expansion12-getdesign/review.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

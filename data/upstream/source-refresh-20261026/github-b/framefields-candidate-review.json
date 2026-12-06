@@ -1,0 +1,249 @@
+{
+  "reviewedAt": "2026-10-26",
+  "baselineRevision": "5f3dfa4b162d434bcb0d063ae3ac6c0496ba4d83",
+  "currentRevision": "234ceac7e1e5308453e8628b0e61b4a248ddf98a",
+  "baselineREADME": {
+    "sha256": "329809181b8547bec301911e40ec1031407edbad794a714d817e78cbf9fe5b5c",
+    "matchesPriorAudit": true
+  },
+  "newComponentFamilies": 26,
+  "admitted": 25,
+  "duplicatesExcluded": 1,
+  "newSupportAndDocs": "26 metadata files plus core, planning, CLI registry, tests and docs support these families; not counted separately. Product demo copies pointer/focus/app-frame components and is not added again.",
+  "license": "Apache-2.0",
+  "sourceExecution": false,
+  "motionPlayback": false,
+  "files": [
+    {
+      "family": "annotate",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-annotate",
+      "path": "packages/components/src/annotate/index.ts",
+      "sha256": "67d4390ef6da9236b26e922bc424f889560c3fe22c21b4f5693c95df0c10ef70",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "app-frame",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-app-frame",
+      "path": "packages/components/src/app-frame/index.ts",
+      "sha256": "c428776d908e05f95a2554f4c21d2faca6c7be5c35dd3403a8945a54790c5e9c",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "backdrop",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-backdrop",
+      "path": "packages/components/src/backdrop/index.ts",
+      "sha256": "27449cdbf05e14e13d91acd1b6ec371b61c5c365c5003a3154edd41b83b14313",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "callout",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-callout",
+      "path": "packages/components/src/callout/index.ts",
+      "sha256": "708db212c579c1337aa8fa5a4843851dadd88af24bf2c3455f2057f12569f410",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "captions",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-captions",
+      "path": "packages/components/src/captions/index.ts",
+      "sha256": "f0543e07002952974674b4b4a6c5eb604d2b7c9a92f7f106a4b094e10a6420e1",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "card-stack",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-card-stack",
+      "path": "packages/components/src/card-stack/index.ts",
+      "sha256": "0c70c252aa535f7c8d2c66e53c90d9a20f339330a5df0ac942ba112f4a0c1827",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "chat-thread",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-chat-thread",
+      "path": "packages/components/src/chat-thread/index.ts",
+      "sha256": "619e9b480600079d52c7774a94bb56e8ebf1df3b093f5328d3b38c1e900eb86e",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "code-block",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-code-block",
+      "path": "packages/components/src/code-block/index.ts",
+      "sha256": "bb2c560c8d2059d750f968f5be6d86ee7f9ce8ee17fb18b25150782baf4b5cd0",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "confetti",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-confetti",
+      "path": "packages/components/src/confetti/index.ts",
+      "sha256": "2f8794fee3285f66930ce196a21be9251fbb0ca4b6c40e6ccccb0f773773692f",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "counter",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-counter",
+      "path": "packages/components/src/counter/index.ts",
+      "sha256": "35408dcf76ac1667529e90d02866457717045637d0896467b399885ec3bbc360",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "device-frame",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-device-frame",
+      "path": "packages/components/src/device-frame/index.ts",
+      "sha256": "24785e08e364253e16a4de81d3189725cceddd37bdf1ed444d1bf0679ca5eda2",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "focus-zoom",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "path": "packages/components/src/focus-zoom/index.ts",
+      "sha256": "5cc947ee000f7862d6998ce2163060b5ca54e055e7cf0b7e2f9af9f08913bbdc",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "logo-reveal",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-logo-reveal",
+      "path": "packages/components/src/logo-reveal/index.ts",
+      "sha256": "1a59b5d7c8fa61fe05c92d6ca34162a96469d6f98976632c2384d5b1a106fbc0",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "lower-third",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-lower-third",
+      "path": "packages/components/src/lower-third/index.ts",
+      "sha256": "939f629e550ccea558093c36124ea9cd6cf91efc018f488786653f01c5731835",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "meter",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-meter",
+      "path": "packages/components/src/meter/index.ts",
+      "sha256": "d899e077cf9b22f741772d95036173f8e70e594302a4637139f3fb98c5756efb",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "mouse-pointer",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-mouse-pointer",
+      "path": "packages/components/src/mouse-pointer/index.ts",
+      "sha256": "a26c8d5a778008e49a714311b0fcf62a021880dd507e3795dc140d049ac89a49",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "selection",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-selection",
+      "path": "packages/components/src/selection/index.ts",
+      "sha256": "e822366f388556ca701547ce534a2436787d0642a20a597dad981823c3891ff5",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "spotlight",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-spotlight",
+      "path": "packages/components/src/spotlight/index.ts",
+      "sha256": "2c885989d87528ccc84041d0776c74211850b7910e8598a5c11250c96cd26089",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "terminal",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-terminal",
+      "path": "packages/components/src/terminal/index.ts",
+      "sha256": "ae8a32dd8f7407de68d584259649e026bcc566793fe213b29c63e95a730153a9",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "text-reveal",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-text-reveal",
+      "path": "packages/components/src/text-reveal/index.ts",
+      "sha256": "cbac995d980a8aaa48bf88097c6e1b6d6a630afb708418b3995406c39ec409cc",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "title-card",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-title-card",
+      "path": "packages/components/src/title-card/index.ts",
+      "sha256": "fdb6d3a817ac50fe4d17d85ebdc11646beba0541a5c0e8d33564ab2364263434",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "toasts",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-toasts",
+      "path": "packages/components/src/toasts/index.ts",
+      "sha256": "47e578e08c6153ff9b1377d772007bb47d2640ab10c2056b4ec5826fa163d35a",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "touch-point",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-touch-point",
+      "path": "packages/components/src/touch-point/index.ts",
+      "sha256": "d58ae23c927de4bd3534a502f13f00de1591e247b82e6c20450d8b636642288a",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "waveform",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-waveform",
+      "path": "packages/components/src/waveform/index.ts",
+      "sha256": "9e768f49729de2c0f647e9f465e87ba39c5d3831c75aaf4e0dbdab268713f7cb",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "word-cycle",
+      "status": "admit-inert-source",
+      "id": "refresh-20261026-framefields-word-cycle",
+      "path": "packages/components/src/word-cycle/index.ts",
+      "sha256": "45965939829797ecde0f0cfa9341729530362b15d1e9835b4285b93e94e8c848",
+      "preview": "independent-static-svg",
+      "externalCreditFindings": []
+    },
+    {
+      "family": "before-after",
+      "status": "same-composition-existing-current-batch",
+      "existingId": "refresh-20261026-handbook-before-after-slider",
+      "reason": "Same two fixed full-sized images, moving clip/divider and handle; retain a single representative mechanism rather than adding a timeline-host port."
+    }
+  ]
+}

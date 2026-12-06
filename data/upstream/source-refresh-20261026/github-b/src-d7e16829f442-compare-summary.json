@@ -1,0 +1,817 @@
+{
+  "sourceId": "src-d7e16829f442",
+  "url": "https://api.github.com/repos/basementstudio/shader-lab/compare/6f39a889db74978d93d882643e3cd2073b3666d6...7421a259f76e7632738d3ad211579fb61a8f4cb3",
+  "ok": true,
+  "status": "ahead",
+  "aheadBy": 201,
+  "behindBy": 0,
+  "totalCommits": 201,
+  "comparisonFilesCount": 300,
+  "filesAreBounded": true,
+  "commits": [
+    {
+      "sha": "92c8c04e5d5c6b46abc51fb223e86ec3495ee245",
+      "message": "docs: establish V3 roadmap and integration workflow"
+    },
+    {
+      "sha": "66eb93044d5f08c269201deee545de8450e98836",
+      "message": "test: establish V3 composition and alpha compatibility baselines"
+    },
+    {
+      "sha": "6915fac3454ec092dc858828e647b417a33312f8",
+      "message": "test: surface GPU and resource failures in composition checks"
+    },
+    {
+      "sha": "5aebd215e97f3bef58f36821078a286766ba4abe",
+      "message": "test: select software WebGPU adapter explicitly"
+    },
+    {
+      "sha": "fa9be06479e4d2f33156f0c25e25f72af1c80b54",
+      "message": "test: cover actual editor hydration and project resaving"
+    },
+    {
+      "sha": "e3a9f7dfa24844482b4820d63d3a5bd5f62af7e7",
+      "message": "ci: run composition GPU regressions on macOS"
+    },
+    {
+      "sha": "bdab0b7bf6ad1ae03369bf3ee678d21ca314740e",
+      "message": "test: verify hydration replaces stale state and prunes tracks"
+    },
+    {
+      "sha": "c69bafdefbf7dadce5ffd13267030c381761fe77",
+      "message": "fix: reveal lower content around newly contained media"
+    },
+    {
+      "sha": "94c731248ad2e932dcaf2e12a1743c456ba08863",
+      "message": "fix: preserve alpha through source and effect composition"
+    },
+    {
+      "sha": "322980b68d25f56a8947504a8bbeeee8b0163cb5",
+      "message": "Add isolated group rendering to editor and runtime pipelines"
+    },
+    {
+      "sha": "e7a5f6c609b3cf9d19ecd0d6d1459ddb8c4e7e08",
+      "message": "Address Greptile review: guard stale media callbacks, dedupe strict group failures"
+    },
+    {
+      "sha": "53340e01d07bdedb3b443da031052a9b475a5c74",
+      "message": "feat: add editor groups with persistence, history, and runtime export"
+    },
+    {
+      "sha": "8f540ba2b2a7b949c89d5fb48811c5565da01797",
+      "message": "Address Greptile review: prune hidden group subtrees when publishing"
+    },
+    {
+      "sha": "c358bb54773aae6a3a9b0ed649bd9aa8ccf5dd7a",
+      "message": "feat: insert text over transparent backgrounds and revise V3 priorities"
+    },
+    {
+      "sha": "72ee931f6b07da3e1acd951b02be1f6d4db8f1e4",
+      "message": "Add displaced rings with grouped photographic cutouts"
+    },
+    {
+      "sha": "033eb38463b606cb23258bae5d696b8090db4b3a",
+      "message": "Fix group-aware layer dragging and drop feedback"
+    },
+    {
+      "sha": "75968e3bb6adf14ccb7c3b8b350e8c19b743d982",
+      "message": "Add photographic cell cutouts and curated ring defaults"
+    },
+    {
+      "sha": "bfc0cce103b26b0b7ac41110a57bea6ef9cf2350",
+      "message": "Fix cell outline coverage and preserve V3 visual direction"
+    },
+    {
+      "sha": "b9957732bc7a373c930dbd5bd16d431bdbdeb36c",
+      "message": "Detail photographic regions, outlines, and paint mode plan"
+    },
+    {
+      "sha": "cbb925c7a956e97b5a6ae7e3bc07a8204788b344",
+      "message": "Add connected photographic regions and perimeter outlines"
+    },
+    {
+      "sha": "ea836cdfcd036fccda49f72709066f7d2e15c0d4",
+      "message": "Record visual acceptance and dynamic scene performance requirements"
+    },
+    {
+      "sha": "55f46d51828bc216141b4557e42d16cdb7e125f9",
+      "message": "Address Greptile review: bound perimeter outline neighbor search"
+    },
+    {
+      "sha": "897c1c09aa37f3c4666ca962417d61a44440ab5b",
+      "message": "Add painted reveals to Photographic Cells"
+    },
+    {
+      "sha": "7bfd86b56fd5226469cdd2f766d4f61aae1c1a94",
+      "message": "Enter Paint editing automatically and update V3 follow-ups"
+    },
+    {
+      "sha": "73107b7d065f5daff6fe96db787f4551d6e50a75",
+      "message": "Address Greptile review: clear paint mode when unpaintable, keep Space on buttons"
+    },
+    {
+      "sha": "76efc85b4aee8f37f8b6b61bb3e97d88abb57f75",
+      "message": "Add customizable dark and light colors to Threshold"
+    },
+    {
+      "sha": "6968b061e563d8441a4989f2ccde48833730ae8c",
+      "message": "Add bounded Cells edge scatter and editable editorial studies"
+    },
+    {
+      "sha": "760f6119f049b757476c5178f026e72b21b62c91",
+      "message": "Record a future guides page in the V3 roadmap"
+    },
+    {
+      "sha": "ff27e311238d753ddc71e7ebc01939d0e095a127",
+      "message": "Update V3 roadmap with approved designer feedback and custom patterns"
+    },
+    {
+      "sha": "b3f0c7e035e1d3586aa691b12e7c3bb1fabd92ed",
+      "message": "Address Greptile review: make editorial UI test portable"
+    },
+    {
+      "sha": "21504935c95f5ec5929642bd312a6b7166dc7bee",
+      "message": "Start projects neutral and disclose global color adjustments"
+    },
+    {
+      "sha": "89426f221c9288f9a6dcc17a198197c11a75c72a",
+      "message": "Balance the blank canvas hint text"
+    },
+    {
+      "sha": "9ba9c63527792770dd7420445982296b1fba4adb",
+      "message": "Address Greptile review: clear remix state when importing a .lab file"
+    },
+    {
+      "sha": "8dc3c4dc8bee7b6b6cae5ed9654a510ac4e62a73",
+      "message": "Add reusable layer masks with gradient, shape and brush tools"
+    },
+    {
+      "sha": "1af6b0d3ade3b4de6a2eabc5a9eba8db6149c499",
+      "message": "Explain and gate Cut content masks to effects inside groups"
+    },
+    {
+      "sha": "8a5a31fdd29924396a4e5333ef993b7af2a1304c",
+      "message": "Flatten the mask scope caption for lint"
+    },
+    {
+      "sha": "357315737b9a00152dbd9fd692757fe706cae0f9",
+      "message": "Address Greptile review: composition-framed mask space and undo-safe handle unmount"
+    },
+    {
+      "sha": "af60e6544ef6d6a1b1473ac6fc216ba253456106",
+      "message": "Add a Gradient Map effect layer with an editable ramp"
+    },
+    {
+      "sha": "60d45d675e782fc9d1148fad92b85cd40dcc42ce",
+      "message": "Keep ramp stop order while dragging and undo a drag as one step"
+    },
+    {
+      "sha": "ec5cae62435e6fa5fdb900c8c382797c35c44071",
+      "message": "Add a stable artboard with fixed document sizes and adaptive screen mode"
+    },
+    {
+      "sha": "90588159dcdc2363cd6413f338c05823394809ea",
+      "message": "Address Greptile review: sync output size on undo, crop legacy Custom imports"
+    },
+    {
+      "sha": "0a1665a8ab37fc1afa630b7c21f1d609b0bba0e2",
+      "message": "Add Shape source layers with shared canvas handles"
+    },
+    {
+      "sha": "8d0288ed633edc53ff87171c33461722d7a9086e",
+      "message": "Record SVG shapes as the next stage of shape layers"
+    },
+    {
+      "sha": "1897c3180efec26ba414d58baefa962d22957fed",
+      "message": "Record new effect ideas and reference 21 in the V3 roadmap"
+    },
+    {
+      "sha": "7f38e4e52639cbea3fcdb00c6716439e65c7e7dc",
+      "message": "Record user acceptance of Gradient Map, artboard and shape layers"
+    },
+    {
+      "sha": "1abfa555c0fad65752324f9074729b2e22261cb8",
+      "message": "Keep mask handles in composition space and make unmount undo-safe in shared handles"
+    },
+    {
+      "sha": "33e78c01d13d3a9b6065bc1f557798c695693830",
+      "message": "Address Greptile review: shape handle drags, atan2 axis, export type, UI test docs"
+    },
+    {
+      "sha": "ca1c86c9fcae8da68e9d591a73f9dfcf1d31be08",
+      "message": "Add direct text editing with multiline, alignment, rotation and small sizes"
+    },
+    {
+      "sha": "daa8abc2add5e51d2aa577e16a51a918cdb31d2b",
+      "message": "Record annotation design decisions in the V3 roadmap"
+    },
+    {
+      "sha": "70a3ff9c99b27414965bc9041850b2a531af672a",
+      "message": "Address Greptile review: text editing cancel, rotation pivot and length limit"
+    },
+    {
+      "sha": "0b0ed4828bd42d75e78020e658dd94fda2d8d739",
+      "message": "Add corner brackets, edge dots and decorative label modes to Blob Tracking"
+    },
+    {
+      "sha": "4c4dd3cc97b099b39876aef25f8e445564ef24e2",
+      "message": "Improve Blob Tracking motion detection, add a 1:1 lock and start trails off"
+    },
+    {
+      "sha": "4fab3b497d0b74a2673c44613040d081d687d03e",
+      "message": "Lock Blob Tracking shapes to 1:1 by default for new layers"
+    },
+    {
+      "sha": "e385486dd2707f5b1e7eac727af7d8384a1e9283",
+      "message": "Record Blob Tracking closure and Annotations inputs from the frog reference"
+    },
+    {
+      "sha": "d3668141287a28bc88dfb59670e022ee5134728d",
+      "message": "Record final Annotations design decisions"
+    },
+    {
+      "sha": "ffb8e48737d546a21fe0f8b723189ebaf600398b",
+      "message": "Address Greptile review: feed bracket stroke to the trail channel in bracket mode"
+    },
+    {
+      "sha": "6b025d8704c70c258b8609c82f66c6d550751867",
+      "message": "Add an Annotations layer with seeded, edge-guided and painted placement"
+    },
+    {
+      "sha": "819917028681c4201726875c458c93ce84f503d6",
+      "message": "Record user results as references 22 and 23 and annotations acceptance"
+    },
+    {
+      "sha": "d258666653769eaa731b519a6b8d337fea330267",
+      "message": "Address Greptile review: keep drifted annotations in painted area, await edge readback on export, hide snapped handles, widen export type"
+    },
+    {
+      "sha": "ac5e1525acb71e14c629495e3fa4e4b5ec64b591",
+      "message": "Add depth maps and parallax to Image layers"
+    },
+    {
+      "sha": "53e40efec9a4f6c6a38410a08596b1dd16c6bce8",
+      "message": "Estimate depth maps in the browser with Depth Anything V2"
+    },
+    {
+      "sha": "08441905cba0a0fbc2c119d07d3e023ca6392231",
+      "message": "Publish image depth as scene depth for effect inputs and depth masks"
+    },
+    {
+      "sha": "0236ba95bc982564b09c3f3ca58693a2750effa9",
+      "message": "Make mask center, size, rotation and feather keyframable"
+    },
+    {
+      "sha": "46eba528ca93e8a15bb77983563d0aa1e24523d8",
+      "message": "Keyframe mask Near and Far as independent tracks"
+    },
+    {
+      "sha": "5f33192f506fa03279b22bc9671631feb15d899b",
+      "message": "Record depth acceptance and references 24 and 25"
+    },
+    {
+      "sha": "bb883e915b06f36743e33dd7dbb86a8578aabe0d",
+      "message": "Consolidate pending effects into Lumen Print, Signal Rot and Erosion layers"
+    },
+    {
+      "sha": "c74446bb4eab00daff48ba68bd04945f816a7c8e",
+      "message": "Mark Lumen Print as next candidate, not started"
+    },
+    {
+      "sha": "c1985254b404b7d249710888d2d9c29346f47736",
+      "message": "Address Greptile review: depth map warning, parallax clock, stretch edges, depth validation"
+    },
+    {
+      "sha": "6dfbab9c6f7b7e86b12a7b1cb2260c59802f608f",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "a992901578755e19ab3de5389b0c9c5b33891282",
+      "message": "Add a Lumen Print effect layer with analog print styles"
+    },
+    {
+      "sha": "7ca20ccdb30466e1a902fe5c52aa6ebb7137a972",
+      "message": "Address Greptile review: alpha-aware Lumen Print sampling and palette fallback"
+    },
+    {
+      "sha": "a41da7b058244bbd0b58ffa17853bbdd9e9ab52e",
+      "message": "Add a Signal Rot effect layer for scanner drag and decaying signal"
+    },
+    {
+      "sha": "eaf3ee2489858c3d9bf93ae4104b21d69e3cb279",
+      "message": "Remove the Tape Wobble style from Signal Rot"
+    },
+    {
+      "sha": "50b5e3b5b9452ceff5d445bcbdba2453b9255d17",
+      "message": "Split screens and erosion into Dot Grid and Erosion layers in the roadmap"
+    },
+    {
+      "sha": "1df28ae0830db79caf94d5dc338660ef48ff5e0e",
+      "message": "Fix roadmap order column"
+    },
+    {
+      "sha": "38dd8e2772606aac768bf83c635a98cf4d552912",
+      "message": "Add a Dot Grid effect layer with an exact artboard-fixed grid"
+    },
+    {
+      "sha": "9130d9ff25ead62101835add71e96855087df62f",
+      "message": "Record Dot Grid acceptance"
+    },
+    {
+      "sha": "12480d575fc4fea86f4ab7504ac1b63f39a8ea87",
+      "message": "Address Greptile review: support Dot Grid as a Blob Tracking inner effect"
+    },
+    {
+      "sha": "cd157938d9cec2c0d68d5ce99a54a1a418a7607a",
+      "message": "Add an Erosion effect layer that crumbles edges, tones and cutouts"
+    },
+    {
+      "sha": "c6756a9dfcce627963d74c85e572d8af16f68316",
+      "message": "Record Erosion acceptance"
+    },
+    {
+      "sha": "f04cd376f8b95e8b287f1ae6f593a4c158725a11",
+      "message": "Address Greptile review: include Seed in erosion style presets"
+    },
+    {
+      "sha": "151a9d5cbcd3f9bed8c980a7e1d19db70e285801",
+      "message": "Add a Relief effect layer with emboss, deboss and engraving"
+    },
+    {
+      "sha": "9249cf1e343248a91e4a280585945e33314c8ada",
+      "message": "Record Relief acceptance"
+    },
+    {
+      "sha": "7156ef71e3a4415a87fd29ceb30416ce3287eb9b",
+      "message": "Address Greptile review: preserve source alpha in Relief, fix preset note"
+    },
+    {
+      "sha": "6f763199dd2a1b3ed63a6eb920fbf84533d97835",
+      "message": "Add a Color Halos effect layer with gradient-mapped halos and cross flares"
+    },
+    {
+      "sha": "a680f8a1d6fc9c931bcc56459a4a7bfe28cb8150",
+      "message": "Replace Color Halos with a Flares layer: rays, stars, starbursts and streaks"
+    },
+    {
+      "sha": "56e39d0934ec8ace02b1952863f2ed2298bffa69",
+      "message": "Record Flares acceptance"
+    },
+    {
+      "sha": "91c08913494085b853610ddfda1a480daf83e0ec",
+      "message": "Address Greptile review: output straight-alpha light in Flares"
+    },
+    {
+      "sha": "2f9107fe0167db64b64bb41260d08de530b01ce1",
+      "message": "Add ring shapes, rotation and width jitter, and boundary lines to Displaced Rings"
+    },
+    {
+      "sha": "510d2ad2b2bc3c5762bb339398b6abb02f0448db",
+      "message": "Address Greptile review: polygon cutout seams and extended outline transforms"
+    },
+    {
+      "sha": "2047a6bc4626d23d1e61b48330f5ddf2bf95fddb",
+      "message": "Record blur and glass references and plan"
+    },
+    {
+      "sha": "49596c1a9e7626a16ff661fcb2ece12b668f6b7c",
+      "message": "Add a Blur layer on a smooth blur pyramid with depth of field, focus zones, lens and motion"
+    },
+    {
+      "sha": "f616a9d03b9ab18031c34013f2eeefedad6f9d12",
+      "message": "Record Blur acceptance"
+    },
+    {
+      "sha": "13febeae6bd9fd245109158168e5573757c01ed4",
+      "message": "Address Greptile review: blur radius range, focus control visibility, duplicate test"
+    },
+    {
+      "sha": "3aca2604fb135373182f68a333c193de820bfffb",
+      "message": "Add Feather to brush masks"
+    },
+    {
+      "sha": "bf011833704e1072bb2957febfc8b9c812ae7ff8",
+      "message": "Address Greptile review: brush Feather timeline definition, QA limits"
+    },
+    {
+      "sha": "0356efbb22676a3ab66254ca87f6e9a22a6a055a",
+      "message": "Add a Glass layer on a shared blur pyramid: reeded, hammered, pyramid, hex and frosted"
+    },
+    {
+      "sha": "abe1259cc5d7239759beba8eff7abcde6bab9051",
+      "message": "Record Glass acceptance"
+    },
+    {
+      "sha": "9b108871c982b2ea12c1c6ef5769501a09ce210c",
+      "message": "Address Greptile review: glass dispersion coverage and idle blur pyramid"
+    },
+    {
+      "sha": "d99ff7abbcc40a8c564249d773603d2f41b94c6b",
+      "message": "Add a Connected Dots layer: tone graphs, ink blobs and plexus networks"
+    },
+    {
+      "sha": "d994f016ecba20831190184743d36fc2b2dc6c47",
+      "message": "Record Connected Dots acceptance"
+    },
+    {
+      "sha": "4f595c7f26da96b7ec8262c5bfcc8ef38eb7b2f6",
+      "message": "Address Greptile review: Connected Dots image background, duplicate test, video benchmark"
+    },
+    {
+      "sha": "c840376c45e4c886ea63d575ea829e13360be592",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "297b5d3c8de49c4b3ca120ad7a89c71a57e80382",
+      "message": "Add Mesh mode and six new styles to Connected Dots"
+    },
+    {
+      "sha": "575c2218f2c4c867285b0e476e1bd385a73887eb",
+      "message": "Address Greptile review: keep Mesh topology valid and hide unused controls"
+    },
+    {
+      "sha": "3177d02bff2bca4b02119025bf75a357171eaacb",
+      "message": "Rework Plotter into a pen plotter: hatch, flow, contour, squiggle, spiral and stipple"
+    },
+    {
+      "sha": "ca0910ac40755ce1e791289610f01b3e511e8d3b",
+      "message": "Address Greptile review: plotter transparent ink, control visibility, style paper, duplicate test"
+    },
+    {
+      "sha": "b6eb17fa0f17911404705933f71d70af1591fe91",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "d8c72e9f2f343366f998e7cfe068cb86a72c1f4e",
+      "message": "Add a Photocopy layer: toner, speckle, streaks, misregistration and creases"
+    },
+    {
+      "sha": "4373ee096917815818ac8b2494612be1e94c5951",
+      "message": "Record Photocopy acceptance"
+    },
+    {
+      "sha": "0d565d7947e783996b2d155c3fbd0b6b30e3677b",
+      "message": "Address Greptile review: Photocopy transparency and amount handling"
+    },
+    {
+      "sha": "ec99d9fe81188b5d7642cf225b9e3a979ecc291b",
+      "message": "Add an Outline layer: solid, double, dashed and scalloped cloud outlines"
+    },
+    {
+      "sha": "c32cb01b78278e7b85aff2fa62e4939037b986e0",
+      "message": "Record Outline acceptance"
+    },
+    {
+      "sha": "93e294c65b58e2a89ef3025014d3c06c39b717d4",
+      "message": "Plan PBR materials and a path-traced Render mode for the 3D layer"
+    },
+    {
+      "sha": "f9738ee64b454fe2f05a426ac92a05d5f98c2e09",
+      "message": "Address Greptile review: outline seeds, reach, inset scallops, duplicate test"
+    },
+    {
+      "sha": "ee8ba596f826822deb19c038bfb3182fe9e42c7f",
+      "message": "Add a 3D Model layer: GLB import, HDR studios, PBR and replacement materials, shadows, exact depth and Blender-style transforms"
+    },
+    {
+      "sha": "2049a1468356b5273f20ccae1ebe24128cefd674",
+      "message": "Show a cube for 3D Model layers in the layer list"
+    },
+    {
+      "sha": "c7fd24f3d51e1f5a6a1d56db9c3cde7071295695",
+      "message": "Address Greptile review: model floor offset, cutout depth and presets, load tracking"
+    },
+    {
+      "sha": "ecc6f020c1bdcf5d0f045ff47bd690a3e77f9c27",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "dca5491eab3f2c29e442be5e5f845af562328dc1",
+      "message": "Upgrade three.js to 0.185.1"
+    },
+    {
+      "sha": "89e3857066092194ba610ca4aac09c55ebceb094",
+      "message": "Regenerate the MCP shader reference for three 0.185.1"
+    },
+    {
+      "sha": "30df7bb04d59c90e321095085ea6cd6f7f0926f6",
+      "message": "Address Greptile review: imported transmissive model check"
+    },
+    {
+      "sha": "a0f5d313ff3d25582da1e6f27a9313409970c069",
+      "message": "Add animation clips to the 3D Model layer"
+    },
+    {
+      "sha": "725495e75245e9c20d84f5182d075d3697213da8",
+      "message": "Address Greptile review: model animation fit, clip identity, durations"
+    },
+    {
+      "sha": "2f89143e1cbd02e1294dd8bc6c99834addb8e102",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "0b5c09a116afb458764b1d9e4c4b565696b36d20",
+      "message": "Turn SVG logos into 3D Model layers"
+    },
+    {
+      "sha": "aec13bcaba12aedb196d3b34cb4aaf51e49f2482",
+      "message": "Add a shader scan for three.js upgrades and a resume note to the plan"
+    },
+    {
+      "sha": "c10f1f8ed70e1e93f8bf1458ca791c5c8b6b3231",
+      "message": "Make the V3 layers cheaper to render without changing how they look"
+    },
+    {
+      "sha": "9a3945b9fb44e1f52a4c495cb20375a8cadd54fc",
+      "message": "Add a changeset for the V3 render performance work"
+    },
+    {
+      "sha": "3e94f1dd7b58ad9a9c174f3590c9a3b799dec2a9",
+      "message": "Address Greptile review: keep partial SVG opacity and restore the SVG asset in the reopen test"
+    },
+    {
+      "sha": "6981dcf2f834b97e97ada2855e6cdee757d959a4",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "12dcf0c15b722fa096e9a16a03990402741fe8b7",
+      "message": "Let Pattern layers use your own motifs, ordered light to dark"
+    },
+    {
+      "sha": "84adaf49ede0d044a46995853cbf254b35829f9d",
+      "message": "Record Pattern motifs acceptance"
+    },
+    {
+      "sha": "25b5f751fdab47415d30cea6aa90b7ad520b3647",
+      "message": "Address Greptile review: pattern motif warning, preset colors, export paths, drag handling"
+    },
+    {
+      "sha": "deef91f98853ae6eb3e17a62f0bc5c7369a656c2",
+      "message": "Record accepted V3 items and the final V3 deliveries"
+    },
+    {
+      "sha": "ad947c9da77447298ec7af38bb21a87fdd838238",
+      "message": "Draw uploaded SVGs as Shape layers with sharp edges and editable colors"
+    },
+    {
+      "sha": "ed37832f0eb40c8f7e0a3eaf47b736809c967b91",
+      "message": "Address Greptile review: SVG opacity, palette alpha, retries, anisotropic edges"
+    },
+    {
+      "sha": "4b2858bc3c25da52a8869ce17a613b87fac23df7",
+      "message": "Let the Gradient Map ramp be keyframed on the timeline"
+    },
+    {
+      "sha": "a7bdf1dc426681b30e63a30616e7b17ef9c25ad8",
+      "message": "Record Gradient Map keyframes in the roadmap and test notes"
+    },
+    {
+      "sha": "8cf7b05f1b57d9342f8494aacd4d9a58c96e4969",
+      "message": "Address Greptile review: ramp alignment side and color drag interaction"
+    },
+    {
+      "sha": "879fbd05b7599aabccf0072d33fc13759bdc88e5",
+      "message": "Let Annotations follow image regions, connect dots and turn elements"
+    },
+    {
+      "sha": "094ddaae898345417fa4fafd5d4b80ffa59c741b",
+      "message": "Record the Annotations additions and ignore aborted media range requests in the harness"
+    },
+    {
+      "sha": "c24280cf91cbb8d0ff77346fa79116a3b849f337",
+      "message": "Address Greptile review: redraw after region readback, aspect-correct edge angles, spread sparse marks"
+    },
+    {
+      "sha": "440f202e92bd059b08ce4ad503887ac5a65bcd83",
+      "message": "Fix lint errors from the review fixes"
+    },
+    {
+      "sha": "6c289a395256d849a9d6dfb61467a137c75b97b9",
+      "message": "Add a standalone Grain layer for animated film grain"
+    },
+    {
+      "sha": "1d1d466bef32a2d3462be319d018e80fd8961975",
+      "message": "Record the Grain layer and skip its video previews on SwiftShader"
+    },
+    {
+      "sha": "43d966a59f73fb1181ece54fb2428c99e83f6b87",
+      "message": "Address Greptile review: grain clock, chroma clipping, timing cost"
+    },
+    {
+      "sha": "ec03e7658e574cb6ff44c76155b91afffd2bf099",
+      "message": "Let Connected Dots snap its points to image edges"
+    },
+    {
+      "sha": "21c47c11d90faed1e765dc1acc9939b4c0a03502",
+      "message": "Record Connected Dots edge snap in the roadmap and test notes"
+    },
+    {
+      "sha": "73e05e4340b22d5ca83448ec36b017c1a1d31759",
+      "message": "Tidy the effect sidebars: info icons, logical order, hide idle controls"
+    },
+    {
+      "sha": "3065ba7fdcbc487c8c23a85ab8f25fc1467801b2",
+      "message": "Address Greptile review: Connected Dots edge snap export size and alpha edges"
+    },
+    {
+      "sha": "4c5c122fefb5323ce7975b9efa7203aa8e29e4ec",
+      "message": "Restyle the editor with a tactile skin and add a light theme"
+    },
+    {
+      "sha": "72ae29a7ebdeb4405131c281d57c4e9e37068ffb",
+      "message": "Round the toolbars concentrically and tokenize the skin sizes"
+    },
+    {
+      "sha": "43fd4d8b95a837581c5ce5f470d06a37d4e056d6",
+      "message": "Bring the tactile skin to the community pages"
+    },
+    {
+      "sha": "1e9f1f71505706a7d8ea34b055005e489d2ca128",
+      "message": "Polish the community pages, empty canvas, layers panel and 3D gizmo"
+    },
+    {
+      "sha": "daf4f2fc2fa14e7567c77bfb806c9feb700c7116",
+      "message": "Address Greptile review: canvas overlays, mobile theme toggle, theme-color restore"
+    },
+    {
+      "sha": "3ffe862dd53ecfc424c669a09806030b8af35e8c",
+      "message": "Add 3D camera projections, metalness, rim light, wireframe and real glass"
+    },
+    {
+      "sha": "739903dc9c1122146d3a033970dfa3175696468a",
+      "message": "Address Greptile review: keyboard-focusable model help, single-tap glass when frost is zero"
+    },
+    {
+      "sha": "19a6c3e2bef86c7893902a21db3d8b58f1f51685",
+      "message": "Compare saved project params without key order and give the composition job 25 minutes"
+    },
+    {
+      "sha": "06049c24799f2921844cf0cd97e763cb6a2684ea",
+      "message": "Point the composition tests at the moved slice photo"
+    },
+    {
+      "sha": "6aff54ad3c7f8e0d4d2f1125314695101d5250a4",
+      "message": "Keep hidden audio videos hidden on publish, and keep missing media links on import"
+    },
+    {
+      "sha": "eb9028088271c84e171ceb39e1aece19d87398fc",
+      "message": "Export pixel trail, magnify lens and blob tracking layers, update missing-link tests, add MCP changeset"
+    },
+    {
+      "sha": "a03de464bffaf1ae9a1549713be3ccf2f59e7e47",
+      "message": "Default to the light theme, and keep community card overlays light-on-dark in light mode"
+    },
+    {
+      "sha": "3b8cf0ec8974445065e39bbc32e66ea819e6ce5d",
+      "message": "Feather ellipse and brush masks by true edge distance"
+    },
+    {
+      "sha": "d004e2bdcae93562ca5f5182b0b80de9c3794e3b",
+      "message": "Theme the easing curve and audio popovers"
+    },
+    {
+      "sha": "e958dac78554109b0119c0a3dceba381a9939aaf",
+      "message": "Recreate the text texture when the canvas size changes"
+    },
+    {
+      "sha": "34bbe26b7f47365dc285e9d0164f5b66cd558c6c",
+      "message": "Use the orange accent in the timeline and audio controls"
+    },
+    {
+      "sha": "c48f3753ab130a70b1386d2ab76b64ff53271e47",
+      "message": "Use the accent for the keyframe marquee and tracked keyframe buttons"
+    },
+    {
+      "sha": "bd112f20d061a9d3c073999bed8b8f5e89ac47df",
+      "message": "Show canvas handles only while the pointer is over the canvas"
+    },
+    {
+      "sha": "020db11bc8875800f52ddbcfd3289cf3e0cba6a2",
+      "message": "Show canvas handles while a slider drives them"
+    },
+    {
+      "sha": "7fbb10a450b4eff4127043cd43e843fbd75b6218",
+      "message": "List current effects as Blob Tracking inner effects, and render all of them"
+    },
+    {
+      "sha": "14b1780124cd1098a181533f5452469bcfb404d8",
+      "message": "Give Blob Tracking inner effects their style and palette controls"
+    },
+    {
+      "sha": "488c3893c642531ed6f89c7768efdc3265eb8f50",
+      "message": "Animated Open Graph image for Shader Lab 3.0, on every page"
+    },
+    {
+      "sha": "3a825fc89fcae225f8393974f4049c6fe7ff8ae8",
+      "message": "Compress the Open Graph GIF to 2 MB"
+    },
+    {
+      "sha": "7085dff45a0b1ebf6eb4bf11e35b2f25c5691bd0",
+      "message": "Recolor SVG pattern motifs from their file colors"
+    },
+    {
+      "sha": "69dd5ae4e134b8ac5fe25fa9b3691ca2a2c93170",
+      "message": "Render the editor canvas at zoom resolution, up to a 4096 px edge"
+    },
+    {
+      "sha": "b32194e78914fb5e07c0a13b325fc738d6002792",
+      "message": "Record native depth timing, zoom-resolution rendering and SVG motif colors in the roadmap"
+    },
+    {
+      "sha": "70776dddaa64f24314eb96501523b4dc0101d523",
+      "message": "Mark the five final V3 deliveries as accepted"
+    },
+    {
+      "sha": "536dbe21b88d50fbc29f695a5d44565fad8e2f74",
+      "message": "Add a toggleable layout grid overlay to the editor"
+    },
+    {
+      "sha": "8d20fd9e1bb6d4f8a4bee86a045e0a13db060c05",
+      "message": "Snap canvas handles to the layout grid"
+    },
+    {
+      "sha": "a8106c2f08bf285bb5ccd6fc267e440bcf7b70a9",
+      "message": "Record the layout grid in the roadmap"
+    },
+    {
+      "sha": "31be080f7a2ef3603a39c61b6bda7c93ce16de27",
+      "message": "Rebuild the 2D canvas handles as a Figma-style transform box"
+    },
+    {
+      "sha": "5e0c931f1f376abdee465e95f2f8196bbfe14e87",
+      "message": "Nudge canvas selections with the arrow keys, and fix the handle lint errors"
+    },
+    {
+      "sha": "9e2e725878c81f0a5b77cac11638a8e10a3c9cda",
+      "message": "Show text fields and apply text presets in Blob Tracking inner effects"
+    },
+    {
+      "sha": "8c5b58b1366326803a0a07c79965c724c5e15688",
+      "message": "Rework the Mesh Gradient layer: smooth presets, canvas points, shuffle, simple distortion and looping motion"
+    },
+    {
+      "sha": "beffef7005b4d908a19ce106c74dba5aad0b30f1",
+      "message": "Fix the Greptile findings on brush masks, runtime inner effects and motif colors, and mark Mesh Gradient as reworked"
+    },
+    {
+      "sha": "f399bde1c409385d641c960a236a4e68fe2c157f",
+      "message": "Merge pull request #201 from basementstudio/git-chad/v3-mesh-gradient"
+    },
+    {
+      "sha": "be87d5057a6c5064d3120a19c0b0d315f6685f90",
+      "message": "Pin static gradient fixtures to Motion Off after the Mesh Gradient rework"
+    },
+    {
+      "sha": "f3998a31490088bd18b526a0e642a010e34e2ee4",
+      "message": "Merge pull request #150 from basementstudio/git-chad/shader-lab-v3-plan"
+    },
+    {
+      "sha": "2367c7bf14455c71a5e196a2e174bfb883743e85",
+      "message": "Version Packages"
+    },
+    {
+      "sha": "52b3af1a445c80fd50131171996cbc60597cec6b",
+      "message": "Merge pull request #202 from basementstudio/changeset-release/main"
+    },
+    {
+      "sha": "e8d8a78002b75270b05a9412227dc5257c076c5a",
+      "message": "Fix V3 community uploads, compatibility, playback, and project menu"
+    },
+    {
+      "sha": "497c1b28e4e7fe32f10238016bdb8ff7258bd7d7",
+      "message": "Separate saved viewer audio settings from renderer modulation"
+    },
+    {
+      "sha": "71b5cd04007bad6d41119566380f069247d3622e",
+      "message": "Fix unavailable-layer editing and enforce viewer audio deadline"
+    },
+    {
+      "sha": "b7e2d6d7edf86c8261a847979ac0af401cec3d72",
+      "message": "Merge pull request #203 from basementstudio/fix/v3-community-compatibility"
+    },
+    {
+      "sha": "d0d2058d174199163075fda350b2bd16ca7ed765",
+      "message": "Re-encode the Twitter card image as a standard JPEG"
+    },
+    {
+      "sha": "651c319ac0cf7de1b698e3fe33b5ccb41aadf967",
+      "message": "Merge pull request #204 from basementstudio/git-chad/og-image-twitter-check"
+    },
+    {
+      "sha": "74239421182e83667657a273c661b9238d7bf605",
+      "message": "Serve the X card image from a route like the community scene cards"
+    },
+    {
+      "sha": "c6f045e06642158fc7fc95b4366d9fdd0e23fe41",
+      "message": "Merge pull request #205 from basementstudio/fix/x-card-route"
+    },
+    {
+      "sha": "f899fdd13da12ec676184573f036a287d09fa188",
+      "message": "Add twitter:site and twitter:creator to every X card"
+    },
+    {
+      "sha": "7421a259f76e7632738d3ad211579fb61a8f4cb3",
+      "message": "Merge pull request #206 from basementstudio/fix/x-card-site"
+    }
+  ]
+}

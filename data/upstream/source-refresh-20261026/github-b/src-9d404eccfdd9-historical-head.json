@@ -1,0 +1,89 @@
+{
+  "sourceId": "src-9d404eccfdd9",
+  "url": "https://api.github.com/repos/monoton-music/nibi/commits?until=2026-10-23T00%3A00%3A00Z&per_page=1",
+  "ok": true,
+  "response": [
+    {
+      "sha": "1f755caaab311f94aea9584e6352f148dd616fa8",
+      "node_id": "C_kwDORU5qtNoAKDFmNzU1Y2FhYWIzMTFmOTRhZWE5NTg0ZTYzNTJmMTQ4ZGQ2MTZmYTg",
+      "commit": {
+        "author": {
+          "name": "monoton / Haruma Tasaki",
+          "email": "159752863+monoton-music@users.noreply.github.com",
+          "date": "2026-05-02T00:49:28Z"
+        },
+        "committer": {
+          "name": "monoton / Haruma Tasaki",
+          "email": "159752863+monoton-music@users.noreply.github.com",
+          "date": "2026-05-02T00:49:28Z"
+        },
+        "message": "feat: add slim PatternGallery for dev gallery mode\n\nRestores ?gallery=1 dev-mode pattern browser that was referenced by\nsrc/main.js but missing from the public repo, breaking production\nbuilds. Slimmed down from the original (1100-pattern era) version:\nno dev-server middleware dependency (no /api/thumb-list, /api/save-thumb),\nno animated/static distinction (mv-data.json drives 13 patterns),\nin-memory thumbnail cache only.\n\nGated by import.meta.env.DEV so production bundles dead-code-eliminate\nthe dynamic import and bundle size is unaffected.",
+        "tree": {
+          "sha": "c7d9e43c30909eb585df2974a9b1e250dea282a4",
+          "url": "https://api.github.com/repos/monoton-music/nibi/git/trees/c7d9e43c30909eb585df2974a9b1e250dea282a4"
+        },
+        "url": "https://api.github.com/repos/monoton-music/nibi/git/commits/1f755caaab311f94aea9584e6352f148dd616fa8",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/monoton-music/nibi/commits/1f755caaab311f94aea9584e6352f148dd616fa8",
+      "html_url": "https://github.com/monoton-music/nibi/commit/1f755caaab311f94aea9584e6352f148dd616fa8",
+      "comments_url": "https://api.github.com/repos/monoton-music/nibi/commits/1f755caaab311f94aea9584e6352f148dd616fa8/comments",
+      "author": {
+        "login": "monoton-music",
+        "id": 159752863,
+        "node_id": "U_kgDOCYWinw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/159752863?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/monoton-music",
+        "html_url": "https://github.com/monoton-music",
+        "followers_url": "https://api.github.com/users/monoton-music/followers",
+        "following_url": "https://api.github.com/users/monoton-music/following{/other_user}",
+        "gists_url": "https://api.github.com/users/monoton-music/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/monoton-music/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/monoton-music/subscriptions",
+        "organizations_url": "https://api.github.com/users/monoton-music/orgs",
+        "repos_url": "https://api.github.com/users/monoton-music/repos",
+        "events_url": "https://api.github.com/users/monoton-music/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/monoton-music/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "monoton-music",
+        "id": 159752863,
+        "node_id": "U_kgDOCYWinw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/159752863?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/monoton-music",
+        "html_url": "https://github.com/monoton-music",
+        "followers_url": "https://api.github.com/users/monoton-music/followers",
+        "following_url": "https://api.github.com/users/monoton-music/following{/other_user}",
+        "gists_url": "https://api.github.com/users/monoton-music/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/monoton-music/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/monoton-music/subscriptions",
+        "organizations_url": "https://api.github.com/users/monoton-music/orgs",
+        "repos_url": "https://api.github.com/users/monoton-music/repos",
+        "events_url": "https://api.github.com/users/monoton-music/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/monoton-music/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4b65cc7487bfe1ae9b2556719993e5fca653b376",
+          "url": "https://api.github.com/repos/monoton-music/nibi/commits/4b65cc7487bfe1ae9b2556719993e5fca653b376",
+          "html_url": "https://github.com/monoton-music/nibi/commit/4b65cc7487bfe1ae9b2556719993e5fca653b376"
+        }
+      ]
+    }
+  ]
+}

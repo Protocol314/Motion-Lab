@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "reason": "Normalize only owned JSON container line endings to repository LF policy. Prior source-update ledger physical afterSHA values remain historical; this receipt binds them to committed LF. Source strings and original upstream files are unchanged.",
+  "files": [
+    {
+      "path": "data/expansion12-openmoji-items.json",
+      "reviewedPhysicalSha256": "f543135a04624040d649befb011a3e35669120a0c415a2325a160ef13b772865",
+      "committedLfSha256": "0da64614eb0df9f760c641e14f724519c283f5b7bd5d9cc8f4594c24ad22be4f",
+      "recordsAndSourceStringsUnchanged": true,
+      "licensedUpstreamFilesModified": false
+    },
+    {
+      "path": "data/glsl-items.json",
+      "reviewedPhysicalSha256": "4a08617d97601709a01fcec1c2bd7ddc3d4c6fe62e117ebf99bc417553c0b5bd",
+      "committedLfSha256": "fc0b8b0196fb2ed1624c12107bca0db395cdb546590c98bd4edae88137916afa",
+      "recordsAndSourceStringsUnchanged": true,
+      "licensedUpstreamFilesModified": false
+    },
+    {
+      "path": "data/phase2-motion-items.json",
+      "reviewedPhysicalSha256": "06793c8df6bd9baac65767ff1958f90c0eb40d758edf3a94185f022a51a9d7c9",
+      "committedLfSha256": "2e5ecaddf30e98da0add16934552cafc852d4bfc7cee4ab64b25209664793a7e",
+      "recordsAndSourceStringsUnchanged": true,
+      "licensedUpstreamFilesModified": false
+    }
+  ]
+}

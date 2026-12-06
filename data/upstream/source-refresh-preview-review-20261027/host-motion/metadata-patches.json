@@ -1,0 +1,220 @@
+{
+  "refresh-20261026-shader-lab-displaced-rings": {
+    "sourceReview.evidence.summaryKO": "중첩된 원형·다각형 띠마다 다른 위치·회전·배율의 원본 이미지 좌표를 샘플링합니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Nested circular/polygonal bands sample successively offset, rotated and scaled source coordinates with independent gaps and outlines. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "중첩된 원형·다각형 띠마다 다른 위치·회전·배율의 원본 이미지 좌표를 샘플링합니다.\n\nNested circular/polygonal bands sample successively offset, rotated and scaled source coordinates with independent gaps and outlines. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-shader-lab-focus-blur": {
+    "sourceReview.evidence.summaryKO": "초점 거리나 공간 마스크로 선명한 부분을 남기고, 초점에서 멀어진 부분은 반경이 다른 커널로 흐립니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "A focus-distance mask selects sharp regions from depth, a stripe, radial distance or luminance; kernel radius, highlight gain and grain follow the blur. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "초점 거리나 공간 마스크로 선명한 부분을 남기고, 초점에서 멀어진 부분은 반경이 다른 커널로 흐립니다.\n\nA focus-distance mask selects sharp regions from depth, a stripe, radial distance or luminance; kernel radius, highlight gain and grain follow the blur. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-shader-lab-glass": {
+    "sourceReview.evidence.summaryKO": "유리 무늬의 각 셀이 원본 이미지 좌표를 다르게 굴절시켜 셀 경계에서 선과 무늬가 어긋납니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Reeded, hammered, pyramid and hex cell lens slopes offset source sampling with frost, edge highlights and chromatic dispersion; unlike the earlier directional flute-only pass. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "유리 무늬의 각 셀이 원본 이미지 좌표를 다르게 굴절시켜 셀 경계에서 선과 무늬가 어긋납니다.\n\nReeded, hammered, pyramid and hex cell lens slopes offset source sampling with frost, edge highlights and chromatic dispersion; unlike the earlier directional flute-only pass. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-shader-lab-grain": {
+    "sourceReview.evidence.summaryKO": "여러 방향의 확률적 격자 노이즈와 미세 입자가 뭉침·색차를 가진 필름 그레인을 만듭니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Several rotated noise lattices combine coarse/fine grain, chroma and clumping; frame-dependent offsets and tone response change the texture. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "여러 방향의 확률적 격자 노이즈와 미세 입자가 뭉침·색차를 가진 필름 그레인을 만듭니다.\n\nSeveral rotated noise lattices combine coarse/fine grain, chroma and clumping; frame-dependent offsets and tone response change the texture. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-gait": {
+    "sourceReview.evidence.summaryKO": "두 관절 다리의 접지 구간은 발 목표를 바닥에 유지하고, 스윙 구간은 발을 들어 다음 착지점으로 옮깁니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Absolute-time two-bone inverse kinematics keeps gait feet planted in world coordinates, separates stance/swing and layers jump preparation, flight, landing or waving targets. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "두 관절 다리의 접지 구간은 발 목표를 바닥에 유지하고, 스윙 구간은 발을 들어 다음 착지점으로 옮깁니다.\n\nAbsolute-time two-bone inverse kinematics keeps gait feet planted in world coordinates, separates stance/swing and layers jump preparation, flight, landing or waving targets. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-fields": {
+    "sourceReview.evidence.summaryKO": "점 격자는 주변 인력과 비틀림에 국소적으로 휘며, 별도 네트워크 모드에서는 거리 임계값 안의 점만 선으로 연결합니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Gaussian attraction and twist deform a point field with a return envelope; a separate network links deterministic orbiting points below a proximity threshold and sends link pulses. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "점 격자는 주변 인력과 비틀림에 국소적으로 휘며, 별도 네트워크 모드에서는 거리 임계값 안의 점만 선으로 연결합니다.\n\nGaussian attraction and twist deform a point field with a return envelope; a separate network links deterministic orbiting points below a proximity threshold and sends link pulses. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-spatial": {
+    "sourceReview.evidence.summaryKO": "원통에 둘러진 문자 행이 반대 방향으로 돌고, 반복된 타이포 면은 터널과 양옆 복도 벽을 이룹니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Textured cylindrical rows counter-rotate, while distinct repeated type planes form a camera tunnel and side-wall corridor with perspective, depth and fog. The static diagram explains this mechanism and is not an original rendered frame.",
+    "description": "원통에 둘러진 문자 행이 반대 방향으로 돌고, 반복된 타이포 면은 터널과 양옆 복도 벽을 이룹니다.\n\nTextured cylindrical rows counter-rotate, while distinct repeated type planes form a camera tunnel and side-wall corridor with perspective, depth and fog. The static diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-type-material": {
+    "sourceReview.preview.limitations": [
+      "Independent declarative SVG mechanism study; the original host program and dependencies are not executed.",
+      "The illustrative loop explains characteristic geometry/state changes; it does not reproduce the original pixels, GPU renderer, interaction response or measured timing."
+    ],
+    "sourceReview.limitations": [
+      "Original source is preserved as inert text; no imported HTML, JavaScript, TypeScript or GLSL was executed.",
+      "Preview is an independent declarative mechanism illustration, not a validated rendering of the original motion.",
+      "Original imports, optional fonts, textures and audio are documented dependencies and are not bundled."
+    ],
+    "sourceReview.preview.notice": "Independently authored Motion Lab concept illustration. Dedicated to the public domain under CC0 1.0 Universal. This dedication covers only this illustration, not the original source code, referenced work, input media or dependencies.",
+    "sourceReview.evidence.summaryKO": "단어의 윤곽 내부에만 움직이는 줄무늬나 액체 채움을 마스킹합니다. 긴 그림자·플랩·릴·시간 지연 모드도 원문에 포함됩니다. 미리보기는 원본을 실행하지 않는 독립적인 선언형SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Cached word masks contain moving stripes/liquid fills; the same module implements long-shadow accumulation, split-flap halves, carry reels, moving type bands, LED sampling and source-time echoes. The independent declarative SVG illustrates the mechanism, not the original rendering or timing.",
+    "description": "단어의 윤곽 내부에만 움직이는 줄무늬나 액체 채움을 마스킹합니다. 긴 그림자·플랩·릴·시간 지연 모드도 원문에 포함됩니다.\n\nCached word masks contain moving stripes/liquid fills; the same module implements long-shadow accumulation, split-flap halves, carry reels, moving type bands, LED sampling and source-time echoes. The declarative diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-mechanism": {
+    "sourceReview.preview.limitations": [
+      "Independent declarative SVG mechanism study; the original host program and dependencies are not executed.",
+      "The illustrative loop explains characteristic geometry/state changes; it does not reproduce the original pixels, GPU renderer, interaction response or measured timing."
+    ],
+    "sourceReview.limitations": [
+      "Original source is preserved as inert text; no imported HTML, JavaScript, TypeScript or GLSL was executed.",
+      "Preview is an independent declarative mechanism illustration, not a validated rendering of the original motion.",
+      "Original imports, optional fonts, textures and audio are documented dependencies and are not bundled.",
+      "vendor.js and turbofan.js are upstream MIT adaptations and are not copied here; this file is the separately authored demonstrator under 0BSD."
+    ],
+    "sourceReview.preview.notice": "Independently authored Motion Lab concept illustration. Dedicated to the public domain under CC0 1.0 Universal. This dedication covers only this illustration, not the original source code, referenced work, input media or dependencies.",
+    "sourceReview.evidence.summaryKO": "20치 입력기어가 반대 방향의40치 출력기어를 절반 속도로 돌리며, 출력 크랭크와 일정 길이 연결봉이 피스톤을 수직 왕복시킵니다. 미리보기는 원본을 실행하지 않는 독립적인 선언형SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "An authored 20:40 geared drive couples analytic crank angle to a bored connecting rod, sectioned piston barrel and calibrated tachometer needle; imported geometry helpers remain external dependencies. The independent declarative SVG illustrates the mechanism, not the original rendering or timing.",
+    "description": "20치 입력기어가 반대 방향의40치 출력기어를 절반 속도로 돌리며, 출력 크랭크와 일정 길이 연결봉이 피스톤을 수직 왕복시킵니다.\n\nAn authored 20:40 geared drive couples analytic crank angle to a bored connecting rod, sectioned piston barrel and calibrated tachometer needle; imported geometry helpers remain external dependencies. The declarative diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-gl-transitions-color-wrap": {
+    "sourceReview.preview.limitations": [
+      "Independent declarative SVG mechanism study; the original host program and dependencies are not executed.",
+      "The illustrative loop explains characteristic geometry/state changes; it does not reproduce the original pixels, GPU renderer, interaction response or measured timing."
+    ],
+    "sourceReview.limitations": [
+      "Original source is preserved as inert text; no imported HTML, JavaScript, TypeScript or GLSL was executed.",
+      "Preview is an independent declarative mechanism illustration, not a validated rendering of the original motion.",
+      "Original imports, optional fonts, textures and audio are documented dependencies and are not bundled."
+    ],
+    "sourceReview.preview.notice": "Independently authored Motion Lab concept illustration. Dedicated to the public domain under CC0 1.0 Universal. This dedication covers only this illustration, not the original source code, referenced work, input media or dependencies.",
+    "sourceReview.evidence.summaryKO": "이전 이미지의RGB채널에 진행값을 더해 모듈로1로 감은 뒤 다음 이미지와 혼합합니다. 미리보기는 원본을 실행하지 않는 독립적인 선언형SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Outgoing RGB channels shift and wrap with modulo one; a smooth startup envelope avoids a first-frame jump before the crossfade to the incoming image. The independent declarative SVG illustrates the mechanism, not the original rendering or timing.",
+    "description": "이전 이미지의RGB채널에 진행값을 더해 모듈로1로 감은 뒤 다음 이미지와 혼합합니다.\n\nOutgoing RGB channels shift and wrap with modulo one; a smooth startup envelope avoids a first-frame jump before the crossfade to the incoming image. The declarative diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-gl-transitions-lissajous-tiles": {
+    "sourceReview.preview.limitations": [
+      "Independent declarative SVG mechanism study; the original host program and dependencies are not executed.",
+      "The illustrative loop explains characteristic geometry/state changes; it does not reproduce the original pixels, GPU renderer, interaction response or measured timing."
+    ],
+    "sourceReview.limitations": [
+      "Original source is preserved as inert text; no imported HTML, JavaScript, TypeScript or GLSL was executed.",
+      "Preview is an independent declarative mechanism illustration, not a validated rendering of the original motion.",
+      "Original imports, optional fonts, textures and audio are documented dependencies and are not bundled."
+    ],
+    "sourceReview.preview.notice": "Independently authored Motion Lab concept illustration. Dedicated to the public domain under CC0 1.0 Universal. This dedication covers only this illustration, not the original source code, referenced work, input media or dependencies.",
+    "sourceReview.evidence.summaryKO": "10×10타일이2:3주파수의 위상차 경로로 벌어지고, 타일별로 다음 이미지로 바뀐 후 정렬된 격자로 돌아옵니다. 미리보기는 원본을 실행하지 않는 독립적인 선언형SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "A 10 by 10 tile grid follows frequency-controlled Lissajous offsets with a zero-speed departure/return envelope, per-tile source switching and reverse-order visible-tile sampling. The independent declarative SVG illustrates the mechanism, not the original rendering or timing.",
+    "description": "10×10타일이2:3주파수의 위상차 경로로 벌어지고, 타일별로 다음 이미지로 바뀐 후 정렬된 격자로 돌아옵니다.\n\nA 10 by 10 tile grid follows frequency-controlled Lissajous offsets with a zero-speed departure/return envelope, per-tile source switching and reverse-order visible-tile sampling. The declarative diagram explains this mechanism and is not an original rendered frame."
+  },
+  "refresh-20261026-framefields-backdrop": {
+    "sourceReview.evidence.summaryKO": "부드러운 메시 색면과 격자가 정확히 닫히는 주기의 위치 키로 이동하며, 비네팅과 그레인을 더합니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Seeded mesh blobs and patterned surfaces use cosine extrema keys with sine easing, exactly periodic light motion, bounded key counts, vignette and grain. Independent static diagram; original TypeScript was not executed.",
+    "description": "부드러운 메시 색면과 격자가 정확히 닫히는 주기의 위치 키로 이동하며, 비네팅과 그레인을 더합니다.\n\nSeeded mesh blobs and patterned surfaces use cosine extrema keys with sine easing, exactly periodic light motion, bounded key counts, vignette and grain. Independent static diagram; original TypeScript was not executed."
+  },
+  "refresh-20261026-framefields-confetti": {
+    "sourceReview.evidence.summaryKO": "종잇조각·리본·반짝임이 서로 다른 입자 시스템으로 분출하며, 중력·흔들림·바닥 정착을 조합합니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Seeded bursts share particle systems by origin and palette, combine gravity with curl-like flutter, and optionally settle paper on a floor while ribbons and glints use separate systems. Independent static diagram; original TypeScript was not executed.",
+    "description": "종잇조각·리본·반짝임이 서로 다른 입자 시스템으로 분출하며, 중력·흔들림·바닥 정착을 조합합니다.\n\nSeeded bursts share particle systems by origin and palette, combine gravity with curl-like flutter, and optionally settle paper on a floor while ribbons and glints use separate systems. Independent static diagram; original TypeScript was not executed."
+  },
+  "refresh-20261026-framefields-counter": {
+    "sourceReview.evidence.summaryKO": "잘린 숫자 릴의 자리올림과 함께 숫자 자릿수가 늘어나고, 전체 수치의 폭과 정렬 위치도 바뀝니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Formatted multi-step values drive clipped digit reels, staggered carries, separators, sign and affix columns; changing digit-place widths move the full aligned number. Independent static diagram; original TypeScript was not executed.",
+    "description": "잘린 숫자 릴의 자리올림과 함께 숫자 자릿수가 늘어나고, 전체 수치의 폭과 정렬 위치도 바뀝니다.\n\nFormatted multi-step values drive clipped digit reels, staggered carries, separators, sign and affix columns; changing digit-place widths move the full aligned number. Independent static diagram; original TypeScript was not executed."
+  },
+  "refresh-20261026-motion-fx-lab-chrome-monogram": {
+    "sourceReview.preview.limitations": [
+      "Independent declarative SVG mechanism study; the original host program and dependencies are not executed.",
+      "The illustrative loop explains characteristic geometry/state changes; it does not reproduce the original pixels, GPU renderer, interaction response or measured timing."
+    ],
+    "sourceReview.limitations": [
+      "The imported original host program remains inert; original execution, shader compilation and original-media playback were not performed. The local declarative SVG study is separate.",
+      "The independent animated declarative SVG explains the reviewed mechanism and is not a recorded source frame.",
+      "Shared helpers and optional external inputs remain documented dependencies; excerpts retain their exact line range in the unchanged full file."
+    ],
+    "sourceReview.preview.notice": "Independently authored Motion Lab concept illustration. Dedicated to the public domain under CC0 1.0 Universal. This dedication covers only this illustration, not the original source code, referenced work, input media or dependencies.",
+    "sourceReview.evidence.summaryKO": "두껍고 모서리가 깎인 금속 문자 표면에 스튜디오 광원의 반사 띠가 이동합니다. 미리보기는 원본을 실행하지 않는 독립적인 선언형SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "A heavy extruded/beveled word geometry rotates against authored studio softboxes, sweeping sharp reflection bands over its bevels. This is an independent declarative mechanism illustration, not the original rendering or timing.",
+    "description": "두껍고 모서리가 깎인 금속 문자 표면에 스튜디오 광원의 반사 띠가 이동합니다.\n\nA heavy extruded/beveled word geometry rotates against authored studio softboxes, sweeping sharp reflection bands over its bevels. This is a declarative mechanism illustration, not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-burn-word-dissolve": {
+    "sourceReview.evidence.summaryKO": "석고 문자를 가로지르는 소각 경계가 불씨를 방출하고, 그 뒤에서 다음 단어가 다시 조립됩니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "A burn field traverses solid plaster letters, releases ember particles and assembles the replacement word behind the moving front. This is a static mechanism illustration, not an original rendered frame.",
+    "description": "석고 문자를 가로지르는 소각 경계가 불씨를 방출하고, 그 뒤에서 다음 단어가 다시 조립됩니다.\n\nA burn field traverses solid plaster letters, releases ember particles and assembles the replacement word behind the moving front. This is a static mechanism illustration, not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-robot-print-shading": {
+    "sourceReview.evidence.summaryKO": "같은 로봇 동작을 툰 명암·하프톤·규칙적 디더링으로 처리합니다. 동일한 자세에서 재질 표현을 비교할 수 있습니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "One original primitive-built robot crouches, jumps, turns, squashes on landing and holds as light orbits; toon bands, halftone and ordered-dither treatments stay one composition family. This is a static mechanism illustration, not an original rendered frame.",
+    "description": "같은 로봇 동작을 툰 명암·하프톤·규칙적 디더링으로 처리합니다. 동일한 자세에서 재질 표현을 비교할 수 있습니다.\n\nOne original primitive-built robot crouches, jumps, turns, squashes on landing and holds as light orbits; toon bands, halftone and ordered-dither treatments stay one composition family. This is a static mechanism illustration, not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-shell-fur": {
+    "sourceReview.evidence.summaryKO": "법선 방향으로 겹친 셸이 털층을 만들고, 윤곽의 핀과 그림자가 틈과 입체감을 보완합니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Instanced shells displace along normals and share object-space cellular strands; tapered strand masks, silhouette fins, self/contact shadows and brushed pile deformation preserve material depth. This is a static mechanism illustration, not an original rendered frame.",
+    "description": "법선 방향으로 겹친 셸이 털층을 만들고, 윤곽의 핀과 그림자가 틈과 입체감을 보완합니다.\n\nInstanced shells displace along normals and share object-space cellular strands; tapered strand masks, silhouette fins, self/contact shadows and brushed pile deformation preserve material depth. This is a static mechanism illustration, not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-skinned-bokeh-cloud": {
+    "sourceReview.evidence.summaryKO": "움직이는 인체의 표면에 붙은 점들이 렌즈 쪽으로 나와 보케로 커지고, 다시 몸의 표면으로 조립됩니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Surface samples remain attached to animated 3D limbs, rush toward the lens as depth-of-field bokeh and reassemble; focus alternates between the particle stream and body. This is a static mechanism illustration, not an original rendered frame.",
+    "description": "움직이는 인체의 표면에 붙은 점들이 렌즈 쪽으로 나와 보케로 커지고, 다시 몸의 표면으로 조립됩니다.\n\nSurface samples remain attached to animated 3D limbs, rush toward the lens as depth-of-field bokeh and reassemble; focus alternates between the particle stream and body. This is a static mechanism illustration, not an original rendered frame."
+  },
+  "refresh-20261026-motion-fx-lab-panel-style-portal": {
+    "sourceReview.evidence.summaryKO": "한 명의 배달부가 같은 시각의 같은 자세를 유지한 채 빈틈없는 사선 패널들을 가로지르며, 패널마다 다른 미술 스타일로 그려집니다. 미리보기는 원본을 실행하지 않는 독립적인 정적SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Gap-free slanted panels clip the same large courier pose at one time, with each panel drawing its own art direction so one figure simultaneously crosses different visual worlds. This is a static mechanism illustration, not an original rendered frame.",
+    "description": "한 명의 배달부가 같은 시각의 같은 자세를 유지한 채 빈틈없는 사선 패널들을 가로지르며, 패널마다 다른 미술 스타일로 그려집니다.\n\nGap-free slanted panels clip the same large courier pose at one time, with each panel drawing its own art direction so one figure simultaneously crosses different visual worlds. This is a static mechanism illustration, not an original rendered frame."
+  },
+  "refresh20261026-nxui-beeswarm-chart": {
+    "sourceReview.classification.techniques": [
+      "svg-geometry",
+      "transform",
+      "transition"
+    ]
+  },
+  "refresh20261026-nxui-control-card": {
+    "sourceReview.classification.effects": [
+      "fade",
+      "blur"
+    ],
+    "sourceReview.classification.components": [
+      "shape",
+      "text",
+      "layer",
+      "color"
+    ],
+    "sourceReview.classification.techniques": [
+      "filter",
+      "transition"
+    ],
+    "sourceReview.evidence.summaryKO": "반투명 배경을 흐리는 기기 카드입니다. 전원 버튼은 클릭할 때 색상과 그림자만 전환하며, 통계 표시는 외부에서 전달하는 props.stat입니다. 자동으로 반복되는 펄스는 없습니다.",
+    "sourceReview.evidence.summaryEN": "A frosted device card uses backdrop blur/saturation and a user-triggered power-button color/shadow transition. Its stat readout is independently supplied by props.stat. No periodic pulse or automatic stat change is authored.",
+    "description": "반투명 배경을 흐리는 기기 카드입니다. 전원 버튼은 클릭할 때 색상과 그림자만 전환하며, 통계 표시는 외부에서 전달하는 props.stat입니다. 자동으로 반복되는 펄스는 없습니다.\n\nA frosted device card uses backdrop blur/saturation and a user-triggered power-button color/shadow transition. Its stat readout is independently supplied by props.stat. No periodic pulse or automatic stat change is authored."
+  },
+  "refresh20261026-nxui-data-table": {
+    "sourceReview.classification.techniques": [
+      "transition"
+    ]
+  },
+  "refresh20261026-nxui-downtime-log": {
+    "sourceReview.classification.techniques": [
+      "transition"
+    ]
+  },
+  "refresh20261026-nxui-pattern-donut": {
+    "sourceReview.classification.effects": [
+      "mask",
+      "fade",
+      "stagger"
+    ],
+    "sourceReview.classification.techniques": [
+      "svg-geometry",
+      "transform",
+      "keyframes",
+      "transition"
+    ]
+  },
+  "refresh20261026-nxui-pixel-image-trail": {
+    "sourceReview.classification.techniques": [
+      "texture-sampling"
+    ],
+    "sourceReview.preview.limitations": [
+      "Independent declarative SVG mechanism study; the original host program and dependencies are not executed.",
+      "The illustrative loop explains characteristic geometry/state changes; it does not reproduce the original pixels, GPU renderer, interaction response or measured timing."
+    ],
+    "sourceReview.limitations": [
+      "The full original Vue SFC is preserved as inert source text; it requires a Vue SFC compiler, TypeScript, host styles/aliases and the listed dependencies, and is not standalone executable HTML.",
+      "Original source and dependency packages are never executed by Motion Lab. The preview is an independently authored declarative SVG diagram.",
+      "Original demo media, remote photographs, fonts, models and audio are not bundled; external URL literals remain part of the unexecuted source."
+    ],
+    "sourceReview.preview.notice": "Independently authored Motion Lab declarative vector mechanism study, dedicated to the public domain under CC0-1.0. It contains no copied source geometry, photographs, fonts, logos or original rendering.",
+    "sourceReview.evidence.summaryKO": "처음에는 숨겨진 이미지에서 포인터가 지난 격자 셀만 드러나며, 이전 셀은 시간에 따라 사라집니다. 미리보기는 원본을 실행하지 않는 독립적인 선언형SVG설명입니다.",
+    "sourceReview.evidence.summaryEN": "Pointer-painted image cells expire over time, revealing only a bounded path through an otherwise hidden source image. The local independently authored declarative SVG illustrates this mechanism; it is not original playback or measured timing.",
+    "description": "처음에는 숨겨진 이미지에서 포인터가 지난 격자 셀만 드러나며, 이전 셀은 시간에 따라 사라집니다.\n\nPointer-painted image cells expire over time, revealing only a bounded path through an otherwise hidden source image."
+  }
+}

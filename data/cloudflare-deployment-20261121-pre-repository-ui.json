@@ -1,0 +1,80 @@
+{
+  "version": 17,
+  "verifiedAt": "2026-11-21T09:15:43Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "961a33e7-2397-4c44-8ad6-4eeafd3c67a9",
+    "sourceCommitBeforeDeployment": "9e5b63a700a29095b41b92f2eea513341b2f8171",
+    "databaseName": "motion-lab-fc11ca11c869",
+    "databaseId": "758f6313-7065-4db2-9b8d-674464c66ddf",
+    "databaseBytes": 80932864,
+    "databaseQuickCheck": "ok (local SQLite before export)",
+    "databaseUpdateMode": "new-versioned-database",
+    "databaseSeedCatalogSha256": "fc11ca11c869427f88b2864c4df04510139b896cea38835bd087797d830d0b0e",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1717,
+    "sqlSha256": "b62ff6543a87b5a91b08c28d02b7cac046c91b9e35115a209a06abb5deb17be2",
+    "stageManifestSha256": "8a2b068f26cdfa192c4390287d8aa4ca594a10f9e9019616a751f87607b40267"
+  },
+  "previousDeployment": {
+    "workerVersionId": "57c3b050-093d-4eb1-bac9-ee223b99915e",
+    "sourceCommitBeforeDeployment": "bd3aabfc06dcfa30ab0c023ef8184c5cd61efa9a",
+    "databaseName": "motion-lab-e1b31642be3e",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261121-pre-getdesign-links.json",
+    "fullRecordSha256": "284d472fabfdf58c613997453d42322dbb5fc80aa79c4380e1535680b876458b"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md",
+    "getdesignLinkReferences": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&type=design-system&q=getdesign",
+    "getdesignLinkSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&asset_type=design-system&q=getdesign&limit=100"
+  },
+  "catalog": {
+    "total": 13605,
+    "motion": 4170,
+    "design": 8538,
+    "references": 897,
+    "designSystems": 84,
+    "sourceProjects": 290,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 150563903,
+    "sha256": "fc11ca11c869427f88b2864c4df04510139b896cea38835bd087797d830d0b0e",
+    "updatedAt": "2026-11-21",
+    "getdesignPublicLinkReferences": 27
+  },
+  "verification": {
+    "sourceEvidence": "data/upstream/expansion12-getdesign/public-links-review.json",
+    "referenceScope": {
+      "individuallyApproved": 27,
+      "excludedCandidates": 5,
+      "excludedFromMediaAndPreviewCounts": true,
+      "preexistingMITDocuments": 84
+    },
+    "deployedSearch": "Exact 27 link-only reference IDs and all 84 stored design-system documents returned by separate filters.",
+    "deployedItems": "All 27 details matched the audited public URL and independently written classification. Original content and preview media are absent.",
+    "publicPages": "Home, library, repository, catalog browse index and serving detail shards matched the build.",
+    "deployedFullCatalogSha256": "fc11ca11c869427f88b2864c4df04510139b896cea38835bd087797d830d0b0e",
+    "deployedLegacyAlias": "vivify-fadein retained its canonical lookup",
+    "tests": "Offline link generation; whole catalog integrity; 52 Python tests (1 skipped); 25 Worker tests; reference, repository and variant DOM tests.",
+    "securityReview": "Focused VSF scans of four changed modules returned no medium or higher findings. Link-only schema and inert UI checks passed. Production headers and internal route rejection confirmed."
+  },
+  "reviewEvidence": "data/upstream/expansion12-getdesign/public-links-review.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

@@ -1,0 +1,97 @@
+{
+  "index": 235,
+  "sourceId": "src-0f1ebda804f9",
+  "url": "https://github.com/princeton-vl/infinigen",
+  "baselinePins": [
+    "a0d1a0dd5644904d3cb921ff24260160ac06ae08"
+  ],
+  "kinds": {
+    "code": 2
+  },
+  "requestUrl": "https://api.github.com/repos/princeton-vl/infinigen/commits?per_page=1",
+  "response": [
+    {
+      "sha": "224598d4a2ff95b4fc928e72c222598b7122c698",
+      "node_id": "C_kwDOJwkQKNoAKDIyNDU5OGQ0YTJmZjk1YjRmYzkyOGU3MmMyMjI1OThiNzEyMmM2OTg",
+      "commit": {
+        "author": {
+          "name": "Jia Deng",
+          "email": "jiadeng@princeton.edu",
+          "date": "2026-10-14T19:44:53Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-10-14T19:44:53Z"
+        },
+        "message": "Pass the mountain shader's roughness by name (#1360)\n\nThe Principled BSDF's inputs were given by position, and in Blender 4 the\ntenth one is Subsurface Scale, not Roughness: mountain rock got roughness\n0.5 instead of shader_roughness (1), a wet-looking sheen.",
+        "tree": {
+          "sha": "ebeb45f1e1421bffc8a64ed86f0d8c140df3f0de",
+          "url": "https://api.github.com/repos/princeton-vl/infinigen/git/trees/ebeb45f1e1421bffc8a64ed86f0d8c140df3f0de"
+        },
+        "url": "https://api.github.com/repos/princeton-vl/infinigen/git/commits/224598d4a2ff95b4fc928e72c222598b7122c698",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqz9u1CRC1aQ7uu5UhlAAA1B0QADOEOG0hXkv+UU6zvn5X60CG\n0MNKasSAzpxvCHk8Cp+XxjLFngq1HFgxW9s+C8Gk32geccyQJKh4jtBt6W32yi7L\nnDvvdLLaWU9a7IVbhlTeTEMy5Cz1gxUzuOe8vIfA8Z2di700zHA/gTGIiVgL5Qro\n9aorFtMdRsb8qLeoeGgyI8qzafklW68auAya6Zti2DZVZRejnQOpvl0yx149IUCG\nFddcvYkHI1RSmsDMaJeOj1G/4DP2r9b+eLTn88IdErQ3tp0KggobrMvdVZkY6VNx\nzVl42MOWMgvsRA2g0zPlSJmH6aHiqB/slH8OzoDgqw5hZ6Zwys9uk9P0mUvOJw7d\nSBYxbT4F+Oq/rA3fEr0ynMCgFZLfpy6H7MtmBsqhB+/DtPk3ztvabtcWSUZmspL+\nrM4MoUXhAczxtl9YxaQdBxCvI8HSfrGEUdFgjUTP+nLLg2JVxQjFVck5+lV9LVk5\npoZHpSczpSWTq157YHrgP6IRZ2g73SCrseP94Ox4/cJ4PbOiW+MNUZyoQBupKDon\nDMXOe+DheX2lWC8+MHxTOEk0ll6YT1Wu8oiBZRLedsyTVqesw+bL+pXkQ+HM9osb\n12pVHQgMoAit/N3ueOIJWQSrH+2jILKylxUpyDUngHYYiGuiAgHxrZZna6JyCPVc\n8fALjjtN/aFe4mqm8Rm1\n=3ale\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree ebeb45f1e1421bffc8a64ed86f0d8c140df3f0de\nparent a0d1a0dd5644904d3cb921ff24260160ac06ae08\nauthor Jia Deng <jiadeng@princeton.edu> 1792007093 -0400\ncommitter GitHub <noreply@github.com> 1792007093 -0400\n\nPass the mountain shader's roughness by name (#1360)\n\nThe Principled BSDF's inputs were given by position, and in Blender 4 the\ntenth one is Subsurface Scale, not Roughness: mountain rock got roughness\n0.5 instead of shader_roughness (1), a wet-looking sheen.",
+          "verified_at": "2026-10-14T19:54:32Z"
+        }
+      },
+      "url": "https://api.github.com/repos/princeton-vl/infinigen/commits/224598d4a2ff95b4fc928e72c222598b7122c698",
+      "html_url": "https://github.com/princeton-vl/infinigen/commit/224598d4a2ff95b4fc928e72c222598b7122c698",
+      "comments_url": "https://api.github.com/repos/princeton-vl/infinigen/commits/224598d4a2ff95b4fc928e72c222598b7122c698/comments",
+      "author": {
+        "login": "jiadeng",
+        "id": 5267999,
+        "node_id": "MDQ6VXNlcjUyNjc5OTk=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5267999?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/jiadeng",
+        "html_url": "https://github.com/jiadeng",
+        "followers_url": "https://api.github.com/users/jiadeng/followers",
+        "following_url": "https://api.github.com/users/jiadeng/following{/other_user}",
+        "gists_url": "https://api.github.com/users/jiadeng/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/jiadeng/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/jiadeng/subscriptions",
+        "organizations_url": "https://api.github.com/users/jiadeng/orgs",
+        "repos_url": "https://api.github.com/users/jiadeng/repos",
+        "events_url": "https://api.github.com/users/jiadeng/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/jiadeng/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "a0d1a0dd5644904d3cb921ff24260160ac06ae08",
+          "url": "https://api.github.com/repos/princeton-vl/infinigen/commits/a0d1a0dd5644904d3cb921ff24260160ac06ae08",
+          "html_url": "https://github.com/princeton-vl/infinigen/commit/a0d1a0dd5644904d3cb921ff24260160ac06ae08"
+        }
+      ]
+    }
+  ],
+  "ok": "224598d4a2ff95b4fc928e72c222598b7122c698"
+}

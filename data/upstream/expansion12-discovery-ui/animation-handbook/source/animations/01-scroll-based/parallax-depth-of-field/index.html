@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parallax Depth-of-Field — Animation Handbook</title>
+  <meta name="description" content="Layers move at their own speed as the focus shifts. Best for cinematic intros.">
+  <link rel="canonical" href="https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/parallax-depth-of-field/">
+  <link rel="icon" type="image/png" sizes="96x96" href="../../../favicon.png">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Animation Handbook">
+  <meta property="og:title" content="Parallax Depth-of-Field — Animation Handbook">
+  <meta property="og:description" content="Layers move at their own speed as the focus shifts. Best for cinematic intros.">
+  <meta property="og:url" content="https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/parallax-depth-of-field/">
+  <meta property="og:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Parallax Depth-of-Field — Animation Handbook">
+  <meta name="twitter:description" content="Layers move at their own speed as the focus shifts. Best for cinematic intros.">
+  <meta name="twitter:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Parallax Depth-of-Field", "name": "Parallax Depth-of-Field", "description": "Layers move at their own speed as the focus shifts. Best for cinematic intros.", "url": "https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/parallax-depth-of-field/", "inLanguage": "en", "articleSection": "Scroll-Based", "isPartOf": {"@type": "WebSite", "name": "Animation Handbook", "url": "https://matinmonshizadeh.github.io/animation-handbook/"}, "author": {"@type": "Person", "name": "matinmonshizadeh"}, "keywords": "web animation, CSS animation, Scroll-Based, Parallax Depth-of-Field"}</script>
+  <style>
+    :root{--ui-accent:#6ea8ff}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    .stage{position:relative;overflow-y:auto;scrollbar-width:none;container-type:size;background:#0b0b0d}
+    .stage::-webkit-scrollbar{display:none}
+    .scene{height:400cqh}
+    .pinned{position:sticky;top:0;height:100cqh;overflow:hidden}
+    .layer{
+      position:absolute;top:0;left:0;width:100%;height:100%;
+      /* promote for transform only — hinting `filter` keeps the blur pass hot
+         and costs more memory than it saves */
+      will-change:transform;transform:translate3d(0,0,0);
+    }
+    @media(prefers-reduced-motion:reduce){.layer{will-change:auto}}
+  </style>
+  <link rel="stylesheet" href="../../../assets/css/demo-page.css?v=7">
+  <script src="../../../assets/js/demo-page.js?v=7" defer></script>
+</head>
+<body class="hb" data-hb-kind="scroll" data-hb-autoplay data-hb-motion-note="The layers stay still and only the focus follows the scroll">
+<nav class="hb-bar" aria-label="Animation Handbook">
+  <a class="hb-home" href="../../../"><svg class="hb-mark" viewBox="0 0 32 32" aria-hidden="true"><g class="g"><circle cx="11.16" cy="20.84" r="6.1"/><circle cx="15.12" cy="16.88" r="6.1"/><circle cx="18.51" cy="13.49" r="6.1"/></g><circle class="b" cx="21.2" cy="10.8" r="6.6"/></svg><span>Animation Handbook</span></a>
+  <span class="hb-pager"><a href="../parallax-scrolling/" rel="next" aria-label="Next: Parallax Scrolling"><span><span class="hb-dir">Next: </span>Parallax Scrolling</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></span>
+</nav>
+<main class="hb-page">
+  <header class="hb-head">
+    <p class="hb-cat">01.01 · Scroll-Based</p>
+    <h1>Parallax Depth-of-Field</h1>
+    <p class="hb-lede">Layers move at their own speed as the focus shifts. Best for cinematic intros.</p>
+  </header>
+
+  <section class="hb-step hb-watch" aria-labelledby="hb-watch-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">1</span>
+      <div><h2 id="hb-watch-title">Scroll it</h2><p>Scroll inside the box, or press Play and it scrolls for you.</p></div>
+    </div>
+    <div class="stage" id="stage" tabindex="0" role="region" aria-label="Mountain layers that move and blur as you scroll">
+      <div class="scene">
+        <div class="pinned">
+
+          <!-- L5: Sky + stars (depth 0.0, static) -->
+          <svg class="layer" id="l5" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#141a24"/>
+                <stop offset="100%" stop-color="#0b0b0d"/>
+              </linearGradient>
+            </defs>
+            <rect width="1200" height="800" fill="url(#sky)"/>
+            <circle cx="80"   cy="55"  r="1.2" fill="#fff" opacity=".5"/>
+            <circle cx="210"  cy="28"  r="1"   fill="#fff" opacity=".4"/>
+            <circle cx="345"  cy="88"  r=".9"  fill="#fff" opacity=".6"/>
+            <circle cx="480"  cy="18"  r="1.3" fill="#fff" opacity=".3"/>
+            <circle cx="600"  cy="52"  r="1"   fill="#fff" opacity=".5"/>
+            <circle cx="720"  cy="33"  r="1.1" fill="#fff" opacity=".4"/>
+            <circle cx="865"  cy="14"  r=".8"  fill="#fff" opacity=".6"/>
+            <circle cx="950"  cy="68"  r="1.2" fill="#fff" opacity=".3"/>
+            <circle cx="1055" cy="40"  r="1"   fill="#fff" opacity=".5"/>
+            <circle cx="1150" cy="24"  r=".9"  fill="#fff" opacity=".4"/>
+            <circle cx="155"  cy="118" r=".8"  fill="#fff" opacity=".3"/>
+            <circle cx="395"  cy="138" r="1"   fill="#fff" opacity=".4"/>
+            <circle cx="672"  cy="108" r=".9"  fill="#fff" opacity=".5"/>
+            <circle cx="902"  cy="128" r="1.1" fill="#fff" opacity=".3"/>
+          </svg>
+
+          <!-- L4: Distant peaks (depth 0.2) -->
+          <svg class="layer" id="l4" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <polygon fill="#33455f"
+              points="0,500 80,340 180,400 300,280 420,360 540,260
+                      660,320 780,290 900,330 1020,270 1140,310 1200,290 1200,800 0,800"/>
+          </svg>
+
+          <!-- L3: Mid mountains (depth 0.4) -->
+          <svg class="layer" id="l3" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <polygon fill="#253243"
+              points="0,530 100,390 220,440 360,320 480,400 600,310
+                      720,370 840,345 960,382 1080,332 1200,360 1200,800 0,800"/>
+          </svg>
+
+          <!-- L2: Near hills (depth 0.7) -->
+          <svg class="layer" id="l2" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <polygon fill="#18202c"
+              points="0,570 120,445 260,480 400,392 540,455 680,382
+                      820,432 960,408 1100,442 1200,422 1200,800 0,800"/>
+          </svg>
+
+          <!-- L1: Foreground (depth 1.0) -->
+          <svg class="layer" id="l1" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <polygon fill="#0e1015"
+              points="0,612 160,502 320,542 480,472 640,522 800,482
+                      960,522 1120,492 1200,508 1200,800 0,800"/>
+          </svg>
+
+        </div>
+      </div>
+    </div>
+    <div class="hb-player">
+      <button class="hb-play" type="button" id="btn-scroll" data-hb-autoscroll><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>Play</button>
+      <button class="hb-play" type="button" id="btn-top" data-hb-top><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to top</button>
+    </div>
+  </section>
+
+  <section class="hb-step hb-prompt-step" aria-labelledby="hb-prompt-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">2</span>
+      <div><h2 id="hb-prompt-title">Copy the prompt</h2><p>Paste it into an AI assistant such as ChatGPT, Claude or Cursor to build this in your own project.</p></div>
+    </div>
+    <div class="hb-card">
+      <p class="hb-prompt">Add a parallax depth-of-field effect to [your layered scene or illustration]. Split the scene into layers from far to near and hold it in place while the visitor scrolls through a taller section. As they scroll, move each layer by an amount that grows with its nearness, and move a point of sharp focus from the farthest layer to the nearest: blur each layer by how far it sits from that focus. Ease the layers toward the scroll position on every frame by a share of the distance left, exponential in the time since the last frame, so a wheel's jumps turn into smooth movement at the same pace on every screen. If the visitor has reduced motion turned on, keep the layers still and only shift the focus.</p>
+      <div class="hb-chips-box" hidden>
+        <p class="hb-chips-title">Your settings</p>
+        <ul class="hb-chips"></ul>
+      </div>
+      <div class="hb-copy-row">
+        <button class="hb-copy" type="button"><svg class="hb-ic hb-i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="hb-ic hb-i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="hb-copy-label" aria-live="polite">Copy prompt</span></button>
+        <p class="hb-hint">Replace the words in brackets with your own scene.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-about" aria-labelledby="hb-what-title">
+    <div class="hb-what">
+      <h2 id="hb-what-title">What it is</h2>
+      <div class="hb-what-text"><p>The full explanation is in <a href="README.md">README.md</a>.</p></div>
+    </div>
+    <div class="hb-fit">
+      <h2>Good for</h2>
+      <ul class="hb-tags hb-good"><li>Hero scenes</li><li>Story intros</li><li>Illustrated landscapes</li></ul>
+      <h3>Avoid on</h3>
+      <ul class="hb-tags hb-avoid"><li>Large photos</li><li>Text-heavy pages</li></ul>
+    </div>
+  </section>
+
+  <section class="hb-related" aria-labelledby="hb-related-title" hidden>
+    <h2 id="hb-related-title">Similar animations</h2>
+    <div class="hb-rel-list"></div>
+  </section>
+</main>
+<footer class="hb-foot"><span>Animation Handbook</span><a href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#top">Back to top ↑</a></footer>
+<script>
+  const LAYERS = [
+    { el: document.getElementById('l5'), depth: 0.0, speed: 0.00 },
+    { el: document.getElementById('l4'), depth: 0.2, speed: 0.10 },
+    { el: document.getElementById('l3'), depth: 0.4, speed: 0.25 },
+    { el: document.getElementById('l2'), depth: 0.7, speed: 0.45 },
+    { el: document.getElementById('l1'), depth: 1.0, speed: 0.70 },
+  ];
+  const stage   = document.getElementById('stage');          // the demo's own scroll container
+  const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let reduced = reduceMQ.matches;
+
+  // A wheel notch arrives as one ~100px jump, so mapping scrollY straight onto the
+  // layers makes them step. Easing toward the target each frame turns steps into glide.
+  // EASE is the share of the distance covered in 1/60 s, so the glide lasts as long on a 30, 60 or 120Hz screen.
+  const EASE = 0.14, FRAME = 1000 / 60;
+  const BLUR_STEP = 0.5;
+
+  let MAX_BLUR, MAX_OFFSET, maxScroll;
+  // Layout reads live here only — never in the scroll handler, where each one
+  // would force a synchronous reflow before the styles below are written.
+  function measure() {
+    // A phone, held upright or sideways, gets the smaller blur and travel
+    const phone = window.innerWidth <= 600 || window.innerHeight <= 500;
+    MAX_BLUR = phone ? 8 : 14;
+    MAX_OFFSET = stage.clientHeight * (phone ? 0.125 : 0.19);
+    maxScroll = Math.max(1, stage.scrollHeight - stage.clientHeight);
+  }
+
+  let target = 0, current = 0, raf = null, last = 0; // last: time of the previous frame, 0 after a restart
+  const lastBlur = LAYERS.map(() => -1), lastOffset = LAYERS.map(() => NaN);
+
+  function render(f) {
+    for (let i = 0; i < LAYERS.length; i++) {
+      const layer = LAYERS[i], dist = Math.abs(layer.depth - f);
+      // Snapping blur to 0.5px steps lets the compositor reuse the blurred texture
+      // instead of re-rasterising five full-screen layers on every single frame.
+      const blur = Math.round(MAX_BLUR * dist / BLUR_STEP) * BLUR_STEP;
+      if (blur !== lastBlur[i]) {
+        layer.el.style.filter = blur > 0 ? `blur(${blur}px)` : 'none';
+        lastBlur[i] = blur;
+      }
+      const offset = reduced ? 0 : layer.speed * f * MAX_OFFSET;
+      if (offset !== lastOffset[i]) {
+        layer.el.style.transform = `translate3d(0, ${offset.toFixed(2)}px, 0)`;
+        lastOffset[i] = offset;
+      }
+    }
+  }
+
+  function tick(now) {
+    const diff = target - current;
+    if (Math.abs(diff) < 0.0002) { current = target; render(current); raf = null; return; }
+    const dt = last ? Math.min(now - last, 50) : FRAME; last = now; // the first frame after a restart counts as 1/60 s
+    current += diff * (1 - Math.pow(1 - EASE, dt / FRAME));
+    render(current);
+    raf = requestAnimationFrame(tick);
+  }
+  // Every input collapses into one frame, and the loop idles once nothing moves.
+  function schedule() {
+    if (reduced) { current = target; render(current); return; }
+    if (raf === null) { last = 0; raf = requestAnimationFrame(tick); }
+  }
+
+  function onScroll() {
+    target = Math.min(1, Math.max(0, stage.scrollTop / maxScroll));
+    schedule();
+  }
+
+  stage.addEventListener('scroll', onScroll, { passive: true });
+  // Back to top, and Play starting again from the top, jump the box (the shared script moves it before the click reaches the document): the layers jump with it
+  document.addEventListener('click', e => { if (e.target.closest('#btn-top,#btn-scroll')) { onScroll(); current = target; render(current); } });
+
+  let rt;
+  window.addEventListener('resize', () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => {
+      measure(); lastBlur.fill(-1); lastOffset.fill(NaN); onScroll(); render(current);
+    }, 150);
+  });
+  reduceMQ.addEventListener('change', e => { reduced = e.matches; lastOffset.fill(NaN); schedule(); });
+
+  // Seed from wherever the stage actually starts — no fly-in on load.
+  measure();
+  target = current = Math.min(1, Math.max(0, stage.scrollTop / maxScroll));
+  render(current);
+</script>
+</body>
+</html>

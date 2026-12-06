@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "status": "complete",
+  "baselineCatalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+  "sourceExecution": false,
+  "browserExecution": false,
+  "scope": "All 1274 actual stored static JPEG materials; source descriptors, bounds and hashes validated. No motion rendered or original asset program executed.",
+  "coverage": {
+    "itemCount": 1274,
+    "pairUniverse": 810901,
+    "successfullyDecodedImageCount": 1274,
+    "decodedPairUniverse": 810901,
+    "pairComparisons": 810901,
+    "coarseAlarmCount": 8904,
+    "coarseAlarmCountsByReason": {
+      "low-contrast-surface-family": 8043,
+      "perceptual-geometry": 74,
+      "texture-statistics": 787
+    },
+    "structureRecheckPairCount": 8904,
+    "confirmedStructurePairCount": 0,
+    "confirmedCountsByCoarseReason": {},
+    "unresolvedCoarsePairCount": 3,
+    "unresolvedCountsByCoarseReason": {
+      "perceptual-geometry": 2,
+      "texture-statistics": 1
+    },
+    "statisticalAlertCount": 8901,
+    "statisticalAlertCountsByCoarseReason": {
+      "low-contrast-surface-family": 8043,
+      "perceptual-geometry": 72,
+      "texture-statistics": 786
+    },
+    "structureScoreDistribution": {
+      "0.5-to-0.8": 21,
+      "0.8-to-0.9": 17,
+      "0.9-to-0.97": 3,
+      "below-0.5": 8863
+    },
+    "insufficientSpatialVariancePairCount": 0
+  },
+  "colorIndependentSupplement": {
+    "itemCount": 1274,
+    "pairComparisons": 810901,
+    "previouslyStructureReviewedPairs": 8904,
+    "additionalStructureReviewedPairs": 78,
+    "confirmedAdditionalNearPairs": 0
+  },
+  "result": {
+    "decodedImages": 1274,
+    "errors": 0,
+    "exactGroups": 0,
+    "confirmedNearPairs": 0,
+    "manualCandidatePairsReviewed": 3,
+    "mergedCards": 0
+  },
+  "manualReview": [
+    {
+      "ids": [
+        "expansion12-grok-figma-joy-aoi-05",
+        "expansion12-grok-figma-joy-aoi-14"
+      ],
+      "decision": "retain-distinct",
+      "reason": "Same illustration family, but the first person holds a record sleeve and wears headphones; the other holds a dumbbell. Object, hand position and silhouette differ."
+    },
+    {
+      "ids": [
+        "expansion12-grok-figma-joy-aoi-12",
+        "expansion12-grok-figma-joy-aoi-13"
+      ],
+      "decision": "retain-distinct",
+      "reason": "The first person holds a baby; the other holds a cat. Subject, face, ears, limbs and arm/hand arrangement differ."
+    },
+    {
+      "ids": [
+        "expansion12-grok-figma-joy-aoi-14",
+        "expansion12-grok-figma-joy-aoi-46"
+      ],
+      "decision": "retain-distinct",
+      "reason": "The first person holds a dumbbell; the other presents a smartphone and lowers the other arm. Object, arm positions and body silhouette differ beyond horizontal reflection."
+    }
+  ],
+  "method": "Every pair screened. Exact SHA and 8904 statistical/pHash alarms receive positional correlation confirmation over 8 D4 orientations and all periodic shifts at 128x128. An additional all-pairs pHash screen without any color/contrast precondition nominates 78 extra pairs; none reaches the 0.985 structure threshold (maximum 0.8785375356674194). Five existing JPEGs involved in the three >=0.90 candidates were also visually inspected without playing motion.",
+  "limitations": "Two-stage stored-pixel comparison, not universal perceptual uniqueness. No arbitrary crop, subpixel shift, scale, perspective or stochastic material-family guarantee; the structure gate only rechecks coarse alarms. Equal grayscale structure can preserve palette variants; flat images cannot establish positional structure. No asset is deleted or merged by this audit. Supplementary color-independent pHash nomination reduces the color prefilter limitation but does not establish universal perceptual uniqueness.",
+  "imageRetention": {
+    "distinctCatalogImagePaths": 1274,
+    "storedMaterialFiles": 1274,
+    "missingActivePaths": [],
+    "unreferencedMaterialFiles": [],
+    "decision": "Keep all 1274 materials. No obsolete or unreferenced material file is present. dist/assets/og-site.png remains referenced by Open Graph and Twitter metadata."
+  },
+  "evidence": {
+    "path": "data/upstream/catalog-image-review-20261026/complete-audit.json.gz",
+    "format": "gzip-compressed UTF-8 JSON; deterministic mtime=0",
+    "sha256": "b207ca078176341950a2cd4b2c4bcd8928234f3371f5d6029e8967aa1b6b1f53",
+    "bytes": 1914608,
+    "uncompressedSha256": "8165bf1aca473ccf05bbdf370e5fa35a98f2fd3cbe24e80c32113a3b4831ae8e",
+    "uncompressedBytes": 15981821,
+    "contents": "Full 1274-entry pixel/hash manifest, all 8904 structure results and 78 extra pairs, thresholds, pair counts, source hashes and exact review helper sources for reproduction."
+  },
+  "cleanup": "The temporary images/*.py and uncompressed audit JSON copies may be removed after the hash-verified durable gzip and this report are committed. Keep original image assets and icon source/notice variants."
+}

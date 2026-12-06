@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "status": "complete",
+  "cleanedAt": "2026-10-25T11:15:56.844Z",
+  "scope": "Temporary local review runners, dependency caches, fixtures and loose research files; immutable records and rebuild/expansion sources preserved.",
+  "removedFiles": 21655,
+  "removedLooseBytes": 952636779,
+  "privateArchiveBytes": 272530316,
+  "evidenceIndex": {
+    "path": "data/review-evidence-index.json",
+    "sha256": "e661778cb3a88f584b1daceb6b57fef32d995f270ffc6a73763338f8998e27c1",
+    "bytes": 2786676
+  },
+  "inventoryArchive": {
+    "path": ".review-evidence/cleanup-file-inventory-20261025.json.gz",
+    "bytes": 1138870,
+    "sha256": "7586ef20545ce5db346a86283e22891ac187125443a682b421a1611c8a85bd6d",
+    "uncompressedSha256": "fde674ca1cda476a7e6a5d02e0578316d99f8331712efe1aec9cc1034a0a9b31"
+  },
+  "retainedInlineEvidence": [
+    ".cache/reference-live-review-20261023/live-home-20261025.png",
+    ".cache/reference-live-review-20261023/live-home-full-20261025.png",
+    ".cache/reference-live-review-20261023/live-bounshy-playing-20261025.png",
+    ".cache/reference-live-review-20261023/live-mat-paused-20261025.png"
+  ],
+  "unchangedProtectedFiles": [
+    {
+      "bytes": 4399289,
+      "path": "data/upstream/reference-live-review/20261023/audit.json",
+      "sha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b"
+    },
+    {
+      "bytes": 23061,
+      "path": "data/reference-preview-verification.json",
+      "sha256": "1d2a8712c6de34c06bf9e352e921e501fafae7760022c756f370ba4f8b508a4c"
+    },
+    {
+      "bytes": 100476,
+      "path": "data/cloudflare-deployment.json",
+      "sha256": "cb34a81cbefd57c6b146ffd1111d8f0055d12ed67e1a9b364bd0a3b8deb39b78"
+    },
+    {
+      "bytes": 321779,
+      "path": "data/takayu-preview-verification.json",
+      "sha256": "82c9d2be58a536018feaa2bf164ee9b48c20df9326ad8413ffab3de2638a0f83"
+    },
+    {
+      "bytes": 136197077,
+      "path": "data/catalog.json",
+      "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e"
+    },
+    {
+      "bytes": 136197077,
+      "path": "dist/catalog.json",
+      "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e"
+    },
+    {
+      "bytes": 98533376,
+      "path": "data/motionlab.sqlite",
+      "sha256": "511526ffeb2dd4c78f1642449d207de28415bfc1df0223b6d3c3e4e4c2e9bb8e"
+    }
+  ],
+  "preserved": {
+    "finalAuditImages": 1088,
+    "finalAuditDirectCachePaths": 368,
+    "allPriorResearchAndSecurityFilesArchived": true,
+    "sourceCorpusAndUpstream": true,
+    "distAndSQLite": true,
+    "rebuildAndExpansionScripts": true,
+    "regressionTests": true,
+    "nodeModulesAndCloudflareGeneratedBindings": true,
+    "gitHistory": true
+  },
+  "safety": {
+    "absoluteTargetsVerifiedWithinWorkspace": true,
+    "allFilesOrdinaryAndNoLinks": true,
+    "archivesReadBackAndEveryObjectShaVerified": true,
+    "concurrentFileChangesRejected": true,
+    "trackedCleanupTargets": 0
+  },
+  "browserOrMotionExecutions": 0,
+  "networkRequests": 0,
+  "githubPushPerformed": false,
+  "rebuildVerification": {
+    "build": "passed",
+    "catalogVerification": "passed",
+    "catalogTotal": 13143,
+    "storedAssets": 12287,
+    "motion": 3943,
+    "design": 8344,
+    "references": 856,
+    "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+    "allProtectedFilesByteIdenticalAfterRebuild": true,
+    "protectedFiles": [
+      {
+        "path": "data/upstream/reference-live-review/20261023/audit.json",
+        "sha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+        "unchanged": true
+      },
+      {
+        "path": "data/reference-preview-verification.json",
+        "sha256": "1d2a8712c6de34c06bf9e352e921e501fafae7760022c756f370ba4f8b508a4c",
+        "unchanged": true
+      },
+      {
+        "path": "data/cloudflare-deployment.json",
+        "sha256": "cb34a81cbefd57c6b146ffd1111d8f0055d12ed67e1a9b364bd0a3b8deb39b78",
+        "unchanged": true
+      },
+      {
+        "path": "data/takayu-preview-verification.json",
+        "sha256": "82c9d2be58a536018feaa2bf164ee9b48c20df9326ad8413ffab3de2638a0f83",
+        "unchanged": true
+      },
+      {
+        "path": "data/catalog.json",
+        "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+        "unchanged": true
+      },
+      {
+        "path": "dist/catalog.json",
+        "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+        "unchanged": true
+      },
+      {
+        "path": "data/motionlab.sqlite",
+        "sha256": "511526ffeb2dd4c78f1642449d207de28415bfc1df0223b6d3c3e4e4c2e9bb8e",
+        "unchanged": true
+      }
+    ],
+    "packageFileCount": 32077,
+    "privateArchivesExcludedFromPackage": true,
+    "rebuildAndMcpInputsInPackage": true,
+    "largePackageZipGenerated": false,
+    "inventoryGzipRoundTripShaVerified": true
+  },
+  "completedAt": "2026-10-25T11:25:55.641Z",
+  "documentation": {
+    "operationalGuidesPreserved": [
+      "docs/asset-analysis.md",
+      "docs/collection.md",
+      "docs/interfaces.md",
+      "docs/recipes.md"
+    ],
+    "outdatedTakayuReviewDescriptionCorrected": true,
+    "postCleanupCloudflareStagingInstructionsClarified": true,
+    "upstreamLicenseReadmeAndProvenanceDocumentsPreserved": true
+  },
+  "maintenanceCleanup": {
+    "temporaryFolder": ".cache/cleanup-maintenance",
+    "removeAfterVerification": true,
+    "temporaryHelpersNeededForRebuild": false,
+    "removed": true,
+    "removedHelperAndPlanningFiles": 6
+  },
+  "deploymentPerformed": false,
+  "estimatedNetBytesReclaimed": 677314177,
+  "followUpCleanups": [
+    {
+      "cleanedAt": "2026-10-28T07:32:36.213327+00:00",
+      "report": {
+        "path": "data/security-audit-20261028.json",
+        "bytes": 30640,
+        "sha256": "2a70bbff5d0070f4a8559ce4f7fd6d69d1b737994c8eafa378c1e1e1053bf1a6"
+      },
+      "removedFiles": 13,
+      "removedLooseBytes": 759721,
+      "previousRetainedInlineEvidenceNowArchiveOnly": [
+        {
+          "path": ".cache/reference-live-review-20261023/live-bounshy-playing-20261025.png",
+          "bytes": 40419,
+          "sha256": "7772c97671fd19d534d3e3d6f744f72fcbeb1b6d67748bc63611d8f3238d224d",
+          "archive": ".review-evidence/non-takayu-review-20261023.zip",
+          "member": "objects/77/7772c97671fd19d534d3e3d6f744f72fcbeb1b6d67748bc63611d8f3238d224d",
+          "archivedObjectReadBackVerified": true
+        },
+        {
+          "path": ".cache/reference-live-review-20261023/live-home-20261025.png",
+          "bytes": 208792,
+          "sha256": "84071a55b6bc90c675ef9eea6bd11eb37830d64e45b64d47279bc90efa85258a",
+          "archive": ".review-evidence/non-takayu-review-20261023.zip",
+          "member": "objects/84/84071a55b6bc90c675ef9eea6bd11eb37830d64e45b64d47279bc90efa85258a",
+          "archivedObjectReadBackVerified": true
+        },
+        {
+          "path": ".cache/reference-live-review-20261023/live-home-full-20261025.png",
+          "bytes": 195230,
+          "sha256": "c55d50142edae465f7e10ff475f574dde793b27188f125ecd65ca5e96af1eb00",
+          "archive": ".review-evidence/non-takayu-review-20261023.zip",
+          "member": "objects/c5/c55d50142edae465f7e10ff475f574dde793b27188f125ecd65ca5e96af1eb00",
+          "archivedObjectReadBackVerified": true
+        },
+        {
+          "path": ".cache/reference-live-review-20261023/live-mat-paused-20261025.png",
+          "bytes": 45551,
+          "sha256": "05a2fdbe74cb259b3918052b0d8ad880b7308cfed2e0e3a719c29340d900f376",
+          "archive": ".review-evidence/non-takayu-review-20261023.zip",
+          "member": "objects/05/05a2fdbe74cb259b3918052b0d8ad880b7308cfed2e0e3a719c29340d900f376",
+          "archivedObjectReadBackVerified": true
+        }
+      ],
+      "previousRunFieldsPreservedAsHistorical": true
+    }
+  ]
+}

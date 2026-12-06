@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "unitTests": {
+    "discoveredBeforeFinalCacheBoundRegression": 265,
+    "passedAfterSandboxRestrictedChecksRerun": 263,
+    "skipped": 2,
+    "skipReason": "Windows file/directory symlink creation privileges unavailable; reparse metadata defenses and all4 hardlink tests passed.",
+    "additionalCacheArrayBoundRegressionPassed": 1,
+    "effectivePassCount": 264,
+    "effectiveTests": 266
+  },
+  "nodeChecks": {
+    "variantUi": {
+      "canonical": 13418,
+      "families": 137,
+      "selectableOriginals": 375,
+      "aliases": 243,
+      "repairedDoms": 3,
+      "passed": true
+    },
+    "referenceUi": {
+      "references": 866,
+      "inertSourceLanguages": 14,
+      "passed": true
+    },
+    "previewLifecycle": {
+      "deferredShaderStubs": 100,
+      "actualGpuOrCollectedCodeExecuted": false,
+      "passed": true
+    },
+    "cloudflareWorker": {
+      "checks": 24,
+      "passed": true,
+      "failureLogsAreExpectedNegativeFixtures": true
+    }
+  },
+  "baselineFeatureCacheEntriesValidated": 1274,
+  "testRendering": "Trusted DOM models/static generated textures; no collected motion programs executed."
+}

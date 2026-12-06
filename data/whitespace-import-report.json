@@ -1,0 +1,445 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/",
+  "reviewedWorks": 34,
+  "accepted": {
+    "storedSourceAssets": 1,
+    "referenceOnly": 33,
+    "total": 34
+  },
+  "source": {
+    "id": "whitespace-jungle-cursor-canopy",
+    "repository": "https://github.com/kaolti/jungle-cursor-canopy",
+    "revision": "833ba8b791346c75d7c334a56c3b60d32c2926e9",
+    "path": "data/upstream/expansion12-whitespace/index.html",
+    "bytes": 88758,
+    "sha256": "3d01764f608b82c72dd069e075d738c7a5f2c4007dfd8fc84bad9c4610a2ae6d",
+    "license": "MIT",
+    "originalExecution": false,
+    "splitDecision": "Five reviewed mechanisms share a single scene state. Retain one complete source record; do not count utility functions, leaf variants or animation frames as individual assets.",
+    "mechanisms": [
+      "procedural foliage",
+      "root-weighted spatial wind",
+      "pressure-sensitive spring wake",
+      "spiral clearing and hover/fly-past",
+      "seeded mote vortices"
+    ],
+    "dependencies": "Three.js, GSAP and Vite are declared upstream. External leaf texture inputs are referenced, not downloaded. Preserve the original source, MIT notice, package metadata and THIRD_PARTY_NOTICES.md."
+  },
+  "references": {
+    "count": 33,
+    "rights": "Reference-only: independently paraphrased facts and original CC0 mechanism illustrations. No original implementation bundle, screenshot, poster, video, font or model is redistributed.",
+    "evidenceBasis": "Author-reported metadata, confidence low. Original visual execution is not independently verified.",
+    "classification": {
+      "animation": 2,
+      "background": 2,
+      "interaction": 19,
+      "material": 1,
+      "pattern": 1,
+      "shape": 1,
+      "transition": 7
+    },
+    "targetDomains": {
+      "design": 2,
+      "mixed": 1,
+      "motion": 30
+    },
+    "localPreview": "33 distinct independently authored CC0 SVG diagrams; 32 animated and one static. Diagrams illustrate mechanisms and do not reproduce original products.",
+    "items": [
+      {
+        "id": "ref-whitespace-liquid-glass-recorder",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/liquid-glass-recorder.json",
+          "sha256": "68a1d98f5979631251cf0a7ae5c76855df1a738dd785a82fb4e132f5df23af29",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/liquid-glass-recorder"
+        }
+      },
+      {
+        "id": "ref-whitespace-cephalopod",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/cephalopod",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/cephalopod.json",
+          "sha256": "a398d98e13445a47f9937ad0e952174d59d3bd06ca03b495e9bc16a75b860c1c",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/cephalopod"
+        }
+      },
+      {
+        "id": "ref-whitespace-vine-overgrowth",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/vine-overgrowth",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/vine-overgrowth.json",
+          "sha256": "f3a17fa72da317c9c5a583b39282a7bfa663f7d15518272670d31bf86410b7c7",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/vine-overgrowth"
+        }
+      },
+      {
+        "id": "ref-whitespace-surface-dissolve",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/surface-dissolve",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/surface-dissolve.json",
+          "sha256": "bbec179baca22e7c170d824b46437ded7d0c972fa9050086133427784dd06ab3",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/surface-dissolve"
+        }
+      },
+      {
+        "id": "ref-whitespace-dot-sphere-card",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/dot-sphere-card",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/dot-sphere-card.json",
+          "sha256": "4703569e03461e81df2654c13cca67ce5b104528a446f95fc60e6943e49804ca",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/dot-sphere-card"
+        }
+      },
+      {
+        "id": "ref-whitespace-glass-hero",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/glass-hero",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/glass-hero.json",
+          "sha256": "796a733b87fbf363e26e4f415ae64ac577a0028f255f977294862243e707facb",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/glass-hero"
+        }
+      },
+      {
+        "id": "ref-whitespace-pendant-lamp",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/pendant-lamp",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/pendant-lamp.json",
+          "sha256": "87b240012a5539e6f05916279651927f12959f0121651681946b050a08ea5c6f",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/pendant-lamp"
+        }
+      },
+      {
+        "id": "ref-whitespace-action-wheel",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/action-wheel",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/action-wheel.json",
+          "sha256": "142be91113260bc3e9969b88c40ff98826063732a251d96bb70a6f243d5ce2c4",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/action-wheel"
+        }
+      },
+      {
+        "id": "ref-whitespace-cuboid-chain",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/cuboid-chain",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/cuboid-chain.json",
+          "sha256": "c88fd204279755672cce61197f1ed0ba078470b86d8fe0725e0e6bff34523478",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/cuboid-chain"
+        }
+      },
+      {
+        "id": "ref-whitespace-trace-cards",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/trace-cards",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/trace-cards.json",
+          "sha256": "3b3fb4b007a07d14b482079a18421254a217bfe1cecf50acaefd616fd05a7290",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/trace-cards"
+        }
+      },
+      {
+        "id": "ref-whitespace-pattern-cards",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/pattern-cards",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/pattern-cards.json",
+          "sha256": "4c509b210dbc2beb015b1aa54aeb6ba9e99d58a72b28e1f8d3a47f297a89f679",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/pattern-cards"
+        }
+      },
+      {
+        "id": "ref-whitespace-twisting-ribbons",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/twisting-ribbons",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/twisting-ribbons.json",
+          "sha256": "d9ccb50664c104fae5a4d9a43894c443cff771ecabbb4be5ace31439dd408dd8",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/twisting-ribbons"
+        }
+      },
+      {
+        "id": "ref-whitespace-dot-form",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/dot-form",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/dot-form.json",
+          "sha256": "c85cdb1c32fb476ad51679a15e8252d22baeb5899f68991549b29bda1d689a52",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/dot-form"
+        }
+      },
+      {
+        "id": "ref-whitespace-shader-deck",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/shader-deck",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/shader-deck.json",
+          "sha256": "f32a283fefab6e0822676f0c7fc04e497833e7ced70811ee0a4a8e3bd888a985",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/shader-deck"
+        }
+      },
+      {
+        "id": "ref-whitespace-code-slice-hero",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/code-slice-hero",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/code-slice-hero.json",
+          "sha256": "59710a372b855b214d7cfbc1480118f4b3f61a78594cfd102e8b0dcec1091708",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/code-slice-hero"
+        }
+      },
+      {
+        "id": "ref-whitespace-dot-phone-carousel",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/dot-phone-carousel",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/dot-phone-carousel.json",
+          "sha256": "dbcc511bb9c0165f8d340b296f42e7035a299a1b3b643435c8a6c1c8076f57d9",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/dot-phone-carousel"
+        }
+      },
+      {
+        "id": "ref-whitespace-cursor-nav",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/cursor-nav",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/cursor-nav.json",
+          "sha256": "1dd6bb0264a481f301c3a00eaaa7c4c8b1a7929202421072eabe71b77ce3c2a9",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/cursor-nav"
+        }
+      },
+      {
+        "id": "ref-whitespace-particle-phones",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/particle-phones",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/particle-phones.json",
+          "sha256": "d7435172d7756725ae15a574686d2e044201fb2493ede1f1bb1d947b7b7214d1",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/particle-phones"
+        }
+      },
+      {
+        "id": "ref-whitespace-dot-hover-cards",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/dot-hover-cards",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/dot-hover-cards.json",
+          "sha256": "d630945bfd9009455fc096bb78911fef2a2d42d41de00c92f4028bd6735d935f",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/dot-hover-cards"
+        }
+      },
+      {
+        "id": "ref-whitespace-curtain-sidebar",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/curtain-sidebar",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/curtain-sidebar.json",
+          "sha256": "7817d1d7e424d4fbf4983cadcc16adf77e7af58515e7c1e7617373c2dc9cb392",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/curtain-sidebar"
+        }
+      },
+      {
+        "id": "ref-whitespace-mobius-strip",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/mobius-strip",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/mobius-strip.json",
+          "sha256": "af4a878374182c0477b818ca610485e32453c7e6be9fbb39bea8ebf5e22ba597",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/mobius-strip"
+        }
+      },
+      {
+        "id": "ref-whitespace-shader-cards",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/shader-cards",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/shader-cards.json",
+          "sha256": "8cd673a7c8bf4fa074f65b57a4ce761cd3a4d93282cfb46da96c0279dc95baab",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/shader-cards"
+        }
+      },
+      {
+        "id": "ref-whitespace-html-in-canvas",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/html-in-canvas",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/html-in-canvas.json",
+          "sha256": "e382d965e04ebb1c020b8033261aca7289d6a174e24a1a99fedb154b84fe23d5",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/html-in-canvas"
+        }
+      },
+      {
+        "id": "ref-whitespace-shape-cards",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/shape-cards",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/shape-cards.json",
+          "sha256": "c2acabe1ff4f2dd4d0cae4084b1902a94ed26b4c75729220b3ab2402cc9970ce",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/shape-cards"
+        }
+      },
+      {
+        "id": "ref-whitespace-viewport-transition",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/viewport-transition",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/viewport-transition.json",
+          "sha256": "c4466eb44841f40aea44c068ad71139ffb39fd427af7bdb22a18986a578f1460",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/viewport-transition"
+        }
+      },
+      {
+        "id": "ref-whitespace-folder-gallery",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/folder-gallery",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/folder-gallery.json",
+          "sha256": "fa517dbdf6350513875a37c864e2edb731218f12f8a74a097724c3c40ef37356",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/folder-gallery"
+        }
+      },
+      {
+        "id": "ref-whitespace-clay-toggle",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/clay-toggle",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/clay-toggle.json",
+          "sha256": "41eca300dfe3e1df5693cd5f73ebe9a492c82c6914249f9e5051a357821fd50c",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/clay-toggle"
+        }
+      },
+      {
+        "id": "ref-whitespace-morph-blob",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/morph-blob",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/morph-blob.json",
+          "sha256": "847f46177c5712c79099eeccf756fbe862aaa4f3bc71d156d651a94bca9ab1a7",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/morph-blob"
+        }
+      },
+      {
+        "id": "ref-whitespace-neural-burst",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/neural-burst",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/neural-burst.json",
+          "sha256": "d7312c0169d6144dfca1475abc840cb47d30bfd233cd19f82ec897fb1b725913",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/neural-burst"
+        }
+      },
+      {
+        "id": "ref-whitespace-creativity-dial",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/creativity-dial",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/creativity-dial.json",
+          "sha256": "f09f8a6f8cb95d7040cccdda7418db9c0707c40f67bbb421148e4a74bb4b212f",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/creativity-dial"
+        }
+      },
+      {
+        "id": "ref-whitespace-elastic-bars",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/elastic-bars",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/elastic-bars.json",
+          "sha256": "c90795840ec772c04665b134b984b3aafa44e581f7760ef1ec5904a84f8feffb",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/elastic-bars"
+        }
+      },
+      {
+        "id": "ref-whitespace-microchip-viewer",
+        "sourceUrl": "https://experiments.thisiswhitespace.com/microchip-viewer",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/microchip-viewer.json",
+          "sha256": "60b6d0dce420dc710a03ad650a0809588e9bd50256bb4bf8d6151b78554f1b93",
+          "sourceUrl": "https://experiments.thisiswhitespace.com/microchip-viewer"
+        }
+      },
+      {
+        "id": "ref-whitespace-aphelion",
+        "sourceUrl": "https://aphelion-seven.vercel.app/",
+        "evidence": {
+          "path": "data/upstream/whitespace-references/aphelion.json",
+          "sha256": "bd4521f5a00835b18969ef220863263b72e164ca09eacb9b14f705563affc9b3",
+          "sourceUrl": "https://aphelion-seven.vercel.app/"
+        }
+      }
+    ]
+  },
+  "rightsReview": {
+    "sourceLicenseUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/LICENSE",
+    "liquidGlassRecorder": "Paid personal licence forbids redistributing the component in a component, kit or template. Stored as reference only.",
+    "aphelion": "Exclusive source-code product with paid rights. Stored as reference only.",
+    "experimentalCompatibility": "Some works require Chrome Canary HTML-in-Canvas or show a recorded fallback. No flags or permissions were changed; no microphone recording was enabled."
+  },
+  "deduplication": {
+    "baselineRecords": 12177,
+    "exactStoredCodeDuplicates": 0,
+    "existingCanonicalSourceUrlDuplicates": 0,
+    "newReferenceSourceUrlsDistinct": 33,
+    "newPreviewGeometriesDistinct": 34,
+    "scope": "Exact source identity and normalized URLs checked across the existing catalog. Each reference has a documented comparison with related existing material. General motion concepts may overlap; this is not a claim of exhaustive visual uniqueness across every item."
+  },
+  "validation": {
+    "status": "passed",
+    "build": {
+      "total": 12211,
+      "storedAssets": 11877,
+      "motion": 3569,
+      "design": 8308,
+      "references": 334,
+      "registeredSources": 271
+    },
+    "baseline": {
+      "records": 12177,
+      "originalRecordHashesUnchanged": true,
+      "additionalRecords": 34
+    },
+    "offlineReimport": {
+      "identical": true,
+      "inputSha256": "43dbecc91dbe44ddd0042271f32bccd255ba9d3fedce2dc93617400ba248c80a"
+    },
+    "regressionTests": {
+      "run": 48,
+      "passed": 47,
+      "skipped": 1,
+      "skipReason": "Windows sandbox does not permit the hard-link filesystem fixture."
+    },
+    "domModelChecks": [
+      "tests/reference-ui-check.js",
+      "tests/variant-ui-check.js"
+    ],
+    "browser": {
+      "localLibrarySearchReferences": 33,
+      "perPage": 50,
+      "classificationAndRightsVisible": true,
+      "sampledReferenceSvgRenders": true,
+      "sourceSvgRendered": true,
+      "displayedOriginalBytes": 88758,
+      "displayedOriginalSha256": "3d01764f608b82c72dd069e075d738c7a5f2c4007dfd8fc84bad9c4610a2ae6d",
+      "sourceIframeCount": 0,
+      "consoleErrors": 0,
+      "note": "Actual browser checks cover the filtered list, sampled concept previews and the complete source text. This does not claim that all original third-party scenes were executed."
+    },
+    "diffCheck": "passed",
+    "workspaceTemporaryCleanup": {
+      "files": 4,
+      "bytes": 1513658,
+      "emptyDirectories": 2
+    },
+    "fullCatalogVerifier": {
+      "command": "python -B scripts/verify_catalog.py --minimum 12211 --minimum-stored 11877",
+      "passed": true,
+      "total": 12211,
+      "storedAssets": 11877,
+      "originalIdentities": 12245,
+      "aliases": 34,
+      "excluded": 0,
+      "catalogSha256": "1ecffae1040acc6ade0af2e11d5ff72252c344b5b84ae008a6f5e37d6d7cfb71",
+      "checks": [
+        "schema and unique IDs",
+        "full original source fields, notices and pinned ranges",
+        "independent preview rights",
+        "all original input identities and consolidation policy",
+        "web JSON, compact index and homepage statistics",
+        "bounded detail shards and browser search/filter equivalence",
+        "all category/domain collections",
+        "image files and digests",
+        "SQLite payloads, aliases and integrity",
+        "search pagination and domain filters"
+      ]
+    }
+  },
+  "storage": {
+    "newInputAndEvidenceBytesApproximate": 609000,
+    "originalMediaCopied": false,
+    "largeImageOrVideoAdded": false,
+    "retainedSourceFiles": [
+      "index.html",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "package.json"
+    ],
+    "temporaryResearchFilesRetained": false
+  }
+}

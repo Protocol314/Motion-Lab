@@ -1,0 +1,1484 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "source": "https://shaders.com/",
+  "repository": "https://github.com/shader-effects-inc/shaders",
+  "currentRevision": "eb3df5cedc826008be8e1037c1182e649037c74a",
+  "baselineCollectionDate": "2026-10-10",
+  "baselineLatestRelease": "v4.0.4",
+  "releases": [
+    {
+      "tag": "v4.0.5",
+      "publishedAt": "2026-10-21T17:33:37Z"
+    },
+    {
+      "tag": "v4.0.4",
+      "publishedAt": "2026-10-09T13:24:58Z"
+    },
+    {
+      "tag": "v4.0.3",
+      "publishedAt": "2026-10-08T23:35:16Z"
+    },
+    {
+      "tag": "v4.0.2",
+      "publishedAt": "2026-10-07T22:45:40Z"
+    },
+    {
+      "tag": "v4.0.1",
+      "publishedAt": "2026-10-07T13:13:26Z"
+    },
+    {
+      "tag": "v4.0.0",
+      "publishedAt": "2026-10-06T02:49:33Z"
+    }
+  ],
+  "comparison": {
+    "base": "81fd4ece5d493ca6c424a2af41f0e2c361ec8258",
+    "head": "eb3df5cedc826008be8e1037c1182e649037c74a",
+    "status": "ahead",
+    "totalCommits": 2,
+    "files": [
+      {
+        "path": "CHANGELOG.md",
+        "status": "modified",
+        "additions": 12,
+        "deletions": 0
+      },
+      {
+        "path": "packages/core/scripts/generate-components.ts",
+        "status": "modified",
+        "additions": 25,
+        "deletions": 6
+      },
+      {
+        "path": "packages/core/src/__tests__/gpu/units.test.ts",
+        "status": "added",
+        "additions": 479,
+        "deletions": 0
+      },
+      {
+        "path": "packages/core/src/gpu/index.ts",
+        "status": "modified",
+        "additions": 54,
+        "deletions": 7
+      },
+      {
+        "path": "packages/core/src/gpu/kit/uvTransform.ts",
+        "status": "modified",
+        "additions": 8,
+        "deletions": 14
+      },
+      {
+        "path": "packages/core/src/index.ts",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "path": "packages/core/src/shaders/Arc/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Circle/index.ts",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 3
+      },
+      {
+        "path": "packages/core/src/shaders/Crescent/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Cross/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Ellipse/index.ts",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 3
+      },
+      {
+        "path": "packages/core/src/shaders/Flower/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Heart/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Parallelogram/index.ts",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 3
+      },
+      {
+        "path": "packages/core/src/shaders/Polygon/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Repeater/index.ts",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "path": "packages/core/src/shaders/RoundedRect/index.ts",
+        "status": "modified",
+        "additions": 4,
+        "deletions": 4
+      },
+      {
+        "path": "packages/core/src/shaders/Star/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/shaders/Teardrop/index.ts",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 3
+      },
+      {
+        "path": "packages/core/src/shaders/Text/index.ts",
+        "status": "modified",
+        "additions": 11,
+        "deletions": 18
+      },
+      {
+        "path": "packages/core/src/shaders/Trapezoid/index.ts",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 9
+      },
+      {
+        "path": "packages/core/src/shaders/Vesica/index.ts",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "path": "packages/core/src/types.ts",
+        "status": "modified",
+        "additions": 56,
+        "deletions": 8
+      },
+      {
+        "path": "packages/core/src/utilities/boundingBox.ts",
+        "status": "modified",
+        "additions": 108,
+        "deletions": 23
+      },
+      {
+        "path": "packages/core/src/utilities/dimensionalProps.ts",
+        "status": "modified",
+        "additions": 157,
+        "deletions": 70
+      },
+      {
+        "path": "packages/core/src/utilities/halfUvProps.ts",
+        "status": "modified",
+        "additions": 25,
+        "deletions": 7
+      },
+      {
+        "path": "packages/core/src/utilities/layout.ts",
+        "status": "modified",
+        "additions": 12,
+        "deletions": 4
+      },
+      {
+        "path": "packages/core/src/utilities/measure.ts",
+        "status": "modified",
+        "additions": 10,
+        "deletions": 8
+      },
+      {
+        "path": "packages/core/src/utilities/units.ts",
+        "status": "added",
+        "additions": 216,
+        "deletions": 0
+      },
+      {
+        "path": "packages/js/src/utils/generatePresetCode.ts",
+        "status": "modified",
+        "additions": 25,
+        "deletions": 6
+      },
+      {
+        "path": "packages/react/src/engine/CustomShader.tsx",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/react/src/engine/component.template.tsx",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/shaders/package.json",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "path": "packages/solid/src/engine/CustomShader.tsx",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/solid/src/engine/component.template.tsx",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/svelte/src/lib/engine/CustomShader.svelte",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/svelte/src/lib/engine/component.template.svelte",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/vue/src/engine/CustomShader.vue",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      },
+      {
+        "path": "packages/vue/src/engine/component.template.vue",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1
+      }
+    ],
+    "newCompleteEffectModules": []
+  },
+  "moduleCount": 200,
+  "modules": [
+    {
+      "path": "packages/core/src/shaders/AngularBlur/index.ts",
+      "gitBlobSha": "7de26afec38abab157e76ae295facdb5cb09122a",
+      "bytes": 3523,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Arc/index.ts",
+      "gitBlobSha": "c8d74f7ee02366f63f30e147c097a93318e0e7c2",
+      "bytes": 1957,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Ascii/index.ts",
+      "gitBlobSha": "3f46c7d28b22b28645ec2e65264a77d0e157d7b2",
+      "bytes": 11763,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Aurora/index.ts",
+      "gitBlobSha": "e2d5334d62125bc0d3b1e1cdb4ac95077ca50000",
+      "bytes": 10986,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BarShift/index.ts",
+      "gitBlobSha": "fbd84d84ac165d2e059520821680dcd80c6ff918",
+      "bytes": 2492,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BarnDoors/index.ts",
+      "gitBlobSha": "e486be86df4266d99583ec9b8cf8242013639446",
+      "bytes": 2252,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Beam/index.ts",
+      "gitBlobSha": "e885f894543875c5b994efb9316cf656ffc1089e",
+      "bytes": 4027,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Bend/index.ts",
+      "gitBlobSha": "f3b391ca77a69f0029cbd2b086aa649c53bcac0b",
+      "bytes": 1997,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Blob/index.ts",
+      "gitBlobSha": "2ccb15bfbc8a2e1924bf15f9fdbadb0d8f360907",
+      "bytes": 12212,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BlockDissolve/index.ts",
+      "gitBlobSha": "c1bbdba64ec50a09fb4fcef51e3f3905ff78f469",
+      "bytes": 2326,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BlockNoise/index.ts",
+      "gitBlobSha": "23cd0cf797e061a8d8284839d812334714fdfaf8",
+      "bytes": 1746,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BlueNoise/index.ts",
+      "gitBlobSha": "ee7637d9f4e3f4776f968e05ea6f0e7246e8aa1a",
+      "bytes": 1644,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Blur/index.ts",
+      "gitBlobSha": "6b6615af01fa86f645a118e2adaefc8ca5d82bf8",
+      "bytes": 1021,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Boids/index.ts",
+      "gitBlobSha": "2a1eca0ec1b50ab7ad544a83993848e8c981edb5",
+      "bytes": 17108,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BokehBlur/index.ts",
+      "gitBlobSha": "82ea4f312bef85fc33db4d7ef5286e1935e51afe",
+      "bytes": 4068,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BrickPattern/index.ts",
+      "gitBlobSha": "4e2750549ff91aaefb420e379f2b28bb77c9ec23",
+      "bytes": 5467,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BrightnessContrast/index.ts",
+      "gitBlobSha": "1867bd5f699b2b980a25a290b32f35e2058ba950",
+      "bytes": 1942,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/BrushedMetal/index.ts",
+      "gitBlobSha": "90b3f5f4c6b221b56dcebfaab5e092eff4671920",
+      "bytes": 11371,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Bulge/index.ts",
+      "gitBlobSha": "1a65ddab7404e9ed7d247704565dfbbf312eed5f",
+      "bytes": 2048,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CRTScreen/index.ts",
+      "gitBlobSha": "94de93add53cba0c3cc870761fbf432da1393688",
+      "bytes": 3418,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CarbonFiber/index.ts",
+      "gitBlobSha": "e2b89f517ce4e5e873183d553fcb3f39835fc1c5",
+      "bytes": 13730,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Chalkboard/index.ts",
+      "gitBlobSha": "fad38c228fa7038c1b30365db27c6eba0f22e00f",
+      "bytes": 3197,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ChannelBlur/index.ts",
+      "gitBlobSha": "dc6908e6f76b70486a44740053541c9df12da7b4",
+      "bytes": 1511,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CheckerWipe/index.ts",
+      "gitBlobSha": "56b075a013444233a22deb5738b00361d5db2a3d",
+      "bytes": 2254,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Checkerboard/index.ts",
+      "gitBlobSha": "7aa994ce490476c4c4690ecac5da50645364fa64",
+      "bytes": 3648,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Chevron/index.ts",
+      "gitBlobSha": "cad5b3ca9e4a6e3a2b94c1b67d5421c8ec7cd12e",
+      "bytes": 4016,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ChromaFlow/index.ts",
+      "gitBlobSha": "01b294192cd1f6fc3800583729db090c37c69cd8",
+      "bytes": 10944,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ChromaticAberration/index.ts",
+      "gitBlobSha": "59be7a1592dd515c71e6a804addb41c45cf3823b",
+      "bytes": 3087,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Chrome/index.ts",
+      "gitBlobSha": "de5ab1a0010d2a637fdaa7ece2c55dba48b7a22f",
+      "bytes": 21307,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Circle/index.ts",
+      "gitBlobSha": "e1171b118e4a30e2daba66d4c544bfd0927e6eaa",
+      "bytes": 4093,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/ColorWheel/index.ts",
+      "gitBlobSha": "ebe254f74ded5da662098ddd569c586fb76deb16",
+      "bytes": 3653,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CompressionArtifacts/index.ts",
+      "gitBlobSha": "cd803f4e29b954988292a7eabd21fce024e50ce2",
+      "bytes": 8715,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ConcentricSpin/index.ts",
+      "gitBlobSha": "b15fac6bd1406cda94593f31e9cea622b4830169",
+      "bytes": 3046,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ConicGradient/index.ts",
+      "gitBlobSha": "2136d40515f19c3a19d7afd7f14687b78bc05fea",
+      "bytes": 3188,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ContourLines/index.ts",
+      "gitBlobSha": "1189f15a20ca64c47ae4255786ef671b3e8c66b1",
+      "bytes": 4709,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CornerPin/index.ts",
+      "gitBlobSha": "8421f08b9112a33f9d1249817af07da7f3ecfd02",
+      "bytes": 2610,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Crescent/index.ts",
+      "gitBlobSha": "e81e77d2363d8007466b12e01157209767110bef",
+      "bytes": 2197,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Cross/index.ts",
+      "gitBlobSha": "ba69e910ea026a3b7e5424f2d76051f3757fd701",
+      "bytes": 2290,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Crystal/index.ts",
+      "gitBlobSha": "f4ef12a7b640d828f1167ec65b4097a59c05c36c",
+      "bytes": 22972,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CurlNoise/index.ts",
+      "gitBlobSha": "c8b5f2c5699cd0fc311a029b5f5b50464bacecd4",
+      "bytes": 1693,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CursorRipples/index.ts",
+      "gitBlobSha": "af49abd7d6e0f998ade51ebbf46ab4cd08bb555b",
+      "bytes": 3433,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/CursorTrail/index.ts",
+      "gitBlobSha": "33ccdc12272c3fc08a24eb495f157dd14e393e35",
+      "bytes": 14413,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DataMosh/index.ts",
+      "gitBlobSha": "7c86e3ef671637e5a819a9f82b79cd7a5b534487",
+      "bytes": 7456,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DiamondGradient/index.ts",
+      "gitBlobSha": "f6f5842ca6cd3e6d9dd951d4cd8e18ee28f1c25f",
+      "bytes": 3821,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DiamondWipe/index.ts",
+      "gitBlobSha": "282ca83bf8c33f94685744d288b4b09c25140235",
+      "bytes": 2180,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DiffuseBlur/index.ts",
+      "gitBlobSha": "30b0e2c3e608cd6c2612778139a577fc0b7b63ef",
+      "bytes": 1914,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DisplacementMap/index.ts",
+      "gitBlobSha": "db4c91e0dc40dd84efed5cc84655de4395c87c8c",
+      "bytes": 3515,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Dither/index.ts",
+      "gitBlobSha": "180ed64b725bbb1d798fdfcd0bd35b46252eb2ca",
+      "bytes": 4866,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DotGrid/index.ts",
+      "gitBlobSha": "7a2475155a242a96077aeb7749bec4d9cb52375d",
+      "bytes": 4549,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/DropShadow/index.ts",
+      "gitBlobSha": "4b3cf2dc0010a2b658aa60fd0c2f1336a204de72",
+      "bytes": 2768,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Duotone/index.ts",
+      "gitBlobSha": "9f09df141f4c323534f55c4a94ff3dfb6cabd0a2",
+      "bytes": 2315,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Ellipse/index.ts",
+      "gitBlobSha": "71e6ce06e76d6b61ae1ab8863bd915fcb124d093",
+      "bytes": 1805,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Emboss/index.ts",
+      "gitBlobSha": "f9a513aec508f0aa7bc26343fb5d14fe116c52c0",
+      "bytes": 5113,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Engraving/index.ts",
+      "gitBlobSha": "8a729aff37c74b936daec503243e9e5f526f8c8e",
+      "bytes": 4719,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ErosionNoise/index.ts",
+      "gitBlobSha": "15945fa58019a0f63f57a53f3d957da3bd794aa5",
+      "bytes": 1697,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Exposure/index.ts",
+      "gitBlobSha": "6b7ba30592bdc30f212c721bbe92fa04eb1e62e0",
+      "bytes": 1464,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FallingLines/index.ts",
+      "gitBlobSha": "780f2c73f8e9c6085c504409bd3d5cdc0d3054eb",
+      "bytes": 4665,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FilmGrain/index.ts",
+      "gitBlobSha": "95fce32ae9e243124b30f4b388ac6dddaff18422",
+      "bytes": 2115,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FilmStock/index.ts",
+      "gitBlobSha": "fda92e09a8ae03a645e619078bb352ee374d04a5",
+      "bytes": 5593,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Flip/index.ts",
+      "gitBlobSha": "5e5f03974f843c7287aa3bd3f033b685ebdf2dde",
+      "bytes": 1625,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FloatingParticles/index.ts",
+      "gitBlobSha": "aa232936f544b4188691b3418f786fa5bb653886",
+      "bytes": 14764,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FlowField/index.ts",
+      "gitBlobSha": "24c589717ba73004dd788c603f4964a5435d25a8",
+      "bytes": 2866,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Flower/index.ts",
+      "gitBlobSha": "a8e9063d330e1e19cb905fe14bea7ee6934e8bb4",
+      "bytes": 2169,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/FlowingGradient/index.ts",
+      "gitBlobSha": "5bb07a618ef1b1a6699704b770af40c9aa35e5c1",
+      "bytes": 9091,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FlutedGlass/index.ts",
+      "gitBlobSha": "ba52ad77e4d51450ecd9a5afb617a9058a1cf358",
+      "bytes": 6670,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Fog/index.ts",
+      "gitBlobSha": "848a88250f0d9ce43c091b5224d215c54e139563",
+      "bytes": 10754,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Form3D/index.ts",
+      "gitBlobSha": "25c37d0ac9700f174a02943b17e11d112014bfcc",
+      "bytes": 13248,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/FractalNoise/index.ts",
+      "gitBlobSha": "a555fbd50c79f04a5696bd83521697e131957cdd",
+      "bytes": 3510,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Frost/index.ts",
+      "gitBlobSha": "5a5ef54f8e7ff00cef6555cb9d58693a53240eda",
+      "bytes": 14105,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/GaborNoise/index.ts",
+      "gitBlobSha": "3a1df68061595b5240c93c8611dd428198baf215",
+      "bytes": 2044,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Glass/index.ts",
+      "gitBlobSha": "e91c024868778589fb39fe49c879be6eb5937c84",
+      "bytes": 12136,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/GlassTiles/index.ts",
+      "gitBlobSha": "90d9f5808e4a7fc556a1d2f12037fe5261797dbd",
+      "bytes": 2989,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Glitch/index.ts",
+      "gitBlobSha": "185693d45ce0a6dcdda47a14544ee6d519fc832c",
+      "bytes": 3185,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Glow/index.ts",
+      "gitBlobSha": "0115bf82d859389c824d7f398367fd1fc8443fc5",
+      "bytes": 1697,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Godrays/index.ts",
+      "gitBlobSha": "987b1dde46fdc25d28e3e87071a27b8e2d106743",
+      "bytes": 2986,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Goo/index.ts",
+      "gitBlobSha": "92bf479ff5f092e42b2e45db352b6bc7ca27b85b",
+      "bytes": 16167,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/GradientMap/index.ts",
+      "gitBlobSha": "df2e4b7848c279c303824b2c2988b409d9a5550a",
+      "bytes": 5185,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Grayscale/index.ts",
+      "gitBlobSha": "cd87bd08bdc8ac4029478fb9022ecbda36909380",
+      "bytes": 663,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Grid/index.ts",
+      "gitBlobSha": "11524b4ae0150122435192ed604a2e8794371e4d",
+      "bytes": 4586,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/GridDistortion/index.ts",
+      "gitBlobSha": "7e683affc5583c623e599a0bbe99b3f4e3f2d9ee",
+      "bytes": 3880,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Group/index.ts",
+      "gitBlobSha": "aa98fd96ccde407f37e76838a9951d52dfd8e720",
+      "bytes": 1752,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/HTMLInCanvas/index.ts",
+      "gitBlobSha": "1b9311226d7046078497657b183656eaa67cd8c0",
+      "bytes": 8703,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Halftone/index.ts",
+      "gitBlobSha": "2eceaaf4a92834a17d8734831ca6c145058fe835",
+      "bytes": 7311,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Heart/index.ts",
+      "gitBlobSha": "9b67a75c27a6636d37ce96da0a7760fbeb99ca1b",
+      "bytes": 1504,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Heatmap/index.ts",
+      "gitBlobSha": "bc9ab04bfd18242544d08332d32d5ee3263d5e54",
+      "bytes": 13931,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/HexGrid/index.ts",
+      "gitBlobSha": "91f8f36e30f57206ff99f4fe27c772e7aa2fc9a3",
+      "bytes": 4006,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Hologram/index.ts",
+      "gitBlobSha": "6b9fbe280094622ab4fd258cb601b2d4b99dc908",
+      "bytes": 13211,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Holographic/index.ts",
+      "gitBlobSha": "c64cc133645b117709400f3bb854663d2e78fe6a",
+      "bytes": 12754,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/HueShift/index.ts",
+      "gitBlobSha": "e7eb9279bac9b743b908ed9436b0e3f52889d3cc",
+      "bytes": 1335,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ImageTexture/index.ts",
+      "gitBlobSha": "1a3cbf694f11863fb18fe4d8fd3a611e20aa1745",
+      "bytes": 1947,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/InkFlow/index.ts",
+      "gitBlobSha": "363f1a75300b61af1ebf36bbb2279b82e460a762",
+      "bytes": 18710,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Invert/index.ts",
+      "gitBlobSha": "6dd73683a72bd1a5536ee1a383c772b2d6527261",
+      "bytes": 658,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/IrisWipe/index.ts",
+      "gitBlobSha": "55ad2601ec4dda9adf66d7d25b5f292a4149ddec",
+      "bytes": 2219,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Irradiance/index.ts",
+      "gitBlobSha": "adc2932d3d335333d02b06ce357bf2c0338dbd37",
+      "bytes": 18366,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/IsometricCubes/index.ts",
+      "gitBlobSha": "e796d3ea48b0c16f14c3cef8f279efe50c45c00c",
+      "bytes": 4247,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Kaleidoscope/index.ts",
+      "gitBlobSha": "be9691c8dce1196a1699af584beecbffe6e92dc1",
+      "bytes": 1762,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/KeyFrames/index.ts",
+      "gitBlobSha": "96b6f6d0d1d851b8896e763e8b21797ff06c11eb",
+      "bytes": 5819,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LensDistortion/index.ts",
+      "gitBlobSha": "cfafe583862b26d17f3191378d102c1ae69af205",
+      "bytes": 7863,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LensFlare/index.ts",
+      "gitBlobSha": "89537ed762ff19b9c2aa6343ab4d4c47ca48b792",
+      "bytes": 7844,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LightEdge/index.ts",
+      "gitBlobSha": "f848de8b9b24c5577d0cb6b84394e80ec0885afd",
+      "bytes": 10546,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LightLeak/index.ts",
+      "gitBlobSha": "23d1c54190c9e634f5d09e5d1e9b0e06067ff189",
+      "bytes": 5277,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Line/index.ts",
+      "gitBlobSha": "0960093ea03d31ad0f39f0bf7a171f7876ab7c53",
+      "bytes": 5805,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LinearBlur/index.ts",
+      "gitBlobSha": "d9d242f70a37decc402d98640ffe6eb0dd13af47",
+      "bytes": 3509,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LinearGradient/index.ts",
+      "gitBlobSha": "4e435e1469bd58d1e180a3b8c9dd1c5712cd4b78",
+      "bytes": 4248,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LinearWipe/index.ts",
+      "gitBlobSha": "0dffe93831f739a3cbb6bc2243499cbf7835f28c",
+      "bytes": 2133,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/LiquidMetal/index.ts",
+      "gitBlobSha": "bea1cb7410ebf6598770eec484c0112457bccc1c",
+      "bytes": 13723,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Liquify/index.ts",
+      "gitBlobSha": "b35618476b86be7130b771b0ee514450581534d0",
+      "bytes": 2967,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/MagneticFilings/index.ts",
+      "gitBlobSha": "b298ade2486445cc24919c92a5706421dc1a812c",
+      "bytes": 18457,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Marble/index.ts",
+      "gitBlobSha": "97f924f0d885ed96aa5f656b7bc71eb8001d5832",
+      "bytes": 5399,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/MeshGradient/index.ts",
+      "gitBlobSha": "9ac16ba83bea17a1fcb7d0d8e312ca7e8bae7657",
+      "bytes": 11520,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Mirror/index.ts",
+      "gitBlobSha": "897cf81fdf27a9763d8ed3c7ace7c0e41644d7b0",
+      "bytes": 1455,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/MultiPointGradient/index.ts",
+      "gitBlobSha": "c3505d68766d077c538c5a580f362919bd38263a",
+      "bytes": 4696,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Nebula/index.ts",
+      "gitBlobSha": "12848d5771cb00ae56caa1a272d12cdf1fc38dd1",
+      "bytes": 25077,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Neon/index.ts",
+      "gitBlobSha": "b1dd6f65c0705be5ea9d0026adf9819326147152",
+      "bytes": 8729,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/NoiseDissolve/index.ts",
+      "gitBlobSha": "d943eadce1b47df16d7be4313437be21e1b803d3",
+      "bytes": 2474,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ObjectTracker/index.ts",
+      "gitBlobSha": "580ee7a3e892a8c4b314fd08f99060c3c11ea43e",
+      "bytes": 8447,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Obsidian/index.ts",
+      "gitBlobSha": "e46ecb787e117d6d000c9e4a6c576ce7c61d9b36",
+      "bytes": 11849,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/PagePeel/index.ts",
+      "gitBlobSha": "cb8aac3f0e550cfef7db91c1a319ba0a8ce337bc",
+      "bytes": 4118,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Paper/index.ts",
+      "gitBlobSha": "e14aa2fc3515c1c846eee82759242f559ebf0713",
+      "bytes": 3028,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Parallelogram/index.ts",
+      "gitBlobSha": "7ac2189fb65f395bc56c8e6fbd5476434f31dd0c",
+      "bytes": 2157,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/ParticleField/index.ts",
+      "gitBlobSha": "77812e1dc28939a665735e7eac83026249858525",
+      "bytes": 20892,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ParticleFlow/index.ts",
+      "gitBlobSha": "645d7ba59ecf2553929107a35a91d2d4b88b4af1",
+      "bytes": 26535,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Particles/index.ts",
+      "gitBlobSha": "427234be5053c4b7dbeca6be546041db79e1f132",
+      "bytes": 29596,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/PerlinNoise/index.ts",
+      "gitBlobSha": "045db799a07022dbc297c169244634934d3456a6",
+      "bytes": 1931,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Perspective/index.ts",
+      "gitBlobSha": "948d99dba29b7e84317b1cbcde7834354306999d",
+      "bytes": 2394,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/PixelSort/index.ts",
+      "gitBlobSha": "6aa4dbc09f1c502f6126ecc02047794ecf5ce1ff",
+      "bytes": 9844,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/PixelThrow/index.ts",
+      "gitBlobSha": "faa0a1ea21868f051eeed87c348ba7ece3444246",
+      "bytes": 13976,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Pixelate/index.ts",
+      "gitBlobSha": "dc6713b934a5d92f89f846ac63c7796530701e12",
+      "bytes": 1515,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Plasma/index.ts",
+      "gitBlobSha": "5bc8e28b05f5fbc2f63a7978a08740b36728fce6",
+      "bytes": 3875,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Plastic/index.ts",
+      "gitBlobSha": "e9112208762818c7b0e67abad135cd9b85b4035b",
+      "bytes": 17502,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/PolarCoordinates/index.ts",
+      "gitBlobSha": "f9a1ba05a48379566f4bdcd201f78a736a598308",
+      "bytes": 2094,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Polygon/index.ts",
+      "gitBlobSha": "62138f15a768c0c06defb9f3f924d6ff4db26193",
+      "bytes": 2359,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Posterize/index.ts",
+      "gitBlobSha": "8e7842d4437576534050ab5cee1573b041bbffe1",
+      "bytes": 1078,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Prism/index.ts",
+      "gitBlobSha": "ce7a2e25454092a27fedb483b509c70a358f6b77",
+      "bytes": 6019,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ProgressiveBlur/index.ts",
+      "gitBlobSha": "ac24f07aee3c0aab82715a93b5c4af3a7b5e2c98",
+      "bytes": 2950,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/RadialGradient/index.ts",
+      "gitBlobSha": "9c2a2a6a477d1aae6d6b7e9cefeea8662be7af08",
+      "bytes": 3850,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/RadialWipe/index.ts",
+      "gitBlobSha": "a9321c925edec06326a8ffe521b7ca72750c4706",
+      "bytes": 3136,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/RandomBars/index.ts",
+      "gitBlobSha": "d536efd069169297ee0885b428dadc8fbf63b056",
+      "bytes": 2571,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ReactionDiffusion/index.ts",
+      "gitBlobSha": "9d5580601a21e25ed437a515359c67f812dfe095",
+      "bytes": 26481,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/RectangularCoordinates/index.ts",
+      "gitBlobSha": "d242f5e2f05eeb5c283c50ae1f185bd6bf554f93",
+      "bytes": 1799,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ReflectivePlane/index.ts",
+      "gitBlobSha": "3f9f2569f82537baa6dde898d0e079baba891a9e",
+      "bytes": 4601,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Repeater/index.ts",
+      "gitBlobSha": "b63a3b27f9d198225cef74cb2a69ac206ff024bd",
+      "bytes": 12215,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Ring/index.ts",
+      "gitBlobSha": "9fd9895e78f235bfc8f6b7ca7befa9a7ca47545e",
+      "bytes": 3939,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/RippleWipe/index.ts",
+      "gitBlobSha": "a1bbdfb076ab01738cf1a516aa9cfe518566dff1",
+      "bytes": 2627,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Ripples/index.ts",
+      "gitBlobSha": "f36b97072d965c14a15dd328c6600e5c333802d4",
+      "bytes": 3436,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/RoundedRect/index.ts",
+      "gitBlobSha": "d799bd36a113fa9bd5e23ba9d4662dd474025153",
+      "bytes": 2253,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Satin/index.ts",
+      "gitBlobSha": "d5756142c962ca4d9925559ba6a3b32596db3a16",
+      "bytes": 14715,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Saturation/index.ts",
+      "gitBlobSha": "4b4d9dd0d897086fea9fb999aeca94bddf84dddb",
+      "bytes": 1137,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Scratches/index.ts",
+      "gitBlobSha": "cc7a20ea33b319e27c4858425ef8b53d3010ed1b",
+      "bytes": 2122,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Sharpness/index.ts",
+      "gitBlobSha": "045fd5eeb4deb765c828ecb3e4986032602c1cf3",
+      "bytes": 1170,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Shatter/index.ts",
+      "gitBlobSha": "14109abf7dc5921dbad918e2eace65f5c4399160",
+      "bytes": 14352,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SimplexNoise/index.ts",
+      "gitBlobSha": "d1fa5e43c4652b1bb19a5c6f75a51173b6ec0e90",
+      "bytes": 3061,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SineWave/index.ts",
+      "gitBlobSha": "e40c09b8f0f418ec194abc0f0b21028a60f098f3",
+      "bytes": 4162,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SliceWipe/index.ts",
+      "gitBlobSha": "927b1b1af95b25b5232129582488f12c560a9b11",
+      "bytes": 1855,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Smoke/index.ts",
+      "gitBlobSha": "90feb0bdb9c3ba87b52c7327c97aaf92e993634b",
+      "bytes": 12088,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SmokeFill/index.ts",
+      "gitBlobSha": "49a7e7025717f2b9448b4bcefd463adc1b1564d7",
+      "bytes": 21223,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SmokeFlow/index.ts",
+      "gitBlobSha": "91edec698994419cdabe60ec0be4765b9b90e6af",
+      "bytes": 11764,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Solarize/index.ts",
+      "gitBlobSha": "e9c204062f78e2596074adb5d5ecef31effc4f71",
+      "bytes": 1625,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SolidColor/index.ts",
+      "gitBlobSha": "1412b990a6bced6623f04c0018655d5fdb91267c",
+      "bytes": 913,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Sparkle/index.ts",
+      "gitBlobSha": "7c37795d756aefe15eb4e5e2559ee32d07e46b14",
+      "bytes": 7442,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Spherize/index.ts",
+      "gitBlobSha": "05f827aac2ef49dfb80d0c0b528e52b853eeac1a",
+      "bytes": 3422,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Spiral/index.ts",
+      "gitBlobSha": "3c69d51fa5a3f9d4ff7b7cf2bbc7fa5827b61627",
+      "bytes": 3739,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Star/index.ts",
+      "gitBlobSha": "73e717c19fe171bd1d90b39f0beef21fbf10eace",
+      "bytes": 2186,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Stone/index.ts",
+      "gitBlobSha": "0c80c873a3a2e0ad67e4afb4e9a739276687a348",
+      "bytes": 900,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Strands/index.ts",
+      "gitBlobSha": "e1c6104ad4ccdaaef38436270a8de158121245b3",
+      "bytes": 6341,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Stretch/index.ts",
+      "gitBlobSha": "1c30b56679d8fdac3c1852a2b359f0d7f040a698",
+      "bytes": 2028,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Stripes/index.ts",
+      "gitBlobSha": "5ecaf3f7e3155c6b329934b40c47d3c42a11a13e",
+      "bytes": 4112,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/StudioBackground/index.ts",
+      "gitBlobSha": "df812abc96893c5befa624eb15450b675ecc10b8",
+      "bytes": 15951,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/SunBurst/index.ts",
+      "gitBlobSha": "5968ab7a184fc656bcc1f8a56eb543dc08b94850",
+      "bytes": 3651,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Surface3D/index.ts",
+      "gitBlobSha": "549568547e683112ea94c1a9ff19143e6e2fb843",
+      "bytes": 22239,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Swirl/index.ts",
+      "gitBlobSha": "8e86482999ed4aa6c265033404b97dd2f5cf79da",
+      "bytes": 3651,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Teardrop/index.ts",
+      "gitBlobSha": "5aa0e7937fe01a3bfe6f2becad95dbc33747a760",
+      "bytes": 1860,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Text/index.ts",
+      "gitBlobSha": "38b6372be42da65a3b2ded5ee24c95f2cafdd780",
+      "bytes": 24215,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/ThinFilm/index.ts",
+      "gitBlobSha": "4ec213cf1bab68e7cead4b8903b473c2e5f4d437",
+      "bytes": 8469,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/TiltShift/index.ts",
+      "gitBlobSha": "9996265fc4e898d47d4de505b4c8556c5a87098b",
+      "bytes": 3116,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/TimeTrail/index.ts",
+      "gitBlobSha": "52521a25b062877d65577205c3555a869acb2801",
+      "bytes": 18733,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Tint/index.ts",
+      "gitBlobSha": "2aa5c63868ff08d9f031b204e1d3999c91509f6b",
+      "bytes": 2051,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Trapezoid/index.ts",
+      "gitBlobSha": "077626d50f8406f89dc967a61314768ca665f5fd",
+      "bytes": 6494,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/TriangularGrid/index.ts",
+      "gitBlobSha": "adeaca62ad69d584beaa9983fda80370cdadd4b6",
+      "bytes": 4622,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Tritone/index.ts",
+      "gitBlobSha": "4fed42e1fc7392f1986c969bf39afb59888e0735",
+      "bytes": 2766,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Truchet/index.ts",
+      "gitBlobSha": "3dee8696ec37ad6a5aa2f499c71464f79a382741",
+      "bytes": 3719,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Twirl/index.ts",
+      "gitBlobSha": "03d5f5bb9f8897e1e3f29db78b7ce89491436ffd",
+      "bytes": 1440,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/VHS/index.ts",
+      "gitBlobSha": "438185a7fa6a6f9ec0e7017109e0f4aebd8cf6b2",
+      "bytes": 2253,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/VenetianBlinds/index.ts",
+      "gitBlobSha": "1af4771b4c83ceea1b4ec6724681cf6f9f649436",
+      "bytes": 2435,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Vesica/index.ts",
+      "gitBlobSha": "6cfa9b43ece3750d4e7cc88befed6d3f37dd9f14",
+      "bytes": 1910,
+      "status": "dimension-unit-update-existing-effect"
+    },
+    {
+      "path": "packages/core/src/shaders/Vibrance/index.ts",
+      "gitBlobSha": "9d40877fa707ed4ca95b7fd1c3d1363d0af83437",
+      "bytes": 1430,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/VideoTexture/index.ts",
+      "gitBlobSha": "e63fba7a00c6e7c4247fbd64c858c873b85fe312",
+      "bytes": 2990,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Vignette/index.ts",
+      "gitBlobSha": "c769ac3b0888afe6dc552b6ec9efc00e6006ade8",
+      "bytes": 2973,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Voronoi/index.ts",
+      "gitBlobSha": "bfbaf35f0fbfb26b9b83b2a8f41da6bb827e058c",
+      "bytes": 4822,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Voxels/index.ts",
+      "gitBlobSha": "46270fb9f5722f5cc04f94efcabdd8c2fe14d3cf",
+      "bytes": 17282,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Water/index.ts",
+      "gitBlobSha": "bc5c559abad7338d991bb17e504a0880ded06d79",
+      "bytes": 17674,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Watercolor/index.ts",
+      "gitBlobSha": "5677a9bcaa1c80a59a0633f37288b6ac62989ee3",
+      "bytes": 3499,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/WaveDistortion/index.ts",
+      "gitBlobSha": "b6cd20b9d7a35959f734f62e0cd52a711b755d3d",
+      "bytes": 3676,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Waveform/index.ts",
+      "gitBlobSha": "36e3ed790da9a836a00e4942e5c59f50e57859f9",
+      "bytes": 16222,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/WaveletNoise/index.ts",
+      "gitBlobSha": "ded8a6866c4ad47c1e16e9c8514ba0a4f3be22f9",
+      "bytes": 2015,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Weave/index.ts",
+      "gitBlobSha": "523cb442ad4295a1dfccbeba2ba7f748a66cfabf",
+      "bytes": 2532,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/WebcamTexture/index.ts",
+      "gitBlobSha": "bb2d32bbd238b0e4698d6437b5a11f5c4208c66c",
+      "bytes": 2563,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/Wool/index.ts",
+      "gitBlobSha": "40fcacc5fd73ebad35edc3f975f606823589899f",
+      "bytes": 1186,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/WorleyNoise/index.ts",
+      "gitBlobSha": "e46b109c385f62d9c9b41e8430359af2e89c95e8",
+      "bytes": 6700,
+      "status": "existing-before-baseline"
+    },
+    {
+      "path": "packages/core/src/shaders/ZoomBlur/index.ts",
+      "gitBlobSha": "c817ce0fc9cc8fe21de0534eebdc1c601dc46494",
+      "bytes": 3835,
+      "status": "existing-before-baseline"
+    }
+  ],
+  "decision": "no-new-logical-effect-since-baseline",
+  "reason": "The MIT opening (v4.0.0 Oct 6), Sparkle, Satin (Oct 8) and dispersion (Oct 9) predate the Oct 10 collection. v4.0.5 only expands dimensional units; wrappers/helpers/tests are not new assets.",
+  "sourceExecution": false
+}

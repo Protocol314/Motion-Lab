@@ -1,0 +1,535 @@
+{
+  "version": 22,
+  "verifiedAt": "2026-11-30T05:00:02Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "69348fb2-e45c-4762-af66-802bbeda2939",
+    "sourceCommitBeforeDeployment": "ceeeea4449ace3c08ef30325ce9b249471c72712",
+    "databaseName": "motion-lab-679b04b4da94",
+    "databaseId": "c16f03ee-1189-4a8c-8bf8-8a0658c08b79",
+    "databaseBytes": 82464768,
+    "databaseQuickCheck": "ok (local SQLite before export)",
+    "databaseUpdateMode": "existing-database-unchanged-site-only",
+    "databaseSeedCatalogSha256": "679b04b4da944bf9d58e1c8a64d4bfa691f73c736eba00d52fd76c6a73cfa515",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1729,
+    "sqlSha256": "ea778168ed014f393dc1726fe4f48a238e98d5ae90ca1f5487499a285fd28f21",
+    "stageManifestSha256": "e178e2ed27a325788e79956872ea490f9d6ff07548bb8868a837a69582ff153b",
+    "productionDeploymentId": "1e6a1d1e-5323-4c7d-bb68-dac6797a5f99",
+    "deployedAt": "2026-11-30T04:58:13.529969Z",
+    "trafficPercentage": 100,
+    "sourceSnapshot": "Local working tree, including the single-viewport home layout"
+  },
+  "previousDeployment": {
+    "workerVersionId": "f2ad42cd-53ef-41c0-adc3-f0c9aeaae02b",
+    "productionDeploymentId": "94642711-36dd-4950-99d5-57351b1d5649",
+    "sourceCommitBeforeDeployment": "ceeeea4449ace3c08ef30325ce9b249471c72712",
+    "databaseName": "motion-lab-679b04b4da94",
+    "databaseId": "c16f03ee-1189-4a8c-8bf8-8a0658c08b79",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261130-pre-home-viewport.json",
+    "fullRecordSha256": "3543476394ebd622be7c26490b2e8b8cd4bffa105d053f0fc157c59af9541cb1"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md",
+    "getdesignLinkReferences": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&type=design-system&q=getdesign",
+    "getdesignLinkSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&asset_type=design-system&q=getdesign&limit=100",
+    "favicon": "https://motion-lab.jtech-co.workers.dev/favicon.ico",
+    "faviconVersioned": "https://motion-lab.jtech-co.workers.dev/dist/favicon.ico?v=3850bbceae1a1029"
+  },
+  "catalog": {
+    "total": 13940,
+    "motion": 4170,
+    "design": 8538,
+    "references": 1232,
+    "designSystems": 84,
+    "sourceProjects": 355,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 151899013,
+    "sha256": "679b04b4da944bf9d58e1c8a64d4bfa691f73c736eba00d52fd76c6a73cfa515",
+    "updatedAt": "2026-11-30",
+    "getdesignPublicLinkReferences": 26
+  },
+  "verification": {
+    "remoteD1": {
+      "records": 13940,
+      "refs": 1232,
+      "nonpublic": 0,
+      "indexed": 13940,
+      "aliases": 243
+    },
+    "addedReferenceIdsMatchedByLiveSearch": {
+      "Design Diversity": 100,
+      "source-refresh-20261130": 233,
+      "3dtextures-followup-20261130": 2
+    },
+    "repairedLinks": {
+      "ref-getdesign-mobbin": "https://mobbin.com/",
+      "ref-bounshy": "https://bounshy.framer.website/"
+    },
+    "originalAndAlias": {
+      "alias": "vivify-fadein",
+      "canonicalId": "animate-fadein",
+      "sameAsCanonicalVariant": true,
+      "getdesignSearchTotal": 26,
+      "expectedIdsAbsentFromSearch": [
+        "ref-getdesign-mobbin"
+      ],
+      "additionalSearchIds": [],
+      "mobbinSearch": {
+        "id": "ref-getdesign-mobbin",
+        "sourceUrl": "https://mobbin.com/",
+        "assetType": "reference"
+      }
+    },
+    "catalogTransfer": {
+      "rawBytes": "matched",
+      "sha256": "matched",
+      "etagAnd304": "passed"
+    },
+    "staticFilesCompared": 11,
+    "originProtections": {
+      "privatePathsReturned404": [
+        "/.env",
+        "/.git/config",
+        "/wrangler.jsonc",
+        "/backup.sql",
+        "/data/catalog.json",
+        "/__bulk/"
+      ],
+      "httpRootAndApiRedirect": true,
+      "staticHttpStatus": {
+        "/dist/index.html": 308,
+        "/dist/library.html": 308,
+        "/dist/repository.html": 308
+      },
+      "allowedOriginOnly": true,
+      "allowedApiHeadHasNoBody": true
+    },
+    "browser": {
+      "verifiedAt": "2026-11-30T03:17:09.599385+00:00",
+      "origin": "https://motion-lab.jtech-co.workers.dev",
+      "chromium": "158.0.8127.38",
+      "desktop": {
+        "featureCards": 4,
+        "homeQuery": "iris",
+        "runtimeMotionPreference": "pause confirmed",
+        "motionResults": 4170,
+        "maskResults": 1463,
+        "expandedEffectOptions": 16,
+        "designDiversityMatches": 100,
+        "newReferenceOpened": "ref-3dtextures-followup-20261130-wood-base-pine-001",
+        "keyboardHelp": "passed"
+      },
+      "mobile": [
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "filters": "passed"
+        },
+        {
+          "viewport": 320,
+          "scrollWidth": 320,
+          "filters": "passed"
+        }
+      ],
+      "reducedMotion": {
+        "home": "paused",
+        "library": "paused",
+        "cssDetailPreview": "paused"
+      },
+      "javascriptOrCspIssues": []
+    },
+    "tests": {
+      "worker": "25 passed",
+      "cloudflareStaging": "9 passed, 2 environment-dependent skips"
+    },
+    "securityReview": "Launch change scope passed. Four static home files changed. The full catalog stream, HTTPS, origin allowlist, security headers and private-path protections passed. Account IAM, provider log retention and backup policy were outside the verified scope.",
+    "iphoneSafariUpdate": {
+      "changedPublicAssets": [
+        "dist/app.js",
+        "dist/home.css",
+        "dist/index.html",
+        "dist/library-redesign.css",
+        "dist/library.html"
+      ],
+      "catalogAndD1StayedOnPreviousDigest": true,
+      "searchAndFilter": [
+        {
+          "origin": "https://motion-lab.jtech-co.workers.dev",
+          "profile": "iPhone 15",
+          "webkit": "26.0",
+          "engineHostedOn": "Windows, Playwright iPhone profile",
+          "viewport": {
+            "width": 393,
+            "height": 659
+          },
+          "homeSearchFont": "16px",
+          "librarySearchFont": "16px",
+          "normalSearchAndReturn": "passed",
+          "interceptedFilterTaps": [],
+          "selectCloseAndClearFilters": "passed",
+          "compositionEventSimulation": {
+            "priorSearchPreservedDuringComposition": true,
+            "confirmingEnterNotCancelled": true,
+            "inputStillFocused": true
+          },
+          "expandedPanelGeometry": {
+            "topOffset": "0px",
+            "maxHeight": "none",
+            "afterPane": 0,
+            "intoLibrary": 0,
+            "gapBelow": 22,
+            "scrollHeight": 1544,
+            "clientHeight": 1544,
+            "viewportWidth": 393,
+            "documentWidth": 393
+          },
+          "pageErrors": []
+        },
+        {
+          "origin": "https://motion-lab.jtech-co.workers.dev",
+          "profile": "iPhone SE",
+          "webkit": "26.0",
+          "engineHostedOn": "Windows, Playwright iPhone profile",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "homeSearchFont": "16px",
+          "librarySearchFont": "16px",
+          "normalSearchAndReturn": "passed",
+          "interceptedFilterTaps": [],
+          "selectCloseAndClearFilters": "passed",
+          "compositionEventSimulation": {
+            "priorSearchPreservedDuringComposition": true,
+            "confirmingEnterNotCancelled": true,
+            "inputStillFocused": true
+          },
+          "expandedPanelGeometry": {
+            "topOffset": "0px",
+            "maxHeight": "none",
+            "afterPane": 0,
+            "intoLibrary": 0,
+            "gapBelow": 22,
+            "scrollHeight": 1598,
+            "clientHeight": 1598,
+            "viewportWidth": 320,
+            "documentWidth": 320
+          },
+          "pageErrors": []
+        }
+      ],
+      "reducedMotion": {
+        "verifiedAt": "2026-11-30T04:03:42.242243+00:00",
+        "origin": "https://motion-lab.jtech-co.workers.dev",
+        "runtime": "Playwright WebKit on Windows",
+        "version": "26.0",
+        "deviceProfile": "iPhone 13",
+        "viewport": {
+          "width": 390,
+          "height": 664
+        },
+        "systemReducedInitial": {
+          "home": "paused",
+          "library": "paused",
+          "detailIFrame": "paused",
+          "enter": "navigated immediately"
+        },
+        "runtimeReducedChange": {
+          "home": "paused",
+          "library": "paused",
+          "playingCSSPreview": "paused"
+        },
+        "pageErrors": []
+      },
+      "physicalIPhoneSafari": "Pending access to a physical iPhone or a live test session",
+      "http": {
+        "catalogETagAnd304": "passed",
+        "staticFilesCompared": 11,
+        "originProtections": {
+          "privatePathsReturned404": [
+            "/.env",
+            "/.git/config",
+            "/wrangler.jsonc",
+            "/backup.sql",
+            "/data/catalog.json",
+            "/__bulk/"
+          ],
+          "httpRootAndApiRedirect": true,
+          "staticHttpStatus": {
+            "/dist/index.html": 308,
+            "/dist/library.html": 308,
+            "/dist/repository.html": 308
+          },
+          "allowedOriginOnly": true,
+          "allowedApiHeadHasNoBody": true
+        }
+      },
+      "tests": {
+        "worker": "25 passed",
+        "referenceUI": "passed",
+        "cloudflareStaging": "9 passed, 2 environment-dependent skips"
+      }
+    },
+    "homeSingleViewport": {
+      "scope": {
+        "changedStaticFiles": [
+          "home.css",
+          "home.js",
+          "index.html",
+          "library.html"
+        ],
+        "stageDescriptorsCompared": 1730
+      },
+      "beforeDeploy": {
+        "viewport": [
+          1325,
+          874
+        ],
+        "homeOverflow": [
+          0,
+          83
+        ],
+        "scrollProbe": [
+          0,
+          83,
+          0,
+          0
+        ],
+        "frameClearance": -22.66
+      },
+      "chromium": {
+        "browser": "Chromium 158.0.8127.38",
+        "checksPassed": 93,
+        "examples": [
+          {
+            "viewport": [
+              1325,
+              874
+            ],
+            "cardCount": 4,
+            "lowestCard": 794.53,
+            "homeOverflow": [
+              0,
+              0
+            ],
+            "documentOverflow": [
+              0,
+              0
+            ],
+            "frameClearance": 64.63,
+            "fieldCoversStage": true,
+            "allCardsInsideField": true,
+            "allContentInViewport": true
+          },
+          {
+            "viewport": [
+              1280,
+              720
+            ],
+            "cardCount": 4,
+            "lowestCard": 684.77,
+            "homeOverflow": [
+              0,
+              0
+            ],
+            "documentOverflow": [
+              0,
+              0
+            ],
+            "frameClearance": 23,
+            "fieldCoversStage": true,
+            "allCardsInsideField": true,
+            "allContentInViewport": true
+          },
+          {
+            "viewport": [
+              393,
+              659
+            ],
+            "cardCount": 4,
+            "lowestCard": 643.19,
+            "homeOverflow": [
+              0,
+              0
+            ],
+            "documentOverflow": [
+              0,
+              0
+            ],
+            "frameClearance": null,
+            "fieldCoversStage": true,
+            "allCardsInsideField": true,
+            "allContentInViewport": true
+          },
+          {
+            "viewport": [
+              320,
+              568
+            ],
+            "cardCount": 4,
+            "lowestCard": 529.94,
+            "homeOverflow": [
+              0,
+              0
+            ],
+            "documentOverflow": [
+              0,
+              0
+            ],
+            "frameClearance": null,
+            "fieldCoversStage": true,
+            "allCardsInsideField": true,
+            "allContentInViewport": true
+          },
+          {
+            "viewport": [
+              844,
+              390
+            ],
+            "cardCount": 4,
+            "lowestCard": 362.25,
+            "homeOverflow": [
+              0,
+              0
+            ],
+            "documentOverflow": [
+              0,
+              0
+            ],
+            "frameClearance": 18.75,
+            "fieldCoversStage": true,
+            "allCardsInsideField": true,
+            "allContentInViewport": true
+          }
+        ],
+        "veryShortViewportFallback": {
+          "viewport": [
+            320,
+            400
+          ],
+          "homeViewport": [
+            320,
+            400
+          ],
+          "cardCount": 4,
+          "lowestCard": 489.28,
+          "lowestVisibleContent": 489.28,
+          "homeOverflow": [
+            0,
+            97
+          ],
+          "documentOverflow": [
+            0,
+            0
+          ],
+          "scrollProbe": [
+            0,
+            97,
+            0,
+            0
+          ],
+          "fieldCoversStage": true,
+          "allCardsInsideField": true,
+          "frameVisible": false,
+          "allCardsInsideFrame": null,
+          "frameClearance": null,
+          "allContentInViewport": false,
+          "reducedMotionMedia": true,
+          "homePaused": true,
+          "focusedCardScrollTop": 97,
+          "focusedLastCard": true
+        }
+      },
+      "webkit": {
+        "browser": "Playwright WebKit 26.0 on Windows",
+        "environment": "iPhone viewport profiles",
+        "checksPassed": 10,
+        "viewports": [
+          [
+            320,
+            568
+          ],
+          [
+            390,
+            664
+          ],
+          [
+            393,
+            659
+          ],
+          [
+            667,
+            375
+          ],
+          [
+            844,
+            390
+          ]
+        ]
+      },
+      "mobileMode": "Portrait and landscape browser emulation",
+      "http": {
+        "catalogBytes": 151899013,
+        "catalogSha256": "679b04b4da944bf9d58e1c8a64d4bfa691f73c736eba00d52fd76c6a73cfa515",
+        "catalogConditionalHeadStatus": 304,
+        "originalAndAlias": {
+          "canonicalId": "animate-fadein",
+          "alias": "vivify-fadein",
+          "sameAsCanonicalVariant": true
+        },
+        "originProtections": {
+          "privatePathsReturned404": [
+            "/.env",
+            "/.git/config",
+            "/wrangler.jsonc",
+            "/backup.sql",
+            "/data/catalog.json",
+            "/__bulk/"
+          ],
+          "httpRootAndApiRedirect": true,
+          "staticHttpStatus": {
+            "/dist/index.html": 308,
+            "/dist/library.html": 308,
+            "/dist/repository.html": 308
+          },
+          "allowedOriginOnly": true,
+          "allowedApiHeadHasNoBody": true
+        }
+      },
+      "localChecks": {
+        "layout": 46,
+        "worker": "25 passed",
+        "referenceUI": "passed",
+        "cloudflareStaging": "9 passed, 2 environment-dependent skips"
+      }
+    }
+  },
+  "reviewEvidence": "data/source-refresh-report-20261130.json",
+  "publishedReferenceManifests": [
+    "data/design-diversity-reference-items.json",
+    "data/refresh-20261130-reference-items.json",
+    "data/3dtextures-followup-20261130-reference-items.json"
+  ],
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "temporaryBrowserProfileRemoved": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true,
+    "temporaryWebKitDownloadRemoved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

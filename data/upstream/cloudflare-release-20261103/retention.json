@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "scope": "Completed Cloudflare publication cache and one-shot verification cleanup. No accepted source originals, licenses, current previews, runtime code or useful regression checks were deleted.",
+  "cleanup": {
+    "status": "complete",
+    "cleanedAt": "2026-11-03T14:39:13.131655+00:00",
+    "releaseCommit": "b92513b9",
+    "receipt": "data/upstream/cloudflare-release-20261103/retention.json",
+    "archive": {
+      "path": ".review-evidence/cloudflare-release-20261103.zip",
+      "bytes": 148264,
+      "sha256": "03c5a84f8626ec03f4ef398a61dc631e6125794446f40a49c401a42b761ed33f",
+      "manifestSha256": "2fd8d60d3a1ef3325dbc2ecf16414ec1462f973caa84192c65747bedde800125",
+      "originalFileCount": 12
+    },
+    "stageRemovedAfterSuccessfulPublication": true,
+    "stagedFilesRemoved": 1706,
+    "stagedBytesReclaimed": 1069748544,
+    "privateWorkingFilesRemoved": 15,
+    "privateWorkingBytesRemoved": 99874230,
+    "emptyWranglerDirectoryRemoved": true,
+    "emptyDirectoryGuardFollowUpCompleted": true,
+    "reproduciblePythonCacheFilesRemoved": 0,
+    "bytesReclaimedAfterEvidenceArchive": 1169474510,
+    "currentSourcesNoticesCatalogSQLiteGeneratedWorkerMetadataAndDeploymentToolsPreserved": true,
+    "currentAndPreviousRemoteDatabasesPreserved": true,
+    "githubPushPerformed": false,
+    "additionalDeploymentNeeded": false
+  },
+  "canonicalEvidenceReplacements": [
+    {
+      "retiredPath": ".review-evidence/deploy-refresh-20261103/http-verification.json",
+      "replacementPath": "data/upstream/cloudflare-release-20261103/http-verification.json",
+      "bytes": 121364,
+      "sha256": "04446cfa32140c3e88c57ab736b4fed7e4f804295dbfbe93d50ee1b1a52e5dd6"
+    },
+    {
+      "retiredPath": ".review-evidence/deploy-refresh-20261103/live-home.jpg",
+      "replacementPath": "data/upstream/cloudflare-release-20261103/home.jpg",
+      "bytes": 142456,
+      "sha256": "9a7d46db4f7a1c0df1e10b5af9a0273252279a69833218aceb2ee4453876ee3a"
+    },
+    {
+      "retiredPath": ".review-evidence/deploy-refresh-20261103/live-library.jpg",
+      "replacementPath": "data/upstream/cloudflare-release-20261103/library.jpg",
+      "bytes": 78426,
+      "sha256": "1db353cdb24b43dd69adbe52af65595ac53e89d8ee655903a203095e6beaf872"
+    }
+  ],
+  "retiredReproducibleExport": {
+    "path": ".review-evidence/deploy-refresh-20261103/oldest-88293a8f0751-data.sql",
+    "bytes": 99342494,
+    "digestNotRetained": true,
+    "reason": "Unneeded data-only ordinary-table capture, not a complete FTS restoration backup. The unchanged remote source database remains intact; no historical verification depended on this disposable capture."
+  },
+  "retiredPythonCaches": [],
+  "sizeEvidence": "Pre-cleanup file inventory and verified staging/archive ownership manifests.",
+  "originalPrivateEvidencePathsResolveThrough": "data/review-evidence-index.json",
+  "futureBuild": "python -B scripts/build_cloudflare.py regenerates the removed staging assets and SQL from current tracked inputs and local rebuilt catalog.",
+  "remoteState": "The live Worker/static assets and D1 are independent of the removed local staging directory."
+}

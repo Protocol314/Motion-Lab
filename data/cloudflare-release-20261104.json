@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "status": "verified",
+  "verifiedAt": "2026-11-03T16:01:04.586939+00:00",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "8780d218-4ce3-4742-9256-0f74a115e229",
+    "sourceCommitBeforeDeployment": "a5d08a51f7f6b7d1dcf3c85a593a09460f7372fc",
+    "databaseName": "motion-lab-87f90f9d7e4d",
+    "databaseId": "3c6c1068-f5ca-4053-8a89-d1da65b917a0",
+    "databaseBytes": 79400960,
+    "databaseQuickCheck": "ok",
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1704,
+    "sqlSha256": "1689eec637a642ad08ff2c357c81f136e3265d098e08fc8e545a2cb4f1434eec",
+    "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+    "generatedBulkSha256": "b6cad9617d22c9c93bec232f982aac745b753d8e3b84df1588bb60b56d8317fe",
+    "databaseUpdateMode": "new-version-database-full-import",
+    "databaseSeedCatalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "databaseDeltaApplied": false,
+    "siteDeploymentAttempts": 1,
+    "d1ImportAttempts": 2,
+    "transientConnectionFailures": "The first D1 command failed during API DNS resolution before import. The same verified command then succeeded. The first browser navigation also hit transient DNS failure; direct HTTPS retry succeeded. No network security settings were changed.",
+    "databaseRestoreExecuted": false,
+    "databaseQuickCheckVerifiedAt": "2026-11-03T16:01:04.586939+00:00",
+    "databaseQuickCheckCarriedForward": false
+  },
+  "catalog": {
+    "total": 13461,
+    "motion": 4141,
+    "design": 8454,
+    "references": 866,
+    "storedAssets": 12595,
+    "sources": 283,
+    "sourceUrls": 7378,
+    "aliases": 243,
+    "bytes": 146667836,
+    "sha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+    "updatedAt": "2026-11-04",
+    "originalIdentities": 13704,
+    "takayuReviewed": {
+      "sourceExamples": 782,
+      "mechanismStudies": 528,
+      "localPreviews": 528,
+      "sourceSpecificPreviews": 782,
+      "additionalMemberPreviews": 254,
+      "fullOriginalPlaybackVerified": true,
+      "originalPlaybackVerdicts": {
+        "pass": 735,
+        "fix": 47
+      },
+      "correctedPreviews": 47,
+      "classificationCorrections": 5,
+      "previousStaticReview": {
+        "beforeCorrectionVerdicts": {
+          "fix": 516,
+          "pass": 12
+        },
+        "classificationAndSummaryCorrectionRecords": 134
+      }
+    },
+    "takayuReviewCarriedForward": true
+  },
+  "changes": {
+    "reviewedPriorIntake": {
+      "newAssets": 43,
+      "updatedRecords": 13
+    },
+    "correctedRecords": 26,
+    "correctedPreviews": 22,
+    "classificationCorrections": 13,
+    "sourceCodeNoticesAndIdentitiesPreserved": true,
+    "canonicalCountChanged": false,
+    "dataAddedOrDeletedDuringAudit": 0,
+    "runtimeWorkerSourceChanged": false
+  },
+  "verification": {
+    "http": {
+      "allPassed": true,
+      "passed": 141,
+      "failed": 0,
+      "fullRecordComparisons": 56,
+      "searchComparisons": 56,
+      "fullCatalogDownloads": 1,
+      "catalogBytesAndSha256Exact": true,
+      "report": "data/upstream/cloudflare-release-20261104/http-verification.json"
+    },
+    "browser": {
+      "main": true,
+      "library": true,
+      "correctedDetailPreviews": 3,
+      "targetMotionsStarted": 0,
+      "libraryPaused": true,
+      "consoleWarningsAndErrors": 0,
+      "report": "data/upstream/cloudflare-release-20261104/browser-verification.json"
+    },
+    "preDeployment": {
+      "unitTests": 276,
+      "unitTestsPassed": 274,
+      "platformSkips": 2,
+      "fullCatalogAndSqliteValidation": true,
+      "fullSqlRestoreMatchesAll13461Records": true,
+      "workerChecks": 24,
+      "referenceVariantAndPerformanceChecks": true
+    },
+    "previewAudit": {
+      "report": "data/preview-review-november-20261104.json",
+      "sourceAnalysisComplete": 56,
+      "currentLocalPreviewsRenderedAndVisuallyInspected": 56,
+      "uniqueSourceReviewCoverage": 56,
+      "correctedRecords": 26,
+      "unchangedRecords": 30,
+      "previewCodeCorrections": 22,
+      "classificationCorrections": 13,
+      "titleCorrections": 2,
+      "verifiedAtRefreshedTo20261104": 26,
+      "patchFieldCounts": {
+        "previewCode": 22,
+        "summaryEN": 8,
+        "previewLimitations": 12,
+        "verifiedAt": 26,
+        "classification": 13,
+        "title": 2,
+        "summaryKO": 6,
+        "dependencies": 4,
+        "limitations": 2
+      },
+      "nativeStaticSvgGeometryRendersVerified": 18,
+      "boundedOriginalOrShaderAdapterExecutionsVerified": 26,
+      "combinedNativeGeometryOrAdapterVerification": 44,
+      "originalRuntimeNotVerified": 12,
+      "hostDependentStaticOnly": 10,
+      "rikiyaOriginalsNotVerified": 2,
+      "maximumConcurrentMotionScenes": 1,
+      "sourceCodeLicenseIdentityChanges": 0,
+      "dataRecordsAddedOrDeletedByThisAudit": 0,
+      "mp4FilesAdded": 0
+    }
+  },
+  "previousDeployment": {
+    "workerVersionId": "03ba8e7b-c585-4310-bbcd-0095801648e5",
+    "databaseName": "motion-lab-c255ca7604cf",
+    "databaseId": "08ae87e5-4948-4ada-ad18-6a28ead63a8b",
+    "catalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+    "catalogTotal": 13461,
+    "databaseResourcePreserved": true,
+    "catalogSnapshotPreservedInPlace": true,
+    "catalogSnapshotMatchesCurrentData": false,
+    "databaseRollbackNeeded": false,
+    "releaseReport": "data/cloudflare-release-20261103.json",
+    "reason": "The previous Worker and its untouched D1 remain a matching rollback pair; no old database was modified or deleted."
+  },
+  "rollback": {
+    "matchedPreviousWorkerAndDatabaseRetained": true,
+    "oldDatabaseMutationOrDeletion": false,
+    "databaseRestoreRequired": false
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/index.html#library",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "searchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?q=Pixelfx&limit=12",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "exampleItem": "https://motion-lab.jtech-co.workers.dev/api/items/refresh-20261103-gl-transitions-bloomdissolve"
+  },
+  "cleanup": {
+    "status": "complete",
+    "cleanedAt": "2026-11-03T16:06:22.611213+00:00",
+    "receipt": "data/preview-review-cleanup-20261104.json",
+    "receiptSha256": "b4f823523ab7716f38d178a8337fe7cc6c5e660cbdb9ddff02399de727f156de",
+    "archive": {
+      "path": ".review-evidence/preview-review-november-20261104.zip",
+      "sha256": "274e5cf4ac4c800fc197ece292e43f3a738e70ed403a2f599e6cd3505e8ad6dd",
+      "bytes": 61962118,
+      "originalFileCount": 216,
+      "everyObjectReadBackAndSha256Verified": true
+    },
+    "stageRemovedAfterSuccessfulPublication": true,
+    "stagedFilesRemoved": 1706,
+    "stagedBytesReclaimed": 1069924986,
+    "privateWorkingFilesRemoved": 215,
+    "privateWorkingBytesRemoved": 111280148,
+    "netReclaimedBytes": 1119204944,
+    "emptyWranglerDirectoryRemoved": true,
+    "currentSourcesNoticesCatalogSQLiteGeneratedWorkerMetadataAndDeploymentToolsPreserved": true,
+    "currentAndPreviousRemoteDatabasesPreserved": true,
+    "githubPushPerformed": false,
+    "additionalDeploymentNeeded": false
+  },
+  "proofIndex": "data/upstream/cloudflare-release-20261104/proof-index.json",
+  "githubPushPerformed": false,
+  "collectedCodeExecutedByProductionOrLiveQa": false,
+  "privateBoundedOriginalProgramAudit": {
+    "sessionsVerified": 26,
+    "nativeStaticSvgSubjects": 18,
+    "originalRuntimeUnverified": 12,
+    "maximumConcurrentSubjects": 1,
+    "report": "data/preview-review-november-20261104.json"
+  },
+  "restrictedReferenceMediaRedistributed": false
+}

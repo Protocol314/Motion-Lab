@@ -1,0 +1,1782 @@
+[
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-bar",
+      "title": "ZTD Charts - Bar",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/bar.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/bar.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Bar 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Bar with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "bar"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M45 155H275\" stroke=\"#67808a\" /><g fill=\"#256477\"><rect x=\"64\" y=\"104\" width=\"26\" height=\"51\" /><rect x=\"106\" y=\"73\" width=\"26\" height=\"82\" /><rect x=\"190\" y=\"92\" width=\"26\" height=\"63\" /><rect x=\"232\" y=\"119\" width=\"26\" height=\"36\" /></g><rect x=\"148\" y=\"47\" width=\"26\" height=\"108\" fill=\"#5ee5ed\" /></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-line",
+      "title": "ZTD Charts - Line and Area",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/line.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/line.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Line and Area 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Line and Area with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "line"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"26\" y=\"20\" width=\"0\" height=\"145\"><animate attributeName=\"width\" values=\"0;268;268;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M38 150H284\" stroke=\"#67808a\" /><path d=\"M40 136L87 111L132 124L178 71L223 82L278 45\" fill=\"none\" stroke=\"#5ee5ed\" stroke-width=\"4\" /><g fill=\"#b8d6df\"><circle cx=\"40\" cy=\"136\" r=\"4\" /><circle cx=\"87\" cy=\"111\" r=\"4\" /><circle cx=\"132\" cy=\"124\" r=\"4\" /><circle cx=\"178\" cy=\"71\" r=\"4\" /><circle cx=\"223\" cy=\"82\" r=\"4\" /><circle cx=\"278\" cy=\"45\" r=\"4\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-candlestick",
+      "title": "ZTD Charts - Candlestick",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/candlestick.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/candlestick.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Candlestick 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Candlestick with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "candlestick"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"26\" y=\"20\" width=\"0\" height=\"145\"><animate attributeName=\"width\" values=\"0;268;268;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M40 150H284\" stroke=\"#67808a\" /><g stroke=\"#b8d6df\" stroke-width=\"2\"><path d=\"M65 58V120M105 77V134M145 48V109M185 38V93M225 55V123M265 31V91\" /></g><g fill=\"#5ee5ed\"><rect x=\"56\" y=\"71\" width=\"18\" height=\"31\" /><rect x=\"136\" y=\"64\" width=\"18\" height=\"32\" /><rect x=\"176\" y=\"49\" width=\"18\" height=\"29\" /><rect x=\"256\" y=\"43\" width=\"18\" height=\"33\" /></g><g fill=\"#456b78\"><rect x=\"96\" y=\"89\" width=\"18\" height=\"29\" /><rect x=\"216\" y=\"70\" width=\"18\" height=\"34\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-sankey",
+      "title": "ZTD Charts - Sankey Flow",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/sankey.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/sankey.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Sankey Flow 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Sankey Flow with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "sankey"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"26\" y=\"20\" width=\"0\" height=\"145\"><animate attributeName=\"width\" values=\"0;268;268;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><g fill=\"none\" stroke-opacity=\".75\"><path d=\"M55 67 C130 67 167 46 263 46\" stroke=\"#5ee5ed\" stroke-width=\"18\" /><path d=\"M55 86 C130 86 171 112 263 112\" stroke=\"#256477\" stroke-width=\"17\" /><path d=\"M55 130 C130 130 171 132 263 132\" stroke=\"#b8d6df\" stroke-width=\"15\" /></g><g fill=\"#e0faff\"><rect x=\"46\" y=\"56\" width=\"9\" height=\"91\" /><rect x=\"263\" y=\"36\" width=\"9\" height=\"21\" /><rect x=\"263\" y=\"102\" width=\"9\" height=\"42\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-waterfall",
+      "title": "ZTD Charts - Waterfall",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/waterfall.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/waterfall.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Waterfall 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Waterfall with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "waterfall"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M39 151H285\" stroke=\"#67808a\" /><g fill=\"#5ee5ed\"><rect x=\"55\" y=\"98\" width=\"32\" height=\"53\" /><rect x=\"110\" y=\"67\" width=\"32\" height=\"31\" /><rect x=\"220\" y=\"89\" width=\"32\" height=\"62\" /></g><rect x=\"165\" y=\"67\" width=\"32\" height=\"22\" fill=\"#527583\" /><path d=\"M87 98H110M142 67H165M197 89H220\" stroke=\"#b8d6df\" stroke-dasharray=\"3 3\" /></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-waffle",
+      "title": "ZTD Charts - Waffle",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/waffle.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/waffle.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Waffle 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Waffle with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "waffle"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><rect x=\"77\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"96\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.024;0.094;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"115\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.028;0.098;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"134\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.032;0.102;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"153\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.035;0.105;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.039;0.109;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.043;0.113;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.046;0.117;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"229\" y=\"40\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.050;0.120;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"77\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.054;0.124;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"96\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.058;0.128;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"115\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.061;0.132;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"134\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.066;0.136;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"153\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.069;0.139;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.073;0.143;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.076;0.146;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.081;0.150;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"229\" y=\"59\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.084;0.154;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"77\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.088;0.158;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"96\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.091;0.162;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"115\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.096;0.166;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"134\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.099;0.169;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"153\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.103;0.173;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.107;0.177;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.111;0.180;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.115;0.184;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"229\" y=\"78\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.118;0.188;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"77\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.122;0.192;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"96\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.126;0.196;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"115\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.130;0.200;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"134\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.133;0.203;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"153\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.137;0.207;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.141;0.211;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.144;0.214;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.148;0.218;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"229\" y=\"97\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.152;0.222;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"77\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.156;0.226;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"96\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.160;0.230;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"115\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.164;0.234;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"134\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.167;0.237;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"153\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.171;0.241;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.174;0.244;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.178;0.248;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.182;0.253;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"229\" y=\"116\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.186;0.256;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"77\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.190;0.260;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"96\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.194;0.264;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"115\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.198;0.268;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"134\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.201;0.271;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"153\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.205;0.275;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.208;0.279;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.212;0.282;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.216;0.286;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"229\" y=\"135\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-sunburst",
+      "title": "ZTD Charts - Sunburst",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/sunburst.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/sunburst.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Sunburst 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Sunburst with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "sunburst"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><polygon points=\"160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00\"><animate attributeName=\"points\" values=\"160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00\" keyTimes=\"0.000;0.045;0.090;0.135;0.180;0.225;0.270;0.315;0.360;0.850;1.000\" dur=\"2s\" repeatCount=\"indefinite\" /></polygon></clipPath></defs><g clip-path=\"url(#reveal)\"><circle cx=\"160\" cy=\"99\" r=\"26\" fill=\"#071018\" /><g fill=\"none\" stroke-width=\"18\"><circle cx=\"160\" cy=\"99\" r=\"42\" stroke=\"#5ee5ed\" stroke-dasharray=\"120 145\" transform=\"rotate(-90 160 99)\" /><circle cx=\"160\" cy=\"99\" r=\"42\" stroke=\"#67808a\" stroke-dasharray=\"125 140\" transform=\"rotate(80 160 99)\" /><circle cx=\"160\" cy=\"99\" r=\"64\" stroke=\"#256477\" stroke-dasharray=\"95 307\" transform=\"rotate(-90 160 99)\" /><circle cx=\"160\" cy=\"99\" r=\"64\" stroke=\"#b8d6df\" stroke-dasharray=\"80 322\" transform=\"rotate(5 160 99)\" /><circle cx=\"160\" cy=\"99\" r=\"64\" stroke=\"#5ee5ed\" stroke-dasharray=\"95 307\" transform=\"rotate(105 160 99)\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-ridgeline",
+      "title": "ZTD Charts - Ridgeline",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/ridgeline.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/ridgeline.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Ridgeline 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Ridgeline with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "ridgeline"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><g fill=\"#102d39\" stroke=\"#5ee5ed\" stroke-width=\"2\"><path d=\"M45 150 Q75 148 91 131 T143 133 T203 127 T275 150Z\" /><path d=\"M45 122 Q68 122 89 101 T143 107 T204 97 T275 122Z\" /><path d=\"M45 94 Q65 94 92 72 T141 80 T200 68 T275 94Z\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-pie",
+      "title": "ZTD Charts - Pie and Donut",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/pie.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/pie.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Pie and Donut 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Pie and Donut with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "pie"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><polygon points=\"160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00\"><animate attributeName=\"points\" values=\"160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00\" keyTimes=\"0.000;0.045;0.090;0.135;0.180;0.225;0.270;0.315;0.360;0.850;1.000\" dur=\"2s\" repeatCount=\"indefinite\" /></polygon></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M160 98V38 A60 60 0 0 1 217 117Z\" fill=\"#5ee5ed\" /><path d=\"M160 98L217 117 A60 60 0 0 1 108 131Z\" fill=\"#256477\" /><path d=\"M160 98L108 131 A60 60 0 0 1 160 38Z\" fill=\"#b8d6df\" /></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-heatmap",
+      "title": "ZTD Charts - Heatmap",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/heatmap.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/heatmap.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Heatmap 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Heatmap with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "heatmap"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><rect x=\"56\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"83\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.025;0.095;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"110\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.030;0.101;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.035;0.105;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"164\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.041;0.111;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.045;0.116;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"218\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.051;0.121;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"245\" y=\"43\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.056;0.126;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"56\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.061;0.131;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"83\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.066;0.136;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"110\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.071;0.141;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.076;0.146;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"164\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.082;0.151;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"218\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.092;0.162;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"245\" y=\"68\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.097;0.167;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"56\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.102;0.172;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"83\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.107;0.177;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"110\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.113;0.182;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.117;0.188;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"164\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.122;0.193;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.128;0.198;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"218\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.133;0.203;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"245\" y=\"93\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.138;0.208;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"56\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.143;0.213;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"83\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.148;0.218;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"110\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.224;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.159;0.229;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"164\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.164;0.234;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.169;0.238;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"218\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.174;0.244;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"245\" y=\"118\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.179;0.249;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"56\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.184;0.254;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"83\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.189;0.259;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"110\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.195;0.265;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.200;0.270;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"164\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.204;0.275;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"191\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.209;0.280;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"218\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.215;0.285;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"245\" y=\"143\" width=\"22\" height=\"20\" rx=\"2\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-bubble",
+      "title": "ZTD Charts - Bubble and Scatter",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/bubble.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/bubble.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Bubble and Scatter 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Bubble and Scatter with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "bubble"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><path d=\"M40 151H285M40 151V38\" fill=\"none\" stroke=\"#67808a\" /><g fill=\"#5ee5ed\" fill-opacity=\".65\" stroke=\"#b8d6df\"><circle cx=\"79\" cy=\"116\" r=\"12\"><animate attributeName=\"r\" values=\"0;0;12;12;0\" keyTimes=\"0;0.015;0.115;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"125\" cy=\"86\" r=\"23\"><animate attributeName=\"r\" values=\"0;0;23;23;0\" keyTimes=\"0;0.052;0.152;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"173\" cy=\"113\" r=\"8\"><animate attributeName=\"r\" values=\"0;0;8;8;0\" keyTimes=\"0;0.090;0.190;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"205\" cy=\"59\" r=\"17\"><animate attributeName=\"r\" values=\"0;0;17;17;0\" keyTimes=\"0;0.128;0.228;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"254\" cy=\"100\" r=\"25\"><animate attributeName=\"r\" values=\"0;0;25;25;0\" keyTimes=\"0;0.165;0.265;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-chord",
+      "title": "ZTD Charts - Chord Flow",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/chord.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/chord.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Chord Flow 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Chord Flow with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "chord"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><polygon points=\"160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00\"><animate attributeName=\"points\" values=\"160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00\" keyTimes=\"0.000;0.045;0.090;0.135;0.180;0.225;0.270;0.315;0.360;0.850;1.000\" dur=\"2s\" repeatCount=\"indefinite\" /></polygon></clipPath></defs><g clip-path=\"url(#reveal)\"><g><path d=\"M111 52 Q159 103 201 51 L215 64 Q178 119 101 70Z\" fill=\"#5ee5ed\" fill-opacity=\".55\" /><path d=\"M104 125 Q155 70 217 116 L210 135 Q162 91 118 145Z\" fill=\"#397d8c\" fill-opacity=\".55\" /><path d=\"M151 38 Q135 103 178 159 L197 152 Q163 91 169 38Z\" fill=\"#b8d6df\" fill-opacity=\".55\" /><path d=\"M103 67 A65 65 0 0 1 153 34\" fill=\"none\" stroke=\"#b8d6df\" stroke-width=\"10\" /><path d=\"M162 34 A65 65 0 0 1 220 121\" fill=\"none\" stroke=\"#5ee5ed\" stroke-width=\"10\" /><path d=\"M213 133 A65 65 0 0 1 107 135\" fill=\"none\" stroke=\"#397d8c\" stroke-width=\"10\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-funnel",
+      "title": "ZTD Charts - Funnel",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/funnel.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/funnel.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Funnel 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Funnel with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "funnel"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><path d=\"M58 48H262L247 72H73Z\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><path d=\"M76 80H244L229 104H91Z\" fill=\"#39909d\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><path d=\"M94 112H226L211 136H109Z\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.224;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><path d=\"M113 144H207L193 166H127Z\" fill=\"#b8d6df\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-radar",
+      "title": "ZTD Charts - Radar",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/radar.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/radar.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Radar 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Radar with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "radar"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><g fill=\"none\" stroke=\"#456b78\"><path d=\"M160 35L225 82L200 157H120L95 82Z\" /><path d=\"M160 56L203 87L187 137H133L117 87Z\" /><path d=\"M160 35V157M95 82L200 157M225 82L120 157\" /></g><g transform=\"translate(160 98)\"><g><g transform=\"translate(-160 -98)\"><path d=\"M160 51L213 85L184 129L133 140L111 87Z\" fill=\"#5ee5ed\" fill-opacity=\".35\" stroke=\"#5ee5ed\" stroke-width=\"3\" /></g><animateTransform attributeName=\"transform\" type=\"scale\" values=\"0;1;1;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-treemap",
+      "title": "ZTD Charts - Treemap",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/treemap.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/treemap.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Treemap 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Treemap with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "treemap"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><g stroke=\"#071018\" stroke-width=\"4\"><rect x=\"48\" y=\"44\" width=\"110\" height=\"112\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"158\" y=\"44\" width=\"61\" height=\"65\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"219\" y=\"44\" width=\"53\" height=\"65\" fill=\"#b8d6df\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.224;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"158\" y=\"109\" width=\"114\" height=\"47\" fill=\"#397d8c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-bump",
+      "title": "ZTD Charts - Bump Rank",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/bump.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/bump.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Bump Rank 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Bump Rank with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "bump"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"26\" y=\"20\" width=\"0\" height=\"145\"><animate attributeName=\"width\" values=\"0;268;268;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><g fill=\"none\" stroke-width=\"3\"><path d=\"M45 55 C90 55 95 120 150 120 S218 70 275 70\" stroke=\"#5ee5ed\" /><path d=\"M45 90 C90 90 95 65 150 65 S218 135 275 135\" stroke=\"#b8d6df\" /><path d=\"M45 135 C90 135 95 92 150 92 S218 102 275 102\" stroke=\"#397d8c\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-box",
+      "title": "ZTD Charts - Box and Violin Distribution",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/box.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/box.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Box and Violin Distribution 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Box and Violin Distribution with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "box"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M42 155H280\" stroke=\"#67808a\" /><g stroke=\"#b8d6df\" stroke-width=\"2\"><path d=\"M90 48V140M75 48H105M75 140H105M160 35V130M145 35H175M145 130H175M230 58V145M215 58H245M215 145H245\" /><rect x=\"73\" y=\"75\" width=\"34\" height=\"35\" fill=\"#256477\" /><rect x=\"143\" y=\"57\" width=\"34\" height=\"40\" fill=\"#5ee5ed\" /><rect x=\"213\" y=\"89\" width=\"34\" height=\"29\" fill=\"#256477\" /><path d=\"M73 92H107M143 78H177M213 103H247\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-calendar",
+      "title": "ZTD Charts - Calendar Heatmap",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/calendar.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/calendar.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Calendar Heatmap 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Calendar Heatmap with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "calendar"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><rect x=\"42\" y=\"55\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"55\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.021;0.091;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"55\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.023;0.093;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"55\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.025;0.095;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"55\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.026;0.097;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"55\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.028;0.098;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"55\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.029;0.100;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"55\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.031;0.101;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"55\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.033;0.103;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"55\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.035;0.104;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"55\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.036;0.106;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"55\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.037;0.107;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"55\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.039;0.109;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"55\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.041;0.111;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"55\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.043;0.113;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"55\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.044;0.114;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"55\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.045;0.116;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"55\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.047;0.117;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"42\" y=\"68\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.049;0.119;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"68\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.051;0.120;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"68\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.052;0.122;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"68\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.053;0.123;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"68\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.055;0.125;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"68\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.057;0.127;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"68\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.059;0.129;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"68\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.060;0.130;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"68\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.061;0.132;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"68\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.063;0.133;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"68\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.065;0.135;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"68\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.067;0.137;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"68\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.068;0.138;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"68\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.070;0.140;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"68\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.071;0.141;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"68\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.073;0.143;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"68\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.074;0.144;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"68\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.076;0.146;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"42\" y=\"81\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.077;0.147;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"81\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.079;0.149;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"81\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.081;0.151;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"81\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.083;0.152;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"81\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.084;0.154;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"81\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.155;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"81\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.087;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"81\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.089;0.159;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"81\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.090;0.161;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"81\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.092;0.162;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"81\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.093;0.164;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"81\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.095;0.165;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"81\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.097;0.167;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"81\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.099;0.169;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"81\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.100;0.170;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"81\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.102;0.172;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"81\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.103;0.173;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"81\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.105;0.175;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"42\" y=\"94\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.106;0.176;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"94\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.108;0.178;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"94\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.110;0.179;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"94\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.111;0.181;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"94\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.113;0.183;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"94\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.115;0.184;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"94\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.116;0.186;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"94\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.117;0.188;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"94\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.119;0.189;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"94\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.121;0.191;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"94\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.122;0.193;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"94\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.124;0.194;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"94\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.126;0.196;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"94\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.127;0.197;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"94\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.129;0.199;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"94\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.131;0.201;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"94\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.132;0.202;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"94\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.134;0.203;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"42\" y=\"107\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.135;0.205;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"107\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.137;0.207;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"107\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.139;0.208;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"107\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.140;0.210;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"107\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.141;0.211;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"107\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.143;0.213;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"107\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.145;0.215;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"107\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.146;0.216;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"107\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.148;0.218;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"107\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.149;0.220;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"107\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.151;0.221;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"107\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.223;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"107\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.154;0.225;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"107\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.156;0.226;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"107\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.158;0.228;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"107\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.159;0.229;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"107\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.161;0.231;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"107\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.163;0.233;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"42\" y=\"120\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.164;0.234;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"120\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.166;0.235;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"120\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.167;0.237;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"120\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.169;0.239;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"120\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.171;0.240;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"120\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.172;0.242;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"120\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.173;0.243;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"120\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.175;0.245;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"120\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.177;0.247;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"120\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.178;0.248;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"120\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.180;0.250;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"120\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.181;0.252;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"120\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.183;0.253;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"120\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.185;0.255;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"120\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.186;0.257;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"120\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.188;0.258;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"120\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.190;0.260;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"120\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.191;0.261;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"42\" y=\"133\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.193;0.263;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"55\" y=\"133\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.195;0.265;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"68\" y=\"133\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.196;0.266;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"81\" y=\"133\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.198;0.268;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"94\" y=\"133\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.199;0.269;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"107\" y=\"133\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.201;0.271;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"120\" y=\"133\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.203;0.273;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"133\" y=\"133\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.204;0.274;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"146\" y=\"133\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.205;0.276;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"159\" y=\"133\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.207;0.277;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"172\" y=\"133\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.209;0.279;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"185\" y=\"133\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.210;0.281;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"198\" y=\"133\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.212;0.282;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"211\" y=\"133\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.213;0.283;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"224\" y=\"133\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.215;0.285;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"133\" width=\"10\" height=\"10\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.217;0.287;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"250\" y=\"133\" width=\"10\" height=\"10\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.218;0.288;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"263\" y=\"133\" width=\"10\" height=\"10\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-radial",
+      "title": "ZTD Charts - Radial Bar and Gauge",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/radial.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/radial.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Radial Bar and Gauge 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Radial Bar and Gauge with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "radial"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><polygon points=\"160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00\"><animate attributeName=\"points\" values=\"160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53 226.47,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00 254.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47 226.47,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00 160.00,193.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47 93.53,165.47;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00 66.00,99.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53 93.53,32.53;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 178.34,6.81 195.97,12.16 212.22,20.84 226.47,32.53 238.16,46.78 246.84,63.03 252.19,80.66 254.00,99.00 252.19,117.34 246.84,134.97 238.16,151.22 226.47,165.47 212.22,177.16 195.97,185.84 178.34,191.19 160.00,193.00 141.66,191.19 124.03,185.84 107.78,177.16 93.53,165.47 81.84,151.22 73.16,134.97 67.81,117.34 66.00,99.00 67.81,80.66 73.16,63.03 81.84,46.78 93.53,32.53 107.78,20.84 124.03,12.16 141.66,6.81 160.00,5.00;160,99 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00 160.00,5.00\" keyTimes=\"0.000;0.045;0.090;0.135;0.180;0.225;0.270;0.315;0.360;0.850;1.000\" dur=\"2s\" repeatCount=\"indefinite\" /></polygon></clipPath></defs><text x=\"145\" y=\"116\" fill=\"#d9faff\" font-size=\"25\" font-family=\"monospace\">72</text><g clip-path=\"url(#reveal)\"><g fill=\"none\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M93 130 A77 77 0 1 1 227 130\" stroke=\"#204b58\" /><path d=\"M93 130 A77 77 0 1 1 218 58\" stroke=\"#5ee5ed\" /><path d=\"M113 125 A54 54 0 1 1 204 65\" stroke=\"#b8d6df\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-stream",
+      "title": "ZTD Charts - Stream Graph",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/stream.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/stream.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Stream Graph 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Stream Graph with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "stream"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M40 111 C80 99 110 116 150 105 S230 111 280 99 L280 118 C230 130 190 113 150 124 S80 118 40 130Z\" fill=\"#256477\" /><path d=\"M40 92 C80 80 110 97 150 86 S230 92 280 80 L280 99 C230 111 190 94 150 105 S80 99 40 111Z\" fill=\"#5ee5ed\" /><path d=\"M40 73 C80 61 110 78 150 67 S230 73 280 61 L280 80 C230 92 190 75 150 86 S80 80 40 92Z\" fill=\"#b8d6df\" /></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-parallel",
+      "title": "ZTD Charts - Parallel Coordinates",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/parallel.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/parallel.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "mask",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Parallel Coordinates 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Parallel Coordinates with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "parallel"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"26\" y=\"20\" width=\"0\" height=\"145\"><animate attributeName=\"width\" values=\"0;268;268;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><g stroke=\"#67808a\"><path d=\"M65 45V150M130 45V150M195 45V150M260 45V150\" /></g><g fill=\"none\" stroke-width=\"2\"><path d=\"M65 66L130 120L195 77L260 104\" stroke=\"#5ee5ed\" /><path d=\"M65 112L130 76L195 128L260 62\" stroke=\"#b8d6df\" /><path d=\"M65 90L130 98L195 58L260 131\" stroke=\"#397d8c\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-segmented",
+      "title": "ZTD Charts - Segmented Bar",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/segmented.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/segmented.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Segmented Bar 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Segmented Bar with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "segmented"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><rect x=\"42\" y=\"75\" width=\"236\" height=\"48\" rx=\"5\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><path d=\"M42 75H143V123H42Z\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><path d=\"M143 75H219V123H143Z\" fill=\"#397d8c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.224;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><path d=\"M143 75V123M219 75V123\" stroke=\"#071018\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-skyline",
+      "title": "ZTD Charts - Skyline Time Series",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/skyline.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/skyline.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Skyline Time Series 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Skyline Time Series with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "skyline"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"26\" y=\"20\" width=\"0\" height=\"145\"><animate attributeName=\"width\" values=\"0;268;268;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M40 151H285\" stroke=\"#67808a\" /><path d=\"M53 115l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M69 115l7 -5v35l-7 5Z\" fill=\"#256477\" /><rect x=\"53\" y=\"115\" width=\"16\" height=\"35\" fill=\"#397d8c\" /><path d=\"M81 84l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M97 84l7 -5v66l-7 5Z\" fill=\"#256477\" /><rect x=\"81\" y=\"84\" width=\"16\" height=\"66\" fill=\"#397d8c\" /><path d=\"M109 98l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M125 98l7 -5v52l-7 5Z\" fill=\"#256477\" /><rect x=\"109\" y=\"98\" width=\"16\" height=\"52\" fill=\"#397d8c\" /><path d=\"M137 54l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M153 54l7 -5v96l-7 5Z\" fill=\"#256477\" /><rect x=\"137\" y=\"54\" width=\"16\" height=\"96\" fill=\"#5ee5ed\" /><path d=\"M165 75l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M181 75l7 -5v75l-7 5Z\" fill=\"#256477\" /><rect x=\"165\" y=\"75\" width=\"16\" height=\"75\" fill=\"#397d8c\" /><path d=\"M193 94l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M209 94l7 -5v56l-7 5Z\" fill=\"#256477\" /><rect x=\"193\" y=\"94\" width=\"16\" height=\"56\" fill=\"#397d8c\" /><path d=\"M221 120l7 -5h16l-7 5Z\" fill=\"#b8d6df\" /><path d=\"M237 120l7 -5v30l-7 5Z\" fill=\"#256477\" /><rect x=\"221\" y=\"120\" width=\"16\" height=\"30\" fill=\"#397d8c\" /><path d=\"M53 126.67H69\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M53 138.33H69\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M81 106.00H97\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M81 128.00H97\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M109 115.33H125\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M109 132.67H125\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M137 86.00H153\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M137 118.00H153\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M165 100.00H181\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M165 125.00H181\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M193 112.67H209\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M193 131.33H209\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M221 130.00H237\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /><path d=\"M221 140.00H237\" stroke=\"#071018\" stroke_width=\"1\" opacity=\".7\" /></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-tilemap",
+      "title": "ZTD Charts - Tile Grid Map",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/tileMap.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/tileMap.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Tile Grid Map 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Tile Grid Map with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "tileMap"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><rect x=\"137\" y=\"42\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"162\" y=\"42\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.029;0.099;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"187\" y=\"42\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.036;0.106;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"212\" y=\"42\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.045;0.115;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"112\" y=\"67\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.053;0.123;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"67\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.061;0.132;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"162\" y=\"67\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.070;0.140;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"187\" y=\"67\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.079;0.148;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"212\" y=\"67\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"67\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.095;0.165;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"87\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.103;0.173;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"112\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.112;0.181;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.120;0.190;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"162\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.129;0.199;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"187\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.137;0.206;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"212\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.145;0.215;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"237\" y=\"92\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.224;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"112\" y=\"117\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.162;0.232;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"117\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.170;0.240;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"162\" y=\"117\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.178;0.248;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"187\" y=\"117\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.186;0.257;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"212\" y=\"117\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.195;0.265;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"137\" y=\"142\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.203;0.274;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"162\" y=\"142\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.211;0.281;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"187\" y=\"142\" width=\"20\" height=\"20\" rx=\"3\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-pareto",
+      "title": "ZTD Charts - Pareto",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/pareto.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/pareto.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Pareto 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Pareto with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "pareto"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><path d=\"M40 150H280\" stroke=\"#67808a\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><g fill=\"#256477\"><rect x=\"55\" y=\"56\" width=\"27\" height=\"94\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.053;0.123;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"97\" y=\"78\" width=\"27\" height=\"72\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.086;0.157;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"139\" y=\"99\" width=\"27\" height=\"51\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.120;0.190;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"181\" y=\"119\" width=\"27\" height=\"31\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.153;0.224;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"223\" y=\"132\" width=\"27\" height=\"18\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.186;0.257;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></g><path d=\"M68 113L110 84L152 65L194 52L236 45\" fill=\"none\" stroke=\"#5ee5ed\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-beeswarm",
+      "title": "ZTD Charts - Beeswarm Distribution",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/beeswarm.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/beeswarm.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Beeswarm Distribution 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Beeswarm Distribution with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "beeswarm"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><circle cx=\"92\" cy=\"69\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.015;0.115;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"129\" cy=\"88\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.021;0.121;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"166\" cy=\"107\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.027;0.127;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"203\" cy=\"71\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.033;0.133;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"95\" cy=\"90\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.039;0.139;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"132\" cy=\"109\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.045;0.145;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"169\" cy=\"73\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.051;0.151;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"206\" cy=\"92\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.057;0.157;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"98\" cy=\"111\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.063;0.163;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"135\" cy=\"75\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.069;0.169;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"172\" cy=\"94\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.075;0.175;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"209\" cy=\"113\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.081;0.181;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"101\" cy=\"77\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.087;0.187;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"138\" cy=\"96\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.093;0.193;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"175\" cy=\"115\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.099;0.199;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"212\" cy=\"79\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.105;0.205;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"104\" cy=\"98\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.111;0.211;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"141\" cy=\"117\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.117;0.217;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"178\" cy=\"81\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.123;0.223;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"215\" cy=\"100\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.129;0.229;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"107\" cy=\"119\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.135;0.235;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"144\" cy=\"83\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.141;0.241;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"181\" cy=\"102\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.147;0.247;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"218\" cy=\"121\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.153;0.253;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"110\" cy=\"85\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.159;0.259;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"147\" cy=\"104\" r=\"6\" fill=\"#5ee5ed\" fill-opacity=\".75\" stroke=\"#071018\"><animate attributeName=\"r\" values=\"0;0;6;6;0\" keyTimes=\"0;0.165;0.265;.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></circle><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-marimekko",
+      "title": "ZTD Charts - Marimekko",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/marimekko.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/marimekko.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Marimekko 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Marimekko with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "marimekko"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><g stroke=\"#071018\" stroke-width=\"3\"><path d=\"M50 48H125V95H50Z\" fill=\"#5ee5ed\" /><path d=\"M50 95H125V153H50Z\" fill=\"#256477\" /><path d=\"M125 48H225V72H125Z\" fill=\"#b8d6df\" /><path d=\"M125 72H225V153H125Z\" fill=\"#397d8c\" /><path d=\"M225 48H270V115H225Z\" fill=\"#5ee5ed\" /><path d=\"M225 115H270V153H225Z\" fill=\"#256477\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-bullet",
+      "title": "ZTD Charts - Bullet KPI",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/bullet.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/bullet.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade",
+          "stagger"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Bullet KPI 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Bullet KPI with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "bullet"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><g><rect x=\"45\" y=\"57\" width=\"225\" height=\"27\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.020;0.090;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"45\" y=\"57\" width=\"160\" height=\"27\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.049;0.118;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"45\" y=\"64\" width=\"132\" height=\"13\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.077;0.147;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><path d=\"M192 52V89\" stroke=\"#fff\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.105;0.175;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path><rect x=\"45\" y=\"112\" width=\"225\" height=\"27\" fill=\"#183d4c\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.135;0.204;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"45\" y=\"112\" width=\"185\" height=\"27\" fill=\"#256477\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.163;0.233;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><rect x=\"45\" y=\"119\" width=\"205\" height=\"13\" fill=\"#5ee5ed\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.192;0.262;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect><path d=\"M220 107V144\" stroke=\"#fff\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.220;0.290;0.85;1\" dur=\"2s\" repeatCount=\"indefinite\" /></path></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  },
+  {
+    "sourceSpec": {
+      "id": "ztd-charts-histogram",
+      "title": "ZTD Charts - Histogram",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/packages/ztd-charts/src/charts/histogram.tsx",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Junhan2/ztd-charts/blob/6b482ec9468b91cf7346b045559791e49533a025/LICENSE",
+      "originalPath": "data/upstream/expansion12-ztd-charts/charts/histogram.tsx",
+      "noticePath": "data/upstream/expansion12-ztd-charts/LICENSE",
+      "revision": "6b482ec9468b91cf7346b045559791e49533a025",
+      "language": "typescript",
+      "verifiedAt": "2026-11-11",
+      "classification": {
+        "domain": "motion",
+        "assetType": "animation",
+        "effects": [
+          "scale",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "stroke"
+        ],
+        "useCases": [
+          "reference",
+          "design-kit"
+        ],
+        "techniques": [
+          "svg-geometry"
+        ]
+      },
+      "summaryKO": "Histogram 차트의 데이터 변화와 진입 애니메이션을 구현한 React 차트 모듈입니다. 미리보기는 원본의 등장 방식을 참고한 독립 모션 도식입니다.",
+      "summaryEN": "React chart module for Histogram with animated data changes and entrance. The local preview independently illustrates the entrance behavior and chart structure.",
+      "dependencies": [
+        "React",
+        "ZTD Charts shared core, chart and theme modules"
+      ],
+      "limitations": [
+        "Source is stored as inert text; the original package, React and shared modules are required to run it.",
+        "The local animated illustration is not a playback of the original chart."
+      ],
+      "signals": [
+        "source-useMotion-reviewed",
+        "chart-form-deduplicated-by-module",
+        "playground-one-chart-at-a-time-reviewed:2026-11-11",
+        "live-demo-version-may-differ-from-pinned-source"
+      ],
+      "tags": [
+        "ztd-charts",
+        "data-visualization",
+        "chart",
+        "histogram"
+      ],
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\" /><defs><clipPath id=\"reveal\"><rect x=\"0\" y=\"165\" width=\"320\" height=\"0\"><animate attributeName=\"y\" values=\"165;22;22;165\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /><animate attributeName=\"height\" values=\"0;143;143;0\" keyTimes=\"0;0.34;0.83;1\" dur=\"2s\" repeatCount=\"indefinite\" /></rect></clipPath></defs><g clip-path=\"url(#reveal)\"><path d=\"M42 151H280\" stroke=\"#67808a\" /><g fill=\"#5ee5ed\" stroke=\"#071018\" stroke-width=\"2\"><rect x=\"51\" y=\"132\" width=\"26\" height=\"19\" /><rect x=\"77\" y=\"113\" width=\"26\" height=\"38\" /><rect x=\"103\" y=\"76\" width=\"26\" height=\"75\" /><rect x=\"129\" y=\"52\" width=\"26\" height=\"99\" /><rect x=\"155\" y=\"67\" width=\"26\" height=\"84\" /><rect x=\"181\" y=\"95\" width=\"26\" height=\"56\" /><rect x=\"207\" y=\"121\" width=\"26\" height=\"30\" /><rect x=\"233\" y=\"139\" width=\"26\" height=\"12\" /></g></g><text x=\"16\" y=\"190\" font-size=\"10\" font-family=\"monospace\" fill=\"#88a4af\">INDEPENDENT MOTION STUDY</text></svg>",
+      "previewLimitations": [
+        "Independent SVG motion study; it does not reproduce original data, measured timing, styling, or interaction.",
+        "Original React code and its dependencies are not executed."
+      ]
+    }
+  }
+]

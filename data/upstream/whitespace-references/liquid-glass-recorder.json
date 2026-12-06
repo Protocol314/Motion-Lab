@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "pointer, click, microphone input (not enabled during review)"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 16085,
+    "documentSha256": "b1a22a6eb0f5e8ffd5a12f2481f1b91b219ccd707c1546081481bbe268fee254",
+    "title": "Liquid Glass Recorder"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "녹음 대기 버튼이 액체처럼 변형되며 포인터 방향으로 휘고, 음성 입력에 내부 빛으로 반응하는 인터페이스입니다.",
+    "summaryEN": "A recording control combines a liquid surface deformation, pointer-directed deformation and an internal light response to voice input.",
+    "input": "pointer, click, microphone input (not enabled during review)",
+    "effects": [
+      "spring",
+      "scale",
+      "pulse"
+    ],
+    "components": [
+      "shape",
+      "layer",
+      "color"
+    ],
+    "useCases": [
+      "feedback",
+      "status",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "commercial-component-redistribution-forbidden",
+    "evidenceUrl": "https://9394465493527.gumroad.com/l/liquid-glass-recorder",
+    "observations": [
+      "Official portfolio links to a paid component product.",
+      "Personal licence permits end products for one developer; sharing or reselling the component as a component, kit or template is excluded.",
+      "Live microphone features are author-described only; no permission or recording was used in this review."
+    ]
+  },
+  "rightsBasis": "Personal commercial end-product licence sold separately. The author expressly forbids sharing or reselling the component as a component, kit or template. No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "vector-sds-motion-forge-sds-card-glass-frost",
+      "title": "Glass Frost",
+      "descriptionCompared": "Blur + brightness frost cycle — card appears to ice over and clear on a 3.5 s loop.",
+      "sourceUrl": "https://github.com/salkomdesignstudio/SDS-Motion-Forge/blob/e10005175c50a9b2a6bc757539b6fd9e30e8e53a/dist/motion.css"
+    }
+  ],
+  "distinctCompositionKO": "기존 Glass Frost의 블러 주기와 달리 녹음 상태 전환, 늘어나는 연결 형태, 음성 반응을 한 UI 흐름으로 결합합니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-26T08:02:14.917791+00:00",
+  "baseUrl": "https://motion-lab.jtech-co.workers.dev",
+  "checks": [
+    {
+      "path": "/api/stats",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2451,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-005-paper-plane-send",
+      "method": "GET",
+      "status": 200,
+      "bytes": 23822,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-116-bezier",
+      "method": "GET",
+      "status": 200,
+      "bytes": 25230,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-170-incident-timeline",
+      "method": "GET",
+      "status": 200,
+      "bytes": 26441,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-177-history-undo-redo",
+      "method": "GET",
+      "status": 200,
+      "bytes": 25429,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-186-device-pairing",
+      "method": "GET",
+      "status": 200,
+      "bytes": 23744,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-191-event-replay",
+      "method": "GET",
+      "status": 200,
+      "bytes": 28042,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-uxui-197-guided-spotlight",
+      "method": "GET",
+      "status": 200,
+      "bytes": 27116,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-icons-undo",
+      "method": "GET",
+      "status": 200,
+      "bytes": 38325,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/lucian-icons-redo",
+      "method": "GET",
+      "status": 200,
+      "bytes": 12600,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/design-tabler-player-track-prev",
+      "method": "GET",
+      "status": 200,
+      "bytes": 4653,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/animate-slideinleft",
+      "method": "GET",
+      "status": 200,
+      "bytes": 4691,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/search-index?q=lucian-uxui-197-guided-spotlight&limit=12",
+      "method": "GET",
+      "status": 200,
+      "bytes": 679,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/search-index?q=lucian-icons-redo&limit=12",
+      "method": "GET",
+      "status": 200,
+      "bytes": 709,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/search-index?q=design-tabler-player-track-prev&limit=12",
+      "method": "GET",
+      "status": 200,
+      "bytes": 778,
+      "securityHeaders": true
+    },
+    {
+      "path": "/",
+      "method": "GET",
+      "status": 200,
+      "bytes": 12334,
+      "securityHeaders": true
+    },
+    {
+      "path": "/dist/library.html",
+      "method": "GET",
+      "status": 200,
+      "bytes": 8119,
+      "securityHeaders": true
+    },
+    {
+      "path": "/dist/index.html",
+      "method": "GET",
+      "status": 200,
+      "bytes": 12334,
+      "securityHeaders": true
+    },
+    {
+      "path": "/dist/catalog-stats.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2499,
+      "securityHeaders": true
+    },
+    {
+      "path": "/dist/catalog-aliases.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 13541,
+      "securityHeaders": true
+    },
+    {
+      "path": "/.env",
+      "method": "GET",
+      "status": 404,
+      "bytes": 21,
+      "securityHeaders": true
+    },
+    {
+      "path": "/.git/config",
+      "method": "GET",
+      "status": 404,
+      "bytes": 21,
+      "securityHeaders": true
+    },
+    {
+      "path": "/data/motionlab.sqlite",
+      "method": "GET",
+      "status": 404,
+      "bytes": 21,
+      "securityHeaders": true
+    },
+    {
+      "path": "/scripts/build.py",
+      "method": "GET",
+      "status": 404,
+      "bytes": 21,
+      "securityHeaders": true
+    },
+    {
+      "path": "/.review-evidence/lucian-dedup-review-20261026.zip",
+      "method": "GET",
+      "status": 404,
+      "bytes": 21,
+      "securityHeaders": true
+    },
+    {
+      "path": "/_cloudflare/catalog.sql",
+      "method": "GET",
+      "status": 404,
+      "bytes": 21,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/search?limit=101",
+      "method": "GET",
+      "status": 400,
+      "bytes": 37,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/search",
+      "method": "POST",
+      "status": 405,
+      "bytes": 29,
+      "securityHeaders": true
+    },
+    {
+      "path": "/api/items/nonexistent-release-test",
+      "method": "GET",
+      "status": 404,
+      "bytes": 26,
+      "securityHeaders": true
+    },
+    {
+      "path": "/dist/catalog.json",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 0,
+      "securityHeaders": true
+    },
+    {
+      "path": "/dist/catalog.json",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0,
+      "securityHeaders": true
+    }
+  ],
+  "stats": {
+    "total": 12971,
+    "sources": 271,
+    "sourceUrls": 7135,
+    "categories": {
+      "animation": 2199,
+      "background": 193,
+      "gradient": 497,
+      "interaction": 892,
+      "loader": 570,
+      "material": 1280,
+      "palette": 2457,
+      "pattern": 234,
+      "reference": 131,
+      "shader": 105,
+      "shape": 3612,
+      "transition": 411,
+      "typography": 390
+    },
+    "kinds": {
+      "code": 8412,
+      "image": 1274,
+      "palette": 2429,
+      "reference": 856
+    },
+    "domains": {
+      "design": 8338,
+      "motion": 3777
+    },
+    "storedAssets": 12115,
+    "licenses": {
+      "0BSD": 2,
+      "Apache-2.0": 278,
+      "Apache-2.0 + attribution": 452,
+      "BSD-3-Clause": 2,
+      "CC BY 3.0": 421,
+      "CC BY 4.0": 126,
+      "CC-BY-3.0": 4,
+      "CC-BY-4.0": 238,
+      "CC-BY-SA-4.0": 116,
+      "CC0-1.0": 1491,
+      "GPL-3.0-only": 1,
+      "ISC + MIT": 538,
+      "MIT": 8450,
+      "Unlicense": 1,
+      "Zlib": 1,
+      "reference-only": 850
+    },
+    "updatedAt": "2026-10-26",
+    "analysis": {
+      "effects": {
+        "blur": 210,
+        "fade": 1609,
+        "flip": 245,
+        "glitch": 63,
+        "mask": 1588,
+        "other": 412,
+        "pixel": 114,
+        "pulse": 587,
+        "rotate": 1148,
+        "scale": 1354,
+        "shake": 187,
+        "slide": 1627,
+        "spring": 499,
+        "stagger": 352,
+        "text": 438,
+        "wave": 139
+      },
+      "components": {
+        "color": 3892,
+        "grid": 499,
+        "image": 1530,
+        "layer": 3055,
+        "mask": 993,
+        "particles": 77,
+        "shape": 7186,
+        "stroke": 4948,
+        "text": 1713
+      },
+      "techniques": {
+        "clip-path": 812,
+        "color-values": 2807,
+        "filter": 298,
+        "glsl": 210,
+        "gradient": 995,
+        "image-texture": 1271,
+        "keyframes": 2061,
+        "procedural-noise": 114,
+        "pseudo-element": 523,
+        "reference-link": 856,
+        "static-design": 8290,
+        "svg-animation": 1589,
+        "svg-geometry": 4332,
+        "texture-sampling": 148,
+        "transform": 2139,
+        "transition": 407
+      },
+      "useCases": {
+        "ambient": 204,
+        "attention": 2741,
+        "color-system": 2949,
+        "design-kit": 5575,
+        "feedback": 820,
+        "intro": 597,
+        "outro": 186,
+        "reference": 857,
+        "scene-change": 438,
+        "status": 846
+      },
+      "assetTypes": {
+        "animation": 2266,
+        "background": 194,
+        "gradient": 498,
+        "interaction": 892,
+        "loader": 569,
+        "material": 1281,
+        "palette": 2457,
+        "pattern": 234,
+        "reference": 24,
+        "shader": 105,
+        "shape": 3613,
+        "transition": 415,
+        "typography": 423
+      },
+      "basis": {
+        "code": 7317,
+        "color-values": 2806,
+        "image": 1274,
+        "metadata": 33,
+        "reviewed-source": 1541
+      }
+    },
+    "aliases": 206,
+    "mergedGroups": 116,
+    "variantRecords": 322,
+    "renderableVariants": 317,
+    "referenceReview": {
+      "total": 856,
+      "classified": 856,
+      "specificAssetTypes": 832,
+      "localPreviews": 856,
+      "targetDomains": {
+        "design": 19,
+        "mixed": 20,
+        "motion": 799,
+        "tooling": 18
+      },
+      "resourceTypes": {
+        "case-study": 8,
+        "collection": 10,
+        "design-system": 10,
+        "example": 204,
+        "learning": 550,
+        "library": 34,
+        "portfolio": 16,
+        "tool": 24
+      },
+      "assetTypes": {
+        "animation": 299,
+        "background": 22,
+        "gradient": 10,
+        "interaction": 156,
+        "loader": 14,
+        "material": 4,
+        "palette": 6,
+        "pattern": 4,
+        "reference": 24,
+        "shader": 12,
+        "shape": 3,
+        "transition": 75,
+        "typography": 227
+      },
+      "previewModes": {
+        "illustration": 855,
+        "related-asset": 1
+      }
+    }
+  },
+  "fullCatalog": {
+    "bytes": 137512078,
+    "sha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+    "streamBufferBytes": 1048576
+  },
+  "updatedRecordsComparedExactly": [
+    "lucian-uxui-005-paper-plane-send",
+    "lucian-uxui-116-bezier",
+    "lucian-uxui-170-incident-timeline",
+    "lucian-uxui-177-history-undo-redo",
+    "lucian-uxui-186-device-pairing",
+    "lucian-uxui-191-event-replay",
+    "lucian-uxui-197-guided-spotlight"
+  ],
+  "exactOriginalAndAliasResponses": 11,
+  "sourceCodeExecuted": false,
+  "motionPlaybackSessions": 0
+}

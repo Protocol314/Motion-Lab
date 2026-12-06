@@ -1,0 +1,35 @@
+{
+  "sourceId": "src-38b23d6fb080",
+  "title": "Studio Carlos",
+  "url": "https://studiocarlos.fr/",
+  "baselineOriginalRecords": 1,
+  "verifiedAt": "2026-10-26T11:19:21.689445+00:00",
+  "method": "sequential bounded HTTPS GET; source programs are never executed",
+  "status": "unchanged-verified",
+  "upstreamCodeExecuted": false,
+  "motionPlayback": false,
+  "httpStatus": 200,
+  "finalUrl": "https://studiocarlos.fr/",
+  "contentType": "text/html",
+  "etag": "\"12cf2-65c7772bb3900\"",
+  "lastModified": "Sun, 27 Sep 2026 14:05:56 GMT",
+  "bytes": 77042,
+  "sha256": "6261fc38b33f8b7e932af907a5aba1becbf964d2041980ad562dd7f9072d327a",
+  "artifact": ".cache/source-refresh-20261026/web-a/raw/src-38b23d6fb080.html",
+  "robotsPolicy": {
+    "url": "https://studiocarlos.fr/robots.txt",
+    "checkedAt": "2026-10-26T11:20:43.534311+00:00",
+    "httpStatus": 200,
+    "sha256": "1e110675e858af47e1882f55339dce31346d9325aba9bb82e31b259d40f5d672",
+    "allowed": true,
+    "basis": "Robots policy for MotionLab-Upstream-Review/1.0",
+    "reviewTextSha256": "1e110675e858af47e1882f55339dce31346d9325aba9bb82e31b259d40f5d672",
+    "artifact": ".cache/source-refresh-20261026/web-a/raw/robots-1e110675e858af47e1882f55339dce31346d9325aba9bb82e31b259d40f5d672.txt"
+  },
+  "policyChronology": "Policy checked after initial page snapshot; no further page fetch for blocked sources",
+  "disposition": {
+    "scope": "the registered source document",
+    "decision": "The actual current registered document has an exact SHA256 match to the prior reviewed source document. This verifies that document, not every linked external or dynamically fetched asset in the platform.",
+    "newEligibleAssets": 0
+  }
+}

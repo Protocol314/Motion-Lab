@@ -1,0 +1,2938 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-21",
+  "status": "validated-source-snapshot-and-manifest",
+  "website": "https://lucianlabs.dev/icons/",
+  "repository": "https://github.com/Seokwoooo/lucian-icons",
+  "upstreamVersion": "2.0.13",
+  "snapshotSha256": "66723e0529571b1659c8d7a6b38f2df62b3fd8cbcba21a639956961324db34b3",
+  "candidates": 211,
+  "accepted": 211,
+  "excluded": 0,
+  "oneCompleteModulePerEntry": true,
+  "stateful": 52,
+  "withLoops": 19,
+  "withMeasuredProgress": 3,
+  "byNativeCategory": {
+    "files": 24,
+    "communication": 15,
+    "security": 8,
+    "navigation": 29,
+    "editing": 16,
+    "media": 18,
+    "devices": 20,
+    "data": 12,
+    "commerce": 15,
+    "people": 11,
+    "travel": 15,
+    "nature": 13,
+    "lifestyle": 15
+  },
+  "addedByDomain": {
+    "motion": 211
+  },
+  "addedByAssetType": {
+    "interaction": 211
+  },
+  "rights": {
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Lucian",
+    "licenseVerifiedAgainstArchive": true,
+    "previewLicense": "MIT",
+    "previewMode": "source-adaptation",
+    "reservedBrandAssetsExcluded": true,
+    "thirdPartyFontsNotCopied": true
+  },
+  "safety": {
+    "originalJavascriptExecuted": false,
+    "remoteSkillInstructionsImported": false,
+    "archiveExtractedWholesale": false,
+    "allModuleHashesVerifiedAgainstOfficialCatalog": true,
+    "svgXmlAllowlistReviewed": true,
+    "svgActiveUrlsEventsOrScripts": 0
+  },
+  "comparison": {
+    "baselineCanonicalEntries": 12211,
+    "baselineSvgBodies": 5613,
+    "baselineGeometrySignatures": 5191,
+    "internalExactSvgDuplicates": 0,
+    "exactExistingSvgBodyMatches": [],
+    "geometryOnlyMatches": [
+      {
+        "candidate": "plus",
+        "existing": "lucian-uxui-051-product-add-to-cart"
+      }
+    ],
+    "geometryOnlyDecision": "The plus glyph also occurs inside an existing add-to-cart component. Its standalone quarter-turn/scale effect is a different mechanism, so sharing this elementary sign does not duplicate the whole motion asset.",
+    "limitations": "Ordered exact geometry and source-body screening does not prove global visual uniqueness. Frames, tones and states are not counted as separate assets."
+  },
+  "previews": {
+    "animated": 208,
+    "staticOnly": 3,
+    "statePanels": 52,
+    "flatGeometry": true,
+    "maxNodes": 121,
+    "maxDepth": 8,
+    "perIcon": [
+      {
+        "id": "trash",
+        "animations": 4,
+        "representativePart": "lid",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "closed",
+          "open"
+        ],
+        "svgNodes": 42,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "folder",
+        "animations": 3,
+        "representativePart": "doc",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "closed",
+          "open"
+        ],
+        "svgNodes": 51,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "download",
+        "animations": 1,
+        "representativePart": "shaft",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "progress",
+          "success",
+          "error"
+        ],
+        "svgNodes": 59,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "upload",
+        "animations": 1,
+        "representativePart": "shaft",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "progress",
+          "success",
+          "error"
+        ],
+        "svgNodes": 59,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "document",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "clipboard",
+        "animations": 4,
+        "representativePart": "clip",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "done"
+        ],
+        "svgNodes": 48,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "archive",
+        "animations": 2,
+        "representativePart": "lid",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "closed",
+          "open"
+        ],
+        "svgNodes": 30,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "inbox",
+        "animations": 2,
+        "representativePart": "drop",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [
+          "opacity",
+          "scale"
+        ],
+        "states": [
+          "empty",
+          "received"
+        ],
+        "svgNodes": 52,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "copy",
+        "animations": 2,
+        "representativePart": "front",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "copied"
+        ],
+        "svgNodes": 34,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "attachment",
+        "animations": 2,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 20,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "link",
+        "animations": 1,
+        "representativePart": "a1",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "linked",
+          "broken"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bookmark",
+        "animations": 4,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 30,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "book",
+        "animations": 3,
+        "representativePart": "p1",
+        "representativeChannels": [
+          "translate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "skewY"
+        ],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "notebook",
+        "animations": 2,
+        "representativePart": "cover",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "tag",
+        "animations": 4,
+        "representativePart": "tag",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 39,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "filezip",
+        "animations": 2,
+        "representativePart": "pull",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [
+          "translate"
+        ],
+        "states": [],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "receipt",
+        "animations": 4,
+        "representativePart": "paper",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "cloud",
+        "animations": 3,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "syncing",
+          "synced"
+        ],
+        "svgNodes": 39,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "save",
+        "animations": 12,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "saved"
+        ],
+        "svgNodes": 78,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "newspaper",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "stickynote",
+        "animations": 3,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "history",
+        "animations": 1,
+        "representativePart": "hands",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 21,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "qrcode",
+        "animations": 2,
+        "representativePart": "scan",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "signature",
+        "animations": 1,
+        "representativePart": "sig",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "envelope",
+        "animations": 2,
+        "representativePart": "letter",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "closed",
+          "open"
+        ],
+        "svgNodes": 58,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bell",
+        "animations": 3,
+        "representativePart": "bell",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "unread"
+        ],
+        "svgNodes": 45,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "chat",
+        "animations": 1,
+        "representativePart": "bubble",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "typing"
+        ],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "messages",
+        "animations": 2,
+        "representativePart": "front",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "send",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "phone",
+        "animations": 1,
+        "representativePart": "handset",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "ringing"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "videochat",
+        "animations": 2,
+        "representativePart": "lens",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "on",
+          "off"
+        ],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "megaphone",
+        "animations": 3,
+        "representativePart": "w1",
+        "representativeChannels": [
+          "translate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "at",
+        "animations": 1,
+        "representativePart": "ring",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "hashtag",
+        "animations": 0,
+        "representativePart": null,
+        "representativeChannels": [],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 10,
+        "svgMaxDepth": 4
+      },
+      {
+        "id": "rss",
+        "animations": 1,
+        "representativePart": "w1",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "quote",
+        "animations": 2,
+        "representativePart": "q1",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "translate",
+        "animations": 2,
+        "representativePart": "head",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "smile",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "thumbsup",
+        "animations": 2,
+        "representativePart": "hand",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "lock",
+        "animations": 1,
+        "representativePart": "shackle",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "locked",
+          "unlocked"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "shield",
+        "animations": 5,
+        "representativePart": "*",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "protected",
+          "alert"
+        ],
+        "svgNodes": 61,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "key",
+        "animations": 6,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 31,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "fingerprint",
+        "animations": 1,
+        "representativePart": "core",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [
+          "idle",
+          "scanning"
+        ],
+        "svgNodes": 59,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "scanface",
+        "animations": 2,
+        "representativePart": "scan",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 25,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "password",
+        "animations": 1,
+        "representativePart": "c1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "opacity"
+        ],
+        "states": [],
+        "svgNodes": 24,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "verified",
+        "animations": 2,
+        "representativePart": "seal",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "siren",
+        "animations": 2,
+        "representativePart": "raysL",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 48,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "search",
+        "animations": 6,
+        "representativePart": "lens",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "searching"
+        ],
+        "svgNodes": 42,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "cursor",
+        "animations": 2,
+        "representativePart": "arrow",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "home",
+        "animations": 3,
+        "representativePart": "door",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "skewY"
+        ],
+        "states": [],
+        "svgNodes": 37,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "menu",
+        "animations": 1,
+        "representativePart": "top",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "closed",
+          "open"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "settings",
+        "animations": 1,
+        "representativePart": "gear",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "sliders",
+        "animations": 2,
+        "representativePart": "k1",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "filter",
+        "animations": 2,
+        "representativePart": "p1",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "scale"
+        ],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 48,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "sort",
+        "animations": 2,
+        "representativePart": "arrow",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "desc",
+          "asc"
+        ],
+        "svgNodes": 46,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "layout",
+        "animations": 1,
+        "representativePart": "divider",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "open",
+          "collapsed"
+        ],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "grid",
+        "animations": 1,
+        "representativePart": "t1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 24,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "list",
+        "animations": 1,
+        "representativePart": "d1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 27,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "expand",
+        "animations": 2,
+        "representativePart": "tr",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "collapse",
+        "animations": 2,
+        "representativePart": "tr",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "refresh",
+        "animations": 4,
+        "representativePart": "arrows",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "loading"
+        ],
+        "svgNodes": 50,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "plus",
+        "animations": 2,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 13,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "minus",
+        "animations": 1,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 12,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "close",
+        "animations": 2,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 13,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "check",
+        "animations": 1,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 12,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "arrow",
+        "animations": 4,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "chevron",
+        "animations": 1,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "collapsed",
+          "expanded"
+        ],
+        "svgNodes": 17,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "share",
+        "animations": 1,
+        "representativePart": "n1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 24,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "more",
+        "animations": 1,
+        "representativePart": "d1",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "info",
+        "animations": 2,
+        "representativePart": "ring",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "alert",
+        "animations": 3,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "help",
+        "animations": 2,
+        "representativePart": "mark",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "star",
+        "animations": 4,
+        "representativePart": "star",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "sparkle",
+        "animations": 2,
+        "representativePart": "big",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "toggle",
+        "animations": 1,
+        "representativePart": "knob",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "login",
+        "animations": 2,
+        "representativePart": "arrow",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "undo",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "redo",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "edit",
+        "animations": 4,
+        "representativePart": "pencil",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 25,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "brush",
+        "animations": 4,
+        "representativePart": "brush",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 39,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "palette",
+        "animations": 1,
+        "representativePart": "p1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 24,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "crop",
+        "animations": 1,
+        "representativePart": "c1",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "layers",
+        "animations": 1,
+        "representativePart": "l1",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "ruler",
+        "animations": 2,
+        "representativePart": "ruler",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 20,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "scissors",
+        "animations": 2,
+        "representativePart": "b1",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "pen",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "eraser",
+        "animations": 6,
+        "representativePart": "eraser",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 34,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "text",
+        "animations": 6,
+        "representativePart": "t",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 34,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "wand",
+        "animations": 2,
+        "representativePart": "sp1",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 25,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "eyedropper",
+        "animations": 3,
+        "representativePart": "drop",
+        "representativeChannels": [
+          "translate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "wrench",
+        "animations": 2,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 20,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "hammer",
+        "animations": 2,
+        "representativePart": "hit",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "play",
+        "animations": 2,
+        "representativePart": "tri",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "paused",
+          "playing"
+        ],
+        "svgNodes": 30,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "pause",
+        "animations": 1,
+        "representativePart": "b1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "stop",
+        "animations": 1,
+        "representativePart": "sq",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "record",
+        "animations": 1,
+        "representativePart": "dot",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "recording"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "music",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "playing"
+        ],
+        "svgNodes": 54,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "headphones",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "camera",
+        "animations": 2,
+        "representativePart": "flash",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "image",
+        "animations": 2,
+        "representativePart": "sun",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "opacity"
+        ],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "film",
+        "animations": 3,
+        "representativePart": "*",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "microphone",
+        "animations": 1,
+        "representativePart": "level",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "on",
+          "muted"
+        ],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "speaker",
+        "animations": 1,
+        "representativePart": "cone",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "on",
+          "muted"
+        ],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "next",
+        "animations": 2,
+        "representativePart": "tri",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "shuffle",
+        "animations": 2,
+        "representativePart": "a1",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "repeat",
+        "animations": 4,
+        "representativePart": "loop",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "radio",
+        "animations": 1,
+        "representativePart": "ant",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 24,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "tv",
+        "animations": 1,
+        "representativePart": "ant",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "on",
+          "off"
+        ],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "aperture",
+        "animations": 2,
+        "representativePart": "hole",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "disc",
+        "animations": 3,
+        "representativePart": "disc",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "playing"
+        ],
+        "svgNodes": 39,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "power",
+        "animations": 2,
+        "representativePart": "stem",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 30,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "mouse",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "monitor",
+        "animations": 1,
+        "representativePart": "screen",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 21,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "laptop",
+        "animations": 0,
+        "representativePart": null,
+        "representativeChannels": [],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 4
+      },
+      {
+        "id": "tablet",
+        "animations": 2,
+        "representativePart": "device",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "portrait",
+          "landscape"
+        ],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "smartphone",
+        "animations": 3,
+        "representativePart": "phone",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "alert"
+        ],
+        "svgNodes": 39,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "keyboard",
+        "animations": 4,
+        "representativePart": "k1",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 64,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "battery",
+        "animations": 1,
+        "representativePart": "fill",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "level",
+          "charging"
+        ],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "wifi",
+        "animations": 1,
+        "representativePart": "a1",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "connected",
+          "connecting"
+        ],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bluetooth",
+        "animations": 1,
+        "representativePart": "rune",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "plug",
+        "animations": 2,
+        "representativePart": "spark",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bulb",
+        "animations": 2,
+        "representativePart": "rays",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "gamepad",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 36,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "printer",
+        "animations": 4,
+        "representativePart": "sheet",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 31,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "scan",
+        "animations": 2,
+        "representativePart": "bar",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "watch",
+        "animations": 1,
+        "representativePart": "hands",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 21,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "signal",
+        "animations": 0,
+        "representativePart": null,
+        "representativeChannels": [],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "full",
+          "searching"
+        ],
+        "svgNodes": 30,
+        "svgMaxDepth": 4
+      },
+      {
+        "id": "router",
+        "animations": 2,
+        "representativePart": "w1",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 25,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "usb",
+        "animations": 10,
+        "representativePart": "drive",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "cast",
+        "animations": 1,
+        "representativePart": "a1",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [
+          "idle",
+          "casting"
+        ],
+        "svgNodes": 41,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "database",
+        "animations": 1,
+        "representativePart": "top",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "server",
+        "animations": 3,
+        "representativePart": "u2",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 37,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "chart",
+        "animations": 2,
+        "representativePart": "b3",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "code",
+        "animations": 1,
+        "representativePart": "l",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "terminal",
+        "animations": 1,
+        "representativePart": "prompt",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bug",
+        "animations": 26,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 121,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "branch",
+        "animations": 2,
+        "representativePart": "node",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 32,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "cpu",
+        "animations": 2,
+        "representativePart": "core",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "linechart",
+        "animations": 1,
+        "representativePart": "line",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "piechart",
+        "animations": 2,
+        "representativePart": "slice",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "calculator",
+        "animations": 4,
+        "representativePart": "k1",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 46,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "percent",
+        "animations": 2,
+        "representativePart": "c2",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "cart",
+        "animations": 8,
+        "representativePart": "cart",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "empty",
+          "added"
+        ],
+        "svgNodes": 60,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bag",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "wallet",
+        "animations": 2,
+        "representativePart": "card",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "card",
+        "animations": 2,
+        "representativePart": "waves",
+        "representativeChannels": [
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "gift",
+        "animations": 3,
+        "representativePart": "lid",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "closed",
+          "open"
+        ],
+        "svgNodes": 51,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "ticket",
+        "animations": 6,
+        "representativePart": "stub",
+        "representativeChannels": [
+          "translate",
+          "rotate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 33,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "coin",
+        "animations": 3,
+        "representativePart": "glint",
+        "representativeChannels": [
+          "rotate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "store",
+        "animations": 3,
+        "representativePart": "door",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "skewY"
+        ],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bank",
+        "animations": 2,
+        "representativePart": "roof",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 35,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "piggybank",
+        "animations": 2,
+        "representativePart": "coin",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "scale"
+        ],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "truck",
+        "animations": 12,
+        "representativePart": "truck",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 61,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "scale",
+        "animations": 3,
+        "representativePart": "beam",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 34,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "diamond",
+        "animations": 3,
+        "representativePart": "sp",
+        "representativeChannels": [
+          "rotate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 20,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "barcode",
+        "animations": 2,
+        "representativePart": "laser",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "box",
+        "animations": 6,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 31,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "user",
+        "animations": 2,
+        "representativePart": "head",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "users",
+        "animations": 4,
+        "representativePart": "front",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "contact",
+        "animations": 2,
+        "representativePart": "person",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 26,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "handshake",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "badge",
+        "animations": 2,
+        "representativePart": "medal",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "userplus",
+        "animations": 2,
+        "representativePart": "plus",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "crown",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "graduation",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "briefcase",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "idcard",
+        "animations": 2,
+        "representativePart": "photo",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 29,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "accessibility",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "globe",
+        "animations": 1,
+        "representativePart": "e1",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "rx"
+        ],
+        "states": [],
+        "svgNodes": 21,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "compass",
+        "animations": 2,
+        "representativePart": "needle",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "pin",
+        "animations": 4,
+        "representativePart": "pin",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "flag",
+        "animations": 2,
+        "representativePart": "cloth",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "skewY"
+        ],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "map",
+        "animations": 2,
+        "representativePart": "pin",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "car",
+        "animations": 10,
+        "representativePart": "car",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 52,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bike",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "plane",
+        "animations": 2,
+        "representativePart": "plane",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "train",
+        "animations": 6,
+        "representativePart": "body",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 34,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bus",
+        "animations": 5,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 44,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "ship",
+        "animations": 6,
+        "representativePart": "boat",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 34,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "anchor",
+        "animations": 3,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "building",
+        "animations": 3,
+        "representativePart": "door",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "skewY"
+        ],
+        "states": [],
+        "svgNodes": 46,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "mountain",
+        "animations": 2,
+        "representativePart": "sun",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "opacity"
+        ],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "rocket",
+        "animations": 5,
+        "representativePart": "ship",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 44,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "sun",
+        "animations": 2,
+        "representativePart": "rays",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 16,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "moon",
+        "animations": 2,
+        "representativePart": "s1",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 19,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "umbrella",
+        "animations": 2,
+        "representativePart": "drops",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "open",
+          "closed"
+        ],
+        "svgNodes": 42,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "rain",
+        "animations": 2,
+        "representativePart": "d1",
+        "representativeChannels": [
+          "translate",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "snow",
+        "animations": 4,
+        "representativePart": "flake",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "wind",
+        "animations": 1,
+        "representativePart": "w1",
+        "representativeChannels": [
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [
+          "draw"
+        ],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "thermometer",
+        "animations": 1,
+        "representativePart": "merc",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 21,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bolt",
+        "animations": 2,
+        "representativePart": "*",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 20,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "flame",
+        "animations": 1,
+        "representativePart": "outer",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [
+          "skewX"
+        ],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "droplet",
+        "animations": 4,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 22,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "leaf",
+        "animations": 3,
+        "representativePart": "*",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "flower",
+        "animations": 4,
+        "representativePart": "head",
+        "representativeChannels": [
+          "rotate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "tree",
+        "animations": 1,
+        "representativePart": "canopy",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 15,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "heart",
+        "animations": 2,
+        "representativePart": "heart",
+        "representativeChannels": [
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 28,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "calendar",
+        "animations": 2,
+        "representativePart": "day",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 25,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "clock",
+        "animations": 1,
+        "representativePart": "m",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 18,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "stopwatch",
+        "animations": 1,
+        "representativePart": "btn",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "idle",
+          "running"
+        ],
+        "svgNodes": 41,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "coffee",
+        "animations": 3,
+        "representativePart": "s1",
+        "representativeChannels": [
+          "translate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "trophy",
+        "animations": 8,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 40,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "utensils",
+        "animations": 2,
+        "representativePart": "knife",
+        "representativeChannels": [
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "cake",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "pizza",
+        "animations": 10,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "bed",
+        "animations": 3,
+        "representativePart": "z",
+        "representativeChannels": [
+          "translate",
+          "scale",
+          "opacity"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "lamp",
+        "animations": 1,
+        "representativePart": "cord",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [
+          "off",
+          "on"
+        ],
+        "svgNodes": 41,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "dumbbell",
+        "animations": 6,
+        "representativePart": "*",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 31,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "pill",
+        "animations": 2,
+        "representativePart": "h2",
+        "representativeChannels": [
+          "translate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 23,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "paw",
+        "animations": 10,
+        "representativePart": "paw",
+        "representativeChannels": [
+          "translate",
+          "scale"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 49,
+        "svgMaxDepth": 8
+      },
+      {
+        "id": "dice",
+        "animations": 12,
+        "representativePart": "die",
+        "representativeChannels": [
+          "translate",
+          "rotate"
+        ],
+        "unsupportedEffectChannels": [],
+        "states": [],
+        "svgNodes": 58,
+        "svgMaxDepth": 8
+      }
+    ]
+  },
+  "before": {
+    "total": 12211,
+    "catalogSha256": "1ecffae1040acc6ade0af2e11d5ff72252c344b5b84ae008a6f5e37d6d7cfb71"
+  },
+  "validation": {
+    "allSourceFileDigests": true,
+    "officialCatalogDefinitionsMatchAllModule": true,
+    "acceptedManifestRecords": 211,
+    "originalModulesUnmodified": true,
+    "runtimeBytes": 21526,
+    "retainedSourceBytes": 521630,
+    "makeSourceItemValidated": 211,
+    "sourceAdaptationMitRightsValidated": true,
+    "exactOriginalSourceBytes": 317289,
+    "allDeclarativePreviewCodesValidated": true,
+    "previewRendererAllowlistCompatible": true,
+    "maxPreviewNodes": 121,
+    "maxPreviewDepth": 8,
+    "previewRendererAnimationValueBounds": true,
+    "allSourceFileDigestsRechecked": true
+  }
+}

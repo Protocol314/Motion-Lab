@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/cuboid-chain",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "scene progression; product card focus as author-described"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/cuboid-chain",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/cuboid-chain",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 18477,
+    "documentSha256": "51cde5d0f1a761b5a12e9c22f61e6581945262e13e26e1beb6ee0d4f75eb5a9d",
+    "title": "Cuboid Chain — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "제품 카드가 배치된 여러 직육면체가 줄을 이루고 순차적으로 굴러 면을 바꾸는 입체 체인 구성입니다.",
+    "summaryEN": "A row of cuboids rolls in a staggered wave, carrying product-card content on successive faces.",
+    "input": "scene progression; product card focus as author-described",
+    "effects": [
+      "rotate",
+      "stagger",
+      "wave"
+    ],
+    "components": [
+      "shape",
+      "layer",
+      "text"
+    ],
+    "useCases": [
+      "attention",
+      "intro",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "gl-transitions-cube",
+      "title": "cube",
+      "descriptionCompared": "GL Transitions의 원본 GLSL 전환 함수입니다. 두 텍스처(from/to)를 progress 값으로 전환합니다. Motion Lab 미리보기는 로컬에서 만든 테스트 이미지 A/B에 원본 셰이더를 적용합니다. 원작품의 이미지나 영상은 포함하지 않으며, 다른 프로젝트에서는 WebGL 호스트의 함수·uniform 연결이 필요합니다.",
+      "sourceUrl": "https://github.com/gl-transitions/gl-transitions/blob/902218a1b63773ac0d0d9f491951da3392365bfe/transitions/cube.glsl"
+    }
+  ],
+  "distinctCompositionKO": "기존 단일 큐브의 두 화면 교체와 달리 복수 블록의 위상차 롤링과 면별 제품 콘텐츠를 결합합니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

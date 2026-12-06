@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "scope": "Static source/metadata comparison against root-captured bounded native outputs and corresponding production concept previews; no additional source execution by this report author",
+  "records": [
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "verdict": "fix",
+      "classificationVerdict": "pass",
+      "observations": "Native depth-fixture frames show distance-dependent sky mixing and a vanished far panel. After the guarded sourceSpec correction, the root-captured production concept has no endpoint geometry or ghost outline at 1.00; labels and guide axis remain.",
+      "measurements": {
+        "changedPixelsFirst": 3825,
+        "alphaErrorMax": 0,
+        "nonfinite": 0,
+        "controlledCaseHashesDiffer": true
+      },
+      "limits": [
+        "Original kernel on authored perspective/depth fixtures; full original Kansei scene/WASM renderer is not executed.",
+        "Effect has no intrinsic clock; repeated frames after the controlled input switch can be identical."
+      ],
+      "findingState": "fixed-sourceSpec",
+      "sourceSpecFields": [
+        "previewCode"
+      ],
+      "postFixVisualReviewPassed": true,
+      "postFixScreenshot": "frames/fog-corrected-preview.jpg"
+    },
+    {
+      "id": "refresh-20261103-kansei-screen-space-glass",
+      "verdict": "pass",
+      "classificationVerdict": "pass",
+      "observations": "Original output shows a circular lens bending the checkerboard, a rough blurred half and a nearer white occluder. Concept shows a sphere/warped grid/RGB sample diagram and labels the depth gate; classification as shader with blur/texture sampling is consistent.",
+      "measurements": {
+        "changedPixelsFirst": 990,
+        "alphaErrorMax": 0,
+        "nonfinite": 0,
+        "controlledCaseHashesDiffer": true
+      },
+      "limits": [
+        "RGB rays in the concept are qualitative paths, not physically measured ray trajectories or a source screenshot.",
+        "Full Kansei lighting/scene renderer is outside the direct-kernel harness; dispersion is numerically distinguished by output hashes rather than isolated by the screenshot alone."
+      ]
+    },
+    {
+      "id": "refresh-20261103-kansei-particle-sdf-flow",
+      "verdict": "pass",
+      "classificationVerdict": "pass",
+      "observations": "Original GPU readback projection shows source-computed boxes held outside sphere/box/pyramid fixtures and evolving across4frames. Concept explicitly isolates curl flow, SDF normal repulsion and velocity stretch. Classification particles/shape/rotate/scale/procedural noise is consistent.",
+      "measurements": {
+        "liveFirst": 152,
+        "liveLast": 176,
+        "respawnsEachFrame": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "quaternionMaxError": 1.0640082459545397e-07,
+        "nonfinite": 0,
+        "floorHitCounts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "limits": [
+        "The screenshot is a diagnostic projection of actual GPU instances, not original glass/GI/fog rendering.",
+        "The short audit records no floor-hit events; lifetime fade-out, floor dynamics and every force must not be claimed as independently isolated runtime tests."
+      ]
+    },
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "verdict": "fix",
+      "classificationVerdict": "pass",
+      "observations": "Actual output shows low-quality block-color reconstruction moving under a sharp circular current alpha. Black leading-edge color is consistent with previous-frame RGB, not an erroneous alpha blur. The concept correctly labels32px DCT blocks,8x8samples,4pxcells and prior RGB/current alpha. Only the prose coefficient total is wrong.",
+      "measurements": {
+        "activeCells": 384,
+        "alphaMismatch": 0,
+        "maximumCellSrgbByteError": 1,
+        "nonfinite": 0
+      },
+      "limits": [
+        "Actual canonical upstream snapshot WGSL is executed; the TypeScript builder/coreroot framework itself is not.",
+        "Concept colors and shape are illustrative and do not execute DCT; classification design/shader/pixel with image/grid/layer/mask components remains appropriate."
+      ],
+      "findingState": "fixed-sourceSpec",
+      "sourceSpecFields": [
+        "summaryEN",
+        "summaryKO"
+      ]
+    },
+    {
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "verdict": "pass",
+      "classificationVerdict": "pass",
+      "observations": "Captured authored layout zooms/pans to click clusters, holds zoom1.8 across the shot, then changes framing/returns. Static concept represents click clustering, bounded camera and optional drift, with default0explicitly noted.",
+      "measurements": {
+        "defaultDriftTested": 0,
+        "shotHoldZoom": [
+          1.7999999999999998,
+          1.7999999999999998
+        ],
+        "fullRenderer": false
+      },
+      "limits": [
+        "Supplementary review: images, root runtime receipt and targeted preserved source metadata; no independent rerun of the full Framefields renderer.",
+        "Runtime drift is0; nonzero optional drift and shutter blur remain source-analysis claims, not newly isolated runtime observations."
+      ]
+    },
+    {
+      "id": "refresh-20261103-framefields-swarm3d-pipeline",
+      "verdict": "pass",
+      "classificationVerdict": "pass",
+      "observations": "Diagnostic original output evolves a small shard cluster and secondary sparks; source counters report hot shards and sparks. Concept isolates vortex/tumble and floor-friction/heat/sparks with clear static-study wording. Classification matches preserved GPU source force/contact/heat sections.",
+      "measurements": {
+        "hotRange": [
+          2,
+          15
+        ],
+        "sparkRange": [
+          0,
+          7
+        ],
+        "fullMeshRenderer": false
+      },
+      "limits": [
+        "Supplementary targeted-source and root-receipt review, not a new execution.",
+        "Actual original GPU simulation and packing run, but full mesh/material rendering does not. The floor-contact cause of observed heat is not independently isolated by these screenshots."
+      ]
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "verdict": "pass",
+      "classificationVerdict": "pass",
+      "observations": "The six native frames show drop, crown, liquid bottle form, glass/typography, underwater dive and bottle end card. The local static storyboard accurately isolates drop/crown, SDF morph, dive/rise and end card; no production correction is required.",
+      "measurements": {
+        "frames": 6,
+        "sampleTimes": [
+          0.4,
+          1.25,
+          3.3,
+          6,
+          9.8,
+          13.6
+        ],
+        "formLiquidVertices": 840,
+        "maximumCpuPercent": 37.89,
+        "availableMemoryMinimumMB": 29518
+      },
+      "limits": [
+        "Quality-capped original scene execution, not the full-quality application preset.",
+        "Static concept is a qualitative storyboard, not a source frame or fluid simulation.",
+        "Only six chosen sequence poses are rendered; continuous full-duration motion is not claimed."
+      ]
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "verdict": "pass",
+      "classificationVerdict": "pass",
+      "observations": "Six original-core frames show vertical pour, glyph nucleation/growth, spring/settle and final drain. The corresponding production static storyboard correctly isolates pour, SDF growth, spring/glint and gravity-driven drain; no additional production correction is required.",
+      "measurements": {
+        "frames": 6,
+        "sampleTimes": [
+          0.35,
+          0.95,
+          1.65,
+          2.75,
+          4.7,
+          5.5
+        ],
+        "viewport": [
+          64,
+          36
+        ],
+        "primaryTraceIterations": 80,
+        "shadowIterations": 24,
+        "maximumCpuPercent": 40.29,
+        "minimumAvailableMemoryMB": 29921
+      },
+      "limits": [
+        "Secondary crevice reflections and floor mirror bounce are unverified; both quality features have zero samples in this profile.",
+        "Only six sampled poses at 64x36 are verified, not full-resolution/full-quality original playback.",
+        "Bounded success does not establish universal GPU-driver cancellation or scheduling guarantees."
+      ]
+    }
+  ],
+  "correctionsApplied": true,
+  "appliedAt": "2026-11-03T17:34:40.477886+00:00",
+  "appliedCorrections": [
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "fields": [
+        "summaryKO",
+        "summaryEN"
+      ],
+      "reason": "6x6luma coefficients36total, not six total."
+    },
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "fields": [
+        "previewCode"
+      ],
+      "reason": "Remove fully mixed far shape layers; preserve1.00label and axis."
+    }
+  ],
+  "postFixFogRenderPending": false,
+  "postFixFogVisualReviewPassed": true,
+  "updatedAt": "2026-11-03T18:21:27.281868+00:00",
+  "allTwelveSourceClassificationsPassed": true,
+  "remainingProductionCorrections": 0,
+  "status": "verified"
+}

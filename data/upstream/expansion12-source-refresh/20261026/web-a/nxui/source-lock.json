@@ -1,0 +1,1428 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "repository": "https://github.com/vinayakkulkarni/nxui",
+  "revision": "712e4b9660bc65865b3d080150ac8f86e700cb18",
+  "baselineRevision": "46001b5fbbd8bb8b73fec4cd3426d7a25d71f23c",
+  "method": "Filtered sparse Git text-only checkout; each promoted original verified against the complete official Git tree blob SHA1; no source or dependencies executed.",
+  "notice": {
+    "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/notices/NOTICE.txt",
+    "sha256": "7e1a4f21a3cc522b735b0c8b015e344d313b26f2edf32485a15a79037173046c",
+    "license": "MIT"
+  },
+  "upstreamNotices": {
+    "componentryRevision": "b602c2872fea85c9f2464016ce3bbe0af17b51b4",
+    "componentryLicenseUrl": "https://github.com/harshjdhv/componentry/blob/b602c2872fea85c9f2464016ce3bbe0af17b51b4/LICENSE",
+    "reactBitsRestrictionUrl": "https://github.com/DavidHDev/react-bits/blob/e12c22192ac7b4b452c5e2feb9b586d74765d696/LICENSE.md"
+  },
+  "acceptedFamilies": [
+    "area-chart",
+    "ascii-effect",
+    "aurora-flow",
+    "beeswarm-chart",
+    "block-palette",
+    "case-study-flip-stack",
+    "control-card",
+    "data-table",
+    "downtime-log",
+    "fisheye-infinite-grid",
+    "flipping-word-swap",
+    "grain-gradient",
+    "iso-stacked-bars",
+    "kpi-card",
+    "kpi-carousel",
+    "lens-clock",
+    "newsletter-bookshelf",
+    "node-canvas",
+    "pattern-donut",
+    "pixel-image-trail",
+    "progress-ring",
+    "progress-stepper",
+    "range-calendar",
+    "scroll-tilted-grid",
+    "spectral-ribbon",
+    "spiral-3d-slider",
+    "status-panel",
+    "text-morph",
+    "wheel-carousel"
+  ],
+  "foldedFamilies": {
+    "sparkline": "area-chart",
+    "clean-table": "data-table",
+    "canvas-toolbar": "node-canvas",
+    "radial-gauge": "progress-ring"
+  },
+  "supportOnlyFamilies": [
+    "chart"
+  ],
+  "originals": [
+    {
+      "family": "area-chart",
+      "upstreamPath": "registry/new-york/area-chart/AreaChart.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/area-chart/AreaChart.vue",
+      "sha256": "525d2fbc1c89695c6a3919b3e1fd86cbb4d3c9434b409cfa0109297c4b6e6978",
+      "gitBlob": "2ebdda2e224379e360ac0776b22e2df491964b07",
+      "bytes": 1809,
+      "sourceExecuted": false
+    },
+    {
+      "family": "area-chart",
+      "upstreamPath": "registry/new-york/area-chart/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/area-chart/index.ts",
+      "sha256": "f16a91de3604655967b311b04587e48739aeba643123fbf24b49306339f6b15b",
+      "gitBlob": "b77cad2c90f56fa66ccf3d18a7fca691ad2ccf6c",
+      "bytes": 119,
+      "sourceExecuted": false
+    },
+    {
+      "family": "area-chart",
+      "upstreamPath": "registry/new-york/area-chart/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/area-chart/types.ts",
+      "sha256": "15f057009d7a0cb0cc65b199a2d0968c0c92d44a48e98bc1e2602284a8de0be7",
+      "gitBlob": "4b9f8c2c5ed182c9d84afef28bcf73da83a1bd32",
+      "bytes": 409,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/AsciiEffect.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/AsciiEffect.vue",
+      "sha256": "fbfc6230871ad257df74679e3a09c5044beb399a422e24a1533492553965d36b",
+      "gitBlob": "71739b0d46f43cc3ec7a9bc42b62ea9e3faf5eb0",
+      "bytes": 13203,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/AsciiEffectFlow.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/AsciiEffectFlow.vue",
+      "sha256": "8af12d3b5884f237fb53a2cb28209cdcf4e890b7ad6bc2298e6d225ff3eab1ce",
+      "gitBlob": "1d83af6197088d3b3c0f7500ba308699dddbe1a3",
+      "bytes": 431,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/AsciiEffectGlitch.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/AsciiEffectGlitch.vue",
+      "sha256": "afae29b65605bc667ca02d3159ff266bb85cffef2152dbbc48f25bdf478b3594",
+      "gitBlob": "aa1c7edcb6e75681bb466475c496f5e40afcb639",
+      "bytes": 437,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/AsciiEffectImage.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/AsciiEffectImage.vue",
+      "sha256": "836bc5fd6c5241b9675d9e923629902e4ad16d2ba4b384df7ebb727a5c940554",
+      "gitBlob": "c05755b4bfd3cf54ca8bebab9297dba14e1ba200",
+      "bytes": 434,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/ascii-effect.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/ascii-effect.ts",
+      "sha256": "207420c60af96ebd0ddd44ca4639325321af9f969475b09f5ea01a0d01631960",
+      "gitBlob": "7447d9b9324984b94317dfa544f10065b0bb919f",
+      "bytes": 3293,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/index.ts",
+      "sha256": "d88c3326b610fbaff0632b0e7a056e5289855002b60f6c756f01175804d4cfe4",
+      "gitBlob": "704454f9885256dcd6f0b01a5ea5a0031698bf65",
+      "bytes": 508,
+      "sourceExecuted": false
+    },
+    {
+      "family": "ascii-effect",
+      "upstreamPath": "registry/new-york/ascii-effect/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/ascii-effect/types.ts",
+      "sha256": "b023106328fbe72e2833abc3470457dc8229f3ae61dc9f215bfb7e3f6b2dd1c0",
+      "gitBlob": "4ae49f20a505a98ca699e061a7d40a6524504ac0",
+      "bytes": 2768,
+      "sourceExecuted": false
+    },
+    {
+      "family": "aurora-flow",
+      "upstreamPath": "registry/new-york/aurora-flow/AuroraFlow.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/aurora-flow/AuroraFlow.vue",
+      "sha256": "f8ddc0419bde78bfaa2799d3df8e83ae7f4c0d541652d57dd74016701fc79631",
+      "gitBlob": "5b4ef5a129c9b9f94074757825daeac2edd6f031",
+      "bytes": 7695,
+      "sourceExecuted": false
+    },
+    {
+      "family": "aurora-flow",
+      "upstreamPath": "registry/new-york/aurora-flow/aurora-flow-presets.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/aurora-flow/aurora-flow-presets.ts",
+      "sha256": "09a6102c420c72ab13407991c33c274ec610ece74e9c978b3dd429c743580e4d",
+      "gitBlob": "4eecc043439f3fc44842007732b22a5eec857689",
+      "bytes": 1925,
+      "sourceExecuted": false
+    },
+    {
+      "family": "aurora-flow",
+      "upstreamPath": "registry/new-york/aurora-flow/aurora-flow-renderer.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/aurora-flow/aurora-flow-renderer.ts",
+      "sha256": "f2095223bfdcf74877df6b3cf45e0de3599ff240c99837fbb908e6cf093747e3",
+      "gitBlob": "8b584c0b2d3aae8e591e8c624d44f28a65652bf6",
+      "bytes": 5089,
+      "sourceExecuted": false
+    },
+    {
+      "family": "aurora-flow",
+      "upstreamPath": "registry/new-york/aurora-flow/aurora-flow-shader.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/aurora-flow/aurora-flow-shader.ts",
+      "sha256": "2e8c3f4914f7a8ad2ec942e0506fd23b10363e2784fc86edc99ca355d28825cf",
+      "gitBlob": "247d77ab290080e7962acc404b050b3b5c1befce",
+      "bytes": 5572,
+      "sourceExecuted": false
+    },
+    {
+      "family": "aurora-flow",
+      "upstreamPath": "registry/new-york/aurora-flow/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/aurora-flow/index.ts",
+      "sha256": "df227d9cb2a0bc4116298b0d4353760d21f2002a503360722b69e7415785b1a9",
+      "gitBlob": "a479977ea3c524cd9046e3343b816876304512d8",
+      "bytes": 242,
+      "sourceExecuted": false
+    },
+    {
+      "family": "aurora-flow",
+      "upstreamPath": "registry/new-york/aurora-flow/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/aurora-flow/types.ts",
+      "sha256": "826afc72d58dec4a0953eb694e7a907243d398be5ea660a24648a22afd5d342f",
+      "gitBlob": "cacfc45592657fe96b53b722f0cca8257c45743b",
+      "bytes": 2268,
+      "sourceExecuted": false
+    },
+    {
+      "family": "beeswarm-chart",
+      "upstreamPath": "registry/new-york/beeswarm-chart/BeeswarmChart.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/beeswarm-chart/BeeswarmChart.vue",
+      "sha256": "c06dfd20752168f5ad97d44c6e62cb4810567fee5cb70c31c494b4afa7e9691d",
+      "gitBlob": "5a22d6bd3c4754991b46174643f0a9708994a347",
+      "bytes": 17698,
+      "sourceExecuted": false
+    },
+    {
+      "family": "beeswarm-chart",
+      "upstreamPath": "registry/new-york/beeswarm-chart/beeswarm-layout.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/beeswarm-chart/beeswarm-layout.ts",
+      "sha256": "8e8c4f5d860406e284bce0c8c22ee77d560c43891e3f406f48261e1d9371614e",
+      "gitBlob": "c21e864a5f388126eda198e5fd3f7387ca02c099",
+      "bytes": 2830,
+      "sourceExecuted": false
+    },
+    {
+      "family": "beeswarm-chart",
+      "upstreamPath": "registry/new-york/beeswarm-chart/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/beeswarm-chart/index.ts",
+      "sha256": "7f267757171ccec67362b46f501f45a43d3856dc713c5e3dc44e5514af04037c",
+      "gitBlob": "0be89858dc35903f7eac808b92cbcf4c7f6b26af",
+      "bytes": 226,
+      "sourceExecuted": false
+    },
+    {
+      "family": "beeswarm-chart",
+      "upstreamPath": "registry/new-york/beeswarm-chart/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/beeswarm-chart/types.ts",
+      "sha256": "45a758ced64ffd75dddb373fdec45450ab5ac42d1f837a038315d1ccb72e72fd",
+      "gitBlob": "5ce9fe51dba8750b64d3ea884d29f8ef2d3dfcad",
+      "bytes": 1724,
+      "sourceExecuted": false
+    },
+    {
+      "family": "block-palette",
+      "upstreamPath": "registry/new-york/block-palette/BlockPalette.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/block-palette/BlockPalette.vue",
+      "sha256": "fe770631a93ec17fb2c3e0ecdb4558940696aaf705134274d23459ee7d19f416",
+      "gitBlob": "482d6d0bcf7975549b2827d5a59b589539f5d697",
+      "bytes": 19320,
+      "sourceExecuted": false
+    },
+    {
+      "family": "block-palette",
+      "upstreamPath": "registry/new-york/block-palette/BlockPalettePreview.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/block-palette/BlockPalettePreview.vue",
+      "sha256": "7d06ed9da3de660fe74426005f9327f51476d9efc838708e07be4226e2c2e2c5",
+      "gitBlob": "8ee656a1a647d1f305bc0129847362fe639ebcfb",
+      "bytes": 1941,
+      "sourceExecuted": false
+    },
+    {
+      "family": "block-palette",
+      "upstreamPath": "registry/new-york/block-palette/block-kinds.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/block-palette/block-kinds.ts",
+      "sha256": "a82292aaad2e063b0218dffbc30d2903ac1cab7c58e84cd3a30568531a226fdd",
+      "gitBlob": "ad0a8fdd3abd7ee144da22633a5882ae27ac33f2",
+      "bytes": 996,
+      "sourceExecuted": false
+    },
+    {
+      "family": "block-palette",
+      "upstreamPath": "registry/new-york/block-palette/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/block-palette/index.ts",
+      "sha256": "b005a78c8c218293866a0d43a72ccb0ed460c452bda902b895d310bee67316d7",
+      "gitBlob": "0f270cb1ea2019f47b9794bd9612d9ea572a88e6",
+      "bytes": 254,
+      "sourceExecuted": false
+    },
+    {
+      "family": "block-palette",
+      "upstreamPath": "registry/new-york/block-palette/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/block-palette/types.ts",
+      "sha256": "49ffb5860066ac546da993dd281756ff1467c7304b40a578c85a3f332db128b9",
+      "gitBlob": "11cf90f770c018dee1ad7d5a408beade04215cd4",
+      "bytes": 1745,
+      "sourceExecuted": false
+    },
+    {
+      "family": "canvas-toolbar",
+      "upstreamPath": "registry/new-york/canvas-toolbar/CanvasSelectionToolbar.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/canvas-toolbar/CanvasSelectionToolbar.vue",
+      "sha256": "38cb3ef48bec2c5692184164b9c63711b232d167fdd7223311d44af2d1ccdbf9",
+      "gitBlob": "924122f83203cc9421b1b87586281b087223d651",
+      "bytes": 5833,
+      "sourceExecuted": false
+    },
+    {
+      "family": "canvas-toolbar",
+      "upstreamPath": "registry/new-york/canvas-toolbar/CanvasToolbar.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/canvas-toolbar/CanvasToolbar.vue",
+      "sha256": "59c3434b7edfa3c6d846554506e855f6dcab81b1d4cebed68d8542095fd5d95b",
+      "gitBlob": "388621445ce564c29b9f7abed29592fd33687c9b",
+      "bytes": 5105,
+      "sourceExecuted": false
+    },
+    {
+      "family": "canvas-toolbar",
+      "upstreamPath": "registry/new-york/canvas-toolbar/CanvasToolbarMenu.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/canvas-toolbar/CanvasToolbarMenu.vue",
+      "sha256": "a71e881516ffcc79a8329b5ec50f357ee8838faab9cf32d9f000a77513704a9d",
+      "gitBlob": "3cb7595afa2265cdc7ac29aba21b0b65c94348c8",
+      "bytes": 3200,
+      "sourceExecuted": false
+    },
+    {
+      "family": "canvas-toolbar",
+      "upstreamPath": "registry/new-york/canvas-toolbar/canvas-toolbar-defaults.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/canvas-toolbar/canvas-toolbar-defaults.ts",
+      "sha256": "e98ff1d1f8718ad8cdce4485024d3038002c070a3d833c6dab20bc8014ce1394",
+      "gitBlob": "17cdf4d94d82dc2d8a73508f1c4e6251ffadcffe",
+      "bytes": 984,
+      "sourceExecuted": false
+    },
+    {
+      "family": "canvas-toolbar",
+      "upstreamPath": "registry/new-york/canvas-toolbar/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/canvas-toolbar/index.ts",
+      "sha256": "60b0be0f3e37251923fdf3bf374d028b657be18c057c79a6dff1015eb8655fd6",
+      "gitBlob": "d1f80ed28c2b115d4811ccf0d3f42935dfb2efa2",
+      "bytes": 502,
+      "sourceExecuted": false
+    },
+    {
+      "family": "canvas-toolbar",
+      "upstreamPath": "registry/new-york/canvas-toolbar/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/canvas-toolbar/types.ts",
+      "sha256": "4c7d3cb47ecd96ae7b0c905b43275f01e825351fa92db8c21f16d550ad802490",
+      "gitBlob": "8caa3b949219c7261e507c32f2ad2adbaab441e6",
+      "bytes": 1621,
+      "sourceExecuted": false
+    },
+    {
+      "family": "case-study-flip-stack",
+      "upstreamPath": "registry/new-york/case-study-flip-stack/CaseStudyFlipStack.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/case-study-flip-stack/CaseStudyFlipStack.vue",
+      "sha256": "3d721734aca40735a12ad0ef9b2170e68a29167ab2d6b59b62c547e3244430ff",
+      "gitBlob": "897ae8c117e2fc3a550b988aefa1e5ff274fdfde",
+      "bytes": 5724,
+      "sourceExecuted": false
+    },
+    {
+      "family": "case-study-flip-stack",
+      "upstreamPath": "registry/new-york/case-study-flip-stack/CaseStudyFlipStackCard.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/case-study-flip-stack/CaseStudyFlipStackCard.vue",
+      "sha256": "41f65fa5209f6389d2ec5be15de420f874c8a41e39bf1b8852e7e54adb230988",
+      "gitBlob": "489504e464ff25dd175594cc9e1d1b7086c6b202",
+      "bytes": 2811,
+      "sourceExecuted": false
+    },
+    {
+      "family": "case-study-flip-stack",
+      "upstreamPath": "registry/new-york/case-study-flip-stack/case-study-flip-stack.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/case-study-flip-stack/case-study-flip-stack.ts",
+      "sha256": "ae37b4dc56f2474ba9f19238c692934835328a079f542942677051826367a225",
+      "gitBlob": "c9d561d6c9020baa463a68e209e8f92f90934b45",
+      "bytes": 4279,
+      "sourceExecuted": false
+    },
+    {
+      "family": "case-study-flip-stack",
+      "upstreamPath": "registry/new-york/case-study-flip-stack/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/case-study-flip-stack/index.ts",
+      "sha256": "de8236415f68a3a0d0d6d62186c0f10ce32b755c88720c98c8a8623736a2444c",
+      "gitBlob": "398bee572131e0b93d5434b06fbb9bc32b2af78e",
+      "bytes": 365,
+      "sourceExecuted": false
+    },
+    {
+      "family": "case-study-flip-stack",
+      "upstreamPath": "registry/new-york/case-study-flip-stack/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/case-study-flip-stack/types.ts",
+      "sha256": "1e971681db2c86b074b1bf6f5546f5ab5831b45dcc17fba58e57d03f2e331776",
+      "gitBlob": "4d22a5be7455e933d1c8c5f3a5d4c4fe4b4c1716",
+      "bytes": 615,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/Chart.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/Chart.vue",
+      "sha256": "418a1be3b80e13f608dabad5ca4b5c803fd99d095b842d47a5ec25a67dbaa60d",
+      "gitBlob": "beb244d1a194b77c9231343397e1dfca74a9281f",
+      "bytes": 3035,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/chart-backend.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/chart-backend.ts",
+      "sha256": "d134e91d620383dc71843daed179ad4f551dfda95ae269864201de9d552cc4fd",
+      "gitBlob": "cb8ae638e8d2a317a4cb28d7e12fb3e9405f1c76",
+      "bytes": 1044,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/chart-marks.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/chart-marks.ts",
+      "sha256": "e6ce887071cf7eedaa1b5fe920978cdfd74f2848c8fc45c1daad79d6917b14f0",
+      "gitBlob": "1cd4842b0f1e4cca1737fd6f133cb3eed5fa2812",
+      "bytes": 6658,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/chart-scales.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/chart-scales.ts",
+      "sha256": "c244e375d6c6f628806c5c9dcc2985e0f5f487d1f3c4abe71d49f85bca13b336",
+      "gitBlob": "ca54e9bf1c8569daddc0c9c6cb51d17b61738c69",
+      "bytes": 7328,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/chart-scene.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/chart-scene.ts",
+      "sha256": "bcb7f7442fe88815773ba810e62aa9afa72871c3d0568fe928a27baa5941685f",
+      "gitBlob": "c17c067eb01277b9fb5e3f29fc7ae3e81d9aafb7",
+      "bytes": 11423,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/index.ts",
+      "sha256": "21c632a1a3fc1d3b2f3a964e55749d424142f94e385786dc8e2deae8477b244c",
+      "gitBlob": "b77b02bf8fc8e258b6a94a9fbb2a1185b04c2b38",
+      "bytes": 192,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/types.ts",
+      "sha256": "a5f3eb3cc7755d6665bed266e24c3f9d78f0b80518fd20f544ac17c3953f71e4",
+      "gitBlob": "2587e7e217bfe58c013913f850dfcdf09cef4e31",
+      "bytes": 9324,
+      "sourceExecuted": false
+    },
+    {
+      "family": "chart",
+      "upstreamPath": "registry/new-york/chart/use-chart-tween.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/chart/use-chart-tween.ts",
+      "sha256": "2af1879e6b13e7b3c6145bedc283ba4513119b58da694bf7b60237bf73d5213b",
+      "gitBlob": "eb086d5b26fca4cf9798cfdc7ff11b33b9421637",
+      "bytes": 1084,
+      "sourceExecuted": false
+    },
+    {
+      "family": "clean-table",
+      "upstreamPath": "registry/new-york/clean-table/CleanTable.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/clean-table/CleanTable.vue",
+      "sha256": "3f8a4f31f93a02ac7daa1dd8a7885eaa5121796c3d48af9ae0ae92f7b4711691",
+      "gitBlob": "faea0b0860b40ca923137b28aae6b2136161755b",
+      "bytes": 14655,
+      "sourceExecuted": false
+    },
+    {
+      "family": "clean-table",
+      "upstreamPath": "registry/new-york/clean-table/CleanTableStatus.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/clean-table/CleanTableStatus.vue",
+      "sha256": "38fbfedeb7a00d5cadbd1de4126bf867db1391a905c784c04f05c32d753ad99b",
+      "gitBlob": "5faa26ca774bac38bd20c1584c695421dd453892",
+      "bytes": 1811,
+      "sourceExecuted": false
+    },
+    {
+      "family": "clean-table",
+      "upstreamPath": "registry/new-york/clean-table/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/clean-table/index.ts",
+      "sha256": "b2540ab4f7f5460d062737efccaffa0accf727d766b227fae52b36ef558c2aa5",
+      "gitBlob": "fc1421d5b32cb82e92c620aa0ffde02f0459a1b3",
+      "bytes": 257,
+      "sourceExecuted": false
+    },
+    {
+      "family": "clean-table",
+      "upstreamPath": "registry/new-york/clean-table/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/clean-table/types.ts",
+      "sha256": "6580985eff4d4529ba58ea0043181991e49436985c1953d3f8cd82fa1819cefc",
+      "gitBlob": "b1d3d457517fc292f9948c3eeb188aae69253ffd",
+      "bytes": 1750,
+      "sourceExecuted": false
+    },
+    {
+      "family": "control-card",
+      "upstreamPath": "registry/new-york/control-card/ControlCard.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/control-card/ControlCard.vue",
+      "sha256": "5d310bd0999d873a3610269baa23faa33b19ab3e634f65f74bc63aea4b764547",
+      "gitBlob": "1c3fccd982fc5a69b4476350a31ccd0019b0e55e",
+      "bytes": 2311,
+      "sourceExecuted": false
+    },
+    {
+      "family": "control-card",
+      "upstreamPath": "registry/new-york/control-card/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/control-card/index.ts",
+      "sha256": "1199f1062d688ed4e83074d73ec4d7d19bb3109c1e88bd777a1b8c1b2702f820",
+      "gitBlob": "a8afa4ee57990089271faf0320322cb61540e5cf",
+      "bytes": 126,
+      "sourceExecuted": false
+    },
+    {
+      "family": "control-card",
+      "upstreamPath": "registry/new-york/control-card/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/control-card/types.ts",
+      "sha256": "b3d734f6f47adc3fdf756d23aee2376a99ca71f69f11541e1df94fd4a0d698de",
+      "gitBlob": "c1f54ca87993b5f47c99bb07009b69c883009981",
+      "bytes": 585,
+      "sourceExecuted": false
+    },
+    {
+      "family": "data-table",
+      "upstreamPath": "registry/new-york/data-table/DataTable.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/data-table/DataTable.vue",
+      "sha256": "e238d8dd3218a937aab061d59102cd855db0b960caab6e052fda0e69eaaec8de",
+      "gitBlob": "6ca963c6a33f665b5703bb471dfd82b17f3dfca2",
+      "bytes": 8932,
+      "sourceExecuted": false
+    },
+    {
+      "family": "data-table",
+      "upstreamPath": "registry/new-york/data-table/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/data-table/index.ts",
+      "sha256": "e45a051dca15dc3924c43b20ea70330c89ddac48d3d34950216516614f96e8aa",
+      "gitBlob": "7bbc1fcc50428b42aaa3910a56591f8106cebe28",
+      "bytes": 134,
+      "sourceExecuted": false
+    },
+    {
+      "family": "data-table",
+      "upstreamPath": "registry/new-york/data-table/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/data-table/types.ts",
+      "sha256": "23faee07578388646114ecdb6332984aae16acfc9b841ace0afc3c311cf2ad25",
+      "gitBlob": "4cbeb7722c487f1903f3b6acd06f0ca0677e8b80",
+      "bytes": 1090,
+      "sourceExecuted": false
+    },
+    {
+      "family": "downtime-log",
+      "upstreamPath": "registry/new-york/downtime-log/DowntimeLog.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/downtime-log/DowntimeLog.vue",
+      "sha256": "a370e2e21d43b28cda7a0537889c31ca4c4bfb997befdd1ba4868bec4150764c",
+      "gitBlob": "b69f87e75326cd981eddafef2a535abe47af9d51",
+      "bytes": 22789,
+      "sourceExecuted": false
+    },
+    {
+      "family": "downtime-log",
+      "upstreamPath": "registry/new-york/downtime-log/downtime-time.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/downtime-log/downtime-time.ts",
+      "sha256": "c379259e3468bd0b4af2a347c23620b5e53552d595e35b4cc02eb5b7d8525def",
+      "gitBlob": "9f3d7729dbeb526f31417d25b5180d90e10227d7",
+      "bytes": 1388,
+      "sourceExecuted": false
+    },
+    {
+      "family": "downtime-log",
+      "upstreamPath": "registry/new-york/downtime-log/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/downtime-log/index.ts",
+      "sha256": "25570effda2caa6dcd4a0f0147886fddf56e134a1262ae531504ee6ab5db7e06",
+      "gitBlob": "ebe37e9c04a75a7170408603a432d3c1dede331f",
+      "bytes": 162,
+      "sourceExecuted": false
+    },
+    {
+      "family": "downtime-log",
+      "upstreamPath": "registry/new-york/downtime-log/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/downtime-log/types.ts",
+      "sha256": "aaa4a274cc6e26e7624bdfde4085cc769fda29a6e552f9562c9b1346d3f9c1a6",
+      "gitBlob": "cb29878134224b7a78d0602fba9423dbec5631ba",
+      "bytes": 2147,
+      "sourceExecuted": false
+    },
+    {
+      "family": "fisheye-infinite-grid",
+      "upstreamPath": "registry/new-york/fisheye-infinite-grid/FisheyeInfiniteGrid.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/fisheye-infinite-grid/FisheyeInfiniteGrid.vue",
+      "sha256": "60edb2bcbb0041ac937b0d1a7f733e0de66fd265e24445ae3352d0bbbc585f13",
+      "gitBlob": "d0f395a7c0aeaab887b96ac67b202ee9969d7163",
+      "bytes": 12972,
+      "sourceExecuted": false
+    },
+    {
+      "family": "fisheye-infinite-grid",
+      "upstreamPath": "registry/new-york/fisheye-infinite-grid/fisheye-gl.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/fisheye-infinite-grid/fisheye-gl.ts",
+      "sha256": "7e7bcdd9a83bfc23e1bd3e5322033927d309f088e04f93a258722fac49eff4f4",
+      "gitBlob": "36fc47803cc3fd22e32e9fc905beba9169673043",
+      "bytes": 9409,
+      "sourceExecuted": false
+    },
+    {
+      "family": "fisheye-infinite-grid",
+      "upstreamPath": "registry/new-york/fisheye-infinite-grid/fisheye-grid-items.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/fisheye-infinite-grid/fisheye-grid-items.ts",
+      "sha256": "accc25d43a04e8c75fb0dd7e9ed8082de76f548a815f1bdb6234b3e2ee9b60d4",
+      "gitBlob": "85322ad87a845661e1a6ea6eb6f4017aef8ac41b",
+      "bytes": 2365,
+      "sourceExecuted": false
+    },
+    {
+      "family": "fisheye-infinite-grid",
+      "upstreamPath": "registry/new-york/fisheye-infinite-grid/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/fisheye-infinite-grid/index.ts",
+      "sha256": "94d2ec56424818f719680be9a3ca4df7f87876ab0023db02edc6ff7cd50b3702",
+      "gitBlob": "2713159f1f17b45db4f43ebdb67dcf2a43ab75ca",
+      "bytes": 242,
+      "sourceExecuted": false
+    },
+    {
+      "family": "fisheye-infinite-grid",
+      "upstreamPath": "registry/new-york/fisheye-infinite-grid/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/fisheye-infinite-grid/types.ts",
+      "sha256": "48c2d64e6528a7de7c948587e8ad394a0e71dbe9362f240cc77d2205ead04b80",
+      "gitBlob": "a443dea1e1cfaef6ee91590b9f28f7a289a27c7b",
+      "bytes": 2214,
+      "sourceExecuted": false
+    },
+    {
+      "family": "flipping-word-swap",
+      "upstreamPath": "registry/new-york/flipping-word-swap/FlippingWordSwap.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/flipping-word-swap/FlippingWordSwap.vue",
+      "sha256": "92039456056d3fe8b673aeae378d59a303ec02cc69cbd9bfed44faf3278cf4c0",
+      "gitBlob": "a426c523984de19db4f98229a527958defa28a6c",
+      "bytes": 4496,
+      "sourceExecuted": false
+    },
+    {
+      "family": "flipping-word-swap",
+      "upstreamPath": "registry/new-york/flipping-word-swap/flipping-word-swap-timeline.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/flipping-word-swap/flipping-word-swap-timeline.ts",
+      "sha256": "d8ab18e536789531ca66d2f6dd5f7c5408280a22aa2dc3478891805928ee8e19",
+      "gitBlob": "9ea3b259c73d343799cc0cc80e151de6b4a56d96",
+      "bytes": 2215,
+      "sourceExecuted": false
+    },
+    {
+      "family": "flipping-word-swap",
+      "upstreamPath": "registry/new-york/flipping-word-swap/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/flipping-word-swap/index.ts",
+      "sha256": "d9d321df8a252a50c24f00c0c79924c708639240fbf12870f5a38ebfff877e5d",
+      "gitBlob": "d90933bb4286e12d4cbc99d2ce90d2658a6341ff",
+      "bytes": 147,
+      "sourceExecuted": false
+    },
+    {
+      "family": "flipping-word-swap",
+      "upstreamPath": "registry/new-york/flipping-word-swap/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/flipping-word-swap/types.ts",
+      "sha256": "7d451be65e2a75cc376fb9ce31d10b8218221b800ea480792c09877b10b8c8ab",
+      "gitBlob": "802b41bb44fcbfa9261a9b164c7420747aaa5d30",
+      "bytes": 1030,
+      "sourceExecuted": false
+    },
+    {
+      "family": "grain-gradient",
+      "upstreamPath": "registry/new-york/grain-gradient/GrainGradient.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/grain-gradient/GrainGradient.vue",
+      "sha256": "a14a59f2f61fb8a30759b963fcd8c863e0e927515e4a940841544fdc7e7f2d3a",
+      "gitBlob": "5f89d7300335a8f50cc0e70828ff7393400c6711",
+      "bytes": 7432,
+      "sourceExecuted": false
+    },
+    {
+      "family": "grain-gradient",
+      "upstreamPath": "registry/new-york/grain-gradient/grain-gradient-shader.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/grain-gradient/grain-gradient-shader.ts",
+      "sha256": "87e7ce3cfae792bdd3739e2bb79cbc4cdd7354e6d3e6a06745d5e8cd9554fe31",
+      "gitBlob": "f3a010a46bea0f276fe387f4f58029fbdbbd1b26",
+      "bytes": 3678,
+      "sourceExecuted": false
+    },
+    {
+      "family": "grain-gradient",
+      "upstreamPath": "registry/new-york/grain-gradient/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/grain-gradient/index.ts",
+      "sha256": "0aec55e51c26094b80e64d4721f051141dc600fb9149bc29f2e5d901e6bd6a3d",
+      "gitBlob": "a00507aeeffcf5848d58b09321c1d1a5d8862822",
+      "bytes": 204,
+      "sourceExecuted": false
+    },
+    {
+      "family": "grain-gradient",
+      "upstreamPath": "registry/new-york/grain-gradient/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/grain-gradient/types.ts",
+      "sha256": "2571a27e48bd8fb0a49f6ff4f9238edcbcb1891ad78a013226ffa89218d9b9d6",
+      "gitBlob": "b4da993daf00355c722df27011eff14af49823b4",
+      "bytes": 1210,
+      "sourceExecuted": false
+    },
+    {
+      "family": "iso-stacked-bars",
+      "upstreamPath": "registry/new-york/iso-stacked-bars/IsoStackedBars.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/iso-stacked-bars/IsoStackedBars.vue",
+      "sha256": "033c6c946d2d35fff002f63718ff51bca6526aab401c45f403f5ada5c52fb6dc",
+      "gitBlob": "b32921dc2f300682ce1825dc0270a1b829e79865",
+      "bytes": 17356,
+      "sourceExecuted": false
+    },
+    {
+      "family": "iso-stacked-bars",
+      "upstreamPath": "registry/new-york/iso-stacked-bars/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/iso-stacked-bars/index.ts",
+      "sha256": "a331d08fe9cb2d61b4022edcd9a3d507a5b1ee014e3d9ec2db50d9e1199403d8",
+      "gitBlob": "6f6ab7d9c0f26156fc92fcbb175530d89c3a9613",
+      "bytes": 214,
+      "sourceExecuted": false
+    },
+    {
+      "family": "iso-stacked-bars",
+      "upstreamPath": "registry/new-york/iso-stacked-bars/iso-projection.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/iso-stacked-bars/iso-projection.ts",
+      "sha256": "3eca5060c527cd2304a4fc6e951c8988627688e4d6f34b272f8a1dbfcdced3ae",
+      "gitBlob": "aee1e495f14a16fb07f687e64a3315d3fce3b881",
+      "bytes": 4221,
+      "sourceExecuted": false
+    },
+    {
+      "family": "iso-stacked-bars",
+      "upstreamPath": "registry/new-york/iso-stacked-bars/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/iso-stacked-bars/types.ts",
+      "sha256": "ba67d030f359d7332420c3994bc4d8a0248238c063ff14ffbc81689a3b2bfbcb",
+      "gitBlob": "556471b5694f24e659425977ce39c8525bf125b0",
+      "bytes": 2807,
+      "sourceExecuted": false
+    },
+    {
+      "family": "kpi-card",
+      "upstreamPath": "registry/new-york/kpi-card/KpiCard.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/kpi-card/KpiCard.vue",
+      "sha256": "407721279c9c34271069c1ac6a98eced6b5c961a2bc6717ca33c440db1539e4c",
+      "gitBlob": "0b049aa2ec63fa2e48d6b722bd65742638cb7d02",
+      "bytes": 4185,
+      "sourceExecuted": false
+    },
+    {
+      "family": "kpi-card",
+      "upstreamPath": "registry/new-york/kpi-card/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/kpi-card/index.ts",
+      "sha256": "c09eb38f174c412eff54124444e278804528dfb2416f1b70998a3a6caa9bc4af",
+      "gitBlob": "7ba4f2c7e283727b52bfa02ece655025f9192ab1",
+      "bytes": 119,
+      "sourceExecuted": false
+    },
+    {
+      "family": "kpi-card",
+      "upstreamPath": "registry/new-york/kpi-card/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/kpi-card/types.ts",
+      "sha256": "f2ae4938248348f375fea4667d16ac0ca00c8ed3386e70ea55f4cb1795470e93",
+      "gitBlob": "51f1c1c7d9e377fe6f745073f5c0200ab13df181",
+      "bytes": 777,
+      "sourceExecuted": false
+    },
+    {
+      "family": "kpi-carousel",
+      "upstreamPath": "registry/new-york/kpi-carousel/KpiCarousel.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/kpi-carousel/KpiCarousel.vue",
+      "sha256": "68931dfce1314312ba446d6c825c23c3da6ed4d987897d9f9de576f6fe14151c",
+      "gitBlob": "4ca5d32663853d062e17adb6f965a111cb78d1a0",
+      "bytes": 6361,
+      "sourceExecuted": false
+    },
+    {
+      "family": "kpi-carousel",
+      "upstreamPath": "registry/new-york/kpi-carousel/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/kpi-carousel/index.ts",
+      "sha256": "8493d9962cdf97ec8f9b704d07f3e52569893f7377b634c3a70a5d1a5f87d2a2",
+      "gitBlob": "60a250c41c546dab317b05bf78a15ff4fd018716",
+      "bytes": 135,
+      "sourceExecuted": false
+    },
+    {
+      "family": "kpi-carousel",
+      "upstreamPath": "registry/new-york/kpi-carousel/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/kpi-carousel/types.ts",
+      "sha256": "2cb0f10b85bfcad6ca821c09b20aecef134507e9759a1406d76988c9cbaa1899",
+      "gitBlob": "37f39a17bda7403844fc90c56e612dbbb45ac85e",
+      "bytes": 738,
+      "sourceExecuted": false
+    },
+    {
+      "family": "lens-clock",
+      "upstreamPath": "registry/new-york/lens-clock/LensClock.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/lens-clock/LensClock.vue",
+      "sha256": "dd919869bc862cb134d1ce4ff8c4e5f17920246030620f21fe5ded6d6851902e",
+      "gitBlob": "a941cff84c05a44ccb52715f4a110ed038697df7",
+      "bytes": 13857,
+      "sourceExecuted": false
+    },
+    {
+      "family": "lens-clock",
+      "upstreamPath": "registry/new-york/lens-clock/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/lens-clock/index.ts",
+      "sha256": "43d235c7dbca19fb82eba227ccc8c38110659a1dd874593bf9aa316d15cdbba2",
+      "gitBlob": "1d284994ed7eb65d990689b133dee7a10f0b577d",
+      "bytes": 119,
+      "sourceExecuted": false
+    },
+    {
+      "family": "lens-clock",
+      "upstreamPath": "registry/new-york/lens-clock/lens-clock.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/lens-clock/lens-clock.ts",
+      "sha256": "2feaf11146e2017e03753449596bcd3e06bc90c16ae17d47fe1c7a283ee3de9c",
+      "gitBlob": "4d8f3c5cbce559975743eecf3fa373e0153154ea",
+      "bytes": 3115,
+      "sourceExecuted": false
+    },
+    {
+      "family": "lens-clock",
+      "upstreamPath": "registry/new-york/lens-clock/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/lens-clock/types.ts",
+      "sha256": "6ab919e7d3c10acd2e8ad13bdb7c73b01cdf53621974e44d025f7070f7b537da",
+      "gitBlob": "96e994c2ba32d9c3e138cf2e6003037942f55f45",
+      "bytes": 910,
+      "sourceExecuted": false
+    },
+    {
+      "family": "newsletter-bookshelf",
+      "upstreamPath": "registry/new-york/newsletter-bookshelf/NewsletterBookshelf.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/newsletter-bookshelf/NewsletterBookshelf.vue",
+      "sha256": "02a5306996055c6cf5c9cc29ef9d24ac0028ea80ad21e0565bd83b6d96863bcb",
+      "gitBlob": "0d86ab2c40d928d4035174490a6ab5bde5a08ec9",
+      "bytes": 11476,
+      "sourceExecuted": false
+    },
+    {
+      "family": "newsletter-bookshelf",
+      "upstreamPath": "registry/new-york/newsletter-bookshelf/bookshelf-engine.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/newsletter-bookshelf/bookshelf-engine.ts",
+      "sha256": "88a543fae3e40f5d3e26116f718573c6e51449291cc3481b59f3db759d539f09",
+      "gitBlob": "5ff034891980c886f9d05c080f7a6d25e38b8a74",
+      "bytes": 10449,
+      "sourceExecuted": false
+    },
+    {
+      "family": "newsletter-bookshelf",
+      "upstreamPath": "registry/new-york/newsletter-bookshelf/bookshelf-layout.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/newsletter-bookshelf/bookshelf-layout.ts",
+      "sha256": "1b031185a6c9f7bd1036a9763e9e7517173cfa13643795a0f34bb32957bf2bdc",
+      "gitBlob": "663df00330574ccdf4c3b91fd4d414ff8329aec8",
+      "bytes": 4970,
+      "sourceExecuted": false
+    },
+    {
+      "family": "newsletter-bookshelf",
+      "upstreamPath": "registry/new-york/newsletter-bookshelf/bookshelf-textures.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/newsletter-bookshelf/bookshelf-textures.ts",
+      "sha256": "d221bb58c1f1aea14a5eb2f87db22ee4171b14ed6ea85ba7da7bb2b37c5037f8",
+      "gitBlob": "3c5e3de339efd41877bdda5cac1baffbf493bc4f",
+      "bytes": 11166,
+      "sourceExecuted": false
+    },
+    {
+      "family": "newsletter-bookshelf",
+      "upstreamPath": "registry/new-york/newsletter-bookshelf/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/newsletter-bookshelf/index.ts",
+      "sha256": "3dea9404f34353e95e7ac2593a515d901b0685502c125c106201ed2e14b95a81",
+      "gitBlob": "9819804616c435fcd59ba82eaac18903d27fe3d5",
+      "bytes": 252,
+      "sourceExecuted": false
+    },
+    {
+      "family": "newsletter-bookshelf",
+      "upstreamPath": "registry/new-york/newsletter-bookshelf/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/newsletter-bookshelf/types.ts",
+      "sha256": "97e55237ce8aa57894f1fc128926c513b4f330880369dcc807bf8eafc82d9a7e",
+      "gitBlob": "e495805483ccb5296c79be3c9940d5a24e41c9e5",
+      "bytes": 2402,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvas.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvas.vue",
+      "sha256": "c6eff98e48556b78347b7a321a0e44d30f3f237c594081758eb01e7aac65091c",
+      "gitBlob": "971be3c69b57dbbb0adac30bf6250646ec29e841",
+      "bytes": 13699,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasBars.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasBars.vue",
+      "sha256": "dfba344149203a6488bc3c7b7db32488ec9843f4a09f873684eb49d4f2c5b685",
+      "gitBlob": "8672e8dad633d3a393f379145b3fcd9253277772",
+      "bytes": 2317,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasCard.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasCard.vue",
+      "sha256": "a58255f5ae2c68e65f125b7da313efad71191b2a4e763c820737de8718252e37",
+      "gitBlob": "0ff7d82f049bfa3e3e574a6eef4e1693e7b4bc41",
+      "bytes": 770,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasChecklist.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasChecklist.vue",
+      "sha256": "1be64203b7f4fcf33f3592e10b5fdf95b153e0e3fcc6506cb6cd0fe1119d0e21",
+      "gitBlob": "224442cc4818dc96f64ea01705972a7dfe488eaf",
+      "bytes": 4939,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasEdges.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasEdges.vue",
+      "sha256": "3b53e5b630027eacb8781166eba82979a30e605f23f9218d74594c3d8be7ed41",
+      "gitBlob": "b8468242102ade8b14d10850b8a4caf6e060455b",
+      "bytes": 2304,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasFrame.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasFrame.vue",
+      "sha256": "9731ad9942b9d6669da39c25ffee84bd1007882ede0085395554601b6957963f",
+      "gitBlob": "da5843cf668f7ccb3dd34635112d1c6fe2d9e04c",
+      "bytes": 8730,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasMinimap.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasMinimap.vue",
+      "sha256": "528f68a146ee4993ddc77e614ad1a3310340bba395c3bde31471990ef1cec8da",
+      "gitBlob": "46655946099cf4558c6b9634b83858a0204d78bf",
+      "bytes": 2671,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasNote.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasNote.vue",
+      "sha256": "39181b5977c4066fe4ab0aaee35edf8c6bd7d310052a5131e8b8640d8d5825f0",
+      "gitBlob": "d1d6cc4421de5ab8d551addd55a4e8cec8598411",
+      "bytes": 1190,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasSource.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasSource.vue",
+      "sha256": "ff4576de1ad4c1c0f918fd061e0e88c4b706bebbfdfa9cfe882c05aaed000a88",
+      "gitBlob": "8008b71d04f38b01e41a31fd1f2013aad68ecc94",
+      "bytes": 1106,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/NodeCanvasZoom.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/NodeCanvasZoom.vue",
+      "sha256": "9a56a1c3a24ca8a05388cb752c383a10f30c2f31db9522158904fb523157fd3a",
+      "gitBlob": "800ce0133da8f263fed54f2e056342832717a8df",
+      "bytes": 1875,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/index.ts",
+      "sha256": "60279254f948c95223e9ce4952591500a31e49bcd5a7ca48f831497159cee602",
+      "gitBlob": "8e603aef8decaf4881fc51e111c79bf00e3b15fe",
+      "bytes": 770,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/node-canvas-geometry.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/node-canvas-geometry.ts",
+      "sha256": "8d4347e6cc28402178e670c3265f2d2bac225b13f78467516f775dee12e19552",
+      "gitBlob": "a84d072eb210993bc528e6c9f1d0fdb43465f86d",
+      "bytes": 2118,
+      "sourceExecuted": false
+    },
+    {
+      "family": "node-canvas",
+      "upstreamPath": "registry/new-york/node-canvas/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/node-canvas/types.ts",
+      "sha256": "927f6d373932cd79faaf2bfe6caca6d70a1c89c230eaf3ce38f2c389527d814d",
+      "gitBlob": "c6e5db602eb019f83f7b6d0e75315e3c13cf3ffa",
+      "bytes": 4801,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pattern-donut",
+      "upstreamPath": "registry/new-york/pattern-donut/PatternDonut.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pattern-donut/PatternDonut.vue",
+      "sha256": "6dd0ae124cbe9b5b701d7a08ac02f14d0c84fe09b5f9ca05875143cacb75cb25",
+      "gitBlob": "263dd2157665e62157c2eebe14f18fd74d677d20",
+      "bytes": 19502,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pattern-donut",
+      "upstreamPath": "registry/new-york/pattern-donut/PatternDonutPattern.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pattern-donut/PatternDonutPattern.vue",
+      "sha256": "1baeff8cdc987fd1d7091363ed653e7efed33f8b15cf78cf973d3e215c98ac95",
+      "gitBlob": "1ffe2e3e0c0feb6993df19f701783aa7d17d57cb",
+      "bytes": 2168,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pattern-donut",
+      "upstreamPath": "registry/new-york/pattern-donut/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pattern-donut/index.ts",
+      "sha256": "d5a4c5e126a5ce19b3da0054a24f5a95edb6ea543e8ec04563f8bd363ac7bb85",
+      "gitBlob": "1ed917c5499cfcffef4b3b908b21cfa26fecb0b3",
+      "bytes": 263,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pattern-donut",
+      "upstreamPath": "registry/new-york/pattern-donut/pattern-donut-geometry.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pattern-donut/pattern-donut-geometry.ts",
+      "sha256": "165603267a9956785404ec6f462950ef534d621d2cc1c89d5496f383fa9a6ca4",
+      "gitBlob": "b976b2c28b39df5abce58839cda5ac854728f8e1",
+      "bytes": 1268,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pattern-donut",
+      "upstreamPath": "registry/new-york/pattern-donut/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pattern-donut/types.ts",
+      "sha256": "99206e8227c780c2c21d71ac5b5d66479dbdcd3815ee0acbedac3bc230735bb0",
+      "gitBlob": "abc48b037775fc7f37722cf7d1d4845f73177f93",
+      "bytes": 2569,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pixel-image-trail",
+      "upstreamPath": "registry/new-york/pixel-image-trail/PixelImageTrail.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pixel-image-trail/PixelImageTrail.vue",
+      "sha256": "3702d9abf408168dc510911faa01b063ead13d3abc11e205c323575b5cc27e0c",
+      "gitBlob": "e656c87dd0150d05c4e93e884e78032b3838a4b5",
+      "bytes": 9980,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pixel-image-trail",
+      "upstreamPath": "registry/new-york/pixel-image-trail/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pixel-image-trail/index.ts",
+      "sha256": "959887a24fa78049e6dbb53598dc12ec0bce71ae1771d1a222f1d4c9ed443453",
+      "gitBlob": "fc66ef7af89adf3ee141b32f97a87e285cffb647",
+      "bytes": 143,
+      "sourceExecuted": false
+    },
+    {
+      "family": "pixel-image-trail",
+      "upstreamPath": "registry/new-york/pixel-image-trail/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/pixel-image-trail/types.ts",
+      "sha256": "5bd1e2c8e02a68865427c65ee55310b8aae07149daed81a1f3b479d76e7d1d6e",
+      "gitBlob": "c45d611544d6ec3ac6a7ff229748f34a08af3f28",
+      "bytes": 834,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-ring",
+      "upstreamPath": "registry/new-york/progress-ring/ProgressRing.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-ring/ProgressRing.vue",
+      "sha256": "8506292aea17b315d4a96d84757b4e12d33e73dbd671e99930272995c9d852ee",
+      "gitBlob": "f0042a78ca9c0868b0ab1f045767983003957b71",
+      "bytes": 2332,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-ring",
+      "upstreamPath": "registry/new-york/progress-ring/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-ring/index.ts",
+      "sha256": "22dd14ecb6148eca1edf96f80b6819446481433cc94f1f2fe90b566460ec5672",
+      "gitBlob": "fba5757347b304b077c2083c0db5a1a78a99916e",
+      "bytes": 112,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-ring",
+      "upstreamPath": "registry/new-york/progress-ring/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-ring/types.ts",
+      "sha256": "a380ea7ad30fd41a287ead02a3aa95b86ac1afb22c9e436c8d411c0b152b75bd",
+      "gitBlob": "fbcd9a8c611ed5559bab32d9af813b8c55262cbe",
+      "bytes": 349,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-stepper",
+      "upstreamPath": "registry/new-york/progress-stepper/ProgressStepper.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-stepper/ProgressStepper.vue",
+      "sha256": "9b09b5b03a66a2a744cfa817340984964f6fe2b2ac35227764a368f120e3147e",
+      "gitBlob": "faddb0cf44919e35900653e7f56a21c46e7a2daa",
+      "bytes": 5721,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-stepper",
+      "upstreamPath": "registry/new-york/progress-stepper/ProgressStepperMarker.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-stepper/ProgressStepperMarker.vue",
+      "sha256": "799fa05a1a1f94cfe26503450abca2d53c4ae71f81fb3d255f89ab9ae3b7afda",
+      "gitBlob": "b3bf28146f256f1c5aeab796122f89e67088913c",
+      "bytes": 2619,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-stepper",
+      "upstreamPath": "registry/new-york/progress-stepper/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-stepper/index.ts",
+      "sha256": "17092c9bef2a2456edc4ffe2c3ea8c6525423711c7485af6e6ac398e4e0b5476",
+      "gitBlob": "df21a3a5ea45deb7a7b0d15ac6e8a0ede606dd3b",
+      "bytes": 205,
+      "sourceExecuted": false
+    },
+    {
+      "family": "progress-stepper",
+      "upstreamPath": "registry/new-york/progress-stepper/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/progress-stepper/types.ts",
+      "sha256": "bbd34ebe231a2225d9c0fbed3ca5496f347a65b40a5e19ff47bcbcea8b8afa4a",
+      "gitBlob": "a2c0b398092f02705d9930579ee60a2213a1ad44",
+      "bytes": 1228,
+      "sourceExecuted": false
+    },
+    {
+      "family": "radial-gauge",
+      "upstreamPath": "registry/new-york/radial-gauge/RadialGauge.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/radial-gauge/RadialGauge.vue",
+      "sha256": "7c55383465b1456221b1d118ef27b4c30dc74a5ceec7f4fabe88e2dd7b2a105b",
+      "gitBlob": "f266f67c80fff248faf71e4139ff0bb62db7a01d",
+      "bytes": 3162,
+      "sourceExecuted": false
+    },
+    {
+      "family": "radial-gauge",
+      "upstreamPath": "registry/new-york/radial-gauge/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/radial-gauge/index.ts",
+      "sha256": "0c0e1e8b4dc9fd5df255078e6f9f39d29811ca9db198d539156e5455ce951132",
+      "gitBlob": "04cfdec023beb1e8e0ac77d214a95dcdcc04c302",
+      "bytes": 131,
+      "sourceExecuted": false
+    },
+    {
+      "family": "radial-gauge",
+      "upstreamPath": "registry/new-york/radial-gauge/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/radial-gauge/types.ts",
+      "sha256": "52a631c7ea9e7fa40d75da4f33b96740621bf0053f930d537e908723cdd1fa3f",
+      "gitBlob": "b90dfb8d4ef8d04f39462036caf48df0a01bdc82",
+      "bytes": 697,
+      "sourceExecuted": false
+    },
+    {
+      "family": "range-calendar",
+      "upstreamPath": "registry/new-york/range-calendar/RangeCalendar.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/range-calendar/RangeCalendar.vue",
+      "sha256": "a7a6069893337491bfa4a3227979f26529d3aa67d73d27f11814759eb52266d2",
+      "gitBlob": "ed274724b0be9a2c1ada60452e606b58640d0c1d",
+      "bytes": 14834,
+      "sourceExecuted": false
+    },
+    {
+      "family": "range-calendar",
+      "upstreamPath": "registry/new-york/range-calendar/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/range-calendar/index.ts",
+      "sha256": "027696e74bc1810277a5a05e809ce77acefd1fd4a608ba9a8814267988174756",
+      "gitBlob": "4f469a05d31d36eb33da5ceb63c1ac224b0f6f08",
+      "bytes": 161,
+      "sourceExecuted": false
+    },
+    {
+      "family": "range-calendar",
+      "upstreamPath": "registry/new-york/range-calendar/range-calendar.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/range-calendar/range-calendar.ts",
+      "sha256": "0858723ca4b76bbe944ce128e6db14aec8609b0dd9e1b4a22b1c42347212265d",
+      "gitBlob": "bc2303ef4002dc58e3aecb61529d44531785f06f",
+      "bytes": 3493,
+      "sourceExecuted": false
+    },
+    {
+      "family": "range-calendar",
+      "upstreamPath": "registry/new-york/range-calendar/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/range-calendar/types.ts",
+      "sha256": "935cfb9baff675ac62b4b04313bed3b4581f7cda60eea4f038a14a1e6868f151",
+      "gitBlob": "a05005840a68186889a48b2ce9881feef2772909",
+      "bytes": 1808,
+      "sourceExecuted": false
+    },
+    {
+      "family": "scroll-tilted-grid",
+      "upstreamPath": "registry/new-york/scroll-tilted-grid/ScrollTiltedGrid.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/scroll-tilted-grid/ScrollTiltedGrid.vue",
+      "sha256": "0b83b17dfbd0fcfc8ee0c40c7e33230b8a2513c205bd762f99ff68743707b029",
+      "gitBlob": "1359c5404ca84bf6175b10c90f064f77eee88a88",
+      "bytes": 5900,
+      "sourceExecuted": false
+    },
+    {
+      "family": "scroll-tilted-grid",
+      "upstreamPath": "registry/new-york/scroll-tilted-grid/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/scroll-tilted-grid/index.ts",
+      "sha256": "027411292c69ec32d302e22cf239afa73e37256f5286366d114b73fcbf2ad2b6",
+      "gitBlob": "04e42e6d80d9b10d1de186af17a7fae42bf1ddf8",
+      "bytes": 147,
+      "sourceExecuted": false
+    },
+    {
+      "family": "scroll-tilted-grid",
+      "upstreamPath": "registry/new-york/scroll-tilted-grid/scroll-tilted-grid.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/scroll-tilted-grid/scroll-tilted-grid.ts",
+      "sha256": "0f733576d8bb715beb79c518b80b9d77493c481a494fbcf41b60f6b59e06d19e",
+      "gitBlob": "49a456a30878e9a97218656165503d3aa1d84b0f",
+      "bytes": 4158,
+      "sourceExecuted": false
+    },
+    {
+      "family": "scroll-tilted-grid",
+      "upstreamPath": "registry/new-york/scroll-tilted-grid/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/scroll-tilted-grid/types.ts",
+      "sha256": "7dd2734799b73590d0d70b264141febbdb6b715bb17ca5ec7b239caadbd64ee1",
+      "gitBlob": "7c6e393b03ea5eae213a2d3d8d61920b0fce76b3",
+      "bytes": 1430,
+      "sourceExecuted": false
+    },
+    {
+      "family": "sparkline",
+      "upstreamPath": "registry/new-york/sparkline/Sparkline.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/sparkline/Sparkline.vue",
+      "sha256": "f8f108a46ba0b4f0ccb2d33f12e39b65e0004910a09e9d9d00aea5761ac4190f",
+      "gitBlob": "c9422765743201a301ad858774715997cc44cca0",
+      "bytes": 1740,
+      "sourceExecuted": false
+    },
+    {
+      "family": "sparkline",
+      "upstreamPath": "registry/new-york/sparkline/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/sparkline/index.ts",
+      "sha256": "973652c4f7ecf7c370fbdb9fe94988ef7479146b74ed702069eb81b23e23d47d",
+      "gitBlob": "ef875cb03691a0a69679e014bdb29e1df6ca8307",
+      "bytes": 103,
+      "sourceExecuted": false
+    },
+    {
+      "family": "sparkline",
+      "upstreamPath": "registry/new-york/sparkline/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/sparkline/types.ts",
+      "sha256": "31478e05144923598e4cd33b91bd470f5c616a1bbab9ba18a9ab8c8f30d21c24",
+      "gitBlob": "7d8d19dd684e47ad4851468eb71a2c0efd6c212a",
+      "bytes": 301,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spectral-ribbon",
+      "upstreamPath": "registry/new-york/spectral-ribbon/SpectralRibbon.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spectral-ribbon/SpectralRibbon.vue",
+      "sha256": "b792a48273504c38e2ad94bc93debdf49212fc7c836374e4415090c351026622",
+      "gitBlob": "23ee8f370bba77c288157881e05196d86c2c8964",
+      "bytes": 6338,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spectral-ribbon",
+      "upstreamPath": "registry/new-york/spectral-ribbon/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spectral-ribbon/index.ts",
+      "sha256": "89f9b22d7696010bee5aea3283f47387c003336d06e6c29f06c3b00cccd56962",
+      "gitBlob": "7f4a784655a52ec55bcc4bf1579198f4abe275e3",
+      "bytes": 118,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spectral-ribbon",
+      "upstreamPath": "registry/new-york/spectral-ribbon/spectral-ribbon-shader.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spectral-ribbon/spectral-ribbon-shader.ts",
+      "sha256": "971d633c651c8da1bfa8f5fbda54ba5b764baab8d3d47380d8fb3deee2fac970",
+      "gitBlob": "01a695cab999a7abc009f69611546e421791efe7",
+      "bytes": 4315,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spectral-ribbon",
+      "upstreamPath": "registry/new-york/spectral-ribbon/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spectral-ribbon/types.ts",
+      "sha256": "a49fefea9a2daf1e63f8907e1aaa70e8b4865eb566df029c1d0ad5fc19d8a0c2",
+      "gitBlob": "873d54f0f6ed3af69b00414ab43eba73e91f3409",
+      "bytes": 749,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spiral-3d-slider",
+      "upstreamPath": "registry/new-york/spiral-3d-slider/Spiral3dSlider.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spiral-3d-slider/Spiral3dSlider.vue",
+      "sha256": "f82a5dda4570bc96a5939d1a6a28e2024fa205a825e60115408cb9b519a946aa",
+      "gitBlob": "298b5c65a6e0be2edb2f913f7fda2ab9620e3faa",
+      "bytes": 10144,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spiral-3d-slider",
+      "upstreamPath": "registry/new-york/spiral-3d-slider/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spiral-3d-slider/index.ts",
+      "sha256": "8e5ec652a68b2362b2aa979c7ef8445bd8633d5fb0ded8fe36b238440d1f746d",
+      "gitBlob": "83834fc35fc569db9b8706be962ca4ca80f56487",
+      "bytes": 133,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spiral-3d-slider",
+      "upstreamPath": "registry/new-york/spiral-3d-slider/spiral-3d-shaders.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spiral-3d-slider/spiral-3d-shaders.ts",
+      "sha256": "ab1d43f09636362a59015f01716a8c47fd5bc892c61563a3ff8dbe959f415dba",
+      "gitBlob": "ad6907f6561a930edc095662edad8f80c2bf782f",
+      "bytes": 2679,
+      "sourceExecuted": false
+    },
+    {
+      "family": "spiral-3d-slider",
+      "upstreamPath": "registry/new-york/spiral-3d-slider/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/spiral-3d-slider/types.ts",
+      "sha256": "7be5772ae555b3830c4a8ff251848c76edcb11134d2f1ce24ddcbc33fd84bed6",
+      "gitBlob": "b3280c446f9bd325066a463695f0b12e3f08d51b",
+      "bytes": 1404,
+      "sourceExecuted": false
+    },
+    {
+      "family": "status-panel",
+      "upstreamPath": "registry/new-york/status-panel/StatusPanel.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/status-panel/StatusPanel.vue",
+      "sha256": "cb042f429194043501011fa215781b436cd6b65fed98219aee6e50d8790e391f",
+      "gitBlob": "c5de7a8f069053722a73e5bec6b438441abf00ea",
+      "bytes": 6201,
+      "sourceExecuted": false
+    },
+    {
+      "family": "status-panel",
+      "upstreamPath": "registry/new-york/status-panel/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/status-panel/index.ts",
+      "sha256": "8a7bc0452d52860915c3f2277b6f1c1251907f69e16c8b124d48c6352820b564",
+      "gitBlob": "8d523df735795f2e8397e98c4b52b29c3dfc3444",
+      "bytes": 181,
+      "sourceExecuted": false
+    },
+    {
+      "family": "status-panel",
+      "upstreamPath": "registry/new-york/status-panel/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/status-panel/types.ts",
+      "sha256": "7bc4c6723ea49ca0c24e08de58be0240ec7e20ca37bd2f6665bc5cf9d1500705",
+      "gitBlob": "db87b81ce1ad5722a67460edb6e4163a374090e8",
+      "bytes": 833,
+      "sourceExecuted": false
+    },
+    {
+      "family": "text-morph",
+      "upstreamPath": "registry/new-york/text-morph/TextMorph.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/text-morph/TextMorph.vue",
+      "sha256": "b0f4ba88089200df31b47688c2a7533427228fb35ce04c6654c29a72581bf65b",
+      "gitBlob": "cf0d6e753065a702c9cd7e9d71056f4339f29986",
+      "bytes": 8181,
+      "sourceExecuted": false
+    },
+    {
+      "family": "text-morph",
+      "upstreamPath": "registry/new-york/text-morph/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/text-morph/index.ts",
+      "sha256": "ffa0fc696aa1328ebfda1ea0a0a084386fbc81dd716e46af50ac136f42e7256f",
+      "gitBlob": "681efefd19737a470124242c1a86d016acbb0608",
+      "bytes": 119,
+      "sourceExecuted": false
+    },
+    {
+      "family": "text-morph",
+      "upstreamPath": "registry/new-york/text-morph/text-morph-math.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/text-morph/text-morph-math.ts",
+      "sha256": "62e86c403e098febc6bf8ab95ec8ac82f0c4c76e7920d8cc7d2fcb40338aff83",
+      "gitBlob": "d97f99628e336541762fa593103d4175bde4aa28",
+      "bytes": 738,
+      "sourceExecuted": false
+    },
+    {
+      "family": "text-morph",
+      "upstreamPath": "registry/new-york/text-morph/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/text-morph/types.ts",
+      "sha256": "bccce71fed8e5872d32536a85503b0ce8c309fb00e1674bb4fdee3255ba6a27d",
+      "gitBlob": "639e34d33c05df5a11e016312413c48e87efedc8",
+      "bytes": 438,
+      "sourceExecuted": false
+    },
+    {
+      "family": "wheel-carousel",
+      "upstreamPath": "registry/new-york/wheel-carousel/WheelCarousel.vue",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/wheel-carousel/WheelCarousel.vue",
+      "sha256": "370fe38b8a784843c1f006c6f94e62e5564560273f7cb337a2480e9365aba8f8",
+      "gitBlob": "fde3c563777eb8672a2aef06bc54f90b3796ca35",
+      "bytes": 13170,
+      "sourceExecuted": false
+    },
+    {
+      "family": "wheel-carousel",
+      "upstreamPath": "registry/new-york/wheel-carousel/index.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/wheel-carousel/index.ts",
+      "sha256": "c4b96814e8434837330fd0dd835fbe08299bebb6809cee577952e70fc3045c22",
+      "gitBlob": "3b3ddf6fad4fd59519d59778356e4eeaafe9838e",
+      "bytes": 416,
+      "sourceExecuted": false
+    },
+    {
+      "family": "wheel-carousel",
+      "upstreamPath": "registry/new-york/wheel-carousel/types.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/wheel-carousel/types.ts",
+      "sha256": "5809203ca1c9d3a3ed99b76a502c43e9340d5739da679c2149edd3eae54afedb",
+      "gitBlob": "171c2dc94a8690c5f1225ea522d9842e5999383b",
+      "bytes": 1521,
+      "sourceExecuted": false
+    },
+    {
+      "family": "wheel-carousel",
+      "upstreamPath": "registry/new-york/wheel-carousel/wheel-carousel-data.ts",
+      "path": "data/upstream/expansion12-source-refresh/20261026/web-a/nxui/source/registry/new-york/wheel-carousel/wheel-carousel-data.ts",
+      "sha256": "a70ac73a6604afc858368172f30d1f07678793f6bff022841b12ed949a3896e2",
+      "gitBlob": "244a452272e8dfcce55adcaf09caca4499c3f081",
+      "bytes": 3158,
+      "sourceExecuted": false
+    }
+  ]
+}

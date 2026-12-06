@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "assetId": "refresh-20261103-magicui-dither-field",
+  "sourcePath": "data/upstream/expansion12-refresh-november/github-a/magicui/43c0915a4e319e1eb037c55f7714f488c9ad238d/apps/www/registry/magicui/dither-field.tsx",
+  "sourceSha256": "e8d1becb5b116e676ee1b5a8aac91267848c0549ede7926a5a161e3c0c319d12",
+  "revision": "43c0915a4e319e1eb037c55f7714f488c9ad238d",
+  "sourceGitBlob": "de44a25dd3d5620d6e47038b40e84119d2b7c3af",
+  "scope": "Original extracted two-pass procedural GLSL mechanism under controlled inputs; not the complete React component or official demo.",
+  "sourceRanges": {
+    "VERTEX": [
+      131,
+      135
+    ],
+    "FIELD_HEADER": [
+      137,
+      170
+    ],
+    "PATTERN_horizon": [
+      16,
+      29
+    ],
+    "FIELD_MAIN": [
+      172,
+      177
+    ],
+    "DITHER": [
+      192,
+      238
+    ],
+    "assemblyExpressions": [
+      290,
+      538
+    ],
+    "hostRenderer": [
+      286,
+      409
+    ],
+    "defaultColorResolve": [
+      414,
+      440
+    ],
+    "defaultProps": [
+      476,
+      487
+    ],
+    "dotGrid": [
+      580,
+      599
+    ],
+    "clock": [
+      618,
+      646
+    ]
+  },
+  "shaderSha256": {
+    "VERTEX": "bcb2f486545023676005d7b902f909e383a7099fbbe8d9969a37993c0025c7af",
+    "FIELD": "38fc063f285546876f85fd94681711a995eba4ee88509e9d4cd581de57ca6af6",
+    "DITHER": "70a4d5f935d73076c584438a0cc249d54e205fd1477a64f2231d6a8c51aacf20"
+  },
+  "width": 160,
+  "height": 100,
+  "fieldWidth": 96,
+  "fieldHeight": 60,
+  "devicePixelRatio": 1,
+  "pattern": "horizon",
+  "dotSize": 1,
+  "intensity": 0.75,
+  "speed": 1,
+  "color": "currentColor, sampled once at factory creation; alpha weights0.35/0.75/1",
+  "pointer": [
+    0,
+    0,
+    0
+  ],
+  "maximumFps": 15,
+  "maximumRenderedFrames": 30,
+  "drawInput": "Monotonic elapsed seconds0..30. Shader clock begins at10; accepted-frame dt is capped to2seconds.",
+  "media": "none",
+  "sourceMathCaveat": "Original reversed-edge smoothstep(1.0,0.8,...) is preserved; GLSL behavior may be driver dependent.",
+  "sourceNoticeIncludedInHost": true,
+  "scopeLimits": [
+    "No media or pointer input; uPointer stays at its original inactive default. Pointer glow and React events are not dynamically tested.",
+    "Only original default horizon pattern is compiled when the caller invokes the factory. The other four patterns are not created.",
+    "Color is sampled once from currentColor; responsive layout, theme observers and original React lifecycle are outside this host.",
+    "No own RAF, timer, event loop, eval, imports or network. Caller owns hard stop and invokes destroy.",
+    "Factory permits one live audit, each draw is wall-clock capped at15fps and at most30 frames are emitted.",
+    "No float texture/RTT extension; both passes use the original RGBA UNSIGNED_BYTE field texture."
+  ],
+  "verification": "Root executed the extracted original horizon field and dither GLSL passes in a bounded WebGL2 adapter; React and pointer/media behavior were not executed."
+}

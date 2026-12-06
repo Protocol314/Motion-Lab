@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-11",
+  "researchId": "MSR-20261011-032",
+  "repository": "https://github.com/maloyan/manim-web",
+  "revision": "65270f84eeb3f5d0aa3a3748bdbf217d5db1ce91",
+  "treeSha": "65270f84eeb3f5d0aa3a3748bdbf217d5db1ce91",
+  "treeTruncated": false,
+  "method": "GitHub official contents API; UTF-8 text only; originals never executed",
+  "canonicalInventoryScope": [
+    "examples/3d-scenes/draggable_constraints_3d.ts",
+    "examples/3d-scenes/sphere_opacity.ts",
+    "examples/3d-scenes/three_d_line_widths.ts",
+    "examples/3d-scenes/three_d_reflex_angle.ts",
+    "examples/apply_matrix_arrows.ts",
+    "examples/apply_matrix_method.ts",
+    "examples/apply_pointwise_to_center.ts",
+    "examples/arg_min.ts",
+    "examples/arrow-dance.ts",
+    "examples/boolean_operations.ts",
+    "examples/brace_annotation.ts",
+    "examples/clickable_objects.ts",
+    "examples/displaying_equations.ts",
+    "examples/displaying_text.ts",
+    "examples/draggable_objects.ts",
+    "examples/easing_functions_showcase.ts",
+    "examples/export_animation.ts",
+    "examples/fixed_orientation_follow.ts",
+    "examples/fixed_orientation_mobjects.ts",
+    "examples/following_graph_camera.ts",
+    "examples/graph_area_plot.ts",
+    "examples/heat_diagram_plot.ts",
+    "examples/manim_ce_logo.ts",
+    "examples/manim_examples.ts",
+    "examples/mathtex_number_morph.ts",
+    "examples/mathtex_svg.ts",
+    "examples/mathtex_to_text_transform.ts",
+    "examples/moving_angle.ts",
+    "examples/moving_around.ts",
+    "examples/moving_dots.ts",
+    "examples/moving_frame_box.ts",
+    "examples/moving_group_to_destination.ts",
+    "examples/moving_zoomed_scene_around.ts",
+    "examples/opening_manim.ts",
+    "examples/picture_in_picture_camera.ts",
+    "examples/point_moving_on_shapes.ts",
+    "examples/point_with_trace.ts",
+    "examples/polygon_on_axes.ts",
+    "examples/quad_view_camera.ts",
+    "examples/rate_functions_comparison.ts",
+    "examples/replacement_transform.ts",
+    "examples/rotation_updater.ts",
+    "examples/sin_cos_plot.ts",
+    "examples/sine_curve_unit_circle.ts",
+    "examples/split_screen_camera.ts",
+    "examples/text_transform.ts",
+    "examples/three_d_angle.ts",
+    "examples/three_d_axes_labels.ts",
+    "examples/three_d_axes_labels_shift.ts",
+    "examples/three_d_camera_illusion_rotation.ts",
+    "examples/three_d_camera_rotation.ts",
+    "examples/three_d_light_source_position.ts",
+    "examples/three_d_surface_plot.ts",
+    "examples/vector_arrow.ts"
+  ],
+  "notice": {
+    "path": "LICENSE",
+    "sha256": "30f750065d412f9ded2a1b970f53e2c2103944b51ba11e4744aeac29590983b9",
+    "license": "MIT",
+    "url": "https://github.com/maloyan/manim-web/blob/65270f84eeb3f5d0aa3a3748bdbf217d5db1ce91/LICENSE"
+  },
+  "inspectedFiles": [
+    {
+      "path": "examples/3d-scenes/draggable_constraints_3d.ts",
+      "sha256": "c6d7f45a7b814ab2b507be61d7363117b0805ce4ecd7fe1f216b8971b48a5607",
+      "bytes": 1011,
+      "adopted": false
+    },
+    {
+      "path": "examples/3d-scenes/sphere_opacity.ts",
+      "sha256": "362b4d99009b0a5cef72004ea93fbf1fb57ed38f8575e0a278cebd0b42fb237d",
+      "bytes": 1181,
+      "adopted": false
+    },
+    {
+      "path": "examples/3d-scenes/three_d_line_widths.ts",
+      "sha256": "a746800e2d34c65f99ca3cf50b7242fe1688dc97ebae7be1db589b3fc9598cdc",
+      "bytes": 1141,
+      "adopted": false
+    },
+    {
+      "path": "examples/3d-scenes/three_d_reflex_angle.ts",
+      "sha256": "92902103373cb93e6ad7228657710df1d8e0054b9668647021f3910a18985f90",
+      "bytes": 3765,
+      "adopted": false
+    },
+    {
+      "path": "examples/apply_matrix_arrows.ts",
+      "sha256": "a8963d39b2f997f735140fc04fa33915ffc2e43146ce9dd6e11305dce04338aa",
+      "bytes": 3488,
+      "adopted": false
+    },
+    {
+      "path": "examples/apply_matrix_method.ts",
+      "sha256": "5e9e489365e831b5a03dced90b3da34e5c73d29bad84e0bd40978c033f50bd0e",
+      "bytes": 2620,
+      "adopted": false
+    },
+    {
+      "path": "examples/apply_pointwise_to_center.ts",
+      "sha256": "32340dd8b70494616246d255b12e67002fa69f73d0001114cff0a771ac0cb776",
+      "bytes": 4769,
+      "adopted": false
+    },
+    {
+      "path": "examples/arg_min.ts",
+      "sha256": "600329baad97f3f11a632ce1e1301b5d8d65d0ac0ac3e3ab5487d39b420c5cbe",
+      "bytes": 3203,
+      "adopted": false
+    },
+    {
+      "path": "examples/arrow-dance.ts",
+      "sha256": "6c604a39cd53d64b8d02a9cdd567319224b885b9a5b7424f695c70f26181ce4d",
+      "bytes": 4090,
+      "adopted": false
+    },
+    {
+      "path": "examples/boolean_operations.ts",
+      "sha256": "b85194f44e8273d545744bd4804b61f34c21efd5c661bc117a78dd44ea946c47",
+      "bytes": 5477,
+      "adopted": false
+    },
+    {
+      "path": "examples/brace_annotation.ts",
+      "sha256": "5845e1dba4f70538b6c14d473bcb22df8aeb7fa216a76ce6a59ec9f72b9f75eb",
+      "bytes": 2766,
+      "adopted": false
+    },
+    {
+      "path": "examples/clickable_objects.ts",
+      "sha256": "5e622d26ca085650dbec7276256d703d657f344b93f01256edfd71ad75b6ead6",
+      "bytes": 4472,
+      "adopted": false
+    },
+    {
+      "path": "examples/displaying_equations.ts",
+      "sha256": "22e312e48dae7ac3337bc25158360ffd99629d8919b310d42e4c5cf8a31d41f4",
+      "bytes": 3141,
+      "adopted": false
+    },
+    {
+      "path": "examples/displaying_text.ts",
+      "sha256": "515687b3f0e3ed56e0f115b0f0ed9cef06fb7ca9194744ec463cb9d5a2142872",
+      "bytes": 3362,
+      "adopted": false
+    },
+    {
+      "path": "examples/draggable_objects.ts",
+      "sha256": "796b3a8af980bb6ee2f724c6ee5cf178278c851eda3bb3f2d499d2ddc465cd47",
+      "bytes": 2949,
+      "adopted": false
+    },
+    {
+      "path": "examples/easing_functions_showcase.ts",
+      "sha256": "1d36ed958e220e14ec7c27c91048f09d9d041c60ef08f6002d98e620b777400f",
+      "bytes": 4486,
+      "adopted": false
+    },
+    {
+      "path": "examples/export_animation.ts",
+      "sha256": "c9ff72397f2aff3c1b834adc0e99c10e4f188c02a24ad135dbf66bf76f9b2404",
+      "bytes": 4990,
+      "adopted": false
+    },
+    {
+      "path": "examples/fixed_orientation_follow.ts",
+      "sha256": "6677392d2781df0621635053f64c25348c121012bff7ccf659ebe93aa540b9f1",
+      "bytes": 1154,
+      "adopted": false
+    },
+    {
+      "path": "examples/fixed_orientation_mobjects.ts",
+      "sha256": "028a919a89ecbdc16dc90195f2b0d71e9fa07b1aff7b2d30c5d63170f0ec1159",
+      "bytes": 3434,
+      "adopted": false
+    },
+    {
+      "path": "examples/following_graph_camera.ts",
+      "sha256": "a61cc92d1b9e4299cbe84c6645ea7f99925a06c626040674ba089c4fe9a33685",
+      "bytes": 3605,
+      "adopted": false
+    },
+    {
+      "path": "examples/graph_area_plot.ts",
+      "sha256": "62ce6fce763ae3f0816e2224d283812c78f004c73408351a983b726944fc189f",
+      "bytes": 3328,
+      "adopted": false
+    },
+    {
+      "path": "examples/heat_diagram_plot.ts",
+      "sha256": "80c7e1b539d2146fec20eea456dcc5adaf657cbc39d992ad18d6e30db5b17e89",
+      "bytes": 3101,
+      "adopted": false
+    },
+    {
+      "path": "examples/manim_ce_logo.ts",
+      "sha256": "b701cfe636c8a69410766eb8a74ca42d2228af090100bdf9da8d3e83fe88a41d",
+      "bytes": 2994,
+      "adopted": false
+    },
+    {
+      "path": "examples/manim_examples.ts",
+      "sha256": "55c844b3a73ac5586c6476ec7e5d2e08072c09c435df427241b4f8f7b11cc209",
+      "bytes": 6615,
+      "adopted": false
+    },
+    {
+      "path": "examples/mathtex_number_morph.ts",
+      "sha256": "f3d148af43ff55b7c9dcbc53f5a29d7c5806ac0be5b040853eac47ee8d26a690",
+      "bytes": 2385,
+      "adopted": false
+    },
+    {
+      "path": "examples/mathtex_svg.ts",
+      "sha256": "9a2aace7895d6a9dc84474e3887b913c94313c2f319a976aaae5f9e18370a60d",
+      "bytes": 6410,
+      "adopted": false
+    },
+    {
+      "path": "examples/mathtex_to_text_transform.ts",
+      "sha256": "ee40338260962fa31963007dee3eedb8c637c5aa95b677a538c1d86c96ebdc47",
+      "bytes": 2612,
+      "adopted": false
+    },
+    {
+      "path": "examples/moving_angle.ts",
+      "sha256": "b7ebc1fbcbfc5e33150aace19d2b55055b29c8f33df6cfb52ee83419d4b3a419",
+      "bytes": 4078,
+      "adopted": false
+    },
+    {
+      "path": "examples/moving_around.ts",
+      "sha256": "e3f3470d7da4a0c2992d2a24b0baba6656611cd69b46f7e32423222dbe494141",
+      "bytes": 2672,
+      "adopted": false
+    },
+    {
+      "path": "examples/moving_dots.ts",
+      "sha256": "824ae85137b76fa451df55322e26db6310406c2f0a5b739abce9cb3109683c43",
+      "bytes": 2967,
+      "adopted": false
+    },
+    {
+      "path": "examples/moving_frame_box.ts",
+      "sha256": "b4fa6d311621e46ff74e55b5dea349d41d05744d072d73c54e21f5a6586d19a6",
+      "bytes": 2631,
+      "adopted": false
+    },
+    {
+      "path": "examples/moving_group_to_destination.ts",
+      "sha256": "9d3766fb24868aced558d5c23f77f7ea8c89d0e99d58796fb3764ed476047a70",
+      "bytes": 2764,
+      "adopted": false
+    },
+    {
+      "path": "examples/moving_zoomed_scene_around.ts",
+      "sha256": "9e0ca3e0cd104695822a37d5cfaf404d223c9586085dff6c28d191ef2bab4c0f",
+      "bytes": 4804,
+      "adopted": false
+    },
+    {
+      "path": "examples/opening_manim.ts",
+      "sha256": "6292d794838d430a73459991d197f1fffe5d797d0ba1d19444ba5c0480a9f3fe",
+      "bytes": 5051,
+      "adopted": false
+    },
+    {
+      "path": "examples/picture_in_picture_camera.ts",
+      "sha256": "5b2305d04a4d518c672ef918e7bf1ddfca59a30458d31daf46b0af4d88a3c7e1",
+      "bytes": 3592,
+      "adopted": false
+    },
+    {
+      "path": "examples/point_moving_on_shapes.ts",
+      "sha256": "a020cddf3a6bd9a98efeb5090d0e3cfc7d2406535f94d5ecfd184b9ea3bed036",
+      "bytes": 2865,
+      "adopted": false
+    },
+    {
+      "path": "examples/point_with_trace.ts",
+      "sha256": "f9460b5d0f64300d5d50844a8945c6c673be9d6522749041f047a35d69eafcef",
+      "bytes": 2903,
+      "adopted": false
+    },
+    {
+      "path": "examples/polygon_on_axes.ts",
+      "sha256": "f4d51125bcfd98d3c16531d034dc86a8a79ca3174f972a79f12fd15365189bd2",
+      "bytes": 3646,
+      "adopted": false
+    },
+    {
+      "path": "examples/quad_view_camera.ts",
+      "sha256": "231f20fdfa17e35083bcb84bbb403b57bf4818a486b976399c05dd5899f0a3cb",
+      "bytes": 4937,
+      "adopted": false
+    },
+    {
+      "path": "examples/rate_functions_comparison.ts",
+      "sha256": "5fd7b37f1ebc7244e53598efc5956b5db2ec88915053bab10e63c31f405014cd",
+      "bytes": 4327,
+      "adopted": false
+    },
+    {
+      "path": "examples/replacement_transform.ts",
+      "sha256": "285d4e54db5cda8e04e6e9573994f0868b856649bc81fdc76eaccb9c03bb9675",
+      "bytes": 2365,
+      "adopted": false
+    },
+    {
+      "path": "examples/rotation_updater.ts",
+      "sha256": "de43595d1aadd69806178d357729d2cba257aaf3d686b43f27a261773b3bc61d",
+      "bytes": 2958,
+      "adopted": false
+    },
+    {
+      "path": "examples/sin_cos_plot.ts",
+      "sha256": "22b65b37f9b475ab4b4689116e04e7091647880f3a3ab12e6e5e26af64b17eaa",
+      "bytes": 3648,
+      "adopted": false
+    },
+    {
+      "path": "examples/sine_curve_unit_circle.ts",
+      "sha256": "9a7fca1e0093bb1923b7e48213b4ac9d0f83f2dd61d3655a7f28b6f1a8f94c97",
+      "bytes": 4947,
+      "adopted": false
+    },
+    {
+      "path": "examples/split_screen_camera.ts",
+      "sha256": "90170cd1ce1dc363e36b603418ffdd90ecea9fb169053c7615b6c3700fc7ca51",
+      "bytes": 3384,
+      "adopted": false
+    },
+    {
+      "path": "examples/text_transform.ts",
+      "sha256": "096769f3fcbbc308cf58eb3fd300981adf4786c93de2b48a26658cf8ca2a71f3",
+      "bytes": 2627,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_angle.ts",
+      "sha256": "90c7728d7bdd20d086e319d0bb692489dfda272659d1f5e98d4c584f1cbd9fc7",
+      "bytes": 3311,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_axes_labels.ts",
+      "sha256": "a5f3868ed3b9d5a84120e0af23e9191da3060690979636069fd1de2ba8d528fa",
+      "bytes": 909,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_axes_labels_shift.ts",
+      "sha256": "b30dc299621927c6869311421918355d24d775009e3af20d962c99290215a310",
+      "bytes": 1556,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_camera_illusion_rotation.ts",
+      "sha256": "c6d6b4936b3560f42d2f28b3a7cfb4fc933a8d965a22a075a94e3ada884813b7",
+      "bytes": 3312,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_camera_rotation.ts",
+      "sha256": "92a9d6782b067b00aba059b00ddb8631237674eff0f0a94a8788a8922a7218ce",
+      "bytes": 3394,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_light_source_position.ts",
+      "sha256": "04c69ae251d4a041a37adb237aa40b21cbb00576ac16c201ca8c048d85c740b4",
+      "bytes": 3473,
+      "adopted": false
+    },
+    {
+      "path": "examples/three_d_surface_plot.ts",
+      "sha256": "c2d4f2173c882ccb22fd68df55ec20ecad65100cea4dead5bf5f714329f2de1a",
+      "bytes": 3666,
+      "adopted": false
+    },
+    {
+      "path": "examples/vector_arrow.ts",
+      "sha256": "c9b6714915929d95e80aab7c4935405fb48901015865b67b4e6e581227d93e39",
+      "bytes": 2673,
+      "adopted": false
+    }
+  ],
+  "acceptedAssets": [],
+  "exclusions": [
+    {
+      "path": "examples/3d-scenes/draggable_constraints_3d.ts",
+      "sha256": "c6d7f45a7b814ab2b507be61d7363117b0805ce4ecd7fe1f216b8971b48a5607",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/3d-scenes/sphere_opacity.ts",
+      "sha256": "362b4d99009b0a5cef72004ea93fbf1fb57ed38f8575e0a278cebd0b42fb237d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/3d-scenes/three_d_line_widths.ts",
+      "sha256": "a746800e2d34c65f99ca3cf50b7242fe1688dc97ebae7be1db589b3fc9598cdc",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/3d-scenes/three_d_reflex_angle.ts",
+      "sha256": "92902103373cb93e6ad7228657710df1d8e0054b9668647021f3910a18985f90",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/apply_matrix_method.ts",
+      "sha256": "5e9e489365e831b5a03dced90b3da34e5c73d29bad84e0bd40978c033f50bd0e",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/apply_pointwise_to_center.ts",
+      "sha256": "32340dd8b70494616246d255b12e67002fa69f73d0001114cff0a771ac0cb776",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/arg_min.ts",
+      "sha256": "600329baad97f3f11a632ce1e1301b5d8d65d0ac0ac3e3ab5487d39b420c5cbe",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/arrow-dance.ts",
+      "sha256": "6c604a39cd53d64b8d02a9cdd567319224b885b9a5b7424f695c70f26181ce4d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/boolean_operations.ts",
+      "sha256": "b85194f44e8273d545744bd4804b61f34c21efd5c661bc117a78dd44ea946c47",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/brace_annotation.ts",
+      "sha256": "5845e1dba4f70538b6c14d473bcb22df8aeb7fa216a76ce6a59ec9f72b9f75eb",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/clickable_objects.ts",
+      "sha256": "5e622d26ca085650dbec7276256d703d657f344b93f01256edfd71ad75b6ead6",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/displaying_equations.ts",
+      "sha256": "22e312e48dae7ac3337bc25158360ffd99629d8919b310d42e4c5cf8a31d41f4",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/displaying_text.ts",
+      "sha256": "515687b3f0e3ed56e0f115b0f0ed9cef06fb7ca9194744ec463cb9d5a2142872",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/draggable_objects.ts",
+      "sha256": "796b3a8af980bb6ee2f724c6ee5cf178278c851eda3bb3f2d499d2ddc465cd47",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/easing_functions_showcase.ts",
+      "sha256": "1d36ed958e220e14ec7c27c91048f09d9d041c60ef08f6002d98e620b777400f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/export_animation.ts",
+      "sha256": "c9ff72397f2aff3c1b834adc0e99c10e4f188c02a24ad135dbf66bf76f9b2404",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/fixed_orientation_follow.ts",
+      "sha256": "6677392d2781df0621635053f64c25348c121012bff7ccf659ebe93aa540b9f1",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/fixed_orientation_mobjects.ts",
+      "sha256": "028a919a89ecbdc16dc90195f2b0d71e9fa07b1aff7b2d30c5d63170f0ec1159",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/following_graph_camera.ts",
+      "sha256": "a61cc92d1b9e4299cbe84c6645ea7f99925a06c626040674ba089c4fe9a33685",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/graph_area_plot.ts",
+      "sha256": "62ce6fce763ae3f0816e2224d283812c78f004c73408351a983b726944fc189f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/heat_diagram_plot.ts",
+      "sha256": "80c7e1b539d2146fec20eea456dcc5adaf657cbc39d992ad18d6e30db5b17e89",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/manim_ce_logo.ts",
+      "sha256": "b701cfe636c8a69410766eb8a74ca42d2228af090100bdf9da8d3e83fe88a41d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/manim_examples.ts",
+      "sha256": "55c844b3a73ac5586c6476ec7e5d2e08072c09c435df427241b4f8f7b11cc209",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/mathtex_number_morph.ts",
+      "sha256": "f3d148af43ff55b7c9dcbc53f5a29d7c5806ac0be5b040853eac47ee8d26a690",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/mathtex_svg.ts",
+      "sha256": "9a2aace7895d6a9dc84474e3887b913c94313c2f319a976aaae5f9e18370a60d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/mathtex_to_text_transform.ts",
+      "sha256": "ee40338260962fa31963007dee3eedb8c637c5aa95b677a538c1d86c96ebdc47",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/moving_angle.ts",
+      "sha256": "b7ebc1fbcbfc5e33150aace19d2b55055b29c8f33df6cfb52ee83419d4b3a419",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/moving_around.ts",
+      "sha256": "e3f3470d7da4a0c2992d2a24b0baba6656611cd69b46f7e32423222dbe494141",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/moving_dots.ts",
+      "sha256": "824ae85137b76fa451df55322e26db6310406c2f0a5b739abce9cb3109683c43",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/moving_frame_box.ts",
+      "sha256": "b4fa6d311621e46ff74e55b5dea349d41d05744d072d73c54e21f5a6586d19a6",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/moving_group_to_destination.ts",
+      "sha256": "9d3766fb24868aced558d5c23f77f7ea8c89d0e99d58796fb3764ed476047a70",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/moving_zoomed_scene_around.ts",
+      "sha256": "9e0ca3e0cd104695822a37d5cfaf404d223c9586085dff6c28d191ef2bab4c0f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/opening_manim.ts",
+      "sha256": "6292d794838d430a73459991d197f1fffe5d797d0ba1d19444ba5c0480a9f3fe",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/point_moving_on_shapes.ts",
+      "sha256": "a020cddf3a6bd9a98efeb5090d0e3cfc7d2406535f94d5ecfd184b9ea3bed036",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/point_with_trace.ts",
+      "sha256": "f9460b5d0f64300d5d50844a8945c6c673be9d6522749041f047a35d69eafcef",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/polygon_on_axes.ts",
+      "sha256": "f4d51125bcfd98d3c16531d034dc86a8a79ca3174f972a79f12fd15365189bd2",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/quad_view_camera.ts",
+      "sha256": "231f20fdfa17e35083bcb84bbb403b57bf4818a486b976399c05dd5899f0a3cb",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/rate_functions_comparison.ts",
+      "sha256": "5fd7b37f1ebc7244e53598efc5956b5db2ec88915053bab10e63c31f405014cd",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/replacement_transform.ts",
+      "sha256": "285d4e54db5cda8e04e6e9573994f0868b856649bc81fdc76eaccb9c03bb9675",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/rotation_updater.ts",
+      "sha256": "de43595d1aadd69806178d357729d2cba257aaf3d686b43f27a261773b3bc61d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/sin_cos_plot.ts",
+      "sha256": "22b65b37f9b475ab4b4689116e04e7091647880f3a3ab12e6e5e26af64b17eaa",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/split_screen_camera.ts",
+      "sha256": "90170cd1ce1dc363e36b603418ffdd90ecea9fb169053c7615b6c3700fc7ca51",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/text_transform.ts",
+      "sha256": "096769f3fcbbc308cf58eb3fd300981adf4786c93de2b48a26658cf8ca2a71f3",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_angle.ts",
+      "sha256": "90c7728d7bdd20d086e319d0bb692489dfda272659d1f5e98d4c584f1cbd9fc7",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_axes_labels.ts",
+      "sha256": "a5f3868ed3b9d5a84120e0af23e9191da3060690979636069fd1de2ba8d528fa",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_axes_labels_shift.ts",
+      "sha256": "b30dc299621927c6869311421918355d24d775009e3af20d962c99290215a310",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_camera_illusion_rotation.ts",
+      "sha256": "c6d6b4936b3560f42d2f28b3a7cfb4fc933a8d965a22a075a94e3ada884813b7",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_camera_rotation.ts",
+      "sha256": "92a9d6782b067b00aba059b00ddb8631237674eff0f0a94a8788a8922a7218ce",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_light_source_position.ts",
+      "sha256": "04c69ae251d4a041a37adb237aa40b21cbb00576ac16c201ca8c048d85c740b4",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/three_d_surface_plot.ts",
+      "sha256": "c2d4f2173c882ccb22fd68df55ec20ecad65100cea4dead5bf5f714329f2de1a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/vector_arrow.ts",
+      "sha256": "c9b6714915929d95e80aab7c4935405fb48901015865b67b4e6e581227d93e39",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "examples/apply_matrix_arrows.ts",
+      "sha256": "a8963d39b2f997f735140fc04fa33915ffc2e43146ce9dd6e11305dce04338aa",
+      "reasonKO": "원문 접근 및 저장소 MIT 고지는 확인했으나, 예제 집합에 Manim Community 문서의 변환 코드가 섞여 있습니다. 선택한 세 예제의 원저자 고지와 변환 계보를 확정하지 못했으므로 이번에는 재배포하지 않습니다. 외부 출처 표기가 없다는 사실만으로 저작권 계보를 확정하지 않습니다."
+    },
+    {
+      "path": "examples/picture_in_picture_camera.ts",
+      "sha256": "5b2305d04a4d518c672ef918e7bf1ddfca59a30458d31daf46b0af4d88a3c7e1",
+      "reasonKO": "원문 접근 및 저장소 MIT 고지는 확인했으나, 예제 집합에 Manim Community 문서의 변환 코드가 섞여 있습니다. 선택한 세 예제의 원저자 고지와 변환 계보를 확정하지 못했으므로 이번에는 재배포하지 않습니다. 외부 출처 표기가 없다는 사실만으로 저작권 계보를 확정하지 않습니다."
+    },
+    {
+      "path": "examples/sine_curve_unit_circle.ts",
+      "sha256": "9a7fca1e0093bb1923b7e48213b4ac9d0f83f2dd61d3655a7f28b6f1a8f94c97",
+      "reasonKO": "원문 접근 및 저장소 MIT 고지는 확인했으나, 예제 집합에 Manim Community 문서의 변환 코드가 섞여 있습니다. 선택한 세 예제의 원저자 고지와 변환 계보를 확정하지 못했으므로 이번에는 재배포하지 않습니다. 외부 출처 표기가 없다는 사실만으로 저작권 계보를 확정하지 않습니다."
+    }
+  ],
+  "adoptionDecision": {
+    "status": "excluded-provenance",
+    "reasonKO": "원문 접근 및 저장소 MIT 고지는 확인했으나, 예제 집합에 Manim Community 문서의 변환 코드가 섞여 있습니다. 선택한 세 예제의 원저자 고지와 변환 계보를 확정하지 못했으므로 이번에는 재배포하지 않습니다. 외부 출처 표기가 없다는 사실만으로 저작권 계보를 확정하지 않습니다."
+  }
+}

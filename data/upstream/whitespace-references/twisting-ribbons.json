@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/twisting-ribbons",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "scene progression"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/twisting-ribbons",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/twisting-ribbons",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 18943,
+    "documentSha256": "7bd530e472efcea4eab03d6fcc630d2979fa8877a63ebb6b203e653c8fbb3519",
+    "title": "Twisting Ribbons — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "여러 띠가 순서대로 꼬이면서 띠 사이의 빈 공간에 다른 윤곽이 나타나는 반복형 조형 모션입니다.",
+    "summaryEN": "Sequentially twisting strips alter the negative spaces between adjacent ribbons, making the gaps a second moving shape.",
+    "input": "scene progression",
+    "effects": [
+      "rotate",
+      "wave",
+      "stagger"
+    ],
+    "components": [
+      "shape",
+      "layer",
+      "mask"
+    ],
+    "useCases": [
+      "ambient",
+      "attention",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "discovery-root-accessible-blue",
+      "title": "Scalloped Diagonal Ribbons",
+      "descriptionCompared": "베지어 곡선으로 굵어졌다 좁아지는 대각 띠를 나란히 반복한 72x72 타일입니다. 검정 띠와 투명 공간이 맞물려 연속된 굴곡 경계를 만듭니다.\n\nA 72x72 seamless tile of parallel diagonal ribbons with alternating bulges and pinches along their Bézier edges. Black bands interleave with transparent space.\n\nOriginal 72x72 monochrome SVG. Color, raster and editor variants are not separate assets.",
+      "sourceUrl": "https://github.com/dphfox/Accessible-Textures/blob/402b972673046a810c6e2762102a52921984f1e4/textures/Blue%20Mono.svg"
+    }
+  ],
+  "distinctCompositionKO": "기존 Scalloped Diagonal Ribbons의 고정 반복 타일과 달리 꼬임 위상차가 음영과 음각 공간을 바꾸는 시간 구성이 중심입니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

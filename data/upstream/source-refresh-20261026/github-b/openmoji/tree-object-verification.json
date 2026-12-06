@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sourceExecution": false,
+  "method": "Reconstruct exact Git tree object payload in byte-ordered filename order with original modes/blob hashes; Git SHA1 equals official pinned root tree for both complete direct directories.",
+  "trees": {
+    "baseline": {
+      "entries": 4495,
+      "actualTreeObjectSha1": "652d67e04cf38a55040e58e5dafbe1b9aa8ddded",
+      "treeFile": {
+        "path": "data/upstream/source-refresh-20261026/github-a/openmoji-baseline-color-tree.json",
+        "sha256": "605668f6ec496d8f880ea3d66881bdbed5d07b98064b35ec0e23814a7fc76c50"
+      }
+    },
+    "current": {
+      "entries": 4565,
+      "actualTreeObjectSha1": "71adb6e0f64c1f0d53ceed1fb99acec2bae77488",
+      "treeFile": {
+        "path": "data/upstream/source-refresh-20261026/github-a/openmoji-current-color-tree.json",
+        "sha256": "e2e59072aba70ff6cd23f06c66e355839029b3058a6bf2edd198cd9dd22dc21f"
+      }
+    }
+  }
+}

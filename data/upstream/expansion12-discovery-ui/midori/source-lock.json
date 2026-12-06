@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-11",
+  "researchId": "MSR-20261011-033",
+  "repository": "https://github.com/aeroheim/midori",
+  "revision": "dce2770f5969a36f7f9a19a37fdcd4364dde1adb",
+  "treeSha": "dce2770f5969a36f7f9a19a37fdcd4364dde1adb",
+  "treeTruncated": false,
+  "method": "GitHub official contents API; UTF-8 text only; originals never executed",
+  "canonicalInventoryScope": [
+    "src/background-camera-utils.ts",
+    "src/background-camera.ts",
+    "src/background-effects.ts",
+    "src/background-renderer.ts",
+    "src/background.ts",
+    "src/effects/effect.ts",
+    "src/effects/particles.ts",
+    "src/effects/shaders/effect/gaussian-blur-shader.ts",
+    "src/effects/shaders/effect/motion-blur-shader.ts",
+    "src/effects/shaders/effect/vignette-blend-shader.ts",
+    "src/effects/shaders/particle-shader.ts",
+    "src/effects/shaders/shader-utils.ts",
+    "src/effects/shaders/transition/blur-shader.ts",
+    "src/effects/shaders/transition/glitch-shader.ts",
+    "src/effects/shaders/transition/slide-shader.ts",
+    "src/effects/shaders/transition/wipe-shader.ts",
+    "src/midori.ts",
+    "src/pipeline/background-pass.ts",
+    "src/pipeline/effect-pass.ts",
+    "src/pipeline/transition-pass.ts",
+    "src/transition.ts",
+    "src/utils.ts"
+  ],
+  "notice": {
+    "path": "LICENSE",
+    "sha256": "61af34f68add82b3926a8a77ea1748b9e7d307f33c95459d952477b5143b7057",
+    "license": "MIT",
+    "url": "https://github.com/aeroheim/midori/blob/dce2770f5969a36f7f9a19a37fdcd4364dde1adb/LICENSE"
+  },
+  "inspectedFiles": [
+    {
+      "path": "src/background-camera-utils.ts",
+      "sha256": "a620d26d9831bd0e1a080ac6c7899506999c8e4d7e26707145a37870af83b458",
+      "bytes": 7261,
+      "adopted": false
+    },
+    {
+      "path": "src/background-camera.ts",
+      "sha256": "572eb9d6aef945bf64a88d90acdb851cea1ef64882ebaa1c60ab823da13508ba",
+      "bytes": 11764,
+      "adopted": false
+    },
+    {
+      "path": "src/background-effects.ts",
+      "sha256": "b342bec6229ec9b91ba3d60620002fac581582f4f53dfcbe4268e6c2f6c6e299",
+      "bytes": 3794,
+      "adopted": false
+    },
+    {
+      "path": "src/background-renderer.ts",
+      "sha256": "86aee4738c361223c679a78dbf2b62d52a4fc1d5f58702a17cb2b538337445a6",
+      "bytes": 7779,
+      "adopted": false
+    },
+    {
+      "path": "src/background.ts",
+      "sha256": "9409026d59612e41204ec0d5b6afdc0aebd4bb7df93078bc8e800d3a21de2ba8",
+      "bytes": 3950,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/effect.ts",
+      "sha256": "c35eb4483724ba75e0bccc608f738a7215867fd6fdd3c1b1d78611b5ceedaf92",
+      "bytes": 16591,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/particles.ts",
+      "sha256": "cad4ce81dac2d17e3c76ee7f45b3a5b92e119d9511ed971f759471d52e90b5a2",
+      "bytes": 15730,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/effect/gaussian-blur-shader.ts",
+      "sha256": "f4288a60eada13bf9ea4558125232f2e61cea7ddeab5e019b145204677491fed",
+      "bytes": 3586,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/effect/motion-blur-shader.ts",
+      "sha256": "c7aa0af84c02cb5bfea9cbebcd0e7c33e420fd1665a21e373ce83f076f44bb9e",
+      "bytes": 2651,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/effect/vignette-blend-shader.ts",
+      "sha256": "7a3cc19ed7681e8b204c0031a4ec496000bc243b5571558d35abf9246f94ee9f",
+      "bytes": 842,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/particle-shader.ts",
+      "sha256": "a28e164afb2dc0360d7febda2d1c12e9a05b569c875f502c0ddc9707b1e725d5",
+      "bytes": 1278,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/shader-utils.ts",
+      "sha256": "4a66ef3b6cae25fcb4ce109a278ef6335d59c17592ef217bbcf32a1341a7a14b",
+      "bytes": 1911,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/transition/blur-shader.ts",
+      "sha256": "c8b7bc31c0971da0d160bae77a8a049f90948535f07e800c6bb20970e7686dad",
+      "bytes": 1748,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/transition/glitch-shader.ts",
+      "sha256": "6f5f561c8c224f35966dca5fc4d7207a6877c220152ab9686b3fe3648bd0ea4d",
+      "bytes": 6692,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/transition/slide-shader.ts",
+      "sha256": "4c24a8ed404f1c00c0a1f6d166998638bd0920ec24105374c8307033ec848009",
+      "bytes": 3374,
+      "adopted": false
+    },
+    {
+      "path": "src/effects/shaders/transition/wipe-shader.ts",
+      "sha256": "5cd40c72c96a231c6299769183b517ba5af2db569c55e353b1d79206c6799733",
+      "bytes": 2795,
+      "adopted": false
+    },
+    {
+      "path": "src/midori.ts",
+      "sha256": "0920e4d418c10221c6f74f1a648da72999a0b95678821225d981490412fadf7a",
+      "bytes": 687,
+      "adopted": false
+    },
+    {
+      "path": "src/pipeline/background-pass.ts",
+      "sha256": "17301d47241ddf996eada391845da8e943ba575135d6c837210477079f5ea422",
+      "bytes": 1544,
+      "adopted": false
+    },
+    {
+      "path": "src/pipeline/effect-pass.ts",
+      "sha256": "4e1a9a22d68008373201e438b42c2618114be50fb59c386fcc77b579c8be71dc",
+      "bytes": 10583,
+      "adopted": false
+    },
+    {
+      "path": "src/pipeline/transition-pass.ts",
+      "sha256": "3f2ca390e6223de191693a2529c195916513e954b342bead6973b7c2fae47039",
+      "bytes": 12251,
+      "adopted": false
+    },
+    {
+      "path": "src/transition.ts",
+      "sha256": "a19d48a3f50abb21a873a02bfee1577f26eb8843897599953de38c2b6f791f16",
+      "bytes": 1728,
+      "adopted": false
+    },
+    {
+      "path": "src/utils.ts",
+      "sha256": "6051121bf838de758882e984a3fc3bad91243660658891708bcb67ba1f8f1a93",
+      "bytes": 136,
+      "adopted": false
+    }
+  ],
+  "acceptedAssets": [],
+  "exclusions": [
+    {
+      "path": "src/background-camera-utils.ts",
+      "sha256": "a620d26d9831bd0e1a080ac6c7899506999c8e4d7e26707145a37870af83b458",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/background-camera.ts",
+      "sha256": "572eb9d6aef945bf64a88d90acdb851cea1ef64882ebaa1c60ab823da13508ba",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/background-effects.ts",
+      "sha256": "b342bec6229ec9b91ba3d60620002fac581582f4f53dfcbe4268e6c2f6c6e299",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/background-renderer.ts",
+      "sha256": "86aee4738c361223c679a78dbf2b62d52a4fc1d5f58702a17cb2b538337445a6",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/background.ts",
+      "sha256": "9409026d59612e41204ec0d5b6afdc0aebd4bb7df93078bc8e800d3a21de2ba8",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/effect.ts",
+      "sha256": "c35eb4483724ba75e0bccc608f738a7215867fd6fdd3c1b1d78611b5ceedaf92",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/particles.ts",
+      "sha256": "cad4ce81dac2d17e3c76ee7f45b3a5b92e119d9511ed971f759471d52e90b5a2",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/effect/gaussian-blur-shader.ts",
+      "sha256": "f4288a60eada13bf9ea4558125232f2e61cea7ddeab5e019b145204677491fed",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/effect/motion-blur-shader.ts",
+      "sha256": "c7aa0af84c02cb5bfea9cbebcd0e7c33e420fd1665a21e373ce83f076f44bb9e",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/effect/vignette-blend-shader.ts",
+      "sha256": "7a3cc19ed7681e8b204c0031a4ec496000bc243b5571558d35abf9246f94ee9f",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/particle-shader.ts",
+      "sha256": "a28e164afb2dc0360d7febda2d1c12e9a05b569c875f502c0ddc9707b1e725d5",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/shader-utils.ts",
+      "sha256": "4a66ef3b6cae25fcb4ce109a278ef6335d59c17592ef217bbcf32a1341a7a14b",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/transition/blur-shader.ts",
+      "sha256": "c8b7bc31c0971da0d160bae77a8a049f90948535f07e800c6bb20970e7686dad",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/transition/glitch-shader.ts",
+      "sha256": "6f5f561c8c224f35966dca5fc4d7207a6877c220152ab9686b3fe3648bd0ea4d",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/transition/slide-shader.ts",
+      "sha256": "4c24a8ed404f1c00c0a1f6d166998638bd0920ec24105374c8307033ec848009",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/effects/shaders/transition/wipe-shader.ts",
+      "sha256": "5cd40c72c96a231c6299769183b517ba5af2db569c55e353b1d79206c6799733",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/midori.ts",
+      "sha256": "0920e4d418c10221c6f74f1a648da72999a0b95678821225d981490412fadf7a",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/pipeline/background-pass.ts",
+      "sha256": "17301d47241ddf996eada391845da8e943ba575135d6c837210477079f5ea422",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/pipeline/effect-pass.ts",
+      "sha256": "4e1a9a22d68008373201e438b42c2618114be50fb59c386fcc77b579c8be71dc",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/pipeline/transition-pass.ts",
+      "sha256": "3f2ca390e6223de191693a2529c195916513e954b342bead6973b7c2fae47039",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/transition.ts",
+      "sha256": "a19d48a3f50abb21a873a02bfee1577f26eb8843897599953de38c2b6f791f16",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    },
+    {
+      "path": "src/utils.ts",
+      "sha256": "6051121bf838de758882e984a3fc3bad91243660658891708bcb67ba1f8f1a93",
+      "reasonKO": "정식 22개 TypeScript 구현을 확인했으나 blur/glitch/slide/wipe, particles, camera 배경의 기존 전환·효과와 의미상 겹칩니다. ES module 번들·지원 유틸리티는 별도 자료로 세지 않습니다."
+    }
+  ]
+}

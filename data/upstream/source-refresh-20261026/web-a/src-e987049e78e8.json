@@ -1,0 +1,35 @@
+{
+  "sourceId": "src-e987049e78e8",
+  "title": "Trickle",
+  "url": "https://tricklekit.dev/",
+  "baselineOriginalRecords": 1,
+  "verifiedAt": "2026-10-26T11:18:59.175063+00:00",
+  "method": "sequential bounded HTTPS GET; source programs are never executed",
+  "status": "unchanged-verified",
+  "upstreamCodeExecuted": false,
+  "motionPlayback": false,
+  "httpStatus": 200,
+  "finalUrl": "https://tricklekit.dev/",
+  "contentType": "text/html; charset=utf-8",
+  "etag": "\"fa4e0dcd58c5cb462e80baf538829706\"",
+  "lastModified": null,
+  "bytes": 319972,
+  "sha256": "3539c61a5a5c46a3f3424a75aa4838ef1309b17d4884fb045db97fd22cadcb18",
+  "artifact": ".cache/source-refresh-20261026/web-a/raw/src-e987049e78e8.html",
+  "robotsPolicy": {
+    "url": "https://tricklekit.dev/robots.txt",
+    "checkedAt": "2026-10-26T11:20:36.039305+00:00",
+    "httpStatus": 404,
+    "sha256": "0a5df43725f7a8120965f8d0562fb33691db7dae406f117461455b5eabe20f13",
+    "allowed": true,
+    "basis": "No robots file",
+    "reviewTextSha256": "0a5df43725f7a8120965f8d0562fb33691db7dae406f117461455b5eabe20f13",
+    "artifact": ".cache/source-refresh-20261026/web-a/raw/robots-0a5df43725f7a8120965f8d0562fb33691db7dae406f117461455b5eabe20f13.txt"
+  },
+  "policyChronology": "Policy checked after initial page snapshot; no further page fetch for blocked sources",
+  "disposition": {
+    "scope": "the registered source document",
+    "decision": "The actual current registered document has an exact SHA256 match to the prior reviewed source document. This verifies that document, not every linked external or dynamically fetched asset in the platform.",
+    "newEligibleAssets": 0
+  }
+}

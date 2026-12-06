@@ -1,0 +1,521 @@
+{
+  "sourceId": "gl-transitions",
+  "url": "https://api.github.com/repos/gl-transitions/gl-transitions/compare/902218a1b63773ac0d0d9f491951da3392365bfe...0efa1651dfdbc0cdbd57f4cda55f12d8b3dbc0c5",
+  "ok": true,
+  "status": "ahead",
+  "aheadBy": 127,
+  "behindBy": 0,
+  "totalCommits": 127,
+  "comparisonFilesCount": 300,
+  "filesAreBounded": true,
+  "commits": [
+    {
+      "sha": "77b3780e11b754ff6eb2740f2594080f6d4adf25",
+      "message": "Add transition metadata annotations (description, tags, param hints)"
+    },
+    {
+      "sha": "06da6e0f3fa120ffb83aa23a0f9b6b619f04250c",
+      "message": "Address review: parse every uniform form, header block, strict ranges"
+    },
+    {
+      "sha": "6c0e7e21b64d8bb64cc5bab799e09aeb13ce1d84",
+      "message": "Add reference renderer and base-vs-PR render comparison"
+    },
+    {
+      "sha": "c62fa0a9e118176f5ed13282cd6c9f648dfe75dd",
+      "message": "Run CI and reference renders on stacked PRs too"
+    },
+    {
+      "sha": "ba5b8ef5a4cc7b652b351f43c8eab41e5ef09a0e",
+      "message": "Fix YAML syntax of the render-errors step"
+    },
+    {
+      "sha": "3b95963951eb924500569ae33db46e40007b6f63",
+      "message": "Address review: treat a reference strip of another size as changed"
+    },
+    {
+      "sha": "a64a78d041ef4ec01136fad278b8247334c506cb",
+      "message": "Make four transitions portable to GLSL ES 3 and other targets"
+    },
+    {
+      "sha": "34f6395c28ba539bfde5ac5cf8076a03fdec7972",
+      "message": "Add SkSL target: convert, compile with Skia and compare to GLSL renders"
+    },
+    {
+      "sha": "9815dd3e487d84593673726769d2e47270b8b17c",
+      "message": "Address review: report missing or mis-sized SkSL reference renders"
+    },
+    {
+      "sha": "e083145a9b3041d2fc8d6027aaab8dbdd47de81d",
+      "message": "Fix BookFlip dividing by zero at progress 0.5"
+    },
+    {
+      "sha": "7efd313630457b6a44b0e39e223d676d3c18805a",
+      "message": "Move non-constant global initializers into functions"
+    },
+    {
+      "sha": "71008925c9f4e12033e684c4203fc7ccaaac01b9",
+      "message": "Ship SkSL shaders and TypeScript types in the npm package"
+    },
+    {
+      "sha": "4432232297908eddefdfac3f18e0b3866ada88e3",
+      "message": "Address review: use TypeScript types in the README shape"
+    },
+    {
+      "sha": "91817b5d28949bb9e1dc5e345eafcf5bac7aab81",
+      "message": "Describe, tag and annotate all transitions"
+    },
+    {
+      "sha": "7a0434cf79ad7c79d72c8e66c1a6f65052ecce65",
+      "message": "Address review: fix inaccurate descriptions and parameter hints"
+    },
+    {
+      "sha": "bc902673ef01dde92534a76766e1741d7afb3860",
+      "message": "Normalize line endings and lint the transitions folder"
+    },
+    {
+      "sha": "784f1873e2929110ef9ac47ea3157e4cee230274",
+      "message": "Address review: strict UTF-8 check, ignore dotfiles, shared checks, tests"
+    },
+    {
+      "sha": "7c53cae803ebe48572dfd2d27987c92f1678ae6a",
+      "message": "Merge pull request #276 from gl-transitions/fix/lf-line-endings"
+    },
+    {
+      "sha": "c0393d5f988c35f339c5cacb91690246ec67f633",
+      "message": "Restructure scripts into one folder of ES modules and harden CI"
+    },
+    {
+      "sha": "c26ee73fbcd1607e7487911344ed0400a131b18f",
+      "message": "Merge pull request #277 from gl-transitions/refactor/scripts-layout"
+    },
+    {
+      "sha": "b38ede770b8254989a47248abf5651c5189fef22",
+      "message": "Bump the github-actions group with 5 updates"
+    },
+    {
+      "sha": "ce3df7ad4030f43a9ed1bd7e1bf26993624f0a68",
+      "message": "Merge pull request #280 from gl-transitions/dependabot/github_actions/github-actions-f919075591"
+    },
+    {
+      "sha": "d49eb03d1b0f6cc23cdc0326ec9553e2cb69bffc",
+      "message": "Fix four transitions and check their problems in CI"
+    },
+    {
+      "sha": "0dc1e7f1b3b61bf9da1b32be7cc743ad75745354",
+      "message": "Address review: hold Fold and undulatingBurnOut endpoints for every value"
+    },
+    {
+      "sha": "731117503afa81a6e63d1becc1afecf09b568067",
+      "message": "Generate llms.txt and an Agent Skill for coding agents"
+    },
+    {
+      "sha": "b2e88235b90ccdb327bf1bf2dcb9b66080caba3d",
+      "message": "Address review: extra textures and clearing in CanvasKit, browser loading, media sizes"
+    },
+    {
+      "sha": "e5056320c2b899c10e67076123a9f3d23e159094",
+      "message": "Merge pull request #281 from gl-transitions/fix/transition-followups"
+    },
+    {
+      "sha": "b2dfdcfbec079af4a05306d32b9366aa495c5155",
+      "message": "Merge pull request #282 from gl-transitions/feat/llms-txt-agent-skill"
+    },
+    {
+      "sha": "329b7ad770e53bf78aa17cec0c29c16a406c10c3",
+      "message": "Add GLSL ES 3.00 target, validated with glslang"
+    },
+    {
+      "sha": "e76c9b46b001cfdec1431ce533736d596c376f00",
+      "message": "Address review: say which GLSL ES 3.00 files ship and that they are only compiled"
+    },
+    {
+      "sha": "9535c18e32836310720dd77cc282598d14ac8256",
+      "message": "Address review: run the GLSL3 build even when spec validation fails, report source line numbers"
+    },
+    {
+      "sha": "b44abfc2ca63002d19e6346395a3c133aad9539b",
+      "message": "Add WGSL and MSL targets through SPIR-V, rendered with Dawn"
+    },
+    {
+      "sha": "cd3d794fcdb7b95591c9e496c18572a4c1126689",
+      "message": "Address review: full history for the package build, Dawn errors at draw time, strict MSL bindings"
+    },
+    {
+      "sha": "0bccc6cc6a15d1cc1f5143b3eeb80b8b01476f01",
+      "message": "Name only the file in reference render errors, which #286 ships in compatibility.json"
+    },
+    {
+      "sha": "a0dedfcddbcde5c1cb999878de51335160865ee0",
+      "message": "Ship a per-target compatibility matrix"
+    },
+    {
+      "sha": "a774865d276dcf3eb2e68452d5bfaaaac99c3730",
+      "message": "Address review: escape backslashes in the compatibility summary"
+    },
+    {
+      "sha": "9e7358145e090c1d6ff89b8ff91eacda355d7f73",
+      "message": "Address review: keep REFERENCE_RENDERS one argument in build.sh"
+    },
+    {
+      "sha": "6419b101079b442e4df637bd9da20cbd32bd6634",
+      "message": "Address review: compatibility checks never block a release, fewer install scripts, clearer summary"
+    },
+    {
+      "sha": "b70a7d7e264aa330f0880f9d37c24628eb132030",
+      "message": "Merge pull request #286 from gl-transitions/feat/compatibility-matrix"
+    },
+    {
+      "sha": "0d6010198f6cc8b26e5be73148796092128dc3db",
+      "message": "Add @gl-transitions/react-native-skia"
+    },
+    {
+      "sha": "d68a89f1b8b8384f54c2148f5a7df4733678484c",
+      "message": "Add a React Native Skia example app, checked on an Android emulator in CI"
+    },
+    {
+      "sha": "00e473cdc3ed0baaac61b404e93929660b8844c3",
+      "message": "Merge pull request #289 from gl-transitions/feat/react-native-skia-example"
+    },
+    {
+      "sha": "048908de4f0302e51f02cc11a29df2d0db3b3a23",
+      "message": "Untrack the node_modules symlink and ignore node_modules links"
+    },
+    {
+      "sha": "90faf47cbe78a796cac3f76b422f1efba37b156d",
+      "message": "Merge pull request #291 from gl-transitions/fix/untrack-node-modules"
+    },
+    {
+      "sha": "a4f6a4888aac2dbf1e424e65dd9211a659e511f1",
+      "message": "Move the repository to a pnpm workspace"
+    },
+    {
+      "sha": "beba3baf421d137d2f4e59e8f363fa1bcf7fc2d7",
+      "message": "Make gl-transitions a package of the workspace"
+    },
+    {
+      "sha": "3acb1e43cf88ff72fe01337e0f3b8d61659f6e30",
+      "message": "Release with changesets"
+    },
+    {
+      "sha": "e009dde383e492c0f0602c98a6b975fd3ea92000",
+      "message": "Publish @gl-transitions/react-native-skia"
+    },
+    {
+      "sha": "be4b7c1efe92bc0a54e85aed192c3ba719b7a6bf",
+      "message": "Merge pull request #296 from gl-transitions/feat/publish-react-native-skia"
+    },
+    {
+      "sha": "9739fac0fc768ff53f36e32eaa963e817845c68d",
+      "message": "Update the lockfile in the Version Packages pull request"
+    },
+    {
+      "sha": "c06c4905958446b7da2d121b12942495e18c99c0",
+      "message": "Merge pull request #298 from gl-transitions/fix/version-lockfile"
+    },
+    {
+      "sha": "34999d24e733166b3c4e36cad5294b7661788935",
+      "message": "Version Packages"
+    },
+    {
+      "sha": "bec402c65fd8a2dc7d2fb5b8c7bb01e2cf91c0d4",
+      "message": "Merge pull request #297 from gl-transitions/changeset-release/master"
+    },
+    {
+      "sha": "0ba5a36bf1673415c5298ee640e53470e25d3fcb",
+      "message": "Bump the github-actions group with 6 updates"
+    },
+    {
+      "sha": "4ee1b2d34eabd9888c6bd51c187fe010e46a0520",
+      "message": "Merge pull request #299 from gl-transitions/dependabot/github_actions/github-actions-6b13f9e4c0"
+    },
+    {
+      "sha": "7707212b0f922e1849fa3db269d38c14f5dae909",
+      "message": "Add @gl-transitions/remotion"
+    },
+    {
+      "sha": "f98434ffd925ee615af3aafd4be62049cbba15b6",
+      "message": "Merge pull request #301 from gl-transitions/feat/remotion"
+    },
+    {
+      "sha": "c9c9fb76ba864ddbfd12999815fd814b19115e04",
+      "message": "Keep Dependabot from grouping updates that must not move together"
+    },
+    {
+      "sha": "54af294223bb0a2c3b36980d847ecb3b2824e27c",
+      "message": "Version Packages"
+    },
+    {
+      "sha": "00ea4c549989a793ffcc410901ff84ea30dd8da4",
+      "message": "Merge pull request #302 from gl-transitions/chore/dependabot-groups"
+    },
+    {
+      "sha": "12adb23d22b2d72f862df03b5270e5266d2fc43d",
+      "message": "Merge pull request #303 from gl-transitions/changeset-release/master"
+    },
+    {
+      "sha": "67b8388bd640b8a8d39b14b6640bc08f6950c245",
+      "message": "Bump typescript from 6.0.3 to 7.0.2"
+    },
+    {
+      "sha": "e2cb9dffd029a2d8de35bc26c855e3205f37fb90",
+      "message": "Version Packages"
+    },
+    {
+      "sha": "c6e6821078f85050ed9f924b96c0b67bae9b5a97",
+      "message": "Merge pull request #306 from gl-transitions/changeset-release/master"
+    },
+    {
+      "sha": "2d116b333cdd81a66f20448ccf2fa09ec70e1d16",
+      "message": "Install optional dependencies in the build job, for TypeScript 7"
+    },
+    {
+      "sha": "5ae352a37bdd8a65b81c8b78c7b025e9247f650d",
+      "message": "Merge pull request #305 from gl-transitions/dependabot/npm_and_yarn/typescript-7.0.2"
+    },
+    {
+      "sha": "14e9885d18fcefe66061690fbac1f2ee07bfe40f",
+      "message": "Add the gl-transitions Rust crate (crates/gl-transitions)"
+    },
+    {
+      "sha": "f4f2d694cc16f706c71e87cfd64f468a64646d17",
+      "message": "Add an fframes example: gl-transitions between images in a Rust video"
+    },
+    {
+      "sha": "865c6e00f9bbf3febfca90e9ffb0c964ad0b72c4",
+      "message": "Merge pull request #308 from gl-transitions/feat/fframes-example"
+    },
+    {
+      "sha": "c513306a82851731bb4effc3500aa5416052d209",
+      "message": "Set up the dev toolchain with mise, the same in CI"
+    },
+    {
+      "sha": "421169fd09a7e15174870c1fcb39a9112c1e0c0c",
+      "message": "Merge pull request #310 from gl-transitions/chore/mise"
+    },
+    {
+      "sha": "eb1dade4cedc54dd959661ce3dc3b3724faa2b65",
+      "message": "Release the Rust crate from CI, versioned by changesets"
+    },
+    {
+      "sha": "23d8af66fa297b1642517cf93b580fc156827b7d",
+      "message": "Merge pull request #311 from gl-transitions/feat/crate-release"
+    },
+    {
+      "sha": "a0818bae2dc5cf74dadf433f671b37da4f22a537",
+      "message": "Version Packages"
+    },
+    {
+      "sha": "5a588eab0f91ffb6f75f1d5b9a055a28abd07eb2",
+      "message": "Merge pull request #313 from gl-transitions/changeset-release/master"
+    },
+    {
+      "sha": "ccc0f781a0af46f4e050928d79622db1a24a37fe",
+      "message": "Publish from the release environment, restricted to master"
+    },
+    {
+      "sha": "e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448",
+      "message": "Merge pull request #314 from gl-transitions/ci/release-environment"
+    },
+    {
+      "sha": "41b40758a899014df5f5b309cc03c975a22541fb",
+      "message": "Add a Swift package: Metal transitions, a renderer and an AVFoundation compositor"
+    },
+    {
+      "sha": "e6c77694e3f9071d5a0deb7bd15e514240b7a8e5",
+      "message": "Merge pull request #315 from gl-transitions/feat/swift-package"
+    },
+    {
+      "sha": "801f4a856728edc1e2d946d464212c5655de9b2a",
+      "message": "Add an Android library: the transitions as AGSL shaders for RuntimeShader"
+    },
+    {
+      "sha": "7507ec022f7aa44f3827eb57b12acee0b8dd11fe",
+      "message": "Merge pull request #316 from gl-transitions/feat/android-library"
+    },
+    {
+      "sha": "747234052fa4de70fca5a2a38119426faf90973f",
+      "message": "Pass the Android check's progress values in a file, not an instrumentation argument"
+    },
+    {
+      "sha": "f180bec7735606fd79bacc635f3a579c13e9bfc7",
+      "message": "Add an Android example app: the transitions in Jetpack Compose"
+    },
+    {
+      "sha": "db2294d351233e6830678332f13ec00130c0df99",
+      "message": "Switch CodeQL to an advanced setup that builds Swift and Kotlin"
+    },
+    {
+      "sha": "4c5f5d6503e993b499ca6765cceb7d8f65f5e849",
+      "message": "Merge pull request #318 from gl-transitions/fix/android-check-progress"
+    },
+    {
+      "sha": "9c32b372bf7cd290c05868b35b902d47f1761f50",
+      "message": "Merge pull request #319 from gl-transitions/feat/android-example"
+    },
+    {
+      "sha": "475e649d78ac43b028c087faf0eb4df8837607b0",
+      "message": "Add a Swift example app: the transitions in SwiftUI, on macOS and iOS"
+    },
+    {
+      "sha": "1b1dfd7a1ec344d3dd4e6b79e38cd46b82371c9f",
+      "message": "Bump the gradle-dependencies group across 2 directories with 4 updates"
+    },
+    {
+      "sha": "b19fe6f1c54a07f6a26f7a9aa9afd5eaf216698f",
+      "message": "Merge pull request #321 from gl-transitions/feat/swift-example"
+    },
+    {
+      "sha": "dee182b6db8212c8cdc28be6f0ea4770f5e95d87",
+      "message": "Merge pull request #322 from gl-transitions/dependabot/gradle/android/gradle-dependencies-cb8eaa4329"
+    },
+    {
+      "sha": "1c29cb546a7ba2a7c973babc8f6c9ad1aea9fb7e",
+      "message": "Merge pull request #320 from gl-transitions/ci/codeql-advanced"
+    },
+    {
+      "sha": "31929e1283e4a928113396b38312e5e92cab5141",
+      "message": "Name the Swift package's transition type GLTransition"
+    },
+    {
+      "sha": "06fb846cae1d0f72cb0c45e3fc04a6b8fead30db",
+      "message": "Merge pull request #323 from gl-transitions/feat/swift-gltransition-alias"
+    },
+    {
+      "sha": "064717fce24941ef49be09565153aeb6f35c11dc",
+      "message": "Publish the Swift package and the Android library with each release"
+    },
+    {
+      "sha": "14e95a55560dfcaa05718523a187330abd85ec1d",
+      "message": "Merge pull request #324 from gl-transitions/feat/publish-swift-android"
+    },
+    {
+      "sha": "e91852ad3e0f024b925c98015916e0210a8a1757",
+      "message": "Fix the README's stale and inaccurate statements"
+    },
+    {
+      "sha": "b067ee5459d935bc30bc1bd4bf3dd9dcf9a033da",
+      "message": "Open the README with what gl-transitions is and how to use it"
+    },
+    {
+      "sha": "188630a5eb200b6fe79a0f339c71c6c6e3580a3a",
+      "message": "Write down the rules the specification left implicit"
+    },
+    {
+      "sha": "7dcf5a88d690994cda017b35a8bce70167b958dd",
+      "message": "Route agents to every target and package in the Skill and llms.txt"
+    },
+    {
+      "sha": "9fb71e1fca70846685db0d4ade7397a39175dbdb",
+      "message": "Merge pull request #327 from gl-transitions/docs/spec-rules"
+    },
+    {
+      "sha": "66a975917ab01a738408c81eb74fd329935e1c72",
+      "message": "Merge pull request #329 from gl-transitions/docs/agent-skill-refresh"
+    },
+    {
+      "sha": "95e31095781c8e9ccba482c72d238cc31358ec72",
+      "message": "Bump the gradle-dependencies group across 2 directories with 1 update"
+    },
+    {
+      "sha": "4268ee58f8a2c446944b2097538e5c0fad36b21d",
+      "message": "Bump the remotion group with 6 updates"
+    },
+    {
+      "sha": "82ad450f546dd750e4fc72f35eba9c8fb2490057",
+      "message": "Bump the github-actions group with 4 updates"
+    },
+    {
+      "sha": "636254953d4a041ebbc208712d9835ac1cecdbbc",
+      "message": "Merge pull request #333 from gl-transitions/dependabot/github_actions/github-actions-c37978979a"
+    },
+    {
+      "sha": "50e2ad7596d81a50e06c7fc3397b7e39ae45f205",
+      "message": "Merge pull request #331 from gl-transitions/dependabot/gradle/android/gradle-dependencies-aaeb4bf457"
+    },
+    {
+      "sha": "b0143643626bd8d9c2377fbadba05654acf6f1fc",
+      "message": "Create add_color.glsl"
+    },
+    {
+      "sha": "03a0fef153761c9c38de53dd68c2ae7e2c5c2d2e",
+      "message": "Create lissajousTiles.glsl"
+    },
+    {
+      "sha": "2a318bc83329149bbce018a60ba1dabbc1b8184b",
+      "message": "Fix: move transition file out of nested directory"
+    },
+    {
+      "sha": "70d170962475c9c00e85e7619755307426f38d9d",
+      "message": "Fix: move transition file out of nested directory"
+    },
+    {
+      "sha": "ba9a6cd29daa72260a3901d6c9e197990231fc88",
+      "message": "Fix add_color at progress 0 and describe it"
+    },
+    {
+      "sha": "fad52017c45d49b9054e324ca61c4bb434cad3f2",
+      "message": "Smooth lissajousTiles at both ends and sample each image once"
+    },
+    {
+      "sha": "eaa7952d39fdb72c7a90992fbe6c70af59d9c572",
+      "message": "Merge pull request #334 from gl-transitions/feat/add-color-transition"
+    },
+    {
+      "sha": "c4c6d13acdf0e5076d4038fcd76afd789545d638",
+      "message": "Merge pull request #335 from gl-transitions/feat/lissajous-tiles-transition"
+    },
+    {
+      "sha": "d4faf0fc58719e9bef9b91e63de7cb10d6533771",
+      "message": "Skip removed transitions in PR previews"
+    },
+    {
+      "sha": "2dc6fba6c9298c160947b6300776e215f27cf1a2",
+      "message": "Let devDependency bumps of a package pass the changeset check"
+    },
+    {
+      "sha": "be011d7f65cefefe1384f393525845afe400c307",
+      "message": "Merge pull request #339 from gl-transitions/fix/changesets-dev-dependencies"
+    },
+    {
+      "sha": "d46ed97aadcb686466821bd98fa2359761de4bb5",
+      "message": "Merge pull request #337 from gl-transitions/fix/preview-deleted-transitions"
+    },
+    {
+      "sha": "bd4ee21d57c1f09ec99bf6e4af50ebffbcf52ca2",
+      "message": "Rename every transition to PascalCase and enforce the naming rules"
+    },
+    {
+      "sha": "ea88bac7bdca580ef7f06a22868433dba552b843",
+      "message": "Merge pull request #336 from gl-transitions/feat/pascalcase-names"
+    },
+    {
+      "sha": "7aa29ca7401a4dca6fd0386e926af5beb951743e",
+      "message": "Merge pull request #332 from gl-transitions/dependabot/npm_and_yarn/remotion-3ae5899aa5"
+    },
+    {
+      "sha": "86abf0daa414f38e9c1601bc1655737d4fa62173",
+      "message": "Keep transparency in every transition"
+    },
+    {
+      "sha": "857f2076ffd6fbd4c5d98cb43d02246fb3d6badd",
+      "message": "Merge pull request #340 from gl-transitions/fix/transparency"
+    },
+    {
+      "sha": "4a68e285ffd8a70bc2ec1444e1527edb36537eb4",
+      "message": "Drop renamed.json and release 2.0 as a major of every package"
+    },
+    {
+      "sha": "7c1d5868e791e1b4b1bac1957032aa3c662e7a86",
+      "message": "Merge pull request #341 from gl-transitions/fix/no-renamed-json"
+    },
+    {
+      "sha": "515e59c230b2d7c4afadb937cc61ec865c902d55",
+      "message": "Version Packages"
+    },
+    {
+      "sha": "0efa1651dfdbc0cdbd57f4cda55f12d8b3dbc0c5",
+      "message": "Merge pull request #330 from gl-transitions/changeset-release/master"
+    }
+  ]
+}

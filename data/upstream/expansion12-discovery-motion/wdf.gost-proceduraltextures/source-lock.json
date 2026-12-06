@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "researchId": "MSR-20261011-014",
+  "repo": "wdf.gost/proceduraltextures",
+  "revision": "3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b",
+  "verifiedAt": "2026-10-11",
+  "license": "MIT",
+  "licenseUrl": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/LICENSE",
+  "selected": [
+    {
+      "id": "discovery-motion-014-flow-blur",
+      "upstreamPath": "ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal",
+      "sha256": "8efe3d82182b1c91c38e6684891f3c91af885031b8fc162e220bf76d56caf9b3",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 54
+      },
+      "storedSourceSha256": "8efe3d82182b1c91c38e6684891f3c91af885031b8fc162e220bf76d56caf9b3",
+      "sourceUrl": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal"
+    },
+    {
+      "id": "discovery-motion-014-xdog",
+      "upstreamPath": "ProcTextureGenerator/Effects/Filters/xDoGFilter.metal",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/Filters/xDoGFilter.metal",
+      "sha256": "8cf5b721faf83bdf1bbb943e622cf17dd84efa72e775c6d5e9aa6ca470a6dcc6",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 36
+      },
+      "storedSourceSha256": "8cf5b721faf83bdf1bbb943e622cf17dd84efa72e775c6d5e9aa6ca470a6dcc6",
+      "sourceUrl": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/ProcTextureGenerator/Effects/Filters/xDoGFilter.metal"
+    }
+  ],
+  "supportingFiles": [
+    {
+      "upstreamPath": "ProcTextureGenerator/Effects/TECommon.metal",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/TECommon.metal",
+      "sha256": "db3854698598ebd5173ad0ab4c0a9e2e83c4a44c5e545058face636fe2f58ea8",
+      "role": "supporting-code-not-an-asset"
+    },
+    {
+      "upstreamPath": "ProcTextureGenerator/Effects/Filters/SobelFieldFilter.metal",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/Filters/SobelFieldFilter.metal",
+      "sha256": "7168b773b06563e4a0b2989bdea5a68b54f2fc401fe88f32e91cd7ec0f647304",
+      "role": "supporting-code-not-an-asset"
+    },
+    {
+      "upstreamPath": "ProcTextureGenerator/Effects/Filters/SobelFieldFilter_params.h",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/Filters/SobelFieldFilter_params.h",
+      "sha256": "093bf16699bb61950ce4db99ee12b85d6d70cf59b3b4e87ff2ed562cc10975a1",
+      "role": "supporting-code-not-an-asset"
+    },
+    {
+      "upstreamPath": "ProcTextureGenerator/Effects/Filters/TangentBlurFilter_params.h",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/Filters/TangentBlurFilter_params.h",
+      "sha256": "63b1db4697248868323bc1701ec48dba7444887c07385472f23b98296bbfa020",
+      "role": "supporting-code-not-an-asset"
+    },
+    {
+      "upstreamPath": "ProcTextureGenerator/Effects/Filters/xDoGFilter_params.h",
+      "storedPath": "data/upstream/expansion12-discovery-motion/wdf.gost-proceduraltextures/ProcTextureGenerator/Effects/Filters/xDoGFilter_params.h",
+      "sha256": "ceb6b79c3dc667e900ec2e918498627096d9f9188556dc833539496b901ddd31",
+      "role": "supporting-code-not-an-asset"
+    }
+  ],
+  "selectionPolicy": "One independent mechanism family; no frame, seed, backend or color variants; no original code execution or media redistribution."
+}

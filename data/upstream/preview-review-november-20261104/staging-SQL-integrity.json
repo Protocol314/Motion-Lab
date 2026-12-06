@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-11-04",
+  "status": "pass",
+  "method": "SQL executed once inside BEGIN/COMMIT in sqlite3 :memory:, with disk attachment and extension/file-function authorizer denials; local source database opened mode=ro/query_only. No remote changes.",
+  "catalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+  "stagedSql": {
+    "path": "_cloudflare/catalog.sql",
+    "bytes": 122356047,
+    "sha256": "1689eec637a642ad08ff2c357c81f136e3265d098e08fc8e545a2cb4f1434eec",
+    "matchesOwnershipManifest": true,
+    "manifestAndSqlStatStableDuringReview": true,
+    "transactionRestoreSeconds": 1.323
+  },
+  "localDatabase": {
+    "path": "data/motionlab.sqlite",
+    "sha256": "03c6d0cb02187058c9f54cfc457e4b1e5162cf81dd0813bcc0d410ca07ce12d0"
+  },
+  "matches": {
+    "rows": 13461,
+    "commonColumns": 13461,
+    "rawPackedPayloads": 13461,
+    "decodedFullPayloads": 13461,
+    "facets": 13461,
+    "discovery": 13461
+  },
+  "metadata": {
+    "rows": 3,
+    "allRowsExact": true
+  },
+  "aliases": {
+    "rows": 243,
+    "allRowsExact": true
+  },
+  "fullTextSearch": {
+    "counts": {
+      "local": 13461,
+      "restored": 13461
+    },
+    "parameterBoundQueries": [
+      {
+        "query": "pixelfx",
+        "localCount": 3,
+        "restoredCount": 3,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "dither",
+        "localCount": 5,
+        "restoredCount": 5,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "\"distance fog\"",
+        "localCount": 1,
+        "restoredCount": 1,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "bloom",
+        "localCount": 19,
+        "restoredCount": 19,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "inkbleed",
+        "localCount": 2,
+        "restoredCount": 2,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "accordion",
+        "localCount": 8,
+        "restoredCount": 8,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "mural",
+        "localCount": 1,
+        "restoredCount": 1,
+        "allResultIdsMatch": true
+      },
+      {
+        "query": "JPEG",
+        "localCount": 777,
+        "restoredCount": 777,
+        "allResultIdsMatch": true
+      }
+    ],
+    "contentlessRestoredIndex": true
+  },
+  "quickCheck": [
+    [
+      "ok"
+    ]
+  ],
+  "exceptions": [],
+  "originalCollectedProgramsExecuted": false,
+  "browsersOrMotionStarted": false,
+  "authoritativeFilesChanged": false
+}

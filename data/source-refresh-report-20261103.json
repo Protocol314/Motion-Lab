@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-03",
+  "status": "complete-local",
+  "priorFullRefresh": "2026-10-26",
+  "baselineCatalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+  "catalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+  "scope": {
+    "registeredSources": 281,
+    "githubRepositories": 126,
+    "externalSourceUnits": 154,
+    "ownLocalSource": 1,
+    "originalIdentitiesCompared": 13661,
+    "sourceCoverage": "data/upstream/source-refresh-20261103/coverage.json",
+    "method": "Repository heads, full changed trees and relevant content diffs; official site collection lists, hashes or current documents compared with prior review evidence. Canonical source units group many per-file record URLs.",
+    "limitations": [
+      "Not a fresh playback audit of all 13704 original records or a fetch of every per-item URL.",
+      "11 current references lacked prior comparable bodies; change status remains unverified.",
+      "Robots/provider/maintenance restrictions remain explicit; no bypass or silent unchanged verdict.",
+      "46 unique discovery result URLs are leads; not all are individually validated sources.",
+      "Three newly discovered CC0 materials were not acquired because public download routes were access restricted."
+    ]
+  },
+  "added": {
+    "assets": 43,
+    "motion": 35,
+    "design": 8,
+    "references": 0,
+    "bySource": {
+      "Kansei": 3,
+      "Magic UI": 1,
+      "Lucide": 4,
+      "Tabler Icons": 3,
+      "GL Transitions": 22,
+      "Rikiya GLSL Daily Practice": 2,
+      "Motion FX Lab": 2,
+      "Framefields Components": 1,
+      "Spektral": 1,
+      "Pixelfx / Patch and Hugo Duprez": 3,
+      "Shaders / Shader Effects Inc.": 1
+    },
+    "ids": [
+      "refresh-20261103-kansei-distance-fog",
+      "refresh-20261103-kansei-screen-space-glass",
+      "refresh-20261103-kansei-particle-sdf-flow",
+      "refresh-20261103-magicui-dither-field",
+      "refresh-20261103-lucide-hot-air-balloon",
+      "refresh-20261103-lucide-ball-wave",
+      "refresh-20261103-lucide-boxes-linked",
+      "refresh-20261103-lucide-chart-bell-curve",
+      "refresh-20261103-tabler-beach-bag",
+      "refresh-20261103-tabler-book-clone",
+      "refresh-20261103-tabler-decagram",
+      "refresh-20261103-gl-transitions-accordion",
+      "refresh-20261103-gl-transitions-ascii",
+      "refresh-20261103-gl-transitions-bokehdissolve",
+      "refresh-20261103-gl-transitions-bloomdissolve",
+      "refresh-20261103-gl-transitions-brushwipe",
+      "refresh-20261103-gl-transitions-cylinderroll",
+      "refresh-20261103-gl-transitions-disintegrate",
+      "refresh-20261103-gl-transitions-filmstrip",
+      "refresh-20261103-gl-transitions-flamewipe",
+      "refresh-20261103-gl-transitions-gooeywipe",
+      "refresh-20261103-gl-transitions-halftone",
+      "refresh-20261103-gl-transitions-inkbleed",
+      "refresh-20261103-gl-transitions-lensflare",
+      "refresh-20261103-gl-transitions-lightrays",
+      "refresh-20261103-gl-transitions-lightstreaks",
+      "refresh-20261103-gl-transitions-papertear",
+      "refresh-20261103-gl-transitions-photodevelop",
+      "refresh-20261103-gl-transitions-pixelstretch",
+      "refresh-20261103-gl-transitions-puzzle",
+      "refresh-20261103-gl-transitions-smokedissolve",
+      "refresh-20261103-gl-transitions-splatterwipe",
+      "refresh-20261103-gl-transitions-tvturnoff",
+      "refresh-20261103-rikiya-20261027",
+      "refresh-20261103-rikiya-20261103",
+      "refresh-20261103-motion-fx-chrome-type",
+      "refresh-20261103-motion-fx-mural",
+      "refresh-20261103-framefields-swarm3d-pipeline",
+      "refresh-20261103-spektral-fragment",
+      "refresh-20261103-pixelfx-egg-hatch",
+      "refresh-20261103-pixelfx-chain-lightning",
+      "refresh-20261103-pixelfx-health-bar-hit",
+      "refresh-20261103-shaders-jpeg-block-compute"
+    ],
+    "newRepositories": [
+      "https://github.com/patch-gg/pixelfx",
+      "https://github.com/shader-effects-inc/shaders"
+    ]
+  },
+  "sameIdentityUpdates": {
+    "count": 13,
+    "ids": [
+      "design-lucide-dollar-sign",
+      "design-lucide-georgian-lari",
+      "design-lucide-indian-rupee",
+      "design-lucide-japanese-yen",
+      "design-lucide-nepali-rupee",
+      "design-lucide-philippine-peso",
+      "design-lucide-pound-sterling",
+      "design-lucide-russian-ruble",
+      "design-lucide-saudi-riyal",
+      "design-lucide-swiss-franc",
+      "design-lucide-turkish-lira",
+      "refresh-20261026-framefields-focus-zoom",
+      "refresh-20261026-motion-fx-lab-clear-drink-sequence"
+    ],
+    "method": "Guarded prior-record hashes/source text; 11 Lucide geometry revisions and two meaningful host component revisions; original IDs preserved."
+  },
+  "after": {
+    "total": 13461,
+    "storedAssets": 12595,
+    "sources": 283,
+    "sourceUrls": 7378,
+    "domains": {
+      "design": 8454,
+      "motion": 4141
+    },
+    "kinds": {
+      "code": 8874,
+      "image": 1292,
+      "palette": 2429,
+      "reference": 866
+    },
+    "aliases": 243,
+    "mergedGroups": 137,
+    "variantRecords": 380,
+    "renderableVariants": 375
+  },
+  "originalIdentitiesAfter": 13704,
+  "deduplication": {
+    "originalCodeHashAgainstAllExistingOriginals": true,
+    "normalizedNewGlslAgainstExistingAndNew": true,
+    "newNativeSvgAgainst5723ParsedOriginals": true,
+    "newExactCodeDuplicates": 0,
+    "sameIdUpdatesNotCountedAsAdditions": 13,
+    "glTransitionsCandidates": 45,
+    "glTransitionsAdmitted": 22,
+    "nearFamilyJellyfishExcluded": true,
+    "receipt": "data/upstream/source-refresh-20261103/incremental-deduplication.json",
+    "limitation": "Token/geometry normalization and manual mechanism review screen near families; they do not prove perceptual uniqueness of every possible upstream rendering."
+  },
+  "rightsAndRuntime": {
+    "allAcceptedSourcesPinnedAndNoticesPreserved": true,
+    "originalProgramsExecuted": false,
+    "mediaFontsModelsAndPaidPresetsCopied": false,
+    "newNativeStaticSvg": 7,
+    "independentConceptPreviews": 36,
+    "maximumConcurrentMotionScenes": 1
+  },
+  "validation": {
+    "catalogReport": "data/verification-report.json",
+    "unchangedPriorOriginals": 13648,
+    "aliasMapUnchanged": true,
+    "python": {
+      "run": 276,
+      "passed": 274,
+      "skipped": [
+        {
+          "test": "test_symlinked_public_directory_cannot_escape (test_cloudflare.CloudflareFixture.test_symlinked_public_directory_cannot_escape)",
+          "reason": "Windows physical symlink creation unavailable"
+        },
+        {
+          "test": "test_file_symlink_is_rejected_when_platform_allows_creation (test_package.PackageTest.test_file_symlink_is_rejected_when_platform_allows_creation)",
+          "reason": "Windows physical symlink creation unavailable"
+        }
+      ],
+      "failures": 0,
+      "errors": 0
+    },
+    "nodeChecks": [
+      {
+        "test": "reference-ui-check.js",
+        "exitCode": 0
+      },
+      {
+        "test": "variant-ui-check.js",
+        "exitCode": 0
+      },
+      {
+        "test": "preview-performance-check.js",
+        "exitCode": 0
+      },
+      {
+        "test": "cloudflare-worker-check.mjs",
+        "exitCode": 0
+      }
+    ],
+    "localHttp": [
+      {
+        "path": "/api/stats",
+        "status": 200,
+        "keys": [
+          "total",
+          "sources",
+          "sourceUrls",
+          "categories",
+          "kinds",
+          "domains",
+          "storedAssets",
+          "licenses",
+          "updatedAt",
+          "analysis",
+          "aliases",
+          "mergedGroups",
+          "variantRecords",
+          "renderableVariants"
+        ]
+      },
+      {
+        "path": "/api/search-index?q=Pixelfx&limit=12",
+        "status": 200,
+        "keys": [
+          "items",
+          "total",
+          "limit",
+          "offset"
+        ]
+      },
+      {
+        "path": "/api/items/refresh-20261103-shaders-jpeg-block-compute",
+        "status": 200,
+        "keys": [
+          "id",
+          "title",
+          "category",
+          "kind",
+          "domain",
+          "language",
+          "sourceName",
+          "sourceUrl",
+          "license",
+          "licenseUrl",
+          "licenseText",
+          "access",
+          "verifiedAt",
+          "verification"
+        ]
+      }
+    ],
+    "browserSamples": "data/upstream/source-refresh-20261103/preview-samples.json",
+    "postCleanupRebuild": [
+      {
+        "collection": "refresh-november",
+        "records": 43,
+        "byteIdentical": true,
+        "sha256": "168dd4c73240fa8ba33343290c3d09aed3303baa0be4af29e932da3c572f9c10"
+      },
+      {
+        "collection": "source-refresh",
+        "records": 474,
+        "byteIdentical": true,
+        "sha256": "f77a06ae1bf6dc0a84bc29e760978e1266ee0f37abb235726fa0612e05b4d88b"
+      }
+    ],
+    "independentReadOnlyReview": {
+      "passed": true,
+      "checks": [
+        "manifest/input/report 43 ID equivalence",
+        "new wave remains reviewed and inert",
+        "catalog/report SHA256 agreement",
+        "actual prior Cloudflare deployment metadata preserved"
+      ],
+      "sourceProgramsExecuted": false
+    }
+  },
+  "rebuild": {
+    "collection": "refresh-november",
+    "manifest": "data/upstream/expansion12-refresh-november/accepted-manifest.json",
+    "input": "data/refresh-november-items.json",
+    "command": "python -B scripts/import_discovery.py --collection refresh-november"
+  },
+  "discoverySearch": {
+    "runs": 4,
+    "resultRows": 50,
+    "uniqueResultUrls": 46,
+    "ledger": "data/upstream/source-refresh-20261103/discovery/search-ledger.json"
+  },
+  "unacquiredSupply": "data/upstream/source-refresh-20261103/web/unacquired-material-candidates.json",
+  "deployment": {
+    "performed": false,
+    "githubPushed": false,
+    "liveCatalogUnchanged": true,
+    "liveCatalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa"
+  },
+  "cleanup": "data/upstream/source-refresh-20261103/retention.json",
+  "followUpDeployment": {
+    "verifiedAt": "2026-11-03T14:33:01.856529+00:00",
+    "workerVersionId": "03ba8e7b-c585-4310-bbcd-0095801648e5",
+    "catalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+    "performed": true,
+    "githubPushed": false,
+    "report": "data/cloudflare-release-20261103.json"
+  }
+}

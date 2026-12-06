@@ -1,0 +1,508 @@
+[
+  {
+    "ids": [
+      "asset-loaderscss-square-spin",
+      "asset-loaderscss-triangle-skew-spin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Same 3D rotation keyframes do not make a 50px filled square and a zero-size 20px CSS-border triangle the same design.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "asset-loaderscss-square-spin": "3f09a024bc88ddc94df62d9bb4cedbb4c6432691efce3e904a3ad6d5e9585e06",
+        "asset-loaderscss-triangle-skew-spin": "4f4e8c30d93a46132e9ca757f168064bd88cbd2938b8a49bcd8801ee32bf9bb3"
+      },
+      "canonicalSha256": {
+        "asset-loaderscss-square-spin": "cb49d413ec84f023f2477da35e4289df06a668ee115055c7ae280ad56dbff3b3",
+        "asset-loaderscss-triangle-skew-spin": "67475166c389cc1defcf6a9b4569a49d1803e600f1a7e0d20577ad25f7971b95"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "phase2-motion-css-loaders-circle13",
+      "phase2-motion-css-loaders-circle18"
+    ],
+    "review": {
+      "status": "current-code-and-context-review-valid",
+      "classification": "distinct-composition",
+      "basis": "manual-original-code-and-complete-DOM-inspection",
+      "reasonEN": "Circular orbiting ball versus a long radial clock-hand geometry.",
+      "reviewFile": "upstream/phase2-motion/css-review-decisions.json",
+      "codeSha256": {
+        "phase2-motion-css-loaders-circle13": "8ced8c64371e2084c8d18bd8a9dd926fd4732bb9820bd91214e988fbd34884de",
+        "phase2-motion-css-loaders-circle18": "1d10b6c079e8e4b80cce28208341aa87a79031dad48579f45e2603dd9d019e8d"
+      },
+      "canonicalSha256": {
+        "phase2-motion-css-loaders-circle13": "7d84ba0372eed39592d6a26858dc302686df85d81bbc3daa8c25a1c393943b2b",
+        "phase2-motion-css-loaders-circle18": "e483c71917ff5d0a6b4f157610ae014a249dc36b22d1cd4a0bb7b23782bdee55"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-dancebottom",
+      "ml-cssanimation-dancemiddle"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Rotation pivot differs: bottom, omitted browser default (center), or top. Identical rotation angles trace different element paths.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-dancebottom": "0589cea76f19cc5ca9743d041e3e4ccfb87f76e84778c5a58e09f1630f05738c",
+        "ml-cssanimation-dancemiddle": "f9c7f444ba9f3361ea444499428adb52732c0355e1919bc5c94ce1bb8eb81e6a"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-dancebottom": "996ee120c46e9380f618dee593f41f44b10fd97cba7e756c08b3e332d300f822",
+        "ml-cssanimation-dancemiddle": "706b48ffdb673804764afcfb0179cf21df87728c8702eeda563a862c38710877"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-dancebottom",
+      "ml-cssanimation-dancetop"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Rotation pivot differs: bottom, omitted browser default (center), or top. Identical rotation angles trace different element paths.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-dancebottom": "0589cea76f19cc5ca9743d041e3e4ccfb87f76e84778c5a58e09f1630f05738c",
+        "ml-cssanimation-dancetop": "89c1eb8fb8b802d93ea014af31d3bedcb78da4461d9a3a6c6259e236209f4ad1"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-dancebottom": "996ee120c46e9380f618dee593f41f44b10fd97cba7e756c08b3e332d300f822",
+        "ml-cssanimation-dancetop": "399b5bb3f53d73c6704817e9b9560957e69b4487e757394f687888329c9266e1"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-dancemiddle",
+      "ml-cssanimation-dancetop"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Rotation pivot differs: bottom, omitted browser default (center), or top. Identical rotation angles trace different element paths.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-dancemiddle": "f9c7f444ba9f3361ea444499428adb52732c0355e1919bc5c94ce1bb8eb81e6a",
+        "ml-cssanimation-dancetop": "89c1eb8fb8b802d93ea014af31d3bedcb78da4461d9a3a6c6259e236209f4ad1"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-dancemiddle": "706b48ffdb673804764afcfb0179cf21df87728c8702eeda563a862c38710877",
+        "ml-cssanimation-dancetop": "399b5bb3f53d73c6704817e9b9560957e69b4487e757394f687888329c9266e1"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-mask-shutterlinesin",
+      "ml-cssanimation-maskstripesdiagonalleftin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-mask-shutterlinesin": "3effe5755f085c185cd0b3b13b304bdf58ef204908f9d076f0d86d4489b59a09",
+        "ml-cssanimation-maskstripesdiagonalleftin": "b027f8608950e19dd1787872c1d96f7bd11c313144963a9b860b6728441fc164"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-mask-shutterlinesin": "f7dceb5e661c563fa4b7433e5498e94cde063687c414580a88222adffde41975",
+        "ml-cssanimation-maskstripesdiagonalleftin": "3b3c6908e5946b4d3b29828e2074b36e95799766857202ab6b5997d190d1cf40"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-mask-shutterlinesin",
+      "ml-cssanimation-maskstripesverticalin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-mask-shutterlinesin": "3effe5755f085c185cd0b3b13b304bdf58ef204908f9d076f0d86d4489b59a09",
+        "ml-cssanimation-maskstripesverticalin": "a83e2f883a936c3cee9ce7c198222b509057102e6f9b07bc62875bd7cb357e6f"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-mask-shutterlinesin": "f7dceb5e661c563fa4b7433e5498e94cde063687c414580a88222adffde41975",
+        "ml-cssanimation-maskstripesverticalin": "c143703d84540bb597c617b11782327a6766d8b41c50c6307f8fda611d2b08fe"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-maskstripesdiagonalleftin",
+      "ml-cssanimation-maskstripesverticalin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-maskstripesdiagonalleftin": "b027f8608950e19dd1787872c1d96f7bd11c313144963a9b860b6728441fc164",
+        "ml-cssanimation-maskstripesverticalin": "a83e2f883a936c3cee9ce7c198222b509057102e6f9b07bc62875bd7cb357e6f"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-maskstripesdiagonalleftin": "3b3c6908e5946b4d3b29828e2074b36e95799766857202ab6b5997d190d1cf40",
+        "ml-cssanimation-maskstripesverticalin": "c143703d84540bb597c617b11782327a6766d8b41c50c6307f8fda611d2b08fe"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-mask-stripeswidein",
+      "ml-cssanimation-masklinesslidein"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-mask-stripeswidein": "bf3edae83421366746e4547523e1aed452f3e521d6a488ddd13bef794d3cd0f5",
+        "ml-cssanimation-masklinesslidein": "e4a57a6f4cbfed3ab2a28ba46df5e239ade6e7d41c67f0f81d700178d0587553"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-mask-stripeswidein": "34b38cc202d136d260d7a86a0d7542562c3065c533bc9b4da4e83b42bf358f47",
+        "ml-cssanimation-masklinesslidein": "0c24299cec705332f7a572c0161f8055ef3917a6a7330fec970b30f31e561b4a"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-mask-stripeswidein",
+      "ml-cssanimation-maskrainrevealin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-mask-stripeswidein": "bf3edae83421366746e4547523e1aed452f3e521d6a488ddd13bef794d3cd0f5",
+        "ml-cssanimation-maskrainrevealin": "53b52a7f4f273ccbd42bd09e4cbdc6edfafe163e11ca18d052777659abd3b1c6"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-mask-stripeswidein": "34b38cc202d136d260d7a86a0d7542562c3065c533bc9b4da4e83b42bf358f47",
+        "ml-cssanimation-maskrainrevealin": "b2f88bc574a95bc076aa8f8b62eb9da3f6d262abd6548ccf9a8a68cd02b78ba0"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-mask-stripeswidein",
+      "ml-cssanimation-maskstripesthinin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-mask-stripeswidein": "bf3edae83421366746e4547523e1aed452f3e521d6a488ddd13bef794d3cd0f5",
+        "ml-cssanimation-maskstripesthinin": "47b38f9474fa8378b398264f6714c950d74167e8ccfcbca4e355194118aca0ac"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-mask-stripeswidein": "34b38cc202d136d260d7a86a0d7542562c3065c533bc9b4da4e83b42bf358f47",
+        "ml-cssanimation-maskstripesthinin": "45f9d7171d3d5f8d281fd84f3cb05f6cc74871be54bda55c17cfae49e8cfd609"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-masklinesslidein",
+      "ml-cssanimation-maskstripesthinin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-masklinesslidein": "e4a57a6f4cbfed3ab2a28ba46df5e239ade6e7d41c67f0f81d700178d0587553",
+        "ml-cssanimation-maskstripesthinin": "47b38f9474fa8378b398264f6714c950d74167e8ccfcbca4e355194118aca0ac"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-masklinesslidein": "0c24299cec705332f7a572c0161f8055ef3917a6a7330fec970b30f31e561b4a",
+        "ml-cssanimation-maskstripesthinin": "45f9d7171d3d5f8d281fd84f3cb05f6cc74871be54bda55c17cfae49e8cfd609"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-maskrainrevealin",
+      "ml-cssanimation-maskstripesthinin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-maskrainrevealin": "53b52a7f4f273ccbd42bd09e4cbdc6edfafe163e11ca18d052777659abd3b1c6",
+        "ml-cssanimation-maskstripesthinin": "47b38f9474fa8378b398264f6714c950d74167e8ccfcbca4e355194118aca0ac"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-maskrainrevealin": "b2f88bc574a95bc076aa8f8b62eb9da3f6d262abd6548ccf9a8a68cd02b78ba0",
+        "ml-cssanimation-maskstripesthinin": "45f9d7171d3d5f8d281fd84f3cb05f6cc74871be54bda55c17cfae49e8cfd609"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-maskstripeshorizontalreverseout",
+      "ml-cssanimation-maskstripesthinout"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-maskstripeshorizontalreverseout": "d887c32864e8bb9392ccb6193afa84f11e5f8528dd65f73c55df0b24ee330b53",
+        "ml-cssanimation-maskstripesthinout": "3d184c48be0773f8d548595ca0a7171a53a85682568c04b08f6b404be7af220d"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-maskstripeshorizontalreverseout": "d3de8a19e34267782b3cae5784881efe6be84fb697979b50e6b5ed7d083eb703",
+        "ml-cssanimation-maskstripesthinout": "9682e514bc7001dfd813d171c742f3759e4c8af385884d355f0d37d3f09907c4"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-maskstripeshorizontalreverseout",
+      "ml-cssanimation-maskstripeswideout"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-maskstripeshorizontalreverseout": "d887c32864e8bb9392ccb6193afa84f11e5f8528dd65f73c55df0b24ee330b53",
+        "ml-cssanimation-maskstripeswideout": "b392385bec7ab6375c6b7d4ae6d321c828b15d798842c3031148a43d97176942"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-maskstripeshorizontalreverseout": "d3de8a19e34267782b3cae5784881efe6be84fb697979b50e6b5ed7d083eb703",
+        "ml-cssanimation-maskstripeswideout": "1d9ad1c8c19a1c731f3e49a74cd9e0d8c0df9a335b49376e5b9e01529ea75d3f"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-maskstripesthinout",
+      "ml-cssanimation-maskstripeswideout"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-maskstripesthinout": "3d184c48be0773f8d548595ca0a7171a53a85682568c04b08f6b404be7af220d",
+        "ml-cssanimation-maskstripeswideout": "b392385bec7ab6375c6b7d4ae6d321c828b15d798842c3031148a43d97176942"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-maskstripesthinout": "9682e514bc7001dfd813d171c742f3759e4c8af385884d355f0d37d3f09907c4",
+        "ml-cssanimation-maskstripeswideout": "1d9ad1c8c19a1c731f3e49a74cd9e0d8c0df9a335b49376e5b9e01529ea75d3f"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-mask-wipeinleft",
+      "ml-cssanimation-mask-wipeinright"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Mask static geometry differs in stripe width/density/angle, gradient ordering, or mask-size. Identical mask-position keyframes still reveal visibly different regions.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-mask-wipeinleft": "d732822319d6f9157f361a6114d66d2172fbe400b19e7d22b540914cb5d51ac3",
+        "ml-cssanimation-mask-wipeinright": "4c3a3a527e5a47a0f8f9b050d5d3534a6657370bc6f7e1887e19ffc1fe4b71c7"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-mask-wipeinleft": "99cd1aab24ef88708e83ea037c687b71a91daf50f7a0e09cc5f05de59dd6f6a1",
+        "ml-cssanimation-mask-wipeinright": "634a61d313f13205cbfb22ce6df0d312a8cd43a57e577743fc0d87ebd5f019c5"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "ml-cssanimation-stepscalepopin",
+      "ml-cssanimation-stepzoomin"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Only the final keyframe is declared. Starting CSS transform is the implicit initial value: scale(0.4) grows while scale(2) shrinks; steps(4) vs steps(7) and 0.7s vs 0.9s also differ.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "ml-cssanimation-stepscalepopin": "0c5c2aef7d5da3558d9a39c38f7ffa5203d957eb9d3ffc08bc23318aa4b9baa7",
+        "ml-cssanimation-stepzoomin": "f02999fb6dd6b225540617c5ad1dbbc782e7db8da16c0aaf3e17ef2bd492943a"
+      },
+      "canonicalSha256": {
+        "ml-cssanimation-stepscalepopin": "71914ea527bc94477c4d4a36f49031da9b895d3140d4a3bce787573794cfac09",
+        "ml-cssanimation-stepzoomin": "db352e03ecf94595d2b0c44c9e2ffac690c13bb087c416b5ac397eadd3184b1c"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "phase2-motion-css-loaders-bubble21",
+      "phase2-motion-css-loaders-rect20"
+    ],
+    "review": {
+      "status": "current-code-and-context-review-valid",
+      "classification": "distinct-composition",
+      "basis": "manual-original-code-and-complete-DOM-inspection",
+      "reasonEN": "Same spin choreography but circular balls versus square boxes are materially different design shapes.",
+      "reviewFile": "upstream/phase2-motion/css-review-decisions.json",
+      "codeSha256": {
+        "phase2-motion-css-loaders-bubble21": "11402fc062a5d543ba56fa6263dc107cd744e6e2c946b3e972d522f786c8d082",
+        "phase2-motion-css-loaders-rect20": "49d8700c6dfb9ad50f04bb36ed5ff89e33d682e49d27db1ce16882ca38fe7a04"
+      },
+      "canonicalSha256": {
+        "phase2-motion-css-loaders-bubble21": "3179494024e2f8683db4b160d4083d08f93cbf6b01eae58d2bdf9dd1982f3dad",
+        "phase2-motion-css-loaders-rect20": "3105a21fa10a2af2c4878c8a3689b5c7c0c3366464cb56858210eaf7b7e118b5"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "phase2-motion-css-loaders-skeleton07",
+      "phase2-motion-css-loaders-skeleton08"
+    ],
+    "review": {
+      "status": "current-code-and-context-review-valid",
+      "classification": "distinct-composition",
+      "basis": "manual-original-code-and-complete-DOM-inspection",
+      "reasonEN": "Circular avatar footprint versus rectangular thumbnail footprint in a shimmer skeleton.",
+      "reviewFile": "upstream/phase2-motion/css-review-decisions.json",
+      "codeSha256": {
+        "phase2-motion-css-loaders-skeleton07": "349e693420e19679d154d16986d6f7cfbb683b78d9028a7da54f49a3fa0128a7",
+        "phase2-motion-css-loaders-skeleton08": "2cabca48c84fb1d2ca9fddc1817f9670ed7139597bbb8fb867c717ac450cde60"
+      },
+      "canonicalSha256": {
+        "phase2-motion-css-loaders-skeleton07": "30bc3b5eac722f5ef698c2ce9be35b192277d6f4ce9df1d3ea46565ac701f4df",
+        "phase2-motion-css-loaders-skeleton08": "5e3595621b1a63db1467c54e21bcddc646873dbe0b562494e58721fc7d10b2cb"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "vector-sds-motion-forge-sds-input-scan",
+      "vector-sds-motion-forge-sds-input-shimmer"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Same moving gradient primitive, but transparent stop span is 30%-70% vs 40%-60%, alpha 0.1 vs 0.08 and duration 2s vs 2.5s. Keep as style/timing variants; browser may further establish perceptual similarity.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "vector-sds-motion-forge-sds-input-scan": "d4f31ef3998e25a81d896dd2b1d3f86ed200bef2c3dce2e67e6b9c9df8839c32",
+        "vector-sds-motion-forge-sds-input-shimmer": "102839c313dc344cb0a855b5c20526ac1fda420ba86c2e2182ed123efd85aa64"
+      },
+      "canonicalSha256": {
+        "vector-sds-motion-forge-sds-input-scan": "a0b6f37b89e34df00c424bf782bb14c91b7ffafb7d6ffeb8bded87653d9e757e",
+        "vector-sds-motion-forge-sds-input-shimmer": "1c50d0eec80824bb25805c09b5fda951eae2364826a4023a5c9f868f226a811e"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  },
+  {
+    "ids": [
+      "vector-sds-motion-forge-sds-loader-spin-fade",
+      "vector-sds-motion-forge-sds-loader-windmill"
+    ],
+    "review": {
+      "status": "previous-code-and-context-review-still-valid",
+      "classification": "keep-geometry-variant",
+      "basis": "manual-static-source-declarations-and-original-companion-context",
+      "reasonEN": "Same fade cycle and four-child topology, but 12x3px bars with 3px radius vs 10x4px with 2px radius and four different offsets; preserve geometric variants.",
+      "reviewFile": "css-review.json",
+      "codeSha256": {
+        "vector-sds-motion-forge-sds-loader-spin-fade": "2421db2d21ac8633e099df6f3029306fdf1ab95dd04e9630d2549e4fa798a3b3",
+        "vector-sds-motion-forge-sds-loader-windmill": "8affaf8969461490b9e62e9fcfbe63a89abe523761921289b19e58bab0c25f25"
+      },
+      "canonicalSha256": {
+        "vector-sds-motion-forge-sds-loader-spin-fade": "fa93542f8ec11424eb0257112be08b90d0bbcdce661112642c3e5c4c5473446f",
+        "vector-sds-motion-forge-sds-loader-windmill": "cb5ae1e375ad148685e61591d70b19f84b3ba89cf05b5a5cde9562ac376cabea"
+      }
+    },
+    "recheckedAt": "2026-10-26",
+    "bothCodeAndContextUnchanged": true
+  }
+]

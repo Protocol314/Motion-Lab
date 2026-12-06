@@ -1,0 +1,896 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-28T07:17:39.178795+00:00",
+  "clientDate": "2026-10-28",
+  "status": "verified-and-published",
+  "report": "docs/security-audit-20261028.md",
+  "scope": {
+    "runtime": [
+      "dist frontend JS/HTML/CSS",
+      "cloudflare/worker.mjs",
+      "motionlab/*.py",
+      "skills/motion-lab/scripts/retrieve.py"
+    ],
+    "tooling": [
+      "scripts/*.py",
+      ".github/workflows/pages.yml",
+      "wrangler.jsonc",
+      "package*.json"
+    ],
+    "sourceHistoryTextCommits": 50,
+    "noLiveAttackRequests": true,
+    "collectedJavaScriptExecuted": false,
+    "simultaneousDatasetMotionsExecuted": 0
+  },
+  "findings": {
+    "confirmed": {
+      "critical": 0,
+      "high": 1,
+      "medium": 0,
+      "low": 0
+    },
+    "remaining": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "high": [
+      {
+        "id": "H1",
+        "scope": "local developer/deployment dependency",
+        "status": "fixed",
+        "beforeWrangler": "4.151.1",
+        "afterWrangler": "4.154.0",
+        "resolvedUndici": "7.30.1",
+        "resolvedMiniflare": "5.20261023.1-beta",
+        "affectedDependencyNodesBefore": 3,
+        "advisories": [
+          {
+            "source": 1243078,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser",
+            "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 5.9,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.0.0 <7.30.1"
+          },
+          {
+            "source": 1243081,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens",
+            "url": "https://github.com/advisories/GHSA-f72v-6w45-q472",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-178"
+            ],
+            "cvss": {
+              "score": 5.9,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+            },
+            "range": ">=7.15.0 <7.30.1"
+          },
+          {
+            "source": 1243113,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings",
+            "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+            "severity": "high",
+            "cwe": [
+              "CWE-248",
+              "CWE-459"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.18.0 <7.30.1"
+          },
+          {
+            "source": 1243473,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects",
+            "url": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26",
+            "severity": "high",
+            "cwe": [
+              "CWE-346",
+              "CWE-524"
+            ],
+            "cvss": {
+              "score": 7.4,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+            },
+            "range": ">=7.0.0 <7.30.1"
+          },
+          {
+            "source": 1243475,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent",
+            "url": "https://github.com/advisories/GHSA-2m5v-pch6-74hx",
+            "severity": "high",
+            "cwe": [
+              "CWE-295"
+            ],
+            "cvss": {
+              "score": 7.4,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+            },
+            "range": ">=7.0.0 <7.30.1"
+          },
+          {
+            "source": 1243478,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation",
+            "url": "https://github.com/advisories/GHSA-qrxm-fqhp-jwvm",
+            "severity": "high",
+            "cwe": [
+              "CWE-248",
+              "CWE-617"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.0.0 <7.30.1"
+          },
+          {
+            "source": 1243481,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering",
+            "url": "https://github.com/advisories/GHSA-9fm3-97px-rjf6",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400",
+              "CWE-405",
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 5.9,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.0.0 <7.30.1"
+          },
+          {
+            "source": 1243484,
+            "name": "undici",
+            "dependency": "undici",
+            "title": "undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor",
+            "url": "https://github.com/advisories/GHSA-55wc-3pg8-jfw6",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-248"
+            ],
+            "cvss": {
+              "score": 5.9,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.15.0 <7.30.1"
+          }
+        ],
+        "publicWebsiteExploitConfirmed": false
+      }
+    ]
+  },
+  "scanner": {
+    "runs": [
+      {
+        "scope": "root",
+        "summary": {
+          "scannedFiles": 5921,
+          "totalFindings": 507,
+          "counts": {
+            "critical": 4,
+            "high": 503,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "candidateRules": {
+          "xss-dangerously-set-inner-html": 4,
+          "xss-inner-html": 479,
+          "weak-random-for-secret": 15,
+          "secret-google-key": 5,
+          "xss-eval": 4
+        },
+        "rawReceipt": {
+          "path": ".cache/security-audit-20261028-root.json",
+          "bytes": 300182,
+          "sha256": "1ac03f3fe41d08232b698cdf8b8167573dd36c65e6b6d38729835f2873100154"
+        },
+        "outputTruncated": false
+      },
+      {
+        "scope": "dist",
+        "summary": {
+          "scannedFiles": 336,
+          "totalFindings": 95,
+          "counts": {
+            "critical": 4,
+            "high": 91,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "candidateRules": {
+          "xss-dangerously-set-inner-html": 4,
+          "xss-inner-html": 85,
+          "weak-random-for-secret": 4,
+          "xss-eval": 2
+        },
+        "rawReceipt": {
+          "path": ".cache/security-audit-20261028-dist.json",
+          "bytes": 64056,
+          "sha256": "1738adf49b0f6a5a1f1f6dcd8faddca8b10abb90815ed35c441c9207f2e35b08"
+        },
+        "outputTruncated": false
+      },
+      {
+        "scope": "motionlab",
+        "summary": {
+          "scannedFiles": 12,
+          "totalFindings": 0,
+          "counts": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "candidateRules": {},
+        "rawReceipt": {
+          "path": ".cache/security-audit-20261028-motionlab.json",
+          "bytes": 183,
+          "sha256": "9338214e3c59b5de07bbde1ee8ef378e7cdab62db027503e3e05f686c4ec825a"
+        },
+        "outputTruncated": false
+      },
+      {
+        "scope": "scripts",
+        "summary": {
+          "scannedFiles": 29,
+          "totalFindings": 0,
+          "counts": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "candidateRules": {},
+        "rawReceipt": {
+          "path": ".cache/security-audit-20261028-scripts.json",
+          "bytes": 183,
+          "sha256": "3a6884ab3084f76d747a50429fbcce45b075a47a8d1d5eb248c50e3bc4b9edb1"
+        },
+        "outputTruncated": false
+      },
+      {
+        "scope": "worker",
+        "summary": {
+          "scannedFiles": 1,
+          "totalFindings": 0,
+          "counts": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "candidateRules": {},
+        "rawReceipt": {
+          "path": ".cache/security-audit-20261028-worker.json",
+          "bytes": 182,
+          "sha256": "1057f59206489066f538cc7bdea8a774e0fa78c8c3794b6ae812c2bc7aa7bd17"
+        },
+        "outputTruncated": false
+      },
+      {
+        "scope": "skills",
+        "summary": {
+          "scannedFiles": 1,
+          "totalFindings": 0,
+          "counts": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "candidateRules": {},
+        "rawReceipt": {
+          "path": ".cache/security-audit-20261028-skills.json",
+          "bytes": 182,
+          "sha256": "1057f59206489066f538cc7bdea8a774e0fa78c8c3794b6ae812c2bc7aa7bd17"
+        },
+        "outputTruncated": false
+      }
+    ],
+    "rootMaxWalkFiles": 6000,
+    "maxFileBytes": 1500000,
+    "resolution": "All root/dist candidates are inert collected original source or review data. Runtime sinks were traced manually; no executable site vulnerability confirmed.",
+    "googleKeyCandidates": {
+      "count": 5,
+      "file": "data/upstream/expansion12-materials/3d-drive-folder.html",
+      "resolution": "Anonymous public Google Drive client bootstrap, not Motion Lab credentials. Not propagated to dist/runtime/SKILL. Values omitted."
+    }
+  },
+  "dependencies": {
+    "before": {
+      "info": 0,
+      "low": 0,
+      "moderate": 2,
+      "high": 1,
+      "critical": 0,
+      "total": 3
+    },
+    "after": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "npmRegistryQuerySucceeded": true,
+    "installScriptsExecuted": false
+  },
+  "tests": {
+    "pythonUnique": 282,
+    "pythonUniquePassed": 280,
+    "pythonUnavailablePhysicalSymlink": 2,
+    "sandboxBlockedLoopbackThenPassed": 3,
+    "sandboxBlockedHardlinkThenPassed": 6,
+    "reparseMetadataDefensesPassed": true,
+    "workerSQLiteChecks": 24,
+    "nodeChecks": [
+      "variant UI 13418 canonical / 137 families / 375 originals / 243 aliases",
+      "reference UI 866 references / 14 inert source languages",
+      "preview performance bounded lifecycle",
+      "syntax checks app.js/preview.js/home.js/performance.js"
+    ],
+    "initialHarnessErrors": "First default temp path was denied by sandbox; rerun in workspace temp. Loopback/hardlink denials rerun with required permissions, no product regression."
+  },
+  "requestedChanges": {
+    "projectGitHubButtonsRemoved": [
+      "home toolbar",
+      "library toolbar",
+      "compatibility library header",
+      "AI connection dialog"
+    ],
+    "retiredRuntime": [
+      "dist/navigation.js",
+      "dist/navigation-burn0.glsl"
+    ],
+    "upstreamAttributionAndLicenseLinksPreserved": true,
+    "localSetupNoLongerRequiresSuspendedRepository": true,
+    "skillDesignVariantRoleParityFixed": true,
+    "portableRootLicensePreserved": true
+  },
+  "og": {
+    "path": "dist/assets/og-site.png",
+    "bytes": 1461436,
+    "sha256": "b90f594889ac1bc3d9e01340ce1014d454813ebbaad63dea43bd2e2fed27a056",
+    "existingImageRetained": true,
+    "language": "English",
+    "width": 1731,
+    "height": 909,
+    "metadata": [
+      "index.html OG and Twitter",
+      "library.html OG and Twitter"
+    ]
+  },
+  "catalog": {
+    "path": "dist/catalog.json",
+    "bytes": 145776632,
+    "sha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+    "total": 13418,
+    "motion": 4106,
+    "design": 8446,
+    "references": 866,
+    "contentsChanged": false,
+    "databaseMutationNeeded": false
+  },
+  "limitations": [
+    "No Cloudflare account IAM/provider-retention audit",
+    "Pattern matching cannot prove arbitrary/encrypted secrets absent",
+    "Git binary contents and ignored credential stores not audited",
+    "No guarantee of all GPU/browser behaviors",
+    "Original collected applications not run as part of this security audit"
+  ],
+  "publication": {
+    "verifiedAt": "2026-10-28T07:20:47.000551+00:00",
+    "workerVersionId": "42a4dcfc-0e37-4fc5-9121-2d12f43fb499",
+    "sourceCommitBeforeDeployment": "1b52fd0a",
+    "wrangler": "4.154.0",
+    "url": "https://motion-lab.jtech-co.workers.dev/",
+    "githubPushPerformed": false,
+    "databaseMutation": false,
+    "http": {
+      "verifiedAt": "2026-10-28T07:20:47.000551+00:00",
+      "workerVersionId": "42a4dcfc-0e37-4fc5-9121-2d12f43fb499",
+      "passed": 14,
+      "checks": [
+        {
+          "path": "/dist/index.html",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 11929,
+          "sha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/library.html",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 7904,
+          "sha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/app.js",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 95482,
+          "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/home.js",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 30860,
+          "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/performance.js",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 2224,
+          "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/styles.css",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 21106,
+          "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/home.css",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 11605,
+          "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/assets/og-site.png",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 1461436,
+          "sha256": "b90f594889ac1bc3d9e01340ce1014d454813ebbaad63dea43bd2e2fed27a056",
+          "securityHeaders": true
+        },
+        {
+          "path": "/api/stats",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 2475,
+          "sha256": "989f9f1d61781dfcc76d80cf99e796e035a42b4928b7d816b887626ef3a9ab88",
+          "securityHeaders": true
+        },
+        {
+          "path": "/api/search-index?domain=design&asset_type=shape&limit=3",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 1706,
+          "sha256": "252bcc074a0ee10f8e3bcf77b3af3907e8dade33ef9823927aa5c9924503eb71",
+          "securityHeaders": true
+        },
+        {
+          "path": "/api/items/design-tabler-player-track-prev",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 4653,
+          "sha256": "8c8d90c6ecf633ee3c188836427cc9aa508a3a0692066004749cc5a52aacd05c",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/motion-lab-skill.zip",
+          "method": "GET",
+          "status": 200,
+          "bytesRead": 9040,
+          "sha256": "808f68e4c99825231c072dbb639f4714b57662af687d92f074902936e22b5992",
+          "securityHeaders": true
+        },
+        {
+          "path": "/dist/catalog.json",
+          "method": "HEAD",
+          "status": 200,
+          "bytesRead": 0,
+          "sha256": null,
+          "securityHeaders": true
+        },
+        {
+          "path": "SKILL: one selected deployed detail shard",
+          "status": "pass",
+          "id": "design-tabler-player-track-prev",
+          "variantRole": "design-variant",
+          "codeAndLicenseEqual": true
+        }
+      ],
+      "databaseMutation": false,
+      "liveAttackRequests": false
+    },
+    "browser": {
+      "verifiedAt": "2026-10-28T07:22:18.619Z",
+      "home": {
+        "total": 13418,
+        "ownGitHubLinks": 0,
+        "ogImageVerified": true
+      },
+      "library": {
+        "cards": 20,
+        "libraryPaused": "true",
+        "ownGitHubLinks": 0,
+        "performance": "low",
+        "results": "4,106 개 자료",
+        "tabs": [
+          "모션4,106",
+          "디자인8,446",
+          "레퍼런스 검토866"
+        ]
+      },
+      "aiDialog": {
+        "ko": true,
+        "en": true,
+        "cliCloneRemoved": true,
+        "mcpRequiresExistingCheckout": true,
+        "skillDownload": true,
+        "jsonApi": true
+      },
+      "consoleErrors": [],
+      "datasetMotionsExecuted": 0
+    }
+  },
+  "evidence": {
+    "archive": {
+      "path": ".review-evidence/security-audit-20261028.zip",
+      "bytes": 338670,
+      "sha256": "2cec30de70d9f2f533d920fd16760947f6b2c71d8cdb6c9a7d6af1859cc4409a",
+      "files": [
+        [
+          ".cache/security-audit-20261028-dist.json",
+          "1738adf49b0f6a5a1f1f6dcd8faddca8b10abb90815ed35c441c9207f2e35b08",
+          64056
+        ],
+        [
+          ".cache/security-audit-20261028-live-http.json",
+          "3c7a343eb2afc803f8282151385d743a40ce4c4375892bf3fc8b4aebbe0b6283",
+          3557
+        ],
+        [
+          ".cache/security-audit-20261028-motionlab.json",
+          "9338214e3c59b5de07bbde1ee8ef378e7cdab62db027503e3e05f686c4ec825a",
+          183
+        ],
+        [
+          ".cache/security-audit-20261028-npm-after.json",
+          "70f13f75c8149b31289d3f40e6c19306ec8d478f8001d3d40c04b542433a81aa",
+          383
+        ],
+        [
+          ".cache/security-audit-20261028-npm.json",
+          "88220a6f1d6fec653b5e3b983f23ef51217cc9450e08517c7c4cd3c960a7a388",
+          6306
+        ],
+        [
+          ".cache/security-audit-20261028-root.json",
+          "1ac03f3fe41d08232b698cdf8b8167573dd36c65e6b6d38729835f2873100154",
+          300182
+        ],
+        [
+          ".cache/security-audit-20261028-scripts.json",
+          "3a6884ab3084f76d747a50429fbcce45b075a47a8d1d5eb248c50e3bc4b9edb1",
+          183
+        ],
+        [
+          ".cache/security-audit-20261028-skills.json",
+          "1057f59206489066f538cc7bdea8a774e0fa78c8c3794b6ae812c2bc7aa7bd17",
+          182
+        ],
+        [
+          ".cache/security-audit-20261028-tests-final.txt",
+          "115b659fa7821612bfda8c11654129f93de66a27669a6ce8e43063e2675cbc1c",
+          57258
+        ],
+        [
+          ".cache/security-audit-20261028-tests-links.txt",
+          "079dc36404b165f31ced602eba04348dbc469a5f0a971739061383bff614efd4",
+          943
+        ],
+        [
+          ".cache/security-audit-20261028-tests-network.txt",
+          "d2a2067e1e7eeea418576a1538ec5a29391fe60eabc0cea87cbfbd1fa375a57f",
+          1423
+        ],
+        [
+          ".cache/security-audit-20261028-tests.txt",
+          "9cc0dea7fcfe0b46b377fb9a4dc251fb2a59315891deedd71b93a2def9a60a94",
+          512768
+        ],
+        [
+          ".cache/security-audit-20261028-worker.json",
+          "1057f59206489066f538cc7bdea8a774e0fa78c8c3794b6ae812c2bc7aa7bd17",
+          182
+        ],
+        [
+          ".cache/finalize_site_20261028.py",
+          "cf0765298816a790aa1ad08827febfa964bdf7c8b6bb8ab63ac68e5d0156a271",
+          6593
+        ],
+        [
+          ".cache/write_security_record_20261028.py",
+          "a4e672ec325f76d0efdc2a1a0382b7d64bcc8175f1f3a3196fad52a6c4d15c58",
+          5440
+        ],
+        [
+          ".cache/live_release_check_20261028.py",
+          "520e9c80e20f171ffc63b32d21cfd020f2133a1d481b67c77a33c56f9a149979",
+          4191
+        ],
+        [
+          ".cache/finalize_security_release_20261028.py",
+          "8266b6968ff10aa62714394e6ff1bf07d6beb45ec79dafbf174acce79b5dba67",
+          9489
+        ],
+        [
+          ".review-evidence/security-audit-20261028/live-home.png",
+          "52cd9e71b759657b0eac8c135e96064046e4ad18b9e3563247d46cf56f5e381b",
+          208333
+        ],
+        [
+          ".review-evidence/security-audit-20261028/live-library.png",
+          "e12844f05d4e4633f918a6c82e0c948ef7f14196f1cf23ae9a331258c6b070cd",
+          56336
+        ],
+        [
+          ".review-evidence/security-audit-20261028/live-ui.json",
+          "752e4b3cfc240af302b92ebf3a4b6816b706d0bfec955f8b0b7182ff5cd6feb7",
+          608
+        ],
+        [
+          "_cloudflare/manifest.json",
+          "49b4e5445c3a62cf129e2b2ffee00512f63825f9950549c779efb5a7606c79ed",
+          321000
+        ]
+      ],
+      "fileIndexColumns": [
+        "originalPath",
+        "sha256",
+        "bytes"
+      ],
+      "memberRule": "objects/<sha256 first 2>/<sha256>",
+      "manifestSha256": "66d3a488a69f9ae217f31d07b5be90755fc4dc2ad2a1c19d59d0d0d5781189aa",
+      "originalFileCount": 21,
+      "originalBytes": 1559596,
+      "uniqueObjects": 20,
+      "uniqueObjectBytes": 1559414,
+      "everyObjectReadBackAndSha256Verified": true,
+      "scope": {
+        "securityAudit": true,
+        "redactedScans": true,
+        "testsAndPermissionFailureHistory": true,
+        "liveVerification": true,
+        "stageManifestRetained": true
+      }
+    },
+    "retainedScreenshot": {
+      "path": ".review-evidence/security-audit-20261028/live-home.png",
+      "bytes": 208333,
+      "sha256": "52cd9e71b759657b0eac8c135e96064046e4ad18b9e3563247d46cf56f5e381b"
+    },
+    "currentScreenshotStorage": {
+      "storage": "archive-only",
+      "originalPath": ".review-evidence/security-audit-20261028/live-home.png",
+      "archive": ".review-evidence/security-audit-20261028.zip",
+      "member": "objects/52/52cd9e71b759657b0eac8c135e96064046e4ad18b9e3563247d46cf56f5e381b",
+      "bytes": 208333,
+      "sha256": "52cd9e71b759657b0eac8c135e96064046e4ad18b9e3563247d46cf56f5e381b",
+      "retainedScreenshotReceiptIsHistorical": true
+    }
+  },
+  "cleanup": {
+    "stageRemovedAfterSuccessfulPublication": true,
+    "stagedBytesReclaimed": 1065472030,
+    "archivedLooseFilesRemoved": [
+      ".cache/security-audit-20261028-dist.json",
+      ".cache/security-audit-20261028-live-http.json",
+      ".cache/security-audit-20261028-motionlab.json",
+      ".cache/security-audit-20261028-npm-after.json",
+      ".cache/security-audit-20261028-npm.json",
+      ".cache/security-audit-20261028-root.json",
+      ".cache/security-audit-20261028-scripts.json",
+      ".cache/security-audit-20261028-skills.json",
+      ".cache/security-audit-20261028-tests-final.txt",
+      ".cache/security-audit-20261028-tests-links.txt",
+      ".cache/security-audit-20261028-tests-network.txt",
+      ".cache/security-audit-20261028-tests.txt",
+      ".cache/security-audit-20261028-worker.json",
+      ".cache/finalize_site_20261028.py",
+      ".cache/write_security_record_20261028.py",
+      ".cache/live_release_check_20261028.py",
+      ".cache/finalize_security_release_20261028.py",
+      ".review-evidence/security-audit-20261028/live-library.png",
+      ".review-evidence/security-audit-20261028/live-ui.json"
+    ],
+    "emptyTemporaryDirectoryRemoved": true,
+    "catalogRebuildInputsOriginalNoticesAndPreviousBackupsPreserved": true
+  },
+  "followUpCleanup": {
+    "cleanedAt": "2026-10-28T07:32:36.213327+00:00",
+    "scope": "Post security-audit/final-QA loose duplicate images, bytecode and empty working directories",
+    "removedFiles": 13,
+    "removedLooseBytes": 759721,
+    "archivedInlineEvidence": [
+      {
+        "path": ".cache/reference-live-review-20261023/live-bounshy-playing-20261025.png",
+        "bytes": 40419,
+        "sha256": "7772c97671fd19d534d3e3d6f744f72fcbeb1b6d67748bc63611d8f3238d224d",
+        "archive": ".review-evidence/non-takayu-review-20261023.zip",
+        "member": "objects/77/7772c97671fd19d534d3e3d6f744f72fcbeb1b6d67748bc63611d8f3238d224d",
+        "archivedObjectReadBackVerified": true
+      },
+      {
+        "path": ".cache/reference-live-review-20261023/live-home-20261025.png",
+        "bytes": 208792,
+        "sha256": "84071a55b6bc90c675ef9eea6bd11eb37830d64e45b64d47279bc90efa85258a",
+        "archive": ".review-evidence/non-takayu-review-20261023.zip",
+        "member": "objects/84/84071a55b6bc90c675ef9eea6bd11eb37830d64e45b64d47279bc90efa85258a",
+        "archivedObjectReadBackVerified": true
+      },
+      {
+        "path": ".cache/reference-live-review-20261023/live-home-full-20261025.png",
+        "bytes": 195230,
+        "sha256": "c55d50142edae465f7e10ff475f574dde793b27188f125ecd65ca5e96af1eb00",
+        "archive": ".review-evidence/non-takayu-review-20261023.zip",
+        "member": "objects/c5/c55d50142edae465f7e10ff475f574dde793b27188f125ecd65ca5e96af1eb00",
+        "archivedObjectReadBackVerified": true
+      },
+      {
+        "path": ".cache/reference-live-review-20261023/live-mat-paused-20261025.png",
+        "bytes": 45551,
+        "sha256": "05a2fdbe74cb259b3918052b0d8ad880b7308cfed2e0e3a719c29340d900f376",
+        "archive": ".review-evidence/non-takayu-review-20261023.zip",
+        "member": "objects/05/05a2fdbe74cb259b3918052b0d8ad880b7308cfed2e0e3a719c29340d900f376",
+        "archivedObjectReadBackVerified": true
+      },
+      {
+        "path": ".review-evidence/security-audit-20261028/live-home.png",
+        "bytes": 208333,
+        "sha256": "52cd9e71b759657b0eac8c135e96064046e4ad18b9e3563247d46cf56f5e381b",
+        "archive": ".review-evidence/security-audit-20261028.zip",
+        "member": "objects/52/52cd9e71b759657b0eac8c135e96064046e4ad18b9e3563247d46cf56f5e381b",
+        "archivedObjectReadBackVerified": true
+      }
+    ],
+    "discardedRegenerableBytecode": [
+      {
+        "path": "motionlab/__pycache__/analysis_schema.cpython-314.pyc",
+        "bytes": 1317,
+        "sha256": "957ee936533dc1fbe16dd63a27b81ecf8e4a6ad1692ad2197b3e37bb7c68c1c8"
+      },
+      {
+        "path": "motionlab/__pycache__/catalog.cpython-314.pyc",
+        "bytes": 13418,
+        "sha256": "2684684a57387c5ee5ad08e615a79b76d988e7c35024d2f649b7c6a96fb9a827"
+      },
+      {
+        "path": "motionlab/__pycache__/mcp.cpython-314.pyc",
+        "bytes": 11140,
+        "sha256": "85425e525d48a7ca22ee548b145b77347ce51e96f12ab3c25fc8a78cfaa4687f"
+      },
+      {
+        "path": "motionlab/__pycache__/payload_codec.cpython-314.pyc",
+        "bytes": 4753,
+        "sha256": "4f44c25f644bb517658dd555510818177f0dc548a7ef451b61659a7eb1f6d35e"
+      },
+      {
+        "path": "motionlab/__pycache__/server.cpython-314.pyc",
+        "bytes": 14542,
+        "sha256": "7285ae90c40d4c327bbf2bea8a41ec744c5914cc7e1eb40480dddfae1f43e1e1"
+      },
+      {
+        "path": "motionlab/__pycache__/validation.cpython-314.pyc",
+        "bytes": 4451,
+        "sha256": "af74231887d597bc20ffa12ffb09761f4afd86223c5666876702b9775c17f2ca"
+      },
+      {
+        "path": "motionlab/__pycache__/__init__.cpython-314.pyc",
+        "bytes": 280,
+        "sha256": "5eb8077d160b1d8a9331c2738de53a7734f0382cd9f9f3f505b6811f9e96055b"
+      },
+      {
+        "path": "motionlab/__pycache__/__main__.cpython-314.pyc",
+        "bytes": 11495,
+        "sha256": "83d14b445e48901bcc786991f8bc53161c7278b1790fa0da07ba481427c7d8e3"
+      }
+    ],
+    "emptyDirectoriesRemoved": [
+      ".review-evidence/source-refresh-preview-review-20261027/baseline-root/data",
+      "data/upstream/expansion12-materials/__pycache__",
+      ".review-evidence/source-refresh-preview-review-20261027/baseline-root",
+      ".review-evidence/source-refresh-preview-review-20261027/d1-delta",
+      ".cache/reference-live-review-20261023",
+      ".wrangler/tmp",
+      ".review-evidence/security-audit-20261028",
+      ".review-evidence/source-refresh-preview-review-20261027",
+      "motionlab/__pycache__",
+      ".cache",
+      ".wrangler"
+    ],
+    "archivesVerifiedAndPreserved": [
+      {
+        "path": ".review-evidence/non-takayu-review-20261023.zip",
+        "bytes": 119636269,
+        "sha256": "01d9c9abcdd4b88a99a43b21dc8f0289b771bcf4ecd9ed97dd211456ba5247e2"
+      },
+      {
+        "path": ".review-evidence/security-audit-20261028.zip",
+        "bytes": 338670,
+        "sha256": "2cec30de70d9f2f533d920fd16760947f6b2c71d8cdb6c9a7d6af1859cc4409a"
+      }
+    ],
+    "documents": {
+      "removed": [],
+      "preserved": [
+        "docs/asset-analysis.md",
+        "docs/collection.md",
+        "docs/interfaces.md",
+        "docs/recipes.md",
+        "docs/security-audit-20261028.md"
+      ],
+      "reason": "All remaining documents are operational guidance, rebuild/expansion instructions or audit evidence. No obsolete planning document remained."
+    },
+    "protectedFilesChecked": 93,
+    "protectedFingerprintSha256": "283a4d444c9e7908fa624a3ba96534a0ea7e8b0bad810e87407a593e0c45985d",
+    "catalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+    "catalogAndSQLiteByteIdentical": true,
+    "rebuildExpansionAndRegressionSourcesByteIdentical": true,
+    "existingEvidenceIndexByteIdentical": true,
+    "newArchiveCreated": false,
+    "networkRequests": 0,
+    "motionExecutions": 0,
+    "githubPushPerformed": false,
+    "cloudflareDeploymentPerformed": false,
+    "verification": {
+      "cliStatsAfterCacheRemoval": {
+        "passed": true,
+        "total": 13418,
+        "motion": 4106,
+        "design": 8446,
+        "references": 866
+      },
+      "cleanupReferencesValid": true,
+      "cacheDirectoriesAbsent": true,
+      "gitDiffCheckPassed": true,
+      "fullRebuildNotNeeded": "Only regenerable caches/archived loose copies removed; runtime and rebuild source fingerprints unchanged."
+    }
+  }
+}

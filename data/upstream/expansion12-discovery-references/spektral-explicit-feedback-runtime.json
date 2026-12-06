@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "researchId": "MSR-20261011-109",
+  "checkedAt": "2026-10-11",
+  "sourceUrl": "https://github.com/kaltwrk/spektral",
+  "primaryEvidenceUrls": [
+    "https://github.com/kaltwrk/spektral",
+    "https://github.com/motion-core/motion-gpu",
+    "https://www.motion-gpu.dev/",
+    "https://github.com/motion-core/motion-gpu/blob/master/LICENSE",
+    "https://github.com/kaltwrk/spektral/blob/master/LICENSE"
+  ],
+  "documentAccess": {
+    "researchId": "MSR-20261011-109",
+    "url": "https://github.com/motion-core/motion-gpu",
+    "checkedAt": "2026-10-11",
+    "status": 200,
+    "finalUrl": "https://github.com/kaltwrk/spektral",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 316039,
+    "title": "GitHub - kaltwrk/spektral: Minimalist framework for modern WebGPU visuals. · GitHub",
+    "textCharacters": 5654,
+    "documentSha256": "0244461c43a69eb985cd65754dacd63f4d70b4a48ea0468da41ee99dc5362ed5",
+    "sourceSignals": [
+      "LICENSE",
+      "License",
+      "MIT",
+      "license",
+      "shader"
+    ]
+  },
+  "licenseEvidence": {
+    "researchId": "MSR-20261011-109",
+    "repository": "motion-core/motion-gpu",
+    "canonicalFullName": "kaltwrk/spektral",
+    "defaultBranch": "master",
+    "licenseSPDX": "MIT",
+    "licenseUrl": "https://github.com/kaltwrk/spektral/blob/master/LICENSE",
+    "licenseBlobSha": "7a222ac0aa173489118754ff766772ac07fb6647",
+    "licenseFullCharacters": 1081
+  },
+  "independentlyWrittenFacts": [
+    "공통 WGSL 코어 위에서 render·feedback·compute 패스와 frame scheduling을 명시적으로 제어하고 React·Vue·Svelte 어댑터로 공유하는 실행 도구입니다.",
+    "A focused WGSL runtime exposes render, feedback, compute and frame scheduling through a shared core with React, Vue and Svelte adapters.",
+    "기존 scene graph/프레임 컴포지터와 달리 fullscreen WGSL 및 명시적 pass/scheduler 계약을 중심으로 문서화한 도구입니다. visual effect 공급량은 0이며 이전 Motion GPU와 Spektral은 같은 계보 하나로 합칩니다."
+  ],
+  "rightsBasis": "Motion Lab stores only independently written factual annotations, a source URL and independently authored CC0 diagram; no source HTML, screenshots, logos, media, fonts, model files, datasets or third-party implementation is redistributed. The diagram is not a substitute licensed copy of the referenced work. Actual repository code license confirmed: MIT; no code is copied under this reference record.",
+  "existingMechanismsCompared": [
+    "ref-kansei",
+    "ref-gitframes",
+    "ref-swissgl"
+  ],
+  "distinctCompositionKO": "기존 scene graph/프레임 컴포지터와 달리 fullscreen WGSL 및 명시적 pass/scheduler 계약을 중심으로 문서화한 도구입니다. visual effect 공급량은 0이며 이전 Motion GPU와 Spektral은 같은 계보 하나로 합칩니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. No primary document content or source media retained."
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/folder-gallery",
+  "primaryEvidenceUrls": [
+    "https://experiments.thisiswhitespace.com/",
+    "https://experiments.thisiswhitespace.com/folder-gallery"
+  ],
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/folder-gallery",
+    "finalUrl": "https://experiments.thisiswhitespace.com/folder-gallery",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 16347,
+    "documentSha256": "2137bfb486195a00faf1c7c5dc8360881f8fa53092f8cb07ce35af320002e188",
+    "title": "Folder Gallery — Zsolt Kacso",
+    "descriptionObserved": true,
+    "sourceDescriptionSha256": "500420882c6a06fdb5b263e66010a8872bab3ba5425839069ee212d032ec7a34"
+  },
+  "reviewMethod": {
+    "basis": "author-reported-page-metadata",
+    "visualInteractionIndependentlyObserved": false,
+    "notes": "Official index and individual-page descriptive metadata were reviewed. Live output was not independently validated for this record. No GPU implementation, physics technique or browser support is inferred."
+  },
+  "independentlyWrittenFacts": [
+    "제작자 공개 설명에 따르면, 폴더를 클릭하면 이미지 카드가 격자로 펼쳐지고 다시 클릭하면 원래 폴더로 돌아가는 가역 갤러리입니다.",
+    "According to the author's public description, clicking a folder expands image cards into a grid; a second click gathers them back."
+  ],
+  "rightsReview": {
+    "redistributionGrantVerified": false,
+    "decision": "reference-only",
+    "observation": "A public demo and author description do not grant permission to redistribute the implementation, images, fonts, models or media.",
+    "retained": "Own factual annotations and own CC0 SVG concept only. Original page HTML, images, media and JavaScript bundles are not retained."
+  },
+  "existingMechanismsCompared": [
+    "vector-line-md-folder"
+  ],
+  "distinctCompositionKO": "폴더 아이콘 선 애니메이션보다 컨테이너와 여러 이미지의 가역적인 격자 배치를 다룹니다."
+}

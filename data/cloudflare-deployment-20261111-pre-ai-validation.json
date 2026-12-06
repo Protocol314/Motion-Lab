@@ -1,0 +1,81 @@
+{
+  "version": 14,
+  "verifiedAt": "2026-11-10T20:50:51Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "42d407bc-3c5e-403b-baac-7ecaf5f4190e",
+    "sourceCommitBeforeDeployment": "b9411a210e874189a2df8af8356486756149f614",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseId": "b03fc744-d4f5-4dae-a5e1-925f2a6b96ea",
+    "databaseBytes": 79724544,
+    "databaseQuickCheck": "ok",
+    "databaseUpdateMode": "existing-database-unchanged-site-only",
+    "databaseSeedCatalogSha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1710,
+    "sqlSha256": "87f7a9d3967ac82971308d8f2eb2cce82bf1e478cea2db7bd5a95eabc2440490",
+    "stageManifestSha256": "a93b4e4ee8f09c0374353ac6bade9f1c15317ecf9b592676ac8883ce3fcca123"
+  },
+  "previousDeployment": {
+    "workerVersionId": "8bb6c1d3-c240-4536-9e06-f6161d4d47a8",
+    "sourceCommitBeforeDeployment": "f82b59df36ce34a4989a7ef7f0320b3c1dbfc07b",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261111-pre-api-access.json",
+    "fullRecordSha256": "c001c47536012c29d8f7f05e6d1ef4131dcdd6e6ee3fcdea09ed5ca6c647726f"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt"
+  },
+  "catalog": {
+    "total": 13494,
+    "motion": 4170,
+    "design": 8454,
+    "references": 870,
+    "storedAssets": 12624,
+    "aliases": 243,
+    "bytes": 147451495,
+    "sha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "updatedAt": "2026-11-11"
+  },
+  "verification": {
+    "statsTotal": 13494,
+    "identifiedUserAgentStatsStatus": 200,
+    "identifiedUserAgentSearch": "bounce: total 81, returned 2",
+    "identifiedUserAgentItem": "ztd-charts-candlestick: 200, original code and license",
+    "defaultPythonUserAgent": "403 error 1010 at Cloudflare workers.dev edge; custom domain deferred by user",
+    "cors": "Exact HTTPS origins chatgpt.com, chat.openai.com, claude.ai, gemini.google.com, aistudio.google.com returned matching Access-Control-Allow-Origin without credentials; an unlisted origin received no CORS permission. Requests simulated Origin headers, not individual providers own CSP or execution environments.",
+    "preflight": "Allowed GET/HEAD returned 204; Authorization preflight rejected",
+    "llmsRootRedirect": true,
+    "deployedSkillZipHelperMatchesSourceSha256": true,
+    "securityHeadersPresent": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-content-type-options",
+      "x-frame-options",
+      "referrer-policy"
+    ],
+    "privatePaths404": [
+      "/.env",
+      "/.git/config"
+    ],
+    "browser": "Repository opened and ZTD Charts Candlestick search returned one result.",
+    "tests": "Worker 25 checks; SKILL retrieval 14 tests (one Windows hardlink test skipped); Cloudflare staging 11 tests (two Windows symlink/hardlink tests skipped); repository UI passed.",
+    "securityReview": "Focused VSF medium-or-higher pattern scans for changed Worker, SKILL helper and frontend showed no findings. Full directory scan not repeated to limit PC load."
+  },
+  "reviewEvidence": "data/upstream/expansion12-ztd-charts/preview-review-20261111.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

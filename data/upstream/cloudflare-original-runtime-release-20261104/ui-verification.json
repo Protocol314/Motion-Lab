@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-11-03T18:34:50.273Z",
+  "main": true,
+  "library": true,
+  "libraryPaused": true,
+  "consoleWarningsAndErrors": 0,
+  "consoleLogEntries": [],
+  "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "workerVersionId": "dbae68e8-2769-4975-a354-9e2dab782aeb",
+  "performance": "low",
+  "defaultMotionPaused": true,
+  "mainToLibrary": true,
+  "libraryBrandToCanonicalMain": true,
+  "brandHref": "./index.html",
+  "originalProgramsExecutedByLiveQa": false,
+  "mainGraph": {
+    "motion": 4141,
+    "design": 8454,
+    "references": 866,
+    "total": 13461,
+    "percent": [
+      30.8,
+      62.8,
+      6.4
+    ]
+  },
+  "screenshots": [
+    {
+      "path": "data/upstream/cloudflare-original-runtime-release-20261104/ui-1.jpg",
+      "label": "main",
+      "sha256": "26f3fdca95b87b6d13fdc5576aa197206a083075db85cbce564fec2b820ec802",
+      "bytes": 185287
+    },
+    {
+      "path": "data/upstream/cloudflare-original-runtime-release-20261104/ui-2.jpg",
+      "label": "library",
+      "sha256": "ee6825aba0b82071d9b55f3705839bfaa769bbee7b179c7315688ff94fcad63d",
+      "bytes": 60736
+    },
+    {
+      "path": "data/upstream/cloudflare-original-runtime-release-20261104/ui-3.jpg",
+      "label": "fog-detail",
+      "sha256": "e1d1dfeee5f41e767b3eda32863d224aac679314df7d81ea079f42b59b6c5227",
+      "bytes": 62966
+    },
+    {
+      "path": "data/upstream/cloudflare-original-runtime-release-20261104/ui-4.jpg",
+      "label": "jpeg-detail",
+      "sha256": "c3d1e1b25ebd13e1bc1d93be4bb68b0091764218a83548612625bd84ec6f6607",
+      "bytes": 74257
+    }
+  ],
+  "initialNavigationIssue": {
+    "workerVersionId": "ad9c8d6a-a991-4fb8-b8e4-3023680382d2",
+    "path": "/dist/",
+    "status": 404,
+    "corrected": "Both brand links now target explicit ./index.html; final navigation passed."
+  },
+  "earlierDetailScreenshots": "Fog/JPEG detail screenshots were captured on the first new-data deployment; the final deployment changes only the2 brand links and preserves exactly the same catalog, D1 and preview bytes."
+}

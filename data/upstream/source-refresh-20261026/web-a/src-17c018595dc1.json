@@ -1,0 +1,35 @@
+{
+  "sourceId": "src-17c018595dc1",
+  "title": "Asquareportal",
+  "url": "https://www.asquareportal.com/",
+  "baselineOriginalRecords": 1,
+  "verifiedAt": "2026-10-26T11:19:20.052579+00:00",
+  "method": "sequential bounded HTTPS GET; source programs are never executed",
+  "status": "unchanged-verified",
+  "upstreamCodeExecuted": false,
+  "motionPlayback": false,
+  "httpStatus": 200,
+  "finalUrl": "https://www.asquareportal.com/",
+  "contentType": "text/html; charset=utf-8",
+  "etag": "\"8f86e8ad6add47e55d3f0dda07bdbe8a\"",
+  "lastModified": null,
+  "bytes": 225749,
+  "sha256": "411bb2930b074cf0d923b4cffaede80c2053f0c97cdf702eb048b1fa0b2a0f39",
+  "artifact": ".cache/source-refresh-20261026/web-a/raw/src-17c018595dc1.html",
+  "robotsPolicy": {
+    "url": "https://www.asquareportal.com/robots.txt",
+    "checkedAt": "2026-10-26T11:20:42.919711+00:00",
+    "httpStatus": 200,
+    "sha256": "017d5bc7bf00a5f182c2057f334df9b88d24bc4667d6f6af6bc4f2886ca0eb60",
+    "allowed": true,
+    "basis": "Robots policy for MotionLab-Upstream-Review/1.0",
+    "reviewTextSha256": "017d5bc7bf00a5f182c2057f334df9b88d24bc4667d6f6af6bc4f2886ca0eb60",
+    "artifact": ".cache/source-refresh-20261026/web-a/raw/robots-017d5bc7bf00a5f182c2057f334df9b88d24bc4667d6f6af6bc4f2886ca0eb60.txt"
+  },
+  "policyChronology": "Policy checked after initial page snapshot; no further page fetch for blocked sources",
+  "disposition": {
+    "scope": "the registered source document",
+    "decision": "The actual current registered document has an exact SHA256 match to the prior reviewed source document. This verifies that document, not every linked external or dynamically fetched asset in the platform.",
+    "newEligibleAssets": 0
+  }
+}

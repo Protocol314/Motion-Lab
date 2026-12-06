@@ -1,0 +1,1721 @@
+{
+  "version": 1,
+  "lane": "github_a",
+  "reviewedAt": "2026-11-03",
+  "assignedSources": 63,
+  "sourceChecksCompleted": 63,
+  "unresolvedChecks": 0,
+  "statusCounts": {
+    "unchanged-since-last-source-review": 52,
+    "changed-with-eligible-assets": 4,
+    "changed-no-new-eligible-asset": 7
+  },
+  "candidatesPrepared": 11,
+  "candidatePath": "data/upstream/source-refresh-20261103/github-a/accepted-candidates.json",
+  "verificationPath": "data/upstream/source-refresh-20261103/github-a/candidate-validation.json",
+  "resourceCaps": {
+    "maximumNetworkConcurrency": 2,
+    "sourceRuntimeExecutions": 0,
+    "motionScenesPlayed": 0
+  },
+  "sources": [
+    {
+      "index": 0,
+      "sourceId": "animate",
+      "url": "https://github.com/animate-css/animate.css",
+      "pins": [
+        "ab5fe9dae4fdb936eee698ce1850a263008f0a99"
+      ],
+      "originalRecords": 78,
+      "previous": {
+        "current": "3f8ab233dbbd9d2fe577528d2296382954be3d1a",
+        "defaultBranch": "main",
+        "status": "new-license-restricted-not-ingested",
+        "verdict": "The newer source uses Hippocratic 2.1, while retained 3.7.2 source is MIT. Do not copy the newly added v4 CSS or re-label it with the old MIT notice. Existing licensed source snapshots are preserved.",
+        "canonicalRepository": "animate-css/animate.css"
+      },
+      "request": "https://api.github.com/repos/animate-css/animate.css/commits?per_page=1",
+      "current": "3f8ab233dbbd9d2fe577528d2296382954be3d1a",
+      "tree": "33581590b5887ec915de6a54d647f41bc047991d",
+      "currentDate": "2024-03-02T10:57:25Z",
+      "headMessage": "Add a missing word in the custom build section of the documentation (#1681)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current head exactly matches the prior review. Previously excluded newer Hippocratic-licensed source remains excluded; old MIT snapshots retained.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 3,
+      "sourceId": "magic",
+      "url": "https://github.com/minimac/magic",
+      "pins": [
+        "f26d3c3beaf3017c90fb27ac6f67168fac26de06"
+      ],
+      "originalRecords": 65,
+      "previous": {
+        "current": "f26d3c3beaf3017c90fb27ac6f67168fac26de06",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "minimac/magic"
+      },
+      "request": "https://api.github.com/repos/minimac/magic/commits?per_page=1",
+      "current": "f26d3c3beaf3017c90fb27ac6f67168fac26de06",
+      "tree": "e2dd1d53b2cebbf9ab2795022076894787c675e2",
+      "currentDate": "2022-07-28T09:27:54Z",
+      "headMessage": "update version 1.4.8",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 5,
+      "sourceId": "three-dots",
+      "url": "https://github.com/nzbin/three-dots",
+      "pins": [
+        "d6d6f51af17e015ecadf21f76ce4af081a44b3de"
+      ],
+      "originalRecords": 32,
+      "previous": {
+        "current": "d6d6f51af17e015ecadf21f76ce4af081a44b3de",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "nzbin/three-dots"
+      },
+      "request": "https://api.github.com/repos/nzbin/three-dots/commits?per_page=1",
+      "current": "d6d6f51af17e015ecadf21f76ce4af081a44b3de",
+      "tree": "3f6f3b60f78509f56c6e414ed4e39c04524687f1",
+      "currentDate": "2023-10-23T01:20:05Z",
+      "headMessage": "Merge pull request #26 from krishnahimself/master",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 7,
+      "sourceId": "wicked",
+      "url": "https://github.com/kristofferandreasen/wickedcss",
+      "pins": [
+        "11397fa7a887bdf3a7f37b179229f7c635a2d850"
+      ],
+      "originalRecords": 24,
+      "previous": {
+        "current": "11397fa7a887bdf3a7f37b179229f7c635a2d850",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "kristofferandreasen/wickedcss"
+      },
+      "request": "https://api.github.com/repos/kristofferandreasen/wickedcss/commits?per_page=1",
+      "current": "11397fa7a887bdf3a7f37b179229f7c635a2d850",
+      "tree": "0ceca223f348a03e729763511ac4af8e23344dde",
+      "currentDate": "2018-02-11T15:24:59Z",
+      "headMessage": "Merge pull request #2 from josephlin55555/master",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 9,
+      "sourceId": "nice-colors",
+      "url": "https://github.com/jam3/nice-color-palettes",
+      "pins": [
+        "dd4118fb4b617f5647e1e5add907685e936e05ff"
+      ],
+      "originalRecords": 992,
+      "previous": {
+        "current": "dd4118fb4b617f5647e1e5add907685e936e05ff",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "Experience-Monks/nice-color-palettes"
+      },
+      "request": "https://api.github.com/repos/Experience-Monks/nice-color-palettes/commits?per_page=1",
+      "status": "unchanged-since-last-source-review",
+      "canonicalRepository": "Experience-Monks/nice-color-palettes",
+      "current": "dd4118fb4b617f5647e1e5add907685e936e05ff",
+      "tree": "65f528e8e5dd93cd659c80278bff4b6d06cd7330",
+      "currentDate": "2024-10-01T12:59:37Z",
+      "headMessage": "Merge pull request #7 from mattdesl/version",
+      "checkedAt": "2026-11-03",
+      "redirectResolution": "GitHub canonical repository URL returned by public 301 response and previous review",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 18,
+      "sourceId": "src-f8521657f427",
+      "url": "https://github.com/bowtiedswan/animejs-skills",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "cf2bed8d6654a6cfd02d3ff11b74ff3a7a7631e2",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "bowtiedswan/animejs-skills"
+      },
+      "request": "https://api.github.com/repos/bowtiedswan/animejs-skills/commits?per_page=1",
+      "current": "cf2bed8d6654a6cfd02d3ff11b74ff3a7a7631e2",
+      "tree": "e1fd24b0c9091d38c4b73bb57df0f670f9b87a25",
+      "currentDate": "2026-01-26T21:11:09Z",
+      "headMessage": "Add curl installation option with install.sh script",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 24,
+      "sourceId": "src-7aaa6fccc225",
+      "url": "https://github.com/wag-me/fluid",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "de04c7c8713e34549e96014ed9f79fac965c9a01",
+        "defaultBranch": "master",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "wag-me/fluid"
+      },
+      "request": "https://api.github.com/repos/wag-me/fluid/commits?per_page=1",
+      "current": "de04c7c8713e34549e96014ed9f79fac965c9a01",
+      "tree": "6d86af8a9ce745d73d1c325cc6c8d8ada36ae84a",
+      "currentDate": "2026-06-25T12:15:22Z",
+      "headMessage": "fluid-vibe (Phase 1): browser semantic vibe→params matcher — scaffold + verified",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 27,
+      "sourceId": "src-e6be508a31a8",
+      "url": "https://github.com/paradigms-of-intelligence/swissgl",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "489dfcf437702d6e2446f3e36beadecb34cc81ca",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "paradigms-of-intelligence/swissgl"
+      },
+      "request": "https://api.github.com/repos/paradigms-of-intelligence/swissgl/commits?per_page=1",
+      "current": "489dfcf437702d6e2446f3e36beadecb34cc81ca",
+      "tree": "3432d4d4117df99ca8f76a266fddff4b20432af9",
+      "currentDate": "2026-03-09T13:54:30Z",
+      "headMessage": "Create CNAME",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 29,
+      "sourceId": "src-0c797f82b9c7",
+      "url": "https://github.com/jannchie/shader-gradient",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "afed55d8477576376e58fbebd9cf340874f591cc",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "jannchie/shader-gradient"
+      },
+      "request": "https://api.github.com/repos/jannchie/shader-gradient/commits?per_page=1",
+      "current": "afed55d8477576376e58fbebd9cf340874f591cc",
+      "tree": "4eb032983a4f62f34a325a04b6e15d4fb2c9a66b",
+      "currentDate": "2026-06-21T13:22:35Z",
+      "headMessage": "build(release): add repository field required for npm provenance",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 31,
+      "sourceId": "src-f32c099d8b55",
+      "url": "https://github.com/ravenrepo/nebulla-particle-library",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "4ba5a299858a609e476bec29e20342cb92391411",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "ravenrepo/nebulla-particle-library"
+      },
+      "request": "https://api.github.com/repos/ravenrepo/nebulla-particle-library/commits?per_page=1",
+      "current": "4ba5a299858a609e476bec29e20342cb92391411",
+      "tree": "3ddf89feec5f9bcce55b51d7cbea579a3721692e",
+      "currentDate": "2025-11-06T05:45:46Z",
+      "headMessage": "Add curl noise animation to particle system",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 33,
+      "sourceId": "src-d7eb8beaa679",
+      "url": "https://github.com/klaudioz/gradients",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "6627ed703df2fc114776a9aa62fedb6f46fa6a85",
+        "defaultBranch": "master",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "klaudioz/gradients"
+      },
+      "request": "https://api.github.com/repos/klaudioz/gradients/commits?per_page=1",
+      "current": "6627ed703df2fc114776a9aa62fedb6f46fa6a85",
+      "tree": "f521ded74f4a6ac9ece6cf8ef8d58832c1b37eeb",
+      "currentDate": "2025-08-13T12:57:16Z",
+      "headMessage": "fix(webgl): preserve drawing buffer",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 35,
+      "sourceId": "src-fb25eae98d47",
+      "url": "https://github.com/zoxilsi/studio",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "9edfe874460681172c57a54c23995012569d5e07",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "zoxilsi/studio"
+      },
+      "request": "https://api.github.com/repos/zoxilsi/studio/commits?per_page=1",
+      "current": "9edfe874460681172c57a54c23995012569d5e07",
+      "tree": "cda69413357ee5108f751b09b283fb055b80a8d9",
+      "currentDate": "2026-09-19T20:01:52Z",
+      "headMessage": "Merge pull request #32 from zoxilsi/dependabot/npm_and_yarn/next-16.3.5",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 37,
+      "sourceId": "src-a64b8c4bc55b",
+      "url": "https://github.com/inthepond/prompt-vfx",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "3413582eefa32e853a92d4e5633f5a6373694bf9",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "inthepond/prompt-vfx"
+      },
+      "request": "https://api.github.com/repos/inthepond/prompt-vfx/commits?per_page=1",
+      "current": "3413582eefa32e853a92d4e5633f5a6373694bf9",
+      "tree": "c4cf905987fdfcf983e4fa44cc3bff47c5f780c5",
+      "currentDate": "2026-05-29T02:01:55Z",
+      "headMessage": "Banner: remove tag background fill (outline-only chips)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 39,
+      "sourceId": "src-0f9bdcbd9bb9",
+      "url": "https://github.com/dragoon0x/typo",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "143626dd5266da00b0e6c8a6889819dc923ba33d",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "dragoon0x/typo"
+      },
+      "request": "https://api.github.com/repos/dragoon0x/typo/commits?per_page=1",
+      "current": "143626dd5266da00b0e6c8a6889819dc923ba33d",
+      "tree": "df4f93a54c232c1511ed1c3b2beda58f2e6dcbde",
+      "currentDate": "2026-03-14T19:26:02Z",
+      "headMessage": "1.0.1",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 45,
+      "sourceId": "src-ec0c1ea67830",
+      "url": "https://github.com/lennystepn-hue/textalive",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "92bf06c46d01f1b9845dbfe88f6097ea0a50ff0a",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "lennystepn-hue/textalive"
+      },
+      "request": "https://api.github.com/repos/lennystepn-hue/textalive/commits?per_page=1",
+      "current": "92bf06c46d01f1b9845dbfe88f6097ea0a50ff0a",
+      "tree": "9446e0612b3d6f1e626ba60288d00b3773770749",
+      "currentDate": "2026-04-02T22:14:49Z",
+      "headMessage": "docs: set TextAlive README as main, preserve Pretext docs",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 65,
+      "sourceId": "src-94c1949d3891",
+      "url": "https://github.com/vfitter/framewave",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "4011188ffe3598bbf6c95d2f28eadcd0e56b9534",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "vfitter/framewave"
+      },
+      "request": "https://api.github.com/repos/vfitter/framewave/commits?per_page=1",
+      "current": "4011188ffe3598bbf6c95d2f28eadcd0e56b9534",
+      "tree": "ce52758d1da5e592be12b759774a955668d2ce3a",
+      "currentDate": "2026-09-22T09:08:32Z",
+      "headMessage": "docs: add Framewave social preview assets",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 67,
+      "sourceId": "src-942cb7fff48d",
+      "url": "https://github.com/live2d/cubismwebframework",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "d4da0aa07e47d2c1e4f5fa7ea6047861ea5e5d0b",
+        "defaultBranch": "develop",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "live2d/cubismwebframework"
+      },
+      "request": "https://api.github.com/repos/live2d/cubismwebframework/commits?per_page=1",
+      "current": "d4da0aa07e47d2c1e4f5fa7ea6047861ea5e5d0b",
+      "tree": "064d2d04d466f5d1ad1ab5f26caa98924e941d9c",
+      "currentDate": "2026-04-02T02:12:40Z",
+      "headMessage": "Update to Cubism 5 SDK for Web R5",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 69,
+      "sourceId": "src-c148902ea865",
+      "url": "https://github.com/heyxianggao/motion-anything",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "b016900d9ee92fc2d3e4dc520359cc8999d2ed4e",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "heyxianggao/motion-anything"
+      },
+      "request": "https://api.github.com/repos/heyxianggao/motion-anything/commits?per_page=1",
+      "current": "b016900d9ee92fc2d3e4dc520359cc8999d2ed4e",
+      "tree": "96e1e7aa34233e9e8864f0214f9a9c028d715312",
+      "currentDate": "2026-07-07T06:45:45Z",
+      "headMessage": "chore: point repo URLs at nexu-io after org transfer",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 71,
+      "sourceId": "src-0071fcbb22ac",
+      "url": "https://github.com/torifo/animation-blob-morph",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "7097b3f6c3bca5224f4001dd07ecbd6bd6d167c7",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "torifo/animation-blob-morph"
+      },
+      "request": "https://api.github.com/repos/torifo/animation-blob-morph/commits?per_page=1",
+      "current": "7097b3f6c3bca5224f4001dd07ecbd6bd6d167c7",
+      "tree": "0af92dbcc672c1bf4a503ea7c1e36a68e8d44cee",
+      "currentDate": "2026-08-19T03:27:18Z",
+      "headMessage": "docs(preview): add demo preview GIF",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 73,
+      "sourceId": "src-82d530e7dc39",
+      "url": "https://github.com/siroko/kansei",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "b1dc81d43778778f3c3414ba0826145931d00148",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "siroko/kansei"
+      },
+      "request": "https://api.github.com/repos/siroko/kansei/commits?per_page=1",
+      "current": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+      "tree": "68456138dba925e6c1fd73919fd3d1dbaea8e638",
+      "currentDate": "2026-10-26T23:24:13Z",
+      "headMessage": "Merge pull request #250 from Siroko/fm/kansei-publish-main-4",
+      "status": "changed-with-eligible-assets",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [
+        "refresh-20261103-kansei-distance-fog",
+        "refresh-20261103-kansei-screen-space-glass",
+        "refresh-20261103-kansei-particle-sdf-flow"
+      ],
+      "verdict": "New source mechanisms: distance-reconstructed fog, sphere-proxy screen-space glass, and curl-noise/SDF particle simulation; independent bounded mechanism diagrams; no original runtime executed.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 116,
+      "sourceId": "src-ed7a43cfed04",
+      "url": "https://github.com/oframe/ogl",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
+        "defaultBranch": "master",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "oframe/ogl"
+      },
+      "request": "https://api.github.com/repos/oframe/ogl/commits?per_page=1",
+      "current": "385ce65c352c70734a36dc98c787fdd1d30ddb3b",
+      "tree": "d1cf3919bbff2919c338454320e7c7ff42a4f093",
+      "currentDate": "2025-04-13T07:51:49Z",
+      "headMessage": "chore: stencil types (#246)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 126,
+      "sourceId": "src-555784dbd4fe",
+      "url": "https://github.com/yael-vinker/live_sketch",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "f45492110d57272b8b756d0411e22fa67782362f",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "yael-vinker/live_sketch"
+      },
+      "request": "https://api.github.com/repos/yael-vinker/live_sketch/commits?per_page=1",
+      "current": "f45492110d57272b8b756d0411e22fa67782362f",
+      "tree": "659a6017eb3580bb924f817ad8e565f9df99c08f",
+      "currentDate": "2023-12-08T11:27:53Z",
+      "headMessage": "Code release",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 129,
+      "sourceId": "src-fd50ab56ab50",
+      "url": "https://github.com/useanimations/react-useanimations",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "035f164df779da512f06f1de4b0b59f7bf5624ba",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "useanimations/react-useanimations"
+      },
+      "request": "https://api.github.com/repos/useanimations/react-useanimations/commits?per_page=1",
+      "current": "f7af6f53f6f1a97486ad95756b281a34e9f7c670",
+      "tree": "61ce80abf24b1fd9845d0a51229eff2d8d5607e8",
+      "currentDate": "2026-10-30T17:43:07Z",
+      "headMessage": "deps: vite-plus 1.4.0, astro 7.4.2 and toolchain refresh (#120)",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Only toolchain/dependency and website locale updates; no new effect source.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 134,
+      "sourceId": "src-b85b08e42991",
+      "url": "https://github.com/alexandre01/deepsvg",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "1c14fc3788d861cbfeba69e09b9cab6acd432361",
+        "defaultBranch": "master",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "alexandre01/deepsvg"
+      },
+      "request": "https://api.github.com/repos/alexandre01/deepsvg/commits?per_page=1",
+      "current": "1c14fc3788d861cbfeba69e09b9cab6acd432361",
+      "tree": "94a5eb3302d97230f891b47e7b77e96614caf7c9",
+      "currentDate": "2026-09-04T13:21:23Z",
+      "headMessage": "Update README.md",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 136,
+      "sourceId": "src-8936db44ce3d",
+      "url": "https://github.com/halfof8/patterngen-oss",
+      "pins": [],
+      "originalRecords": 1,
+      "previous": {
+        "current": "71a359096ebbb736734ab7da85da0b6857666a57",
+        "defaultBranch": "main",
+        "status": "reviewed-reference-head-predates-last-runtime-review",
+        "verdict": "The current default HEAD commit predates the completed 2026-10-23 original-reference review. No newer default-branch commit is identified since that review; retain the existing reference rather than expanding old uncollected framework examples.",
+        "canonicalRepository": "halfof8/patterngen-oss"
+      },
+      "request": "https://api.github.com/repos/halfof8/patterngen-oss/commits?per_page=1",
+      "current": "71a359096ebbb736734ab7da85da0b6857666a57",
+      "tree": "7d90c9bab0fd021cf856de475e947794fef34f2b",
+      "currentDate": "2026-06-22T05:37:41Z",
+      "headMessage": "Add YouTube walkthrough link and thumbnail to README.",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 184,
+      "sourceId": "src-57c26846a0e3",
+      "url": "https://github.com/connoratherton/loaders.css",
+      "pins": [
+        "dee8aabed3adbfb121b931a42e3ebc233fafdd68"
+      ],
+      "originalRecords": 29,
+      "previous": {
+        "current": "dee8aabed3adbfb121b931a42e3ebc233fafdd68",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "connoratherton/loaders.css"
+      },
+      "request": "https://api.github.com/repos/connoratherton/loaders.css/commits?per_page=1",
+      "current": "dee8aabed3adbfb121b931a42e3ebc233fafdd68",
+      "tree": "691851d7662ebb507ef6eae58f558d3166a1b467",
+      "currentDate": "2018-06-13T22:36:18Z",
+      "headMessage": "Merge pull request #86 from jonjaques/patch-1",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 186,
+      "sourceId": "src-bf7df0f08d66",
+      "url": "https://github.com/samherbert/svg-loaders",
+      "pins": [
+        "561eacac2f46e2b02e48df547324dcea94a6a1c5"
+      ],
+      "originalRecords": 12,
+      "previous": {
+        "current": "561eacac2f46e2b02e48df547324dcea94a6a1c5",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "samherbert/svg-loaders"
+      },
+      "request": "https://api.github.com/repos/samherbert/svg-loaders/commits?per_page=1",
+      "current": "561eacac2f46e2b02e48df547324dcea94a6a1c5",
+      "tree": "ea9a02d4135a4126c0347388a033bf86b9dc6fa7",
+      "currentDate": "2025-01-02T15:41:35Z",
+      "headMessage": "Merge pull request #28 from obeattie/patch-1",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 188,
+      "sourceId": "src-c3d90e583057",
+      "url": "https://github.com/magicuidesign/magicui",
+      "pins": [
+        "cdb348cb4c72a9b54b554d8617801e479fbc8714"
+      ],
+      "originalRecords": 6,
+      "previous": {
+        "current": "efe76fc5755eca1142dd4f74c1d6f0ace2887e3c",
+        "defaultBranch": "main",
+        "status": "changed-no-new-eligible-asset",
+        "verdict": "All 25 compared paths were reviewed: no additions. Existing Ripple Button gets independent timeout/key cleanup and Cool Mode a small maintenance fix; removals are helpers/docs. No new visual component was added.",
+        "canonicalRepository": "magicuidesign/magicui"
+      },
+      "request": "https://api.github.com/repos/magicuidesign/magicui/commits?per_page=1",
+      "current": "43c0915a4e319e1eb037c55f7714f488c9ad238d",
+      "tree": "96b3d34978ab36ecf5df2e0d32c5ed37b18ec66b",
+      "currentDate": "2026-11-02T23:14:17Z",
+      "headMessage": "feat(dither-field): add DitherField, a WebGL2 Bayer-dither background (#1038)",
+      "status": "changed-with-eligible-assets",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [
+        "refresh-20261103-magicui-dither-field"
+      ],
+      "verdict": "New DitherField module: two-pass mip-bloomed light field, 8x8 ordered threshold and pointer glow. Five patterns/color ramps are one module, not separate assets.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 190,
+      "sourceId": "src-1c579996149b",
+      "url": "https://github.com/yesiamrocks/cssanimation",
+      "pins": [
+        "3d71c839b1728fb4e0f1e394e60f1eb0d4f16e3d"
+      ],
+      "originalRecords": 499,
+      "previous": {
+        "current": "3d71c839b1728fb4e0f1e394e60f1eb0d4f16e3d",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "yesiamrocks/cssanimation"
+      },
+      "request": "https://api.github.com/repos/yesiamrocks/cssanimation/commits?per_page=1",
+      "current": "3d71c839b1728fb4e0f1e394e60f1eb0d4f16e3d",
+      "tree": "7e1461fee624cfcbf6dbbb7cdb850c4004e195ac",
+      "currentDate": "2025-08-07T12:01:01Z",
+      "headMessage": "docs(contributing): rewrite CONTRIBUTING.md with improved tone, structure, and clarity",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 192,
+      "sourceId": "src-45f2c4b3d125",
+      "url": "https://github.com/salkomdesignstudio/sds-motion-forge",
+      "pins": [
+        "e10005175c50a9b2a6bc757539b6fd9e30e8e53a"
+      ],
+      "originalRecords": 597,
+      "previous": {
+        "current": "e10005175c50a9b2a6bc757539b6fd9e30e8e53a",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "salkomdesignstudio/sds-motion-forge"
+      },
+      "request": "https://api.github.com/repos/salkomdesignstudio/sds-motion-forge/commits?per_page=1",
+      "current": "f167da90994de0fc2972e441ed99545510397792",
+      "tree": "9f12f9622624a200fa69eb5c73d71c89c9e85bea",
+      "currentDate": "2026-10-31T20:48:19Z",
+      "headMessage": "docs: add Google Search Console verification (HTML tag + file)",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Changed docs, generated IDE dictionaries, examples and vendored documentation dependencies. Core SVG/effect payload unchanged; no new effect families.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 194,
+      "sourceId": "src-e48fa6b451c0",
+      "url": "https://github.com/timcdlucas/palettetown",
+      "pins": [
+        "4f772f78578d2ae9167ab76024b7ec8886d4567e"
+      ],
+      "originalRecords": 388,
+      "previous": {
+        "current": "4f772f78578d2ae9167ab76024b7ec8886d4567e",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "timcdlucas/palettetown"
+      },
+      "request": "https://api.github.com/repos/timcdlucas/palettetown/commits?per_page=1",
+      "current": "4f772f78578d2ae9167ab76024b7ec8886d4567e",
+      "tree": "4af685718ce2c5f45a9b82e2f0e6527c17c97f5c",
+      "currentDate": "2017-09-08T10:33:02Z",
+      "headMessage": "More messing making sure team is properly in.",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 196,
+      "sourceId": "src-fa1419be7808",
+      "url": "https://github.com/tylerlittlefield/lisa",
+      "pins": [
+        "91f7f3f59ff60a89a161a9f8ff5be0804e7dd137"
+      ],
+      "originalRecords": 128,
+      "previous": {
+        "current": "91f7f3f59ff60a89a161a9f8ff5be0804e7dd137",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "tylerlittlefield/lisa"
+      },
+      "request": "https://api.github.com/repos/tylerlittlefield/lisa/commits?per_page=1",
+      "current": "91f7f3f59ff60a89a161a9f8ff5be0804e7dd137",
+      "tree": "04b7bcabc828a8dadaaad9f939f1a4646808a87a",
+      "currentDate": "2020-09-20T05:41:06Z",
+      "headMessage": "update email",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 198,
+      "sourceId": "src-ec342b12e033",
+      "url": "https://github.com/blakermills/metbrewer",
+      "pins": [
+        "58839e5ac7c7d604c8704581f7b201a29986b814"
+      ],
+      "originalRecords": 56,
+      "previous": {
+        "current": "58839e5ac7c7d604c8704581f7b201a29986b814",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "blakermills/metbrewer"
+      },
+      "request": "https://api.github.com/repos/blakermills/metbrewer/commits?per_page=1",
+      "current": "58839e5ac7c7d604c8704581f7b201a29986b814",
+      "tree": "7120a42e0894bb79aa02c4d061a9a2a9785a0f12",
+      "currentDate": "2025-01-03T16:52:43Z",
+      "headMessage": "Merge pull request #31 from yutarohtanaka/patch-1",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 200,
+      "sourceId": "src-b9fae5ecfafc",
+      "url": "https://github.com/laurenoconnelllab/poisonfrogs",
+      "pins": [
+        "ba61837060eb9addc82950a97c6a0739d788d9d5"
+      ],
+      "originalRecords": 41,
+      "previous": {
+        "current": "ba61837060eb9addc82950a97c6a0739d788d9d5",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "laurenoconnelllab/poisonfrogs"
+      },
+      "request": "https://api.github.com/repos/laurenoconnelllab/poisonfrogs/commits?per_page=1",
+      "current": "ba61837060eb9addc82950a97c6a0739d788d9d5",
+      "tree": "bbeb3af4677630d6fb3f7553fc1722ab7274723c",
+      "currentDate": "2026-03-26T15:47:35Z",
+      "headMessage": "Add VS Code workspace settings",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 202,
+      "sourceId": "src-64e21e9f4998",
+      "url": "https://github.com/cartodb/cartocolor",
+      "pins": [
+        "1a850e4713a12c68373f1df1a7d42ff7869ed49c"
+      ],
+      "originalRecords": 227,
+      "previous": {
+        "current": "1a850e4713a12c68373f1df1a7d42ff7869ed49c",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "cartodb/cartocolor"
+      },
+      "request": "https://api.github.com/repos/cartodb/cartocolor/commits?per_page=1",
+      "current": "1a850e4713a12c68373f1df1a7d42ff7869ed49c",
+      "tree": "da404bae7ba50ee5f3f637be80acadd411845244",
+      "currentDate": "2024-09-25T21:07:16Z",
+      "headMessage": "Merge pull request #48 from donmccurdy/feat/typescript",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 204,
+      "sourceId": "src-a2e50976b8e1",
+      "url": "https://github.com/vineethtrv/css-loader",
+      "pins": [
+        "e9078959e48c39b97613f333c14aac1c3d765c1f"
+      ],
+      "originalRecords": 343,
+      "previous": {
+        "current": "e9078959e48c39b97613f333c14aac1c3d765c1f",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "vineethtrv/css-loader"
+      },
+      "request": "https://api.github.com/repos/vineethtrv/css-loader/commits?per_page=1",
+      "current": "e9078959e48c39b97613f333c14aac1c3d765c1f",
+      "tree": "1215f630ecb036839d381063f3e94e4a00ec277d",
+      "currentDate": "2026-06-28T13:04:09Z",
+      "headMessage": "feat(loaders): add multiple loading animations with CSS modules",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 206,
+      "sourceId": "src-75fe85c19743",
+      "url": "https://github.com/callumrollo/cmcrameri",
+      "pins": [
+        "78f02a088fa3c4fb4cb8aa92bd8e52389ab9d09a"
+      ],
+      "originalRecords": 32,
+      "previous": {
+        "current": "78f02a088fa3c4fb4cb8aa92bd8e52389ab9d09a",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "callumrollo/cmcrameri"
+      },
+      "request": "https://api.github.com/repos/callumrollo/cmcrameri/commits?per_page=1",
+      "current": "87197e141a2c451691ec53fadc6da4d017f79a4c",
+      "tree": "80b06ae73a26f91a76904895c323fc8166bd915e",
+      "currentDate": "2026-10-26T19:37:43Z",
+      "headMessage": "Bump mamba-org/setup-micromamba from 3.1.0 to 3.2.1 (#70)",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Only pre-commit and GitHub Actions dependency changes; palette source unchanged.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 208,
+      "sourceId": "src-63a6c2551eed",
+      "url": "https://github.com/holoviz/colorcet",
+      "pins": [
+        "9f23c9659e81a3bd9b23c7bf874d5c9323f07c16"
+      ],
+      "originalRecords": 57,
+      "previous": {
+        "current": "076eb84bf86c222cdac830073990f1a08c99778b",
+        "defaultBranch": "main",
+        "status": "changed-no-new-eligible-asset",
+        "verdict": "The four changed files are CI, a diagnostic sine-ramp utility and tests/config. The adopted colorcet/__init__.py palette definitions are unchanged; no new color table was added.",
+        "canonicalRepository": "holoviz/colorcet"
+      },
+      "request": "https://api.github.com/repos/holoviz/colorcet/commits?per_page=1",
+      "current": "076eb84bf86c222cdac830073990f1a08c99778b",
+      "tree": "9457eb8765cf8b3f7073157f7d42eec0523fc51d",
+      "currentDate": "2026-10-12T07:49:43Z",
+      "headMessage": "type: Handle type errors (#158)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 211,
+      "sourceId": "src-4f826eb69fc4",
+      "url": "https://github.com/lucide-icons/lucide",
+      "pins": [
+        "1802f33f6c270395fcd981067f22719140e2ffbc",
+        "a04f228cd01185e09c188b7227b9600c08c565ec"
+      ],
+      "originalRecords": 566,
+      "previous": {
+        "current": "1802f33f6c270395fcd981067f22719140e2ffbc",
+        "defaultBranch": "main",
+        "status": "changed-with-new-assets",
+        "verdict": "All 31 newly added SVG files were acquired and Git-blob verified. Three convergent same-subject icons were excluded; 28 retained originals fold into 25 browse families. Two adopted brain contours refresh their original IDs.",
+        "canonicalRepository": "lucide-icons/lucide"
+      },
+      "request": "https://api.github.com/repos/lucide-icons/lucide/commits?per_page=1",
+      "current": "7bb15b80a3c885c68d2c65a11381f25920bbf1ef",
+      "tree": "115c4575952377b3889f46c984e1390239ca8eb6",
+      "currentDate": "2026-11-03T08:41:31Z",
+      "headMessage": "fix(docs): keep sponsor tiers within content width (#5149)",
+      "status": "changed-with-eligible-assets",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [
+        "refresh-20261103-lucide-hot-air-balloon",
+        "refresh-20261103-lucide-ball-wave",
+        "refresh-20261103-lucide-boxes-linked",
+        "refresh-20261103-lucide-chart-bell-curve"
+      ],
+      "verdict": "Full icon subtrees compared, untruncated:116 added SVGs and12 modified SVGs. Letter/glyph series, directions, margins/padding, currency and existing semantic shapes not multiplied into new entries. Four source-native generic shapes retained after exact/structural comparison. Eleven previously stored currency symbols have refined paths and are proposed as guarded same-ID source updates; no extra asset count.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false,
+      "stableUpdateIds": [
+        "design-lucide-dollar-sign",
+        "design-lucide-georgian-lari",
+        "design-lucide-japanese-yen",
+        "design-lucide-indian-rupee",
+        "design-lucide-philippine-peso",
+        "design-lucide-nepali-rupee",
+        "design-lucide-russian-ruble",
+        "design-lucide-pound-sterling",
+        "design-lucide-saudi-riyal",
+        "design-lucide-swiss-franc",
+        "design-lucide-turkish-lira"
+      ]
+    },
+    {
+      "index": 213,
+      "sourceId": "src-4fb51708179d",
+      "url": "https://github.com/tabler/tabler-icons",
+      "pins": [
+        "a4ce1404bc6d24d3c365afe7b258d6bf6f48d62d"
+      ],
+      "originalRecords": 1868,
+      "previous": {
+        "current": "a4ce1404bc6d24d3c365afe7b258d6bf6f48d62d",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "tabler/tabler-icons"
+      },
+      "request": "https://api.github.com/repos/tabler/tabler-icons/commits?per_page=1",
+      "current": "ed177a085b652fe04ec4f37ced867c94621e7840",
+      "tree": "c2b090ff4b3e47010fd38474e33302f0e434f97a",
+      "currentDate": "2026-10-27T16:21:22Z",
+      "headMessage": "Fix new-icon validation never running (#1682)",
+      "status": "changed-with-eligible-assets",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [
+        "refresh-20261103-tabler-beach-bag",
+        "refresh-20261103-tabler-book-clone",
+        "refresh-20261103-tabler-decagram"
+      ],
+      "verdict": "Complete96-path compare:19 new SVGs. Brand marks, decorative/direction/AI-symbol variants and shapes with existing equivalent semantics not adopted. Three distinct generic source-native silhouettes retained.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 217,
+      "sourceId": "src-5b597d2c22d2",
+      "url": "https://github.com/game-icons/icons",
+      "pins": [
+        "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      ],
+      "originalRecords": 421,
+      "previous": {
+        "current": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "game-icons/icons"
+      },
+      "request": "https://api.github.com/repos/game-icons/icons/commits?per_page=1",
+      "current": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+      "tree": "819b975fa234b1ef75cc345b9a2856bed8f2a5a4",
+      "currentDate": "2026-04-23T19:08:19Z",
+      "headMessage": "feat: add 11 tarot icons",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 219,
+      "sourceId": "src-010bbfa27ecf",
+      "url": "https://github.com/bkmashiro/creative-lab",
+      "pins": [
+        "acfab0338d23508e24a11e2fe5d8ae543f5467a0"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "acfab0338d23508e24a11e2fe5d8ae543f5467a0",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "bkmashiro/creative-lab"
+      },
+      "request": "https://api.github.com/repos/bkmashiro/creative-lab/commits?per_page=1",
+      "current": "acfab0338d23508e24a11e2fe5d8ae543f5467a0",
+      "tree": "297accd181fd209320b8c2c3baf6264e023e6f2c",
+      "currentDate": "2026-07-04T00:35:25Z",
+      "headMessage": "chore: save local changes before cleanup",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 221,
+      "sourceId": "src-78b4ab698dcd",
+      "url": "https://github.com/dragoon0x/inkjet",
+      "pins": [
+        "ad3ec6e786705dd4a7d71241aaab71711715c7f1"
+      ],
+      "originalRecords": 68,
+      "previous": {
+        "current": "ad3ec6e786705dd4a7d71241aaab71711715c7f1",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "dragoon0x/inkjet"
+      },
+      "request": "https://api.github.com/repos/dragoon0x/inkjet/commits?per_page=1",
+      "current": "ad3ec6e786705dd4a7d71241aaab71711715c7f1",
+      "tree": "6bec294e02ab167c94d4140a619662a400afab3b",
+      "currentDate": "2026-03-12T19:54:46Z",
+      "headMessage": "Update package-lock.json",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 228,
+      "sourceId": "src-a39a0fd6b316",
+      "url": "https://github.com/hfg-gmuend/openmoji",
+      "pins": [
+        "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+        "f9fc506a3f913be9897ab0181d611d4c910a4104"
+      ],
+      "originalRecords": 151,
+      "previous": {
+        "current": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+        "defaultBranch": "master",
+        "status": "changed-with-new-assets-delegated-review-complete",
+        "verdict": "The direct full color/svg trees contain 4,495 old and 4,565 current paths: 70 additions, seven common-path modifications and no removals. GitHub B completed every new-file disposition and the adopted stable redraw.",
+        "canonicalRepository": "hfg-gmuend/openmoji"
+      },
+      "request": "https://api.github.com/repos/hfg-gmuend/openmoji/commits?per_page=1",
+      "current": "626bdc684b85738ebdba73ad83c499c2eb88c5dd",
+      "tree": "add7d3029a35f91dfa32869873eb04060aa11996",
+      "currentDate": "2026-11-02T12:45:43Z",
+      "headMessage": "Update changelog.txt",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Only new E012 live shrimp, explicitly a grey-blue recoloring of1F990; excluded as color-only duplicate.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 238,
+      "sourceId": "src-0b5582faaf93",
+      "url": "https://github.com/amnonowed/can_generativetypography",
+      "pins": [
+        "1434a3de31dbf0077bcc1299f3d6db7f55e0906d"
+      ],
+      "originalRecords": 2,
+      "previous": {
+        "current": "1434a3de31dbf0077bcc1299f3d6db7f55e0906d",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "amnonowed/can_generativetypography"
+      },
+      "request": "https://api.github.com/repos/amnonowed/can_generativetypography/commits?per_page=1",
+      "current": "1434a3de31dbf0077bcc1299f3d6db7f55e0906d",
+      "tree": "243834731a1efd75700679ea5bf84bf6114cb687",
+      "currentDate": "2016-07-29T21:16:50Z",
+      "headMessage": "Fixes for latest versions of Processing (3.1.1) and HE_Mesh (3.0.3 Ursa Major)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 240,
+      "sourceId": "src-6de52dacf77c",
+      "url": "https://github.com/generative-design/code-package-p5.js",
+      "pins": [
+        "21ba97b09e53cb011d699850f2265d128e7a6a47"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "50a34e77c0f292ffa157b775ba14d7aaf19d2ebd",
+        "defaultBranch": "master",
+        "status": "changed-no-new-eligible-asset",
+        "verdict": "Only package.json/package-lock.json changed. The adopted sketch and original sketch collection source files are unchanged.",
+        "canonicalRepository": "generative-design/code-package-p5.js"
+      },
+      "request": "https://api.github.com/repos/generative-design/code-package-p5.js/commits?per_page=1",
+      "current": "24260a0cffcf7c92f5ee24c250002f1df7e68e9d",
+      "tree": "35f42fcc51810e2fe468bfa4ceaa9ba63991aeec",
+      "currentDate": "2026-11-01T11:10:04Z",
+      "headMessage": "Update changelog",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Dependency and ESLint updates only; no new sketch source.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 242,
+      "sourceId": "src-ca926d69b85d",
+      "url": "https://github.com/rodzill4/material-maker",
+      "pins": [
+        "174f15edece663bf10f78588840873fa2fd17bc7",
+        "7d6daae3c74c09720afe4138ce09699ab3591ce1"
+      ],
+      "originalRecords": 5,
+      "previous": {
+        "current": "7d6daae3c74c09720afe4138ce09699ab3591ce1",
+        "defaultBranch": "master",
+        "status": "changed-with-new-assets",
+        "verdict": "Six new .mmg source files form four complete material operations: Crop, Gaussian Blur HQ, Set Alpha and Trimsheet. The X/Y blur nodes are dependencies of one graph, not extra cards.",
+        "canonicalRepository": "rodzill4/material-maker"
+      },
+      "request": "https://api.github.com/repos/rodzill4/material-maker/commits?per_page=1",
+      "current": "7d6daae3c74c09720afe4138ce09699ab3591ce1",
+      "tree": "bcf722f806542fa08ee19e3403eee9e27bb64a49",
+      "currentDate": "2026-10-24T18:04:47Z",
+      "headMessage": "Merge branch 'master' of https://github.com/RodZill4/material-maker",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 244,
+      "sourceId": "src-d698d24228aa",
+      "url": "https://github.com/jasonlong/geo_pattern",
+      "pins": [
+        "d276abf07f59c4d50a48c1b29e1338af085a143e"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "5e1b9f4cc2b9f9cfb48cfc3c9143cc95af0b5f79",
+        "defaultBranch": "main",
+        "status": "changed-no-new-eligible-asset",
+        "verdict": "Framework metadata, color-seeding helpers, CI and packaging changed; no new structure generator was added, and the retained tessellation-generator source is unchanged.",
+        "canonicalRepository": "jasonlong/geo_pattern"
+      },
+      "request": "https://api.github.com/repos/jasonlong/geo_pattern/commits?per_page=1",
+      "current": "5e1b9f4cc2b9f9cfb48cfc3c9143cc95af0b5f79",
+      "tree": "ea04d12a429b14a86aaff93332887197e3d1306c",
+      "currentDate": "2026-10-21T22:26:37Z",
+      "headMessage": "Merge pull request #85 from jasonlong/release-1.6.0",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 246,
+      "sourceId": "src-e1df81d6b41d",
+      "url": "https://github.com/neurofuzzy/patterin",
+      "pins": [
+        "1d1a6999efdb53342c2c6b1c88747a8a92b02a10"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "1d1a6999efdb53342c2c6b1c88747a8a92b02a10",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "neurofuzzy/patterin"
+      },
+      "request": "https://api.github.com/repos/neurofuzzy/patterin/commits?per_page=1",
+      "current": "1d1a6999efdb53342c2c6b1c88747a8a92b02a10",
+      "tree": "57b1bc68fb75981b3ed707d2864121f1dc4419ca",
+      "currentDate": "2026-01-21T07:31:42Z",
+      "headMessage": "Merge pull request #6 from neurofuzzy/palette",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 248,
+      "sourceId": "src-95ab79865a4a",
+      "url": "https://github.com/tetrismegistus/genart",
+      "pins": [
+        "b0ec8a02a6b5610d94899514897379814c53f88c"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "b0ec8a02a6b5610d94899514897379814c53f88c",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "tetrismegistus/genart"
+      },
+      "request": "https://api.github.com/repos/tetrismegistus/genart/commits?per_page=1",
+      "current": "b0ec8a02a6b5610d94899514897379814c53f88c",
+      "tree": "6711d8fad50a28662559c73505fca2f535bba935",
+      "currentDate": "2026-05-09T07:38:42Z",
+      "headMessage": "changed link style to use og image",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 250,
+      "sourceId": "src-75f5914d2d84",
+      "url": "https://github.com/joshtol/emotive-engine",
+      "pins": [
+        "ae2accddc8f3e65a024c38b55e71a54b7fb10a14"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "c15ec551f3d08dd561099d4fc16305df9526ec4f",
+        "defaultBranch": "main",
+        "status": "changed-no-new-eligible-asset",
+        "verdict": "The eight element modules are extracted registrations of existing elements. Added WebP texture files are explicitly documented re-encodes beside the old JPEGs, not new material identities; preview exports are not new effects. The retained NatureMaterial.js overlay source is unchanged.",
+        "canonicalRepository": "joshtol/emotive-engine"
+      },
+      "request": "https://api.github.com/repos/joshtol/emotive-engine/commits?per_page=1",
+      "current": "c15ec551f3d08dd561099d4fc16305df9526ec4f",
+      "tree": "2e08ec558488cebe501f94d92a98c9ee4a7c5104",
+      "currentDate": "2026-10-24T18:48:26Z",
+      "headMessage": "docs(readme): house standard, WebP previews, honest badges (#53)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 252,
+      "sourceId": "src-3f6412a5fbaf",
+      "url": "https://github.com/absulit/points",
+      "pins": [
+        "2f57b3be0b020d6d355c5865684564c40f12367c"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "2f57b3be0b020d6d355c5865684564c40f12367c",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "absulit/points"
+      },
+      "request": "https://api.github.com/repos/absulit/points/commits?per_page=1",
+      "current": "2f57b3be0b020d6d355c5865684564c40f12367c",
+      "tree": "75308ada3cb2d3c1c4e55ada51bc35a3b3dfc554",
+      "currentDate": "2026-07-16T00:34:36Z",
+      "headMessage": "Merge pull request #324 from Absulit/dev",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 256,
+      "sourceId": "src-1b8f1de2c0f6",
+      "url": "https://github.com/boytchev/tsl-textures",
+      "pins": [
+        "a7d5da1bb69a27df1f0d9f47cbe428e79d13a1c6"
+      ],
+      "originalRecords": 5,
+      "previous": {
+        "current": "a7d5da1bb69a27df1f0d9f47cbe428e79d13a1c6",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "boytchev/tsl-textures"
+      },
+      "request": "https://api.github.com/repos/boytchev/tsl-textures/commits?per_page=1",
+      "current": "a7d5da1bb69a27df1f0d9f47cbe428e79d13a1c6",
+      "tree": "d5fd75d062de1bb6985816a1c021c9d0c0546474",
+      "currentDate": "2026-09-09T04:42:10Z",
+      "headMessage": "version 3.0.5",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 258,
+      "sourceId": "src-6929a8ea39fe",
+      "url": "https://github.com/fand/vfx-js",
+      "pins": [
+        "0e8f10211a1ca5b366fff461077154af008e575c",
+        "bbe54e6876f04ef1494fc604c88357adf7762cb0"
+      ],
+      "originalRecords": 2,
+      "previous": {
+        "current": "bbe54e6876f04ef1494fc604c88357adf7762cb0",
+        "defaultBranch": "main",
+        "status": "existing-source-refreshed",
+        "verdict": "The retained Datamosh source gains optional per-block random/error-threshold intra refresh. Its existing ID, authoritative sourceSpec and direct input were updated together; the original source and unrelated records remain intact.",
+        "canonicalRepository": "fand/vfx-js"
+      },
+      "request": "https://api.github.com/repos/fand/vfx-js/commits?per_page=1",
+      "current": "8a583f8a5a8eace6ac1a10e1cf5976b6a4fb71ff",
+      "tree": "48c9f4505c76382ed043c1f8d53a23bf27a55166",
+      "currentDate": "2026-11-03T06:30:31Z",
+      "headMessage": "chore: bump versions",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Renderer/HTML-in-Canvas compatibility, overflow resolution and dependency changes; effect shader payloads unchanged. No new standalone mechanism adopted.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 260,
+      "sourceId": "src-b74321a6cbf5",
+      "url": "https://github.com/niccolofanton/image-trail-shader",
+      "pins": [
+        "ac89f8f2a38487c47487ac315b3480c9b42917b2"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "ac89f8f2a38487c47487ac315b3480c9b42917b2",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "niccolofanton/image-trail-shader"
+      },
+      "request": "https://api.github.com/repos/niccolofanton/image-trail-shader/commits?per_page=1",
+      "current": "ac89f8f2a38487c47487ac315b3480c9b42917b2",
+      "tree": "de8b33108557507d6592e51f97dc8e67c32573c3",
+      "currentDate": "2026-09-20T17:12:49Z",
+      "headMessage": "chore: migrate dependencies to pnpm",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 262,
+      "sourceId": "src-c11cd4d2a2b2",
+      "url": "https://github.com/verekia/noisetoy",
+      "pins": [
+        "2b57e80789b52270a7e9957e7be69cdf2d86567b"
+      ],
+      "originalRecords": 2,
+      "previous": {
+        "current": "2b57e80789b52270a7e9957e7be69cdf2d86567b",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "verekia/noisetoy"
+      },
+      "request": "https://api.github.com/repos/verekia/noisetoy/commits?per_page=1",
+      "current": "2b57e80789b52270a7e9957e7be69cdf2d86567b",
+      "tree": "0259eed5d1349fcf1a4223588133fb99132eb308",
+      "currentDate": "2026-07-21T16:01:54Z",
+      "headMessage": "feat!: ship only individual tree-shakeable noise functions",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 264,
+      "sourceId": "src-e6fc6d75019e",
+      "url": "https://github.com/tonarino/shadergarden",
+      "pins": [
+        "c23432225a09eab3a55a777f7c727507c379707c"
+      ],
+      "originalRecords": 2,
+      "previous": {
+        "current": "c23432225a09eab3a55a777f7c727507c379707c",
+        "defaultBranch": "master",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "tonarino/shadergarden"
+      },
+      "request": "https://api.github.com/repos/tonarino/shadergarden/commits?per_page=1",
+      "current": "c23432225a09eab3a55a777f7c727507c379707c",
+      "tree": "0dea65a3ea9ff61eb6628bc1372e6da1b387ccfc",
+      "currentDate": "2021-09-27T05:55:29Z",
+      "headMessage": "Fix warnings, heisenbug about iterators on windows",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 267,
+      "sourceId": "src-907a9c63f3b6",
+      "url": "https://github.com/boggodan/boggohydra",
+      "pins": [
+        "6c1a518f5f42d9bfb7180d4478f7c1b4bd2d1929"
+      ],
+      "originalRecords": 2,
+      "previous": {
+        "current": "6c1a518f5f42d9bfb7180d4478f7c1b4bd2d1929",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "boggodan/boggohydra"
+      },
+      "request": "https://api.github.com/repos/boggodan/boggohydra/commits?per_page=1",
+      "current": "6c1a518f5f42d9bfb7180d4478f7c1b4bd2d1929",
+      "tree": "ff80d9a7ceb68591f54ed615e1828c04bd386149",
+      "currentDate": "2026-06-05T20:18:12Z",
+      "headMessage": "less dropout",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 269,
+      "sourceId": "src-3311e9edde21",
+      "url": "https://github.com/danielpetho/fancy",
+      "pins": [
+        "f9f62c61207b2dd3210476dd98af3c9a5be24094"
+      ],
+      "originalRecords": 1,
+      "previous": {
+        "current": "f9f62c61207b2dd3210476dd98af3c9a5be24094",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "danielpetho/fancy"
+      },
+      "request": "https://api.github.com/repos/danielpetho/fancy/commits?per_page=1",
+      "current": "f9f62c61207b2dd3210476dd98af3c9a5be24094",
+      "tree": "7e6ef8662a4aaa303d5cad968b730979f762d7e0",
+      "currentDate": "2026-03-14T10:34:10Z",
+      "headMessage": "feat: add sitemap.xml",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 271,
+      "sourceId": "src-258d90d2ef74",
+      "url": "https://github.com/keyshout/aurae",
+      "pins": [
+        "2fbf5e76f9ae873fce520a275138b0839ea332bb"
+      ],
+      "originalRecords": 2,
+      "previous": {
+        "current": "2fbf5e76f9ae873fce520a275138b0839ea332bb",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "keyshout/aurae"
+      },
+      "request": "https://api.github.com/repos/keyshout/aurae/commits?per_page=1",
+      "current": "2fbf5e76f9ae873fce520a275138b0839ea332bb",
+      "tree": "8bdb2dc86941b68f0c0893dc101085d43dc4f4b2",
+      "currentDate": "2026-02-25T14:23:03Z",
+      "headMessage": "fix(docs): refactor root page redirect to client-side for github pages compatibility",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 273,
+      "sourceId": "src-6e18aa23e1f0",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "pins": [
+        "d4dd6c097d22ca890c0eea401eaebf550ce10fae",
+        "ff0a56340b768f1b7ff8c3bd0ffa32c9f2c07853"
+      ],
+      "originalRecords": 4,
+      "previous": {
+        "current": "ff0a56340b768f1b7ff8c3bd0ffa32c9f2c07853",
+        "defaultBranch": "main",
+        "status": "changed-with-new-assets",
+        "verdict": "Full block/component/example trees resolved the truncated compare: block names stay210, component directories236→238. Echo Smear and Filmed Screen are the two additions. Root global mechanism review excludes Echo Smear as an existing Takayu reference family and retains the compound filmed-screen camera with both Apache and original ported MIT notices.",
+        "canonicalRepository": "heygen-com/hyperframes"
+      },
+      "request": "https://api.github.com/repos/heygen-com/hyperframes/commits?per_page=1",
+      "current": "3f42dc1c73b0c9915b311e48bd0099b39a0865a9",
+      "tree": "87523b120abb88bd824b5ad4996cf9f327241b3b",
+      "currentDate": "2026-11-03T10:48:47Z",
+      "headMessage": "feat(cli): diff --offset compares the original at t with yours at t + offset (#7057)",
+      "status": "changed-no-new-eligible-asset",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Compare hit300-path API cap, so full registry subtrees2275entries each were independently compared. No new files; four existing captions only change terminal group fallback8.0→Infinity. None is a new mechanism or a stored Motion Lab original requiring update.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 275,
+      "sourceId": "src-a10cf7e45660",
+      "url": "https://github.com/rmahammad/motiq",
+      "pins": [
+        "7b1cf5e596b53be801b2a13a2b015678b71f2d44"
+      ],
+      "originalRecords": 4,
+      "previous": {
+        "current": "7b1cf5e596b53be801b2a13a2b015678b71f2d44",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "rmahammad/motiq"
+      },
+      "request": "https://api.github.com/repos/rmahammad/motiq/commits?per_page=1",
+      "current": "7b1cf5e596b53be801b2a13a2b015678b71f2d44",
+      "tree": "415f4c988fa9774623453d143bfdcee588730615",
+      "currentDate": "2026-09-05T07:24:52Z",
+      "headMessage": "fix(ci): let Scorecard be re-run on demand (#32)",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    },
+    {
+      "index": 277,
+      "sourceId": "src-eaf3f615a44b",
+      "url": "https://github.com/dphfox/accessible-textures",
+      "pins": [
+        "402b972673046a810c6e2762102a52921984f1e4"
+      ],
+      "originalRecords": 5,
+      "previous": {
+        "current": "402b972673046a810c6e2762102a52921984f1e4",
+        "defaultBranch": "main",
+        "status": "unchanged-pinned-revision",
+        "verdict": "The current official default-branch commit is exactly a stored immutable source pin. The entire content-addressed source tree is unchanged.",
+        "canonicalRepository": "dphfox/accessible-textures"
+      },
+      "request": "https://api.github.com/repos/dphfox/accessible-textures/commits?per_page=1",
+      "current": "402b972673046a810c6e2762102a52921984f1e4",
+      "tree": "cc52b0782a9c7c0a885d603aa75d0e123a4585e1",
+      "currentDate": "2022-12-14T23:20:43Z",
+      "headMessage": "Update README.md",
+      "status": "unchanged-since-last-source-review",
+      "checkedAt": "2026-11-03",
+      "newCandidateIds": [],
+      "verdict": "Official current default-branch head exactly matches the last source review; its entire content-addressed tree is unchanged since that review.",
+      "importedCodeExecuted": false,
+      "motionPlayed": false
+    }
+  ],
+  "stableIdentityUpdatesPrepared": 11,
+  "stableUpdatePath": "data/upstream/source-refresh-20261103/github-a/stable-update-candidates.json"
+}

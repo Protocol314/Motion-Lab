@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-27T00:18:41.719630+00:00",
+  "scope": "Read-only primary documentation and pinned local Wrangler implementation review; no remote mutation or credential inspection.",
+  "wrangler": {
+    "version": "4.151.1",
+    "implementationPath": "node_modules/wrangler/wrangler-dist/cli.js",
+    "implementationSha256": "a1b3cf7023a53d0d7f7ca4a183f2f904573cdb00737cd1a034890207431f1d8e"
+  },
+  "primarySources": [
+    {
+      "url": "https://developers.cloudflare.com/d1/worker-api/d1-database/#batch",
+      "finding": "D1Database.batch accepts prepared statements; a failed statement aborts/rolls back the entire ordered batch. This is an explicit API guarantee."
+    },
+    {
+      "url": "https://developers.cloudflare.com/d1/best-practices/import-export-data/",
+      "finding": "Official imports use wrangler d1 execute --remote --file. Explicit BEGIN TRANSACTION and COMMIT must be removed from an import; nesting them can cause a transaction error."
+    },
+    {
+      "url": "https://developers.cloudflare.com/d1/wrangler-commands/",
+      "finding": "The execute command distinguishes inline --command from a SQL --file. Migration documentation separately promises failed migration rollback."
+    }
+  ],
+  "implementationFindings": [
+    {
+      "line": 237854,
+      "symbol": "executeSql",
+      "finding": "Selects remote vs local execution. Local execution splits SQL and sends db.batch(prepared statements); this local branch alone does not prove a remote inline command transaction."
+    },
+    {
+      "line": 238002,
+      "symbol": "executeRemotely",
+      "finding": "Remote file imports warn that the database may be unavailable to serve queries during processing."
+    },
+    {
+      "line": 238038,
+      "symbol": "executeRemotely file branch",
+      "finding": "Pinned Wrangler states that unsuccessful file execution restores the database to the original state. It initializes an import by file MD5, uploads if needed, ingests, and polls for final complete status."
+    },
+    {
+      "line": 238098,
+      "symbol": "executeRemotely command branch",
+      "finding": "Inline command uses a separate /query request; do not infer its whole-file atomicity from the file-import implementation."
+    },
+    {
+      "line": 238110,
+      "symbol": "uploadAndBeginIngestion",
+      "finding": "The file is streamed to a provider upload URL and its response ETag is checked against the local file MD5 before ingestion."
+    },
+    {
+      "line": 238153,
+      "symbol": "pollUntilComplete",
+      "finding": "Import success is reported only on complete; error/reset responses cause failure rather than silent acceptance."
+    }
+  ],
+  "recommendation": {
+    "existingDatabaseChangedOnlyAfterBackupAndBeforeImageDeltaVerification": true,
+    "oneForwardFileForAllCorrections": true,
+    "includeAllItemPayloadDiscoveryFacetAndSearchChangesAndMetadataTogether": true,
+    "explicitTransactionSqlIncluded": false,
+    "useExistingWranglerRemoteFileImportFlow": true,
+    "doNotCreatePublicAdministrativeEndpoint": true,
+    "rollbackBeforeImagesPreparedAsSeparatePinnedFile": true,
+    "baselineSnapshotPreservedUntilParentCleanupInstruction": ".review-evidence/source-refresh-preview-review-20261027/baseline-root/data/motionlab.sqlite",
+    "retryOnlyAfterCheckingActualState": true,
+    "reason": "An existing authenticated Wrangler file-import path avoids introducing a public write endpoint. Its built-in rollback assurance and explicit completion state cover the complete file, while a tested before-image delta supplies deterministic application rollback."
+  },
+  "additionalContentlessFtsCaution": "The current D1 FTS table uses content empty-string. Removing a prior indexed record requires the FTS delete command with its prior indexed values; an ordinary DELETE is not a lossless supported substitute. Parent delta helper must test exact posting recovery.",
+  "limitations": [
+    "No production fault injection was performed; rollback assurances come from the cited official batch documentation and pinned Wrangler file-import implementation.",
+    "A successful D1 mutation and a Worker/static-asset deployment are separate operations, not a shared distributed transaction. If publication fails after the data mutation, use the tested before-image rollback and prior Worker/assets as needed.",
+    "File import can briefly interrupt DB query availability. Keep the bounded correction together, verify the complete result, and then verify live API/source bytes."
+  ],
+  "remoteApiExecuted": false,
+  "credentialsReadOrPrinted": false,
+  "sourceSnapshotDeleted": false
+}

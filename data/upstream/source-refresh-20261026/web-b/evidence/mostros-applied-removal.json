@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "policyPath": "data/reference-removals.json",
+  "pairedReviewChanges": [
+    {
+      "path": "data/reference-review-sources.json",
+      "removedReview": {
+        "id": "ref-mostros",
+        "sourceSha256": "b450f1ee66ddce8e6c87e0e8cde7219b5132a26db7107688cb828e92b777e9f8",
+        "targetDomain": "motion",
+        "resourceType": "portfolio",
+        "assetType": "reference",
+        "effects": [
+          "other"
+        ],
+        "components": [
+          "image",
+          "layer",
+          "text"
+        ],
+        "useCases": [
+          "reference"
+        ],
+        "evidence": {
+          "basis": "reviewed-source",
+          "confidence": "medium",
+          "status": "source-reviewed",
+          "summaryKO": "영상·모션·실험적 비주얼을 서사·감정·디지털 아트와 함께 구성한 스튜디오 작품 소개입니다.",
+          "summaryEN": "Studio portfolio describes narrative/emotion-led film, motion design and experimental digital visuals.",
+          "signals": [
+            "documented:narrative",
+            "documented:motion",
+            "documented:film"
+          ],
+          "artifacts": [
+            {
+              "path": "data/upstream/reference-review/sources/exa-10.json",
+              "sha256": "7a33ac4a4390a04c8cf8f653423e0b0fec9d75b778b3aaea9d8af7fdf18e67ad",
+              "sourceUrl": "https://mostros.co/work/audiovisual-portfolio/"
+            },
+            {
+              "path": "data/upstream/reference-review/sources/access-check.json",
+              "sha256": "fafeb7a6c52bbb026ad280fa2776e95ed497045dd11fc293c7d6e09b6f4a3a6e",
+              "sourceUrl": "https://mostros.co/work/audiovisual-portfolio/"
+            },
+            {
+              "path": "data/upstream/reference-live-review/20261023/audit.json",
+              "sha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+              "sourceUrl": "https://mostros.co/work/audiovisual-portfolio/"
+            }
+          ]
+        },
+        "preview": {
+          "mode": "illustration",
+          "language": "svg",
+          "code": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"0\" fill=\"#090e12\" stroke=\"none\"></rect><title>Motion Lab original concept illustration: narrative / motion / film</title><path d=\"M16 158H304\" fill=\"none\" stroke=\"#22363c\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path><g transform=\"translate(18.00 165) scale(1)\"><path d=\"M0 14V0L8 14V0\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(29.00 165) scale(1)\"><path d=\"M0 14L4 0L8 14M2 8H6\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(40.00 165) scale(1)\"><path d=\"M0 14V0H4Q9 0 8 5Q7 7 0 7M4 7L8 14\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(51.00 165) scale(1)\"><path d=\"M0 14V0H4Q9 0 8 5Q7 7 0 7M4 7L8 14\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(62.00 165) scale(1)\"><path d=\"M0 14L4 0L8 14M2 8H6\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(73.00 165) scale(1)\"><path d=\"M0 0H8M4 0V14\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(84.00 165) scale(1)\"><path d=\"M0 0H8M4 0V14M0 14H8\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(95.00 165) scale(1)\"><path d=\"M0 0L4 14L8 0\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(106.00 165) scale(1)\"><path d=\"M8 0H0V14H8M0 7H6\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(128.00 165) scale(1)\"><path d=\"M0 14L8 0\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(150.00 165) scale(1)\"><path d=\"M0 14V0L4 7L8 0V14\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(161.00 165) scale(1)\"><path d=\"M4 0Q0 0 0 7T4 14Q8 14 8 7T4 0Z\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(172.00 165) scale(1)\"><path d=\"M0 0H8M4 0V14\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(183.00 165) scale(1)\"><path d=\"M0 0H8M4 0V14M0 14H8\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(194.00 165) scale(1)\"><path d=\"M4 0Q0 0 0 7T4 14Q8 14 8 7T4 0Z\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(205.00 165) scale(1)\"><path d=\"M0 14V0L8 14V0\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(227.00 165) scale(1)\"><path d=\"M0 14L8 0\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(249.00 165) scale(1)\"><path d=\"M8 0H0V14M0 7H6\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(260.00 165) scale(1)\"><path d=\"M0 0H8M4 0V14M0 14H8\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(271.00 165) scale(1)\"><path d=\"M0 0V14H8\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><g transform=\"translate(282.00 165) scale(1)\"><path d=\"M0 14V0L4 7L8 0V14\" fill=\"none\" stroke=\"#93b2bb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></g><rect x=\"34\" y=\"45\" width=\"80\" height=\"83\" rx=\"4\" fill=\"#143541\" stroke=\"#60e3f2\"></rect><circle cx=\"75\" cy=\"74\" r=\"10\" fill=\"#60e3f2\" opacity=\"1\"><animate attributeName=\"r\" values=\"7;12;7\" dur=\"3.3000000000000003s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><path d=\"M48 110L67 90L98 110Z\" fill=\"none\" stroke=\"#60e3f2\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path><path d=\"M116 88H125\" fill=\"none\" stroke=\"#6e99a6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path><rect x=\"126\" y=\"45\" width=\"80\" height=\"83\" rx=\"4\" fill=\"#143541\" stroke=\"#a5f1cd\"></rect><circle cx=\"167\" cy=\"74\" r=\"10\" fill=\"#a5f1cd\" opacity=\"1\"><animate attributeName=\"r\" values=\"7;12;7\" dur=\"3.3000000000000003s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></circle><path d=\"M140 110L159 90L190 110Z\" fill=\"none\" stroke=\"#a5f1cd\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path><path d=\"M208 88H217\" fill=\"none\" stroke=\"#6e99a6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path><rect x=\"218\" y=\"45\" width=\"80\" height=\"83\" rx=\"4\" fill=\"#143541\" stroke=\"#e9c68f\"></rect><circle cx=\"259\" cy=\"74\" r=\"10\" fill=\"#e9c68f\" opacity=\"1\"><animate attributeName=\"r\" values=\"7;12;7\" dur=\"3.3000000000000003s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></circle><path d=\"M232 110L251 90L282 110Z\" fill=\"none\" stroke=\"#e9c68f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ></path></svg>",
+          "license": "CC0-1.0",
+          "notice": "Motion Lab independently authored concept illustration. Dedicated to the public domain under CC0 1.0.",
+          "attribution": "Motion Lab",
+          "limitations": [
+            "Original Motion Lab concept illustration, not an execution, screenshot or frame-accurate reconstruction of the linked source.",
+            "The original reference remains subject to its own license; the CC0 notice applies only to this independently authored illustration.",
+            "The bounded source extract supports this classification; the complete project and every individual effect were not imported or executed.",
+            "This studio/resource overview diagram represents the documented fields of practice; it does not reproduce any portfolio artwork."
+          ]
+        }
+      },
+      "beforeSha256": "024b86ac926f869130538a4c6bbcecc955019351c81d989811e79b970e632dc3",
+      "afterSha256": "7e96c416c223f8327e2962b60344f04dd4f2c055fcc7ac17acaa00dda8dfea7a"
+    }
+  ],
+  "originalRecordPreserved": true,
+  "originalVerifiedAtNotRewritten": true
+}

@@ -1,0 +1,2210 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "source": "https://github.com/hfg-gmuend/openmoji",
+  "baselineRevision": "f9fc506a3f913be9897ab0181d611d4c910a4104",
+  "currentRevision": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+  "sourceExecution": false,
+  "browserRendering": false,
+  "coverage": {
+    "baselineFullTree": 4495,
+    "currentFullTree": 4565,
+    "commonSvgPaths": 4495,
+    "unchangedCommonSvgPaths": 4488,
+    "modifiedCommonSvgPaths": 7,
+    "addedSvgPaths": 70,
+    "removedSvgPaths": 0,
+    "adoptedExistingSourceIdentities": 116,
+    "adoptedModifiedIdentities": 1,
+    "oldReservoirSourceXmlCompared": 925,
+    "oldPreCollectionExclusionsMetadataCompared": 3570,
+    "oldMetadataRowsCompared": 4495,
+    "explicitOldSemanticSvgNeighbors": 36,
+    "newSvgAcquiredAndParsed": 70,
+    "currentCatalogNativeSvg": 5383,
+    "allNewDispositionRows": 70
+  },
+  "bindings": {
+    "baselineTree": {
+      "path": "data/upstream/source-refresh-20261026/github-a/openmoji-baseline-color-tree.json",
+      "sha256": "605668f6ec496d8f880ea3d66881bdbed5d07b98064b35ec0e23814a7fc76c50"
+    },
+    "currentTree": {
+      "path": "data/upstream/source-refresh-20261026/github-a/openmoji-current-color-tree.json",
+      "sha256": "e2e59072aba70ff6cd23f06c66e355839029b3058a6bf2edd198cd9dd22dc21f"
+    },
+    "metadataSelected": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/new-metadata.json",
+      "sha256": "10b1c05371caec3293977fb5c6eec28099e4a1737a6564d3a2c7550a75a19a5f"
+    },
+    "sourceLicense": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/LICENSE.txt",
+      "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+    },
+    "currentUpstreamReadme": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/README-upstream.md",
+      "sha256": "615dced330c529a6cb064b3ba8d7485ade23ec5cc09dabae753d21d71cae7c0f"
+    },
+    "sourceReceipts": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/svg-receipts.json",
+      "sha256": "954b676053af42afc4a858a240b314cc84e761476dfdf763a66a26b40becd463"
+    },
+    "nativeSafety": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/native-svg-safety.json",
+      "sha256": "f201d5cc36f090ba119568cc2f861cec3cb6364a9e7cda391b0d9b6e3fd1654a"
+    },
+    "structuralReview": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/structural-and-semantic-shortlist.json",
+      "sha256": "0965732051b0e6f98e5f5948eebc04c288fd3f537c28fb2065bbb920938c2e7c"
+    },
+    "analyticalContours": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/analytical-neighbor-contours.json",
+      "sha256": "62413ab423a19c97ed6be7734dc81fa7a913212995f4dc48054251fa0c686724"
+    },
+    "oldSemanticNeighborReceipts": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/old-semantic-neighbor-receipts.json",
+      "sha256": "3844b24677b806e7f317c4d0216f04d818d17cd4ce063fbcaa7c692c465086ad"
+    },
+    "treeObjectVerification": {
+      "path": "data/upstream/source-refresh-20261026/github-b/openmoji/tree-object-verification.json",
+      "sha256": "4123c4fc2c67ab0262c6670d613887796b99ed4f1e044489752ce6875eb84b8c"
+    }
+  },
+  "modifiedCommonPaths": [
+    {
+      "path": "1F1FA-1F1E6.svg",
+      "oldBlobSha": "253d1bd1cebb88f63ce5048cb829e8a02aa7081f",
+      "currentBlobSha": "0af6b39a9a72493d37adfd938fae5a1e2409ef13",
+      "adoptedId": null,
+      "decision": "not-in-existing-catalog"
+    },
+    {
+      "path": "1F4BB.svg",
+      "oldBlobSha": "33eed4dada1284775b3c1de1f389b90325d538cd",
+      "currentBlobSha": "b68a33a830a902f68596476626ef90e65680b6a6",
+      "adoptedId": null,
+      "decision": "not-in-existing-catalog"
+    },
+    {
+      "path": "1F62E-200D-1F4A8.svg",
+      "oldBlobSha": "4369d35e9c2701467ac9d568af460e51315bc097",
+      "currentBlobSha": "64919a2c49e23403368651e7e38579c41fc64f76",
+      "adoptedId": null,
+      "decision": "not-in-existing-catalog"
+    },
+    {
+      "path": "1F630.svg",
+      "oldBlobSha": "993cd3ff37481d5712aca9e5e21616fbdc5916f3",
+      "currentBlobSha": "7b27c88e86d1873c3aea41ea07679d168b011d94",
+      "adoptedId": null,
+      "decision": "not-in-existing-catalog"
+    },
+    {
+      "path": "E070.svg",
+      "oldBlobSha": "928f897b55f5c0a51e6b111dd353174b593bf602",
+      "currentBlobSha": "6bed236445a093d0bc984503ee14bb6d8307a0f6",
+      "adoptedId": null,
+      "decision": "not-in-existing-catalog"
+    },
+    {
+      "path": "E1CC.svg",
+      "oldBlobSha": "c62b3751270b05661aa9cb1f61704053c379ecc9",
+      "currentBlobSha": "8379cd783cc3088de2eb6970685319edaab6c3fd",
+      "adoptedId": null,
+      "decision": "not-in-existing-catalog"
+    },
+    {
+      "path": "E1D3.svg",
+      "oldBlobSha": "c1b7f903ebabeaf4ddcc6a14c494065f1f1d501c",
+      "currentBlobSha": "0576e2a9a0bfde2b1c08a18b80d13f208f886e3f",
+      "adoptedId": "expansion12-openmoji-e1d3",
+      "decision": "refresh-existing-stable-id"
+    }
+  ],
+  "summary": {
+    "admit": 35,
+    "family-color-direction-duplicate": 18,
+    "near-existing-source-family": 7,
+    "near-new-source-family": 5,
+    "exclude-underlying-rights-unverified": 5
+  },
+  "candidateRecords": 35,
+  "stableIdRefreshes": 1,
+  "variantGroupHints": [],
+  "method": "All70 new files fetched once through the official GitHub connector and Git blob SHA checked. XML parsed as bounded inert data. Full4,495 old blob identities rule out renamed exact old files. All925 previously collected old source SVGs and5,383 current catalog native SVG fingerprints plus integrated new native SVGs screened structurally. All4,495 old metadata rows include the3,570 precollection exclusions;36 actual old semantic neighbors additionally inspected. Analytical Bézier point-cloud checks under rotations/reflections are prompts, never automatic equivalence proofs. Every candidate disposition includes component-level reasoning.",
+  "limits": [
+    "No SVG rasterization, browser execution or shader/motion execution was performed. Native SVG previews preserve the full source body and use the verified runtime allowlist.",
+    "The3,570 previously excluded old-source entries have full metadata/tree-blob coverage, not4,495 full raster or geometry coverage. Only925 old source files and36 explicit semantic neighbors were read as XML.",
+    "Different native design geometry is retained; shared object category or OpenMoji style alone is not a duplicate. Very close wrappers, source orientation/skin/color and small arrangement variants are excluded.",
+    "Underlying-rights exclusions are conservative intake decisions, not legal determinations. Their source code is kept only in a private temporary cache and is not promoted."
+  ],
+  "ledger": [
+    {
+      "hexcode": "1FAEB",
+      "annotation": "cracking face",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "d6ce44423f55bd40a9531ce6f0aa304a786312dd",
+      "sourceSha256": "f3a890f9bee51ba61422d2500bf9070ccfda8a2de3d467fad3485a5e3f76307b",
+      "sourceBytes": 2399,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "E282",
+          "dejected face"
+        ],
+        [
+          0.3333333333333333,
+          "E281",
+          "incredulous face"
+        ],
+        [
+          0.3333333333333333,
+          "E280",
+          "exhausted face"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1faeb",
+      "reason": "A yellow face broken by angular cracks and separated fragments, with green shaded fracture interiors and facial features. The fracture geometry adds a composition beyond a changed facial expression.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1FAEB.svg",
+        "sha256": "f3a890f9bee51ba61422d2500bf9070ccfda8a2de3d467fad3485a5e3f76307b"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1FA8B",
+      "annotation": "meteor",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "a3dced0784b0da285ea88adf213b4c666e9424fa",
+      "sourceSha256": "38520c33eb4fd5a5b61370adf0dd02de8ee534206f14486f9a00d8c1767ae767",
+      "sourceBytes": 8000,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1fa8b",
+      "reason": "An irregular cratered meteor with several recessed circular pits and a long jagged flame trail. The crater layers and broken rock outline differ from the old smooth comet.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1FA8B.svg",
+        "sha256": "38520c33eb4fd5a5b61370adf0dd02de8ee534206f14486f9a00d8c1767ae767"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1FA8C",
+      "annotation": "eraser",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "9ae7454a21263543b2c25df72e0aaf0c1f3f6c5c",
+      "sourceSha256": "212045773d4fc5bf40d7d0a75df8dc49af6710dcf1a119fec8d71fdb62c06cad",
+      "sourceBytes": 1261,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1fa8c",
+      "reason": "A tilted two-color eraser block with separate beveled side faces and an exposed diagonal color seam. The complete native polygon/path construction is retained.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1FA8C.svg",
+        "sha256": "212045773d4fc5bf40d7d0a75df8dc49af6710dcf1a119fec8d71fdb62c06cad"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1FA8D",
+      "annotation": "net with handle",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "741173dfd4db1aa3e07328eaa40195a46b772102",
+      "sourceSha256": "2e649b52948a33ecb668e080aa35bffa6af5fd738b69dd5e036a3604b5d8b9bc",
+      "sourceBytes": 3637,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1F945",
+          "goal net"
+        ],
+        [
+          0.25,
+          "1F375",
+          "teacup without handle"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1fa8d",
+      "reason": "A long-handled catching net with an oval rim, hanging mesh/lattice paths and a shaded grip. The rim, net bag and handle form one complete object.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1FA8D.svg",
+        "sha256": "2e649b52948a33ecb668e080aa35bffa6af5fd738b69dd5e036a3604b5d8b9bc"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1FACC",
+      "annotation": "monarch butterfly",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "ef45daf25bbd637ba300bcff529ccf6359b2f79b",
+      "sourceSha256": "cc0dbe5c18501844b7617a67fbb25298a1e981e3651be18dfa73ff76ed6f50fc",
+      "sourceBytes": 8637,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F98B",
+          "butterfly"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1facc",
+      "reason": "A monarch butterfly with four lobed wings, segmented interior patches, small edge markings, a central body and antennae. Its authored wing geometry differs from the old blue butterfly.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1FACC.svg",
+        "sha256": "cc0dbe5c18501844b7617a67fbb25298a1e981e3651be18dfa73ff76ed6f50fc"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1FADD",
+      "annotation": "pickle",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "47a40209c953c7916e414c7a7494b2c0ca16eb43",
+      "sourceSha256": "b6b2e02f6b15278c5afb16face24056d6c3a5170378d1d0e9138488f10993aab",
+      "sourceBytes": 2877,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1fadd",
+      "reason": "A curved whole pickle with irregular skin, raised bumps, narrow highlight grooves and a shaded side. This differs from the old cut cucumber and slice composition.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1FADD.svg",
+        "sha256": "b6b2e02f6b15278c5afb16face24056d6c3a5170378d1d0e9138488f10993aab"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1F6D9",
+      "annotation": "lighthouse",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "b7a3c7d74e1b99072028da0fe98f71292a071bf8",
+      "sourceSha256": "349b2a47de7a7fb01a0ff9e97e469eea715d33370f6297c3bff6c84b51fffa6b",
+      "sourceBytes": 3762,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "E212",
+          "lighthouse of alexandria"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1f6d9",
+      "reason": "A striped coastal lighthouse with a lantern room, broad yellow light beam and a blue water base. This is a modern tapered tower, distinct from the old Lighthouse of Alexandria building.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1F6D9.svg",
+        "sha256": "349b2a47de7a7fb01a0ff9e97e469eea715d33370f6297c3bff6c84b51fffa6b"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1FAF9",
+      "annotation": "leftwards thumb sign",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "2dd4a3c460a071ed8a2bcbd1083869d58ce44d46",
+      "sourceSha256": "434404f9bc5e1701301ab94f0d88772402f058cb2e880212768d5da0c1f87aab",
+      "sourceBytes": 3161,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1FAF2",
+          "leftwards hand"
+        ],
+        [
+          0.25,
+          "1FAF7",
+          "leftwards pushing hand"
+        ],
+        [
+          0.16666666666666666,
+          "1FAF2-1F3FF",
+          "leftwards hand: dark skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "old:1F44D",
+      "reason": "Closed fist with extended thumb repeats the old thumbs-up construction in a sideways orientation with minor retracing."
+    },
+    {
+      "hexcode": "1FAF9-1F3FB",
+      "annotation": "leftwards thumb sign: light skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "2f05305f5ecc7d144d2ab577bbcc96045a38df93",
+      "sourceSha256": "1dcd53a1654bcf2c16a05d13bda8549d313d184392004575ce5e0d8d341fc8ff",
+      "sourceBytes": 3161,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1FAF2-1F3FB",
+          "leftwards hand: light skin tone"
+        ],
+        [
+          0.6,
+          "1F3FB",
+          "light skin tone"
+        ],
+        [
+          0.5714285714285714,
+          "1FAF7-1F3FB",
+          "leftwards pushing hand: light skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAF9",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAF9-1F3FC",
+      "annotation": "leftwards thumb sign: medium-light skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "dc6060f54ef9f4065cffc5caf048bcffe2b69baf",
+      "sourceSha256": "f1fb75b06c5b2ae05558fbe9ed0878a16c1df702533c94cc5c28e315d7614916",
+      "sourceBytes": 3161,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.7142857142857143,
+          "1FAF2-1F3FC",
+          "leftwards hand: medium-light skin tone"
+        ],
+        [
+          0.6666666666666666,
+          "1F3FC",
+          "medium-light skin tone"
+        ],
+        [
+          0.625,
+          "1FAF7-1F3FC",
+          "leftwards pushing hand: medium-light skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAF9",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAF9-1F3FD",
+      "annotation": "leftwards thumb sign: medium skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "77eab787036dd52c94164b8b9f861ac72bdc55d7",
+      "sourceSha256": "248535defc18077c1f48a593a2bbce8185ee2edd1d4b4313b26cdd8b174fce23",
+      "sourceBytes": 3161,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1FAF2-1F3FD",
+          "leftwards hand: medium skin tone"
+        ],
+        [
+          0.6,
+          "1F3FD",
+          "medium skin tone"
+        ],
+        [
+          0.5714285714285714,
+          "1FAF7-1F3FD",
+          "leftwards pushing hand: medium skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAF9",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAF9-1F3FE",
+      "annotation": "leftwards thumb sign: medium-dark skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "cb7141e21c8c8cac95fb3f5ad71e299409768034",
+      "sourceSha256": "341a06ea69341ebccdab900b9ffe300ce4e6a5ba459763126a0b2acf4100cc13",
+      "sourceBytes": 3161,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.7142857142857143,
+          "1FAF2-1F3FE",
+          "leftwards hand: medium-dark skin tone"
+        ],
+        [
+          0.6666666666666666,
+          "1F3FE",
+          "medium-dark skin tone"
+        ],
+        [
+          0.625,
+          "1FAF7-1F3FE",
+          "leftwards pushing hand: medium-dark skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAF9",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAF9-1F3FF",
+      "annotation": "leftwards thumb sign: dark skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "f9809414e6e96dc2ac040d36f0560e43d04cace9",
+      "sourceSha256": "dba36a0e42f0e43e12084ee75eec569f728d6f65420fddcc68dba2b7ffd274b0",
+      "sourceBytes": 3161,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1FAF2-1F3FF",
+          "leftwards hand: dark skin tone"
+        ],
+        [
+          0.6,
+          "1F3FF",
+          "dark skin tone"
+        ],
+        [
+          0.5714285714285714,
+          "1FAF7-1F3FF",
+          "leftwards pushing hand: dark skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAF9",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAFA",
+      "annotation": "rightwards thumb sign",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "194fe01bbfefa1a1f1c6c03835143629a500016b",
+      "sourceSha256": "e2b15e25e36f05483b3c114880b9c33e4efec675d96c3b668ff7bbacc095536f",
+      "sourceBytes": 3152,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1FAF1",
+          "rightwards hand"
+        ],
+        [
+          0.25,
+          "1FAF8",
+          "rightwards pushing hand"
+        ],
+        [
+          0.16666666666666666,
+          "1FAF1-1F3FF",
+          "rightwards hand: dark skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAF9",
+      "reason": "The opposite-facing thumb is a reflection of the left-facing construction; direction alone is not a new asset."
+    },
+    {
+      "hexcode": "1FAFA-1F3FB",
+      "annotation": "rightwards thumb sign: light skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "c64f2f0599a82087faa75ba76df9114c561ae686",
+      "sourceSha256": "bcdd3d32a5d42a839354622e0097ea27a8ff015a1ba49783cc69cd8d4773283e",
+      "sourceBytes": 3152,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1FAF1-1F3FB",
+          "rightwards hand: light skin tone"
+        ],
+        [
+          0.6,
+          "1F3FB",
+          "light skin tone"
+        ],
+        [
+          0.5714285714285714,
+          "1FAF8-1F3FB",
+          "rightwards pushing hand: light skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAFA",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAFA-1F3FC",
+      "annotation": "rightwards thumb sign: medium-light skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "fae59925790d2b0a453d93bf2818a68a5f950a29",
+      "sourceSha256": "f3f40fcfa03579cf3519b9622e7dd14f3d3747a119378ef9f93e4389ff4930aa",
+      "sourceBytes": 3152,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.7142857142857143,
+          "1FAF1-1F3FC",
+          "rightwards hand: medium-light skin tone"
+        ],
+        [
+          0.6666666666666666,
+          "1F3FC",
+          "medium-light skin tone"
+        ],
+        [
+          0.625,
+          "1FAF8-1F3FC",
+          "rightwards pushing hand: medium-light skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAFA",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAFA-1F3FD",
+      "annotation": "rightwards thumb sign: medium skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "15f9621ad55b1cf0de2ba711da13c67060648df9",
+      "sourceSha256": "fb85a2b0d131a198fe9ce906cad1d07fed4f030ba486595085468301e871f5ed",
+      "sourceBytes": 3152,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1FAF1-1F3FD",
+          "rightwards hand: medium skin tone"
+        ],
+        [
+          0.6,
+          "1F3FD",
+          "medium skin tone"
+        ],
+        [
+          0.5714285714285714,
+          "1FAF8-1F3FD",
+          "rightwards pushing hand: medium skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAFA",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAFA-1F3FE",
+      "annotation": "rightwards thumb sign: medium-dark skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "3b9fd4fae5dad4bff0a9f01cb8fea72f6ff6244c",
+      "sourceSha256": "e6e9daf820b0088f098f72441a1d7f9b5c3db9f805e4cbe74f9b00e50d4e931b",
+      "sourceBytes": 3152,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.7142857142857143,
+          "1FAF1-1F3FE",
+          "rightwards hand: medium-dark skin tone"
+        ],
+        [
+          0.6666666666666666,
+          "1F3FE",
+          "medium-dark skin tone"
+        ],
+        [
+          0.625,
+          "1FAF8-1F3FE",
+          "rightwards pushing hand: medium-dark skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAFA",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "1FAFA-1F3FF",
+      "annotation": "rightwards thumb sign: dark skin tone",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "8af5495da96218e59eb4162f780e1f2293cb757c",
+      "sourceSha256": "69f3d79a3f939a2d56311d889b78e5f8370831ea7830dbaac9d674a86d614627",
+      "sourceBytes": 3152,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1FAF1-1F3FF",
+          "rightwards hand: dark skin tone"
+        ],
+        [
+          0.6,
+          "1F3FF",
+          "dark skin tone"
+        ],
+        [
+          0.5714285714285714,
+          "1FAF8-1F3FF",
+          "rightwards pushing hand: dark skin tone"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1FAFA",
+      "reason": "Only the skin-tone fill differs from the corresponding base hand; all source geometry is identical."
+    },
+    {
+      "hexcode": "E0CD",
+      "annotation": "beer bottle",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "329a84d6a9080205b68ba7aa776d75ffee3b9c4b",
+      "sourceSha256": "08e7be1d7c8ffa44b1b004928dc6b3dd58719d0f42bc7ce3dc66ab680e5ee7dc",
+      "sourceBytes": 2458,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "E0CC",
+          "plastic bottle"
+        ],
+        [
+          0.3333333333333333,
+          "E0CB",
+          "glass bottle"
+        ],
+        [
+          0.3333333333333333,
+          "1F9F4",
+          "lotion bottle"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e0cd",
+      "reason": "An upright brown beer bottle with a capped narrow neck, body shading and separate white label bands. The cap/labels and shoulder silhouette differ from the old generic glass bottle.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E0CD.svg",
+        "sha256": "08e7be1d7c8ffa44b1b004928dc6b3dd58719d0f42bc7ce3dc66ab680e5ee7dc"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E0CE",
+      "annotation": "pepper",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "9947138241b9bb2ea16a55b7948e7d5e7148cd8a",
+      "sourceSha256": "c9902852b4dc3b2cae01c183c58b2642688597bb53c1994527543827308f4e44",
+      "sourceBytes": 1499,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1FAD1",
+          "bell pepper"
+        ],
+        [
+          0.5,
+          "1F336",
+          "hot pepper"
+        ]
+      ],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:1F9C2",
+      "reason": "The metadata pepper source is a pepper shaker, not a vegetable. Its complete white/shadow body equals the old salt shaker after translation; only one dispensing hole replaces three."
+    },
+    {
+      "hexcode": "E0CF",
+      "annotation": "pepper mill",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "2db5dd6b8ba4210416b395bb971994179a8f2a68",
+      "sourceSha256": "fb569cae8003424196554bbba3d6847c01a3bc5c7f2d42deb2fe733bd6a3cc2d",
+      "sourceBytes": 2715,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1FAD1",
+          "bell pepper"
+        ],
+        [
+          0.3333333333333333,
+          "1F336",
+          "hot pepper"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e0cf",
+      "reason": "A turned pepper mill with a rounded knob, pinched central neck and flared lower body. The salt-mill recolor is folded into this single source construction.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E0CF.svg",
+        "sha256": "fb569cae8003424196554bbba3d6847c01a3bc5c7f2d42deb2fe733bd6a3cc2d"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E0D0",
+      "annotation": "salt mill",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "f4e0fd6988e612f7cdbda30d4e4b4fd5c5ea28ba",
+      "sourceSha256": "2c3d6137eaf9500a673460fca164a08d0d7cae08c1ca63e9307475772418d94a",
+      "sourceBytes": 2712,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F9C2",
+          "salt"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:E0CF",
+      "reason": "Exact full geometry-family signature equals pepper mill E0CF; only opaque paint values differ."
+    },
+    {
+      "hexcode": "E14B",
+      "annotation": "sneaker",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "c57dfa4fe6980ba1e90565932c58ee505150849f",
+      "sourceSha256": "b72216b0b0103329478f73ab226390a3bd88f0e7ab64310482f802b78d1502c4",
+      "sourceBytes": 3424,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e14b",
+      "reason": "A low-top sneaker in side view with a broad toe, layered sole, ankle collar and four crossed lace constructions. The old running shoe has a different panel/sole silhouette; the high-top variant is not a second card.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E14B.svg",
+        "sha256": "b72216b0b0103329478f73ab226390a3bd88f0e7ab64310482f802b78d1502c4"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E14C",
+      "annotation": "sneaker high",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "451dd340ef6b2f6726444b041328107aba8ae187",
+      "sourceSha256": "4b20c7bbf413bbf188c4b4d13c51b68e9f302abff497f107688ed6bee3fcd0f1",
+      "sourceBytes": 3662,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "26A1",
+          "high voltage"
+        ],
+        [
+          0.25,
+          "1F684",
+          "high-speed train"
+        ],
+        [
+          0.25,
+          "1F50A",
+          "speaker high volume"
+        ]
+      ],
+      "status": "near-new-source-family",
+      "canonicalSourceIdentity": "new:E14B",
+      "reason": "Same sneaker sole, toe, layered side panels and lace program; a taller ankle collar/two extra lace repeats are retained as one footwear family."
+    },
+    {
+      "hexcode": "E14D",
+      "annotation": "3d printer",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "08295d9962483e8edabbaccd1ab04505efb85216",
+      "sourceSha256": "eed90923a19e1f42b2e09b064e8c57343bfe265c5479e4a1227c3c0da9050431",
+      "sourceBytes": 4130,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F5A8",
+          "printer"
+        ],
+        [
+          0.25,
+          "1F1E9",
+          "regional indicator D"
+        ],
+        [
+          0.16666666666666666,
+          "1F1E8-1F1EE",
+          "flag: Côte d’Ivoire"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e14d",
+      "reason": "A front-view gantry 3D printer with an upper filament feeder, upright rails, suspended extruder and build platform. The alternative low-feeder source layout is treated as the same printer family.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E14D.svg",
+        "sha256": "eed90923a19e1f42b2e09b064e8c57343bfe265c5479e4a1227c3c0da9050431"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E14E",
+      "annotation": "3d printer low",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "acb1c97ad12a49f38a63bf8bb3db1341422ea342",
+      "sourceSha256": "ebdc195f545f3ef6fa92cd575b70e21c429606389117f0bbcce973bb0bd958cf",
+      "sourceBytes": 3890,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1F5A8",
+          "printer"
+        ],
+        [
+          0.25,
+          "1FAAB",
+          "low battery"
+        ],
+        [
+          0.2,
+          "1F508",
+          "speaker low volume"
+        ]
+      ],
+      "status": "near-new-source-family",
+      "canonicalSourceIdentity": "new:E14D",
+      "reason": "Same printer base, gantry, extruder and build object; feeder placement and adjoining rail layout are a source family parameter rather than another card."
+    },
+    {
+      "hexcode": "E14F",
+      "annotation": "snorkling",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "f6aa414852d5c3eb415b0c77d50dd4825557fec0",
+      "sourceSha256": "286e7a24112e16cb8c696a0110cf4a38faa17cb9d70de76a0f97de64df88909f",
+      "sourceBytes": 5544,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e14f",
+      "reason": "A snorkeling mask and snorkel assembly with two separate lens shapes, a nose bridge and a long side breathing tube. The twin-lens construction differs from the old single-window diving mask.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E14F.svg",
+        "sha256": "286e7a24112e16cb8c696a0110cf4a38faa17cb9d70de76a0f97de64df88909f"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E158",
+      "annotation": "ventilator",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "cb53a025f3ed703b462a86f0b4cb05ff2dad7385",
+      "sourceSha256": "401280321f1df631d529468509c9eb8d31ec99454139ae793b1afc8e1c9efc18",
+      "sourceBytes": 3743,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e158",
+      "reason": "A desk fan with a circular guard, three curved shaded blades, a central hub, support stem and base. This is an authored fan object rather than an animated spinner primitive.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E158.svg",
+        "sha256": "401280321f1df631d529468509c9eb8d31ec99454139ae793b1afc8e1c9efc18"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E159",
+      "annotation": "bicycle helmet",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "4ac3296dccfc42fb33d33b65944c1ae8ddbd43cf",
+      "sourceSha256": "8ee06e3b0f760630b13e90e5c513b5cf5a3d3b7708dcd6c438875b16c4c60181",
+      "sourceBytes": 4299,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F6B2",
+          "bicycle"
+        ],
+        [
+          0.3333333333333333,
+          "E14A",
+          "motorbike helmet"
+        ],
+        [
+          0.3333333333333333,
+          "1FA96",
+          "military helmet"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e159",
+      "reason": "A bicycle helmet with a swept outer shell, several ventilation openings and a chin-strap construction. The open vented shell differs from the old full motorbike helmet.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E159.svg",
+        "sha256": "8ee06e3b0f760630b13e90e5c513b5cf5a3d3b7708dcd6c438875b16c4c60181"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E15A",
+      "annotation": "vr headset",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "ba75854acebf5d004c8161b02f9cc06168afe203",
+      "sourceSha256": "26b4ffb8a8e295a89e1ac99793df5863ebf6b6c03631163cd5319bafcf3d0d96",
+      "sourceBytes": 3606,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e15a",
+      "reason": "A front-view person wearing a VR headset: head and shoulders, broad optical visor, side housing and an over-head strap. The full wearable/headset composition is distinct from standalone goggles.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E15A.svg",
+        "sha256": "26b4ffb8a8e295a89e1ac99793df5863ebf6b6c03631163cd5319bafcf3d0d96"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E15B",
+      "annotation": "ulmer hocker",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "f786f6e0d2426a1982a66209e90b13b44d82c2d3",
+      "sourceSha256": "55e6349766d9df7d70451f2ee447f4b068332f87c7fa2eb9609288d9c4dec7bd",
+      "sourceBytes": 2724,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "exclude-underlying-rights-unverified",
+      "reason": "Named designer furniture Ulmer Hocker: separate product-design rights are not established by the repository artwork license.",
+      "sourceCodeRedistributed": false
+    },
+    {
+      "hexcode": "E15C",
+      "annotation": "adilette",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "00e1aa1a2a183ee0c19e0ca1bf2baddf8345e892",
+      "sourceSha256": "bb0ebbd46497d2f9d4105ffc1d29f0ea2c20f672a6399c77ddcfa8895b62494c",
+      "sourceBytes": 2438,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "exclude-underlying-rights-unverified",
+      "reason": "Named branded Adilette product/trade dress: separate underlying rights are not established.",
+      "sourceCodeRedistributed": false
+    },
+    {
+      "hexcode": "E15D",
+      "annotation": "football figure white",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "063e139d712f9a7667cfeee64ffff59398ef4598",
+      "sourceSha256": "9deddfeb73621657f3b5ec2f94ed0998d123aa0a7f0ac069cfedbaea907272bd",
+      "sourceBytes": 2453,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1FBC5",
+          "stick figure"
+        ],
+        [
+          0.3333333333333333,
+          "1F3C9",
+          "rugby football"
+        ],
+        [
+          0.3333333333333333,
+          "1F3C8",
+          "american football"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e15d",
+      "reason": "A white foosball player mounted on a horizontal metal control rod, with a sculpted head, angular torso and flat playing foot. The black-team recolor is not a separate card.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E15D.svg",
+        "sha256": "9deddfeb73621657f3b5ec2f94ed0998d123aa0a7f0ac069cfedbaea907272bd"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E15E",
+      "annotation": "football figure black",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "457768007225991b282c63528bd378bbaa1202b8",
+      "sourceSha256": "779205ad4603cf6387a35db3655ed56b1cf6c15c7d7dc97856b9961aa53987e3",
+      "sourceBytes": 2456,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1FBC5",
+          "stick figure"
+        ],
+        [
+          0.3333333333333333,
+          "1F3C9",
+          "rugby football"
+        ],
+        [
+          0.3333333333333333,
+          "1F3C8",
+          "american football"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:E15D",
+      "reason": "Same foosball figure and horizontal rod with team recoloring and subpixel retracing; normalized contour maximum distance0.000237."
+    },
+    {
+      "hexcode": "E15F",
+      "annotation": "rubber duck",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "cba5fe1e7eeda537250554a83448bd6bb87736b1",
+      "sourceSha256": "b00159a1727d2f51a1876e25d18820de077cf72822aeaab811af850b8b1d105d",
+      "sourceBytes": 3194,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F986",
+          "duck"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e15f",
+      "reason": "A molded rubber duck with a rounded floating body, raised neck, beak, eye and wing contour. The compact toy silhouette differs from the old natural duck.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E15F.svg",
+        "sha256": "b00159a1727d2f51a1876e25d18820de077cf72822aeaab811af850b8b1d105d"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E160",
+      "annotation": "rubber duck in water",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "0869a57729c145529952588511eeda41ae7a7885",
+      "sourceSha256": "644aaa83466c2341d32a68d67efb8ab1898d481e2ab91be3601549028800bf3f",
+      "sourceBytes": 4794,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1F986",
+          "duck"
+        ],
+        [
+          0.25,
+          "1F6BE",
+          "water closet"
+        ],
+        [
+          0.25,
+          "1F6B0",
+          "potable water"
+        ]
+      ],
+      "status": "near-new-source-family",
+      "canonicalSourceIdentity": "new:E15F",
+      "reason": "The same rubber-duck body is retraced/reframed with a blue ripple wrapper; context water alone does not warrant another near-identical object card."
+    },
+    {
+      "hexcode": "E161",
+      "annotation": "charging station",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "5b72bb1149825addd1e0c446bc6d8eea5a2058ad",
+      "sourceSha256": "7fa095ee7fe1430fe5d923956c9298364033adb709cab0cfa3d20e6e61361ba7",
+      "sourceBytes": 2881,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F689",
+          "station"
+        ],
+        [
+          0.25,
+          "E2C3",
+          "polar research station"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e161",
+      "reason": "An electric charging pedestal with a display, inset lightning symbol, side socket/cable assembly and a shaded upright housing. Its electrical components differ from a fuel-pump outline.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E161.svg",
+        "sha256": "7fa095ee7fe1430fe5d923956c9298364033adb709cab0cfa3d20e6e61361ba7"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E162",
+      "annotation": "trash bin",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "0e8ab39241d60e55cb3c2245923a49f212e294e3",
+      "sourceSha256": "71386ec998bed6c40b3fda72db3fb3f2505e5661bce8792a0c9008e9709253e0",
+      "sourceBytes": 8909,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.2,
+          "1F6AE",
+          "litter in bin sign"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e162",
+      "reason": "An open round wire wastebasket with elliptical rim/base rings, a tapered cylindrical body and a repeated diamond-mesh construction. Its round diamond lattice differs from the old polygonal wastebasket with straight vertical ribs.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E162.svg",
+        "sha256": "71386ec998bed6c40b3fda72db3fb3f2505e5661bce8792a0c9008e9709253e0"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E163",
+      "annotation": "desk lamp",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "a1d81636c77d5147727c4d38c4b99b85a75b5744",
+      "sourceSha256": "fd4d8d6b2cf2ea7ec9fbf3bf30b896ad271369daf9b6e5fd0c04e27f86724b54",
+      "sourceBytes": 8570,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1FA94",
+          "diya lamp"
+        ],
+        [
+          0.25,
+          "1F6CB",
+          "couch and lamp"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e163",
+      "reason": "An articulated desk lamp with a broad shade, bent support arm, jointed stem and foot. All original source geometry and paint are retained.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E163.svg",
+        "sha256": "fd4d8d6b2cf2ea7ec9fbf3bf30b896ad271369daf9b6e5fd0c04e27f86724b54"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E164",
+      "annotation": "crocs",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "a3943fab1f0ef0995e63eb63e4eefdf38f1343a1",
+      "sourceSha256": "c6d2246d505c937f7e5ea2649262c06cfe830e570584005917f3a95b25a70d02",
+      "sourceBytes": 3928,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "exclude-underlying-rights-unverified",
+      "reason": "Named Crocs product/trade dress: separate underlying rights are not established.",
+      "sourceCodeRedistributed": false
+    },
+    {
+      "hexcode": "E165",
+      "annotation": "water pistol",
+      "sourceAuthor": "Hilda Kalyoncu",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "f55a201a986ce9ef4e2439714dc078c771616632",
+      "sourceSha256": "5c0ab1b99e9693874964985bfe7d75b10c4546028aca6427b728257a0b549bc2",
+      "sourceBytes": 3185,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          1.0,
+          "1F52B",
+          "water pistol"
+        ],
+        [
+          0.3333333333333333,
+          "1F6BE",
+          "water closet"
+        ],
+        [
+          0.3333333333333333,
+          "1F6B0",
+          "potable water"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e165",
+      "reason": "A water pistol with a short nozzle, angular body, trigger/grip cutout and layered tank details. The barrel/body construction differs from the old green water-pistol design rather than only its color.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E165.svg",
+        "sha256": "5c0ab1b99e9693874964985bfe7d75b10c4546028aca6427b728257a0b549bc2"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E18A",
+      "annotation": "captain jack",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "aa69d5d0aa68e4e8e456bba0585971656598a4c1",
+      "sourceSha256": "183da942f0682de58d70fe90b97f9ce86b4304923068af88c5e9ba2b92edfa7c",
+      "sourceBytes": 6944,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.25,
+          "1F383",
+          "jack-o-lantern"
+        ]
+      ],
+      "status": "exclude-underlying-rights-unverified",
+      "reason": "Named Captain Jack film-character depiction: separate underlying character rights are not established.",
+      "sourceCodeRedistributed": false
+    },
+    {
+      "hexcode": "E18B",
+      "annotation": "darth vader",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "c04ae5ec62bfa64e8b81ae508e2e3df291ffe91f",
+      "sourceSha256": "d193ffe47e94f4afabcae8d6fc7d35b6149f93bfa0e20c72ed50eeb9156cf258",
+      "sourceBytes": 3649,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "exclude-underlying-rights-unverified",
+      "reason": "Named Darth Vader film-character depiction: separate underlying character rights are not established.",
+      "sourceCodeRedistributed": false
+    },
+    {
+      "hexcode": "E18C",
+      "annotation": "pirate male",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "b410a6bf86208af3faf16749e6c78ad31098891a",
+      "sourceSha256": "8602e8a3d7aebfe239a0c45dc510d505c9b70d79f0fb69c71cc6b01694947e4e",
+      "sourceBytes": 5483,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F3F4-200D-2620-FE0F",
+          "pirate flag"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e18c",
+      "reason": "A generic pirate bust with decorated headwear, an eye patch, hair/beard and layered clothing. The closely related female face/hair variant is folded into this portrait family.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E18C.svg",
+        "sha256": "8602e8a3d7aebfe239a0c45dc510d505c9b70d79f0fb69c71cc6b01694947e4e"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E18D",
+      "annotation": "pirate female",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "1dcef8548cc8a0b7bf1a40e4e3dc74fad1859ade",
+      "sourceSha256": "d99f3d658fc64f0348b875e104a592b37644c7046c4ee2bd360e533f523b320d",
+      "sourceBytes": 4646,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F3F4-200D-2620-FE0F",
+          "pirate flag"
+        ]
+      ],
+      "status": "near-new-source-family",
+      "canonicalSourceIdentity": "new:E18C",
+      "reason": "The hat, torso, eye patch and portrait arrangement repeat the pirate bust; gendered hair/face details are folded into that portrait family."
+    },
+    {
+      "hexcode": "E18E",
+      "annotation": "pirate with sword",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "5a9f39975d16fea060e56f1e48abbb4256739038",
+      "sourceSha256": "f80e5738484d461329fef6d6d400f18f1e63812b4e456a0a8cbf292611b1fec9",
+      "sourceBytes": 8094,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "1F3F4-200D-2620-FE0F",
+          "pirate flag"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e18e",
+      "reason": "A generic pirate with an extended sword arm, long blade and guard, detailed costume and complete face/hat layers. The weapon and arm produce an additional constructed silhouette beyond the portrait.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E18E.svg",
+        "sha256": "f80e5738484d461329fef6d6d400f18f1e63812b4e456a0a8cbf292611b1fec9"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E18F",
+      "annotation": "pirate with hook",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "060a6931dcf59abee14ed3f3c7cacec871c3a857",
+      "sourceSha256": "3e8f702a9c854601f5119f9e682a5dac618136d10d14eca7a8971e52e29fd01d",
+      "sourceBytes": 7955,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1FA9D",
+          "hook"
+        ],
+        [
+          0.3333333333333333,
+          "1F3F4-200D-2620-FE0F",
+          "pirate flag"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e18f",
+      "reason": "A generic pirate with a curved hook replacing one hand, an articulated arm, costume and complete face/hat layers. The hook and hand/arm geometry differ from the sword-bearing pirate.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E18F.svg",
+        "sha256": "3e8f702a9c854601f5119f9e682a5dac618136d10d14eca7a8971e52e29fd01d"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E190",
+      "annotation": "boy standing",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "b59c9410d35a257fec5ae9e0c552f60679537d58",
+      "sourceSha256": "dfca894c455199f6ce78259b96df7bfc3563ead09f54cf9a58ee0284d4908085",
+      "sourceBytes": 1615,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F466",
+          "boy"
+        ],
+        [
+          0.3333333333333333,
+          "1F9CD-200D-2642-FE0F",
+          "man standing"
+        ],
+        [
+          0.3333333333333333,
+          "1F9CD-200D-2640-FE0F",
+          "woman standing"
+        ]
+      ],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:1F9CD-200D-2642-FE0F",
+      "reason": "Same standing-human pose, head/body hierarchy and arms/legs as the old standing-man family; child-like proportions and clothing boundaries are a near variant."
+    },
+    {
+      "hexcode": "E191",
+      "annotation": "girl standing",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "d027dffca2a072ecb2cadcfb4dffc82ef0c7bc5b",
+      "sourceSha256": "2921802881353fa900fe6447fa844c871e38c78dc2f2e28f5f29f3bb78efa4ef",
+      "sourceBytes": 1830,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F467",
+          "girl"
+        ],
+        [
+          0.3333333333333333,
+          "1F9CD-200D-2642-FE0F",
+          "man standing"
+        ],
+        [
+          0.3333333333333333,
+          "1F9CD-200D-2640-FE0F",
+          "woman standing"
+        ]
+      ],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:1F9CD-200D-2640-FE0F",
+      "reason": "Same standing-human pose, head/body hierarchy and arms/legs as the old standing-woman family; child-like proportions and hair/clothing boundaries are a near variant."
+    },
+    {
+      "hexcode": "E1DB",
+      "annotation": "calculator",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "88732742954732873da2acba71dc1df40b5dd77c",
+      "sourceSha256": "f46d181cac9d11fef8632777ec6d8c3b8a078a066c811570128b0946b58bf0f7",
+      "sourceBytes": 8709,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e1db",
+      "reason": "A shaded calculator with a recessed display, separate number/function key construction and a deep outer casing. The full three-dimensional panel geometry differs from a simple line UI calculator icon.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E1DB.svg",
+        "sha256": "f46d181cac9d11fef8632777ec6d8c3b8a078a066c811570128b0946b58bf0f7"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E217",
+      "annotation": "HfG Hochschule für Gestaltung Schwäbisch Gmünd",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "337a4dc33b08cb1da7e045fa182b045de8776726",
+      "sourceSha256": "b8d378061c371b128d6e809e3eeb861578d9b97103bc634e3c4eb4f8c53a12bb",
+      "sourceBytes": 3886,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "E208",
+          "schwäbisch gmünd fünfknopfturm"
+        ],
+        [
+          0.4,
+          "E209",
+          "schwäbisch gmünd ratshaus"
+        ],
+        [
+          0.3076923076923077,
+          "E207",
+          "schwäbisch gmünd forum gold und silber"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e217",
+      "reason": "An architectural illustration of the Schwabisch Gmund design-school campus: pitched orange roofs, a stepped grey facade, rows of window marks and an angled foreground base. This is a building drawing, not a logo.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E217.svg",
+        "sha256": "b8d378061c371b128d6e809e3eeb861578d9b97103bc634e3c4eb4f8c53a12bb"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E218",
+      "annotation": "cargo bike",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "5b550274a70f3fbc346106ab03a7fdce95015925",
+      "sourceSha256": "3a20bed6028a40dfb5ce81da9bb7c910ff717f3e924e9097355e1fa86027e30c",
+      "sourceBytes": 2790,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e218",
+      "reason": "A cargo bicycle with two wheels, a long front load platform/container, extended frame and a handlebar/seat assembly. Its load-bearing front geometry differs from the old ordinary bicycle.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E218.svg",
+        "sha256": "3a20bed6028a40dfb5ce81da9bb7c910ff717f3e924e9097355e1fa86027e30c"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E219",
+      "annotation": "titanic",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "411d9da9a3a4fc7f4637619fd579ca395d882314",
+      "sourceSha256": "c152d675ae3c38193c7d291bb34c4cd4981df4ab7ef4eb644e8e95b44511c12f",
+      "sourceBytes": 2672,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e219",
+      "reason": "A historical ocean liner tilted diagonally into a wavy waterline, with projecting funnels and a row of round portholes. The sinking silhouette differs from the old level passenger ship; no film poster or character art is used.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E219.svg",
+        "sha256": "c152d675ae3c38193c7d291bb34c4cd4981df4ab7ef4eb644e8e95b44511c12f"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E21A",
+      "annotation": "submarine",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "6df28141605a9aa69830f7cd649839a53f85aa58",
+      "sourceSha256": "1fcafa3971dcff3ae11ee135d3079e35efec1c3a8aa67a684640e2a3644e27a8",
+      "sourceBytes": 2919,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e21a",
+      "reason": "A submarine with a long pressure hull, raised conning tower, portholes and tail/propeller structures. The complete standalone vessel is preserved.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E21A.svg",
+        "sha256": "1fcafa3971dcff3ae11ee135d3079e35efec1c3a8aa67a684640e2a3644e27a8"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "E21B",
+      "annotation": "submarine under water",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "5e3a40c5943a9a52787d88ebf782e55ccca3474f",
+      "sourceSha256": "2196ec76abd9f00a9e5803ed5864ba57f85176eac8900fed613725c864a09000",
+      "sourceBytes": 3620,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.25,
+          "1F6BE",
+          "water closet"
+        ],
+        [
+          0.25,
+          "1F6B0",
+          "potable water"
+        ],
+        [
+          0.25,
+          "1F52B",
+          "water pistol"
+        ]
+      ],
+      "status": "near-new-source-family",
+      "canonicalSourceIdentity": "new:E21A",
+      "reason": "All submarine body, conning tower, periscope, portholes and tail geometry repeats E21A after a0.1-unit vertical shift; only a blue water-fill/wavy-line wrapper is added."
+    },
+    {
+      "hexcode": "E21C",
+      "annotation": "nessy",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "6bb18d0a5518091294ece1ad6056d2977ba2fcb9",
+      "sourceSha256": "0a77e56b4ab04c52d8dfc02f9421b025a6cbbe0bd29936f51606ccaae7f0e1bd",
+      "sourceBytes": 3658,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-e21c",
+      "reason": "A folkloric lake creature with a long curved neck, small head, partially exposed body and a rippling waterline. The source depicts a generic legendary creature rather than a named film character.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/E21C.svg",
+        "sha256": "0a77e56b4ab04c52d8dfc02f9421b025a6cbbe0bd29936f51606ccaae7f0e1bd"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1F6C6",
+      "annotation": "triangle with rounded corners",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "67d561d795a1ea0ccf385a94f37714213f3058f4",
+      "sourceSha256": "e7a23439c2da740207aa4d75b5d2805e2d6e9440d339e82578a6dbfde350f608",
+      "sourceBytes": 378,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.16666666666666666,
+          "1F53B",
+          "red triangle pointed down"
+        ],
+        [
+          0.16666666666666666,
+          "1F53A",
+          "red triangle pointed up"
+        ],
+        [
+          0.16666666666666666,
+          "1F265",
+          "rounded symbol for cai"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "old:1F53A",
+      "reason": "The rounded triangle has the exact old red-triangle contour after translation/scale normalization; source paint removal does not create a new shape."
+    },
+    {
+      "hexcode": "1F6C7",
+      "annotation": "prohibited sign",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "d92e520aaca21d2e3111c02bad34b9b390832fc5",
+      "sourceSha256": "074939878619cc16c068338632396e0e938e80f9535e611df52634ebf809447d",
+      "sourceBytes": 1354,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          1.0,
+          "1F6AB",
+          "prohibited"
+        ],
+        [
+          0.3333333333333333,
+          "1F232",
+          "Japanese “prohibited” button"
+        ]
+      ],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:1F6AB",
+      "reason": "Same circular prohibition badge and diagonal slash as the old prohibited sign; small ring retracing/stroke differences do not create a new construction."
+    },
+    {
+      "hexcode": "1F6C8",
+      "annotation": "circled information source",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "759773f0373e30f9c946399532a951ebc97b1d4c",
+      "sourceSha256": "1e534e04b687e08a0bb7999209dc3968d84e740d0c4ad433b045a094218da358",
+      "sourceBytes": 5539,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "2139",
+          "information"
+        ],
+        [
+          0.25,
+          "E264",
+          "more information"
+        ],
+        [
+          0.25,
+          "24C2",
+          "circled M"
+        ]
+      ],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:2139",
+      "reason": "Same circled information mark as the old information source and current information-icon families; a reworked circle/letter paint layout is insufficient independent composition."
+    },
+    {
+      "hexcode": "1F6C9",
+      "annotation": "boys symbol",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "660dc2e0c24e0d2ba723aa606bc8c5c35c9e3357",
+      "sourceSha256": "ab3b5ac901edb44bd08a4e1356eeed05108071d1ff1250d49321493567fd62a6",
+      "sourceBytes": 1746,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:1F9CD-200D-2642-FE0F",
+      "reason": "Standing-person pictogram in a blue square; same new E190 person with a badge wrapper, and close to the old standing-person family."
+    },
+    {
+      "hexcode": "1F6CA",
+      "annotation": "girls symbol",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "dfe5d6e0c1dd58ac62f956336ceac02664ac1edf",
+      "sourceSha256": "ca7307e85f071dbff00650e94886b37f3042577ad8b2c43367d95531b353b243",
+      "sourceBytes": 1959,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "near-existing-source-family",
+      "canonicalSourceIdentity": "old:1F9CD-200D-2640-FE0F",
+      "reason": "Standing-person pictogram in a blue square; same new E191 person with a badge wrapper, and close to the old standing-person family."
+    },
+    {
+      "hexcode": "1F6D3",
+      "annotation": "stupa",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "ad695b1eb050cf82f99d2ae860704ed5a8907a76",
+      "sourceSha256": "c312b48acd033eca561119a2ed37f7c36335092e467ba176a9ea9c213927a9d9",
+      "sourceBytes": 3335,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1f6d3",
+      "reason": "A tiered stupa with a pointed finial, gold dome, stepped plinth and shaded supporting masonry. Its domed architecture differs from the old Hindu-temple tower.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1F6D3.svg",
+        "sha256": "c312b48acd033eca561119a2ed37f7c36335092e467ba176a9ea9c213927a9d9"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1F6D4",
+      "annotation": "pagoda",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "88f6c8265380167d109b929086190b6489161707",
+      "sourceSha256": "60a377d398a3a72aeccfa0daab2b07487037b6c852f51306b11ff7dea1787b86",
+      "sourceBytes": 5659,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1f6d4",
+      "reason": "A tall pagoda with repeated blue swept eaves, contrasting roof undersides, red posts and a stacked central structure. The roofs form a new architectural silhouette.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1F6D4.svg",
+        "sha256": "60a377d398a3a72aeccfa0daab2b07487037b6c852f51306b11ff7dea1787b86"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1F6E6",
+      "annotation": "up-pointing military airplane",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "d24e142440a0f707c19beb728515a58c55b86c65",
+      "sourceSha256": "2a28406c9954180c1c9bd56871fead94c6ba0b056e1abf086b26600f1679e738",
+      "sourceBytes": 3658,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.3333333333333333,
+          "2708",
+          "airplane"
+        ],
+        [
+          0.25,
+          "E109",
+          "swipe up"
+        ],
+        [
+          0.25,
+          "2B06",
+          "up arrow"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1f6e6",
+      "reason": "A top-view military aircraft with a pointed fuselage, sharply swept wings and separate tail geometry. Its jet outline differs from the old passenger and propeller aircraft.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1F6E6.svg",
+        "sha256": "2a28406c9954180c1c9bd56871fead94c6ba0b056e1abf086b26600f1679e738"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1F6E7",
+      "annotation": "up-pointing airplane",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "f63bb26faa9241684c11214d4dbba2eff5e3877a",
+      "sourceSha256": "0751911c922eb8931e779d6153dcc8080f10269a60495640c0d459608479ab57",
+      "sourceBytes": 1504,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "2708",
+          "airplane"
+        ],
+        [
+          0.3333333333333333,
+          "E109",
+          "swipe up"
+        ],
+        [
+          0.3333333333333333,
+          "2B06",
+          "up arrow"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "old:2708",
+      "reason": "Passenger-aircraft top view closely repeats the old airplane after a45-degree rotation with minor path retracing."
+    },
+    {
+      "hexcode": "1F6E8",
+      "annotation": "up-pointing small airplane",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "e92507e3fd364fbe7e111ccc4e78bb55fc136926",
+      "sourceSha256": "0780b6a6b1a1a0d78d1b2eae5c48c8654676e5de85ce95f497875a9aeb43a81e",
+      "sourceBytes": 4720,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1F6E9",
+          "small airplane"
+        ],
+        [
+          0.3333333333333333,
+          "2708",
+          "airplane"
+        ],
+        [
+          0.25,
+          "E109",
+          "swipe up"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "old:1F6E9",
+      "reason": "The old small propeller aircraft is rotated into an upward orientation; wings, fuselage, cockpit and tail retain the same construction."
+    },
+    {
+      "hexcode": "1F6EA",
+      "annotation": "northeast-pointing airplane",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "d1c4a9e459769b7e15a386469e129401d6527389",
+      "sourceSha256": "a8043475391142beb7547c89b3571b1f28d98dd69f09f06c55645b53776a3cb1",
+      "sourceBytes": 1584,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "2708",
+          "airplane"
+        ],
+        [
+          0.3333333333333333,
+          "1F6EC",
+          "airplane arrival"
+        ],
+        [
+          0.3333333333333333,
+          "1F6EB",
+          "airplane departure"
+        ]
+      ],
+      "status": "family-color-direction-duplicate",
+      "canonicalSourceIdentity": "new:1F6E7",
+      "reason": "The same new passenger-aircraft paths are rotated45degrees; normalized analytical contour mean distance0.0000489."
+    },
+    {
+      "hexcode": "1F6F1",
+      "annotation": "oncoming fire engine",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "2db364bd5414851b0ce15a0eceb1d540725faf5d",
+      "sourceSha256": "3caa422cdb7fecdbbca5123197545661613fb28a00cc7eb2262df05d05d729dc",
+      "sourceBytes": 3477,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.6666666666666666,
+          "1F692",
+          "fire engine"
+        ],
+        [
+          0.3333333333333333,
+          "1F525",
+          "fire"
+        ],
+        [
+          0.25,
+          "E08E",
+          "warning fire"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1f6f1",
+      "reason": "A front-view fire engine with a large cab windshield, roof equipment, paired lamps and a radiator/bumper assembly. It redraws the vehicle in depth rather than rotating the old side-view engine.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1F6F1.svg",
+        "sha256": "3caa422cdb7fecdbbca5123197545661613fb28a00cc7eb2262df05d05d729dc"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    },
+    {
+      "hexcode": "1F6F2",
+      "annotation": "diesel locomotive",
+      "sourceAuthor": "Mark-Jonathan Freyer",
+      "originCommit": "aeb8bb3a59e2de39c754ac79180c8131c906acea",
+      "originBlobSha": "7ab01a09b982ae1970c1d19e9d0b1afc26807786",
+      "sourceSha256": "c62e0c3a83be9ad61feca8732f4052dd091345c13114e803062a029fee1105cf",
+      "sourceBytes": 3748,
+      "nativeSvgSafety": "pass",
+      "canonicalExistingMatches": [],
+      "geometryExistingMatches": [],
+      "nearestOldMetadata": [
+        [
+          0.5,
+          "1F682",
+          "locomotive"
+        ]
+      ],
+      "status": "admit",
+      "id": "refresh-20261026-openmoji-1f6f2",
+      "reason": "A side-view diesel locomotive with a long rectangular engine hood, cab windows, front pilot and four wheel circles. The hood/engine construction differs from the old steam locomotive.",
+      "original": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/svg/1F6F2.svg",
+        "sha256": "c62e0c3a83be9ad61feca8732f4052dd091345c13114e803062a029fee1105cf"
+      },
+      "notice": {
+        "path": "data/upstream/expansion12-source-refresh/20261026/github-b/openmoji/LICENSE.txt",
+        "sha256": "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39"
+      }
+    }
+  ],
+  "stableUpdateConsolidationGroups": [],
+  "sourceDescriptionReview": "Actual XML component inventories checked for every admitted source; metadata traps corrected: pepper is a shaker, trash bin is an open diamond-wire basket, Titanic is a sinking liner, VR headset includes its wearer. Water wrappers and pirate/sneaker/feeder near variants excluded."
+}

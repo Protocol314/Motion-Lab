@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/shader-deck",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "scroll progress"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/shader-deck",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/shader-deck",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 20880,
+    "documentSha256": "2a9d7a16e8346530a28ec036e18f34abc08c10c355abe20dd3b96f29d359d692",
+    "title": "Shader Deck — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "스크롤에 연결된 슬라이드가 발광 포털의 경계를 통과하며 궤도상으로 이동하는 프레젠테이션 전환입니다.",
+    "summaryEN": "Scroll advances a slide deck along an orbital route through a luminous portal boundary.",
+    "input": "scroll progress",
+    "effects": [
+      "rotate",
+      "slide",
+      "mask"
+    ],
+    "components": [
+      "layer",
+      "shape",
+      "image"
+    ],
+    "useCases": [
+      "scene-change",
+      "intro",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "vector-sds-motion-forge-sds-card-portal",
+      "title": "Depth Portal",
+      "descriptionCompared": "Flies in from deep Z perspective",
+      "sourceUrl": "https://github.com/salkomdesignstudio/SDS-Motion-Forge/blob/e10005175c50a9b2a6bc757539b6fd9e30e8e53a/dist/motion.css"
+    }
+  ],
+  "distinctCompositionKO": "기존 깊이 방향으로 들어오는 단일 카드와 달리 포털 통과 및 여러 슬라이드의 궤도 이동을 스크롤로 묶습니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

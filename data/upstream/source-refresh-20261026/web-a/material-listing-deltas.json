@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "ambientCG": {
+    "baselineCount": 2014,
+    "currentCount": 2037,
+    "addedIds": [
+      "Bricks106A",
+      "Bricks106B",
+      "Bricks107A",
+      "Bricks107B",
+      "Bricks108A",
+      "Bricks108B",
+      "Bricks109A",
+      "Bricks109B",
+      "Bricks110A",
+      "Bricks110B",
+      "Bricks111A",
+      "Bricks111B",
+      "Bricks112A",
+      "Bricks112B",
+      "Bricks113A",
+      "Bricks113B",
+      "Clay005",
+      "Clay006",
+      "Clay007",
+      "Clay008",
+      "Clay009",
+      "Fabric085",
+      "Fabric086"
+    ],
+    "removedIds": [],
+    "oldCompleteListings": [
+      {
+        "path": "data/upstream/phase2-materials/metadata/ambient-0.json",
+        "sha256": "103f537175b8f37be929d2a7c9594f65d1f187552cd3afcd99dff7d422e579f0"
+      },
+      {
+        "path": "data/upstream/phase2-materials/metadata/ambient-500.json",
+        "sha256": "190f845eeeac435acf7f0a96e984465cf6140d02b6fcb802269cf97c6bae121b"
+      },
+      {
+        "path": "data/upstream/phase2-materials/metadata/ambient-1000.json",
+        "sha256": "fe4a0d05ae1d00ae52dbf547c02fbf087e4f75f5e063a812a0fbc90072cd7256"
+      },
+      {
+        "path": "data/upstream/phase2-materials/metadata/ambient-1500.json",
+        "sha256": "45b74404a3707b2aef8b48cff36e841913e92d3c73213da62a7597a3484911d5"
+      },
+      {
+        "path": "data/upstream/phase2-materials/metadata/ambient-2000.json",
+        "sha256": "bba9aba45639a3c0184c79db9e5e027cceb4c7a24814fa73c2827bcc760b7945"
+      }
+    ],
+    "newCompleteListings": [
+      {
+        "privatePath": ".cache/source-refresh-20261026/web-a/extra/ambient-latest-materials.body",
+        "sha256": "f4c70fec30e61f4d23b8cde3d15d4f67a6f2cdc6301b5e0d8f88f5c76ccaee71"
+      },
+      {
+        "privatePath": ".cache/source-refresh-20261026/web-a/materials/ambient-page-500.body",
+        "sha256": "e7fa034f76136834ba45b152c5ade1cb0c3a9753a30f260c2d8ea0771a32684a"
+      },
+      {
+        "privatePath": ".cache/source-refresh-20261026/web-a/materials/ambient-page-1000.body",
+        "sha256": "d902de252187cf834cd27aefee37a33c9c05c1524abc4e1fa497767cec5d5905"
+      },
+      {
+        "privatePath": ".cache/source-refresh-20261026/web-a/materials/ambient-page-1500.body",
+        "sha256": "a73a147e3487be866414c9f71bdf2b52158d7c21ee6c4aa0350b48d8b5fd8f95"
+      },
+      {
+        "privatePath": ".cache/source-refresh-20261026/web-a/materials/ambient-page-2000.body",
+        "sha256": "2bfd5d2c8f0c9f596dc8c251beb866f9d81beaa94f7916d59ff70012784dbad8"
+      }
+    ],
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "licenseDocumentSha256": "60138e09b277c89977841462634b36e99d7bae5b77174777813502069c59461c",
+    "role": "One Color map per independently authored material; other PBR channels and A/B family variants are not automatically separate cards."
+  },
+  "3dtextures": {
+    "baselineListingDate": "2026-10-10",
+    "addedPostIds": [
+      24869
+    ],
+    "newPostsApi": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&after=2026-10-10T00%3A00%3A00&_fields=id,date,slug,link,title,categories,tags",
+    "listingSha256": "406b207f461b10cbb717dadd67399b3f6f3906e7c7da6a0c05d2e9c82cd26fa0",
+    "licenseUrl": "https://3dtextures.me/about/",
+    "licenseDocumentSha256": "52b6d3d8f8119aeabaa256475fc3846b19679c90637a172b25d5521d55c151a1"
+  },
+  "acquisition": "Root acquired and converted actual Color/BaseColor images sequentially. Root owns incremental image comparisons and brick-family folding; these 24 raw specs are not a claim of 24 final canonical assets."
+}

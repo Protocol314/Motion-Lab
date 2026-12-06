@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "status": "verified",
+  "verifiedAt": "2026-11-03T18:36:53.275176+00:00",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "dbae68e8-2769-4975-a354-9e2dab782aeb",
+    "sourceCommitBeforeDeployment": "9ba65d3e9a9e73aedf2350ad23747d78b2f9cbdc",
+    "databaseName": "motion-lab-1d59eb767ac7",
+    "databaseId": "0d371965-3c2c-4626-b815-cb844282194e",
+    "databaseBytes": 79380480,
+    "databaseQuickCheck": "ok",
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1704,
+    "sqlSha256": "c19898c8ce02e8a54e7502cc4b377efcb1a6f65d97d8de9105a8e3782cd8d00d",
+    "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+    "generatedBulkSha256": "f932fe186588f16381206522d4ceedeed3ae2ecf1269fd7e4bc39e38fc42dc6c",
+    "databaseUpdateMode": "new-version-database-full-import",
+    "databaseSeedCatalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "databaseDeltaApplied": false,
+    "d1ImportAttempts": 2,
+    "databaseRestoreExecuted": false,
+    "databaseQuickCheckVerifiedAt": "2026-11-03T18:36:53.275176+00:00",
+    "databaseQuickCheckCarriedForward": false,
+    "importDiagnostic": "Polling returned 10000; subsequent read-only query observed an empty 12288-byte snapshot. The next execute reused the uploaded SQL and finished successfully.",
+    "siteDeploymentAttempts": 2,
+    "siteOnlyCorrectionApplied": true,
+    "sameDatabaseReusedForSiteOnlyRedeployment": true,
+    "intermediateWorkerVersionId": "ad9c8d6a-a991-4fb8-b8e4-3023680382d2",
+    "nativeAuditCommit": "123319757f4e15e54296a1fc3705d3a5d134caad",
+    "stageManifestSha256": "12eac861ab41f41e7f60c75b331c56d450f83affc67ef07a5710dbb090d47079",
+    "initialStageManifestSha256": "4dce10db4f0c81e31e7366934e6e498a7b4eb2398fd05bce16e2df4b712c6d87",
+    "siteOnlyRebuildPreservedSql": true
+  },
+  "catalog": {
+    "total": 13461,
+    "motion": 4141,
+    "design": 8454,
+    "references": 866,
+    "storedAssets": 12595,
+    "sources": 283,
+    "sourceUrls": 7378,
+    "aliases": 243,
+    "bytes": 146667897,
+    "sha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+    "updatedAt": "2026-11-04",
+    "originalIdentities": 13704,
+    "takayuReviewed": {
+      "sourceExamples": 782,
+      "mechanismStudies": 528,
+      "localPreviews": 528,
+      "sourceSpecificPreviews": 782,
+      "additionalMemberPreviews": 254,
+      "fullOriginalPlaybackVerified": true,
+      "originalPlaybackVerdicts": {
+        "pass": 735,
+        "fix": 47
+      },
+      "correctedPreviews": 47,
+      "classificationCorrections": 5,
+      "previousStaticReview": {
+        "beforeCorrectionVerdicts": {
+          "fix": 516,
+          "pass": 12
+        },
+        "classificationAndSummaryCorrectionRecords": 134
+      }
+    },
+    "takayuReviewCarriedForward": true
+  },
+  "changes": {
+    "correctedRecords": 2,
+    "correctedPreviews": 1,
+    "bilingualSummaryCorrections": 1,
+    "classificationCorrections": 0,
+    "sourceCodeNoticesAndIdentitiesPreserved": true,
+    "canonicalCountChanged": false,
+    "dataAddedOrDeletedDuringAudit": 0,
+    "runtimeWorkerSourceChanged": false,
+    "changedItemFields": {
+      "refresh-20261103-kansei-distance-fog": [
+        ".sourceReview.preview.code"
+      ],
+      "refresh-20261103-shaders-jpeg-block-compute": [
+        ".analysis.evidence.summaryEN",
+        ".analysis.evidence.summaryKO",
+        ".description",
+        ".sourceReview.evidence.summaryEN",
+        ".sourceReview.evidence.summaryKO"
+      ]
+    },
+    "siteBrandLinksCorrected": 2,
+    "siteBrandLinkChanges": [
+      {
+        "path": "dist/index.html",
+        "beforeSha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+        "afterSha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+        "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+      },
+      {
+        "path": "dist/library.html",
+        "beforeSha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+        "afterSha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+        "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+      }
+    ]
+  },
+  "verification": {
+    "http": {
+      "allPassed": true,
+      "passed": 53,
+      "failed": 0,
+      "fullRecordComparisons": 12,
+      "searchComparisons": 12,
+      "fullCatalogDownloads": 1,
+      "catalogBytesAndSha256Exact": true,
+      "all13461OriginalSourcesAndRightsPreserved": true,
+      "report": "data/upstream/cloudflare-original-runtime-release-20261104/http-verification.json"
+    },
+    "browser": {
+      "main": true,
+      "library": true,
+      "libraryPaused": true,
+      "consoleWarningsAndErrors": 0,
+      "report": "data/upstream/cloudflare-original-runtime-release-20261104/ui-verification.json"
+    },
+    "preDeployment": {
+      "targetedPythonTestsPassed": 28,
+      "workerChecks": 24,
+      "fullCatalogAndSqliteValidation": true,
+      "fullSqlRestoreMatchesAll13461Records": true,
+      "fullFtsPostingsAliasesAndMetadataExact": true,
+      "report": "data/upstream/cloudflare-original-runtime-release-20261104/validation-results.json"
+    },
+    "originalRuntimeAudit": {
+      "report": "data/original-runtime-review-20261104.json",
+      "scopeCount": 12,
+      "nativeProgramsExecutedSuccessfully": 12,
+      "nativeOrAdapterVerificationComplete": 12,
+      "originalFullPresetVerified": 0,
+      "maximumConcurrentMotionScenes": 1,
+      "fullApplicationHostVerificationClaimed": false,
+      "corrections": {
+        "correctedRecords": 2,
+        "correctedPreviews": 1,
+        "bilingualSummaryCorrections": 1,
+        "classificationCorrections": 0,
+        "sourceCodeNoticesAndIdentitiesPreserved": true,
+        "canonicalCountChanged": false,
+        "dataAddedOrDeletedDuringAudit": 0,
+        "runtimeWorkerSourceChanged": false,
+        "changedItemFields": {
+          "refresh-20261103-kansei-distance-fog": [
+            ".sourceReview.preview.code"
+          ],
+          "refresh-20261103-shaders-jpeg-block-compute": [
+            ".analysis.evidence.summaryEN",
+            ".analysis.evidence.summaryKO",
+            ".description",
+            ".sourceReview.evidence.summaryEN",
+            ".sourceReview.evidence.summaryKO"
+          ]
+        },
+        "siteBrandLinksCorrected": 2,
+        "siteBrandLinkChanges": [
+          {
+            "path": "dist/index.html",
+            "beforeSha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+            "afterSha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+            "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+          },
+          {
+            "path": "dist/library.html",
+            "beforeSha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+            "afterSha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+            "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+          }
+        ]
+      }
+    }
+  },
+  "previousDeployment": {
+    "workerVersionId": "8780d218-4ce3-4742-9256-0f74a115e229",
+    "databaseName": "motion-lab-87f90f9d7e4d",
+    "databaseId": "3c6c1068-f5ca-4053-8a89-d1da65b917a0",
+    "catalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+    "catalogTotal": 13461,
+    "databaseResourcePreserved": true,
+    "catalogSnapshotPreservedInPlace": true,
+    "catalogSnapshotMatchesCurrentData": false,
+    "databaseRollbackNeeded": false,
+    "releaseReport": "data/cloudflare-release-20261104.json",
+    "releaseReportSha256": "c224b82595e29db7228da58de299226d5abf0a2317a30cc95aa9af925fce1cd2",
+    "verificationCarriedForwardFrom": "2026-11-03T16:01:04.586939+00:00",
+    "presenceRecheckedAfterDeployment": false,
+    "reason": "The prior v12 Worker and untouched D1 remain a matched rollback pair. This release used a new database and did not mutate or delete the old one."
+  },
+  "rollback": {
+    "matchedPreviousWorkerAndDatabaseRetained": true,
+    "oldDatabaseMutationOrDeletion": false,
+    "databaseRestoreRequired": false
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/index.html#library",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "searchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?q=Pixelfx&limit=12",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "exampleItem": "https://motion-lab.jtech-co.workers.dev/api/items/refresh-20261103-gl-transitions-bloomdissolve"
+  },
+  "cleanup": {
+    "status": "complete",
+    "cleanedAt": "2026-11-03T18:38:49.417010+00:00",
+    "receipt": "data/original-runtime-cleanup-20261104.json",
+    "receiptSha256": "c169acab2e70026179d8bf41e8cfe2ed3913d775625aa226aae3f16e771049a6",
+    "archive": {
+      "path": ".review-evidence/remaining-runtime-review-20261104.zip",
+      "sha256": "ed8d199ef3189f47ff32224a32af5fb3ed5b596fae1cee05862ad1a2b2c14ec4",
+      "bytes": 5059844,
+      "manifestSha256": "e5f9663e084f32a2cbdbf276d7a079bca4c99da74311d4ca7ab0f8fc69757b80",
+      "memberRule": "objects/<sha256 first 2>/<sha256>",
+      "fileIndexColumns": [
+        "originalPath",
+        "sha256",
+        "bytes"
+      ],
+      "originalFileCount": 294,
+      "originalBytes": 14483926,
+      "uniqueObjects": 275,
+      "uniqueObjectBytes": 14176917,
+      "everyObjectReadBackAndSha256Verified": true,
+      "scope": {
+        "remainingOriginalRuntimeReview20261104": true,
+        "allPrivateAuditBytesRetained": true,
+        "stagingOwnershipManifestRetained": true,
+        "rawReproducibleAssetsAndSqlNotDuplicated": true,
+        "oneShotReviewAndCleanupHelpersRetired": true
+      }
+    },
+    "stageRemovedAfterSuccessfulPublication": true,
+    "stagedFilesRemoved": 1706,
+    "stagedBytesReclaimed": 1069925540,
+    "privateWorkingFilesRemoved": 294,
+    "privateWorkingBytesRemoved": 14483926,
+    "netReclaimedBytes": 1079365028,
+    "emptyWranglerDirectoryRemoved": true,
+    "currentSourcesNoticesCatalogSQLiteGeneratedWorkerMetadataAndDeploymentToolsPreserved": true,
+    "currentAndPreviousRemoteDatabasesPreserved": true,
+    "githubPushPerformed": false,
+    "additionalDeploymentNeeded": false,
+    "compiledPythonCacheFilesRemoved": 8,
+    "compiledPythonCacheBytesRemoved": 61396
+  },
+  "proofIndex": "data/upstream/cloudflare-original-runtime-release-20261104/proof-index.json",
+  "githubPushPerformed": false,
+  "collectedCodeExecutedByProductionOrLiveQa": false,
+  "privateBoundedOriginalProgramAudit": {
+    "report": "data/original-runtime-review-20261104.json",
+    "scopeCount": 12,
+    "nativeProgramsExecutedSuccessfully": 12,
+    "nativeOrAdapterVerificationComplete": 12,
+    "originalFullPresetVerified": 0,
+    "maximumConcurrentMotionScenes": 1,
+    "fullApplicationHostVerificationClaimed": false,
+    "corrections": {
+      "correctedRecords": 2,
+      "correctedPreviews": 1,
+      "bilingualSummaryCorrections": 1,
+      "classificationCorrections": 0,
+      "sourceCodeNoticesAndIdentitiesPreserved": true,
+      "canonicalCountChanged": false,
+      "dataAddedOrDeletedDuringAudit": 0,
+      "runtimeWorkerSourceChanged": false,
+      "changedItemFields": {
+        "refresh-20261103-kansei-distance-fog": [
+          ".sourceReview.preview.code"
+        ],
+        "refresh-20261103-shaders-jpeg-block-compute": [
+          ".analysis.evidence.summaryEN",
+          ".analysis.evidence.summaryKO",
+          ".description",
+          ".sourceReview.evidence.summaryEN",
+          ".sourceReview.evidence.summaryKO"
+        ]
+      },
+      "siteBrandLinksCorrected": 2,
+      "siteBrandLinkChanges": [
+        {
+          "path": "dist/index.html",
+          "beforeSha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+          "afterSha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+          "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+        },
+        {
+          "path": "dist/library.html",
+          "beforeSha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+          "afterSha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+          "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+        }
+      ]
+    }
+  },
+  "restrictedReferenceMediaRedistributed": false,
+  "intermediateDeployments": [
+    {
+      "workerVersionId": "ad9c8d6a-a991-4fb8-b8e4-3023680382d2",
+      "databaseName": "motion-lab-1d59eb767ac7",
+      "databaseId": "0d371965-3c2c-4626-b815-cb844282194e",
+      "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+      "catalogTotal": 13461,
+      "databaseResourcePreserved": true,
+      "sharesFinalDeploymentDatabase": true,
+      "independentDatabaseRollback": false,
+      "sourceCommitBeforeDeployment": "123319757f4e15e54296a1fc3705d3a5d134caad",
+      "httpVerification": {
+        "allPassed": true,
+        "passed": 53,
+        "failed": 0,
+        "fullRecordComparisons": 12,
+        "searchComparisons": 12,
+        "fullCatalogDownloads": 1,
+        "catalogBytesAndSha256Exact": true,
+        "all13461OriginalSourcesAndRightsPreserved": true,
+        "report": "data/upstream/cloudflare-original-runtime-release-20261104/http-verification-initial.json"
+      },
+      "supersededAfterUiFinding": true,
+      "reason": "Initial data/API deployment passed53HTTP checks. UI inspection found two brand anchors targeting a404directory. The final deployment corrects those links using the same unchanged D1; this intermediate Worker is retained as a site-version record, not an independent data rollback snapshot."
+    }
+  ],
+  "proofIndexSha256": "b6f82a1fd7912829f44e2a7dfd4bed4163ff5a2483d41be425789f92027e20f8"
+}

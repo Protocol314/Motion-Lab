@@ -1,0 +1,39 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.cache/
+# Local, hash-indexed review evidence; excluded from source and public packages.
+/.review-evidence/
+Motion-Lab.zip
+exa-results/
+.vsf/
+*.tar.gz
+*.tgz
+*.log
+node_modules/
+# Full catalogs are rebuilt from the tracked source inputs and notices.
+/data/catalog.json
+/dist/catalog.json
+# Generated databases and JSON collections remain local and in deployment artifacts.
+/data/motionlab.sqlite
+/dist/catalog-index.json
+/dist/catalog-stats.json
+/dist/collections/
+# Browsing exports are rebuilt for deployment, without duplicating source history.
+/dist/catalog-browse.json
+/dist/catalog-details/
+/dist/home-transition.json
+# Regenerable inspection output; keep the reviewed source inputs instead.
+/data/consolidation-recheck.json
+.openai/.local/
+.openai/local/
+
+# Cloudflare build output, local state and credentials are never published as source.
+/_cloudflare/
+/cloudflare/generated/
+/.wrangler/
+.dev.vars
+.dev.vars.*
+

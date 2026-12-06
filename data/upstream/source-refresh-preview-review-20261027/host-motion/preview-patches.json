@@ -1,0 +1,170 @@
+{
+  "refresh-20261026-motion-fx-lab-gait": {
+    "issue": "All three labelled phases repeated one identical pose.",
+    "correction": "Three distinct leg targets now separate floor contact, lifted swing and landing. The sketch does not claim original IK playback.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-gait.svg",
+    "previewSha256": "1cdf339f7d6ec9fd24c06dc5505b32758cdab2a22f12ea5ed28d8902b2ce2241",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-fields": {
+    "issue": "Only a nearly uniform grid and circle represented both attraction and proximity-network modes.",
+    "correction": "A visibly contracted local grid and a separate threshold-connected network now show both source mechanisms.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-fields.svg",
+    "previewSha256": "e93697542b63a11af6f8f3727b5f1170494d79a204050d1a24f68cec6c4ece8a",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-spatial": {
+    "issue": "Only nested tunnel frames represented a source with cylinder, tunnel and corridor modes.",
+    "correction": "Three separate diagram panels now show cylindrical rows with opposite directions, repeated depth frames and side-wall typography.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-spatial.svg",
+    "previewSha256": "42a39a812567c1b5126fcdb15185a93515ad6f655e38440d9a89118b7e26c388",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-type-material": {
+    "issue": "Stripes crossed the rectangular area outside letters instead of being clipped to word glyphs.",
+    "correction": "Independently drawn block glyphs now clip the moving stripe fill. This isolates the fill mode; other suite modes stay documented.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-type-material.svg",
+    "previewSha256": "480f4ac98b132a95882d4a2e942dbe90fce725100fbea1eafcc24b2590b4dcd2",
+    "animated": true,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-mechanism": {
+    "issue": "The smaller output disc was driven by a larger input disc, reversing the source20/40 gear size ratio.",
+    "correction": "20-tooth input is half the40-tooth output pitch radius; their opposite2:1 turns drive a vertical slider-crank with constant connecting-rod length.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-mechanism.svg",
+    "previewSha256": "ccd5e4b09269210b8eeaf6a61c5a30dbee008fdb135e5a419dfbe9dd5ec8a040",
+    "animated": true,
+    "changes": {}
+  },
+  "refresh-20261026-gl-transitions-lissajous-tiles": {
+    "issue": "A simple eight-sided ring omitted the actual2:3 Lissajous motion and10x10 tile composition.",
+    "correction": "All100 tile identities now leave a grid along2:3 phased offsets, switch fill and return to an aligned grid. Geometry/timing are an independent mathematical study, not the original shader playback.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-gl-transitions-lissajous-tiles.svg",
+    "previewSha256": "79c3cc7a1d9ecf640da98f63ae1fb7260fff08bcc2f30743d9533fc0f2ff1d22",
+    "animated": true,
+    "changes": {}
+  },
+  "refresh20261026-nxui-pixel-image-trail": {
+    "issue": "The entire source image was visible, obscuring the essential otherwise-hidden image and expiring pointer-painted cells.",
+    "correction": "A bounded sparse trail now reveals separate image cells and fades older cells back to the blank surface; the image is an independent placeholder.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh20261026-nxui-pixel-image-trail.svg",
+    "previewSha256": "3e76d898a419fbde8fe3d1bab57bdc58175b1199769bc5bc16733ef4c83e9041",
+    "animated": true,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-chrome-monogram": {
+    "issue": "Reflection stripes extended outside an unshaded letter, failing to identify a reflective beveled surface.",
+    "correction": "Independent block-M geometry clips moving bright reflection bands and includes light/dark bevel strokes.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-chrome-monogram.svg",
+    "previewSha256": "7db19432038bf0cc2cf61cc996c09827248c5eda0a6a0d1e0bda6ebad05ce971",
+    "animated": true,
+    "changes": {}
+  },
+  "refresh-20261026-shader-lab-grain": {
+    "issue": "Regularly spaced dot rows suggested a dot grid, whereas the source combines stochastic, rotated noise lattices and clumps.",
+    "correction": "An irregular, multi-scale low-contrast point field replaces the orderly dot lattice; this is a static explanatory sample, not original grain output.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-grain.svg",
+    "previewSha256": "635bf112fc14a828689feac4b8f703d41361ddb52bcf26a91c4bc42998d5e0b1",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-framefields-confetti": {
+    "issue": "Only circular points made the burst resemble a dot fountain rather than paper, ribbons and glints.",
+    "correction": "Rotated paper strips, curling ribbons and separate glint crosses now distinguish the source particle systems, with a gravity direction cue.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-framefields-confetti.svg",
+    "previewSha256": "002cdb01281c2733d097aae7d3b7f64119302aaefdf2a43e231f63130b0453db",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-framefields-counter": {
+    "issue": "Five adjacent cells read as99100 without distinguishing the change of digit-place count.",
+    "correction": "Two clearly separated states99→100 expose the carry and widening number layout rather than one misleading five-digit value.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-framefields-counter.svg",
+    "previewSha256": "432c8c253b58f42c9f9db5a717ae2a1da7a1532f052d09b4df22ee36529979ed",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-skinned-bokeh-cloud": {
+    "issue": "Uniform scattered points did not express body-attached samples, lens expansion or reassembly.",
+    "correction": "Two limb-shaped sample clouds bracket expanded near-lens bokeh, with arrows showing body→lens→body; no original body mesh is copied.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-skinned-bokeh-cloud.svg",
+    "previewSha256": "f35add29becfe04740175c8aa8658465d8614666df60fe8937effa06fa99cbc2",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-burn-word-dissolve": {
+    "issue": "The single word and particles omitted the replacement-word reassembly that defines the source sequence.",
+    "correction": "The outgoing GONE word, traversing burn front/embers and replacement BACK word are now shown as distinct ordered states.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-burn-word-dissolve.svg",
+    "previewSha256": "ff802c0f48b49ee169f265f5035db57bbffacb11f465910042ba78e0cbbc97d8",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-robot-print-shading": {
+    "issue": "A plain robot silhouette did not show the source print-shading distinction.",
+    "correction": "Three identical independently drawn robot poses use solid toon, halftone and ordered-dither fills so material-style comparison is visible.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-robot-print-shading.svg",
+    "previewSha256": "a812aa8e7b97f4415310208f660b85db6f70ffde3fb91941d922e83528f9f27f",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-shell-fur": {
+    "issue": "Parallel loose strands did not distinguish the layered shell surfaces from silhouette fins.",
+    "correction": "Five offset shell contours carry short pile strokes, and separate edge fins close the side silhouette.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-shell-fur.svg",
+    "previewSha256": "e1a54fc08ac18206e7fdd90b97206468b77e0f805f634e04b08cb21a1bff50d8",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-framefields-backdrop": {
+    "issue": "Opaque hard-edged circles failed to express the source soft mesh/light fields.",
+    "correction": "Soft overlapping radial fields and a restrained grid replace hard circles; loop arrows indicate periodic motion without claiming exact renderer output.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-framefields-backdrop.svg",
+    "previewSha256": "9dad29108c5e887e4e654516c9121ce4ea40f39ddc2ddb6f68a2dd62bc7b440c",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-gl-transitions-color-wrap": {
+    "issue": "A fixed palette of cyan bars did not distinguish modulo-channel wrapping from an ordinary crossfade.",
+    "correction": "Animated independent strip colors now wrap each channel before blending toward an incoming ramp, with a progress cue. This is a mathematical illustration, not original shader execution.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-gl-transitions-color-wrap.svg",
+    "previewSha256": "dec6ac6a5ab1c3dd4ffb621fe1429057cbf18a4c3901ae568aad23db23fdf86e",
+    "animated": true,
+    "changes": {}
+  },
+  "refresh-20261026-shader-lab-displaced-rings": {
+    "issue": "Bare elliptical outlines did not identify image sampling or the discontinuous coordinate offsets between rings.",
+    "correction": "Separate annular clips now show an independently drawn source grid displaced by a different offset per ring. No source media is copied.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-displaced-rings.svg",
+    "previewSha256": "2a858e3c7fd5d5229a737805947e5744ea1091b32fb37f5b16f8114fdc9d677b",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-shader-lab-glass": {
+    "issue": "A diamond tiling alone represented a refractive source-image pass, hiding the cell-dependent image displacement.",
+    "correction": "Straight source lines and their displaced, slanted samples within separate glass cells now expose the refraction mechanism.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-glass.svg",
+    "previewSha256": "1bcf904a33b084c63a40c57f61565af93b6476d40dd35cb1e0b305ac21d786ea",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-shader-lab-focus-blur": {
+    "issue": "Out-of-focus objects were drawn as fully sharp outline circles, suggesting radius changes rather than defocus.",
+    "correction": "A center focus stripe keeps its objects sharp while distant objects use soft edges. Kernel shape and exact source blur are not reproduced.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-focus-blur.svg",
+    "previewSha256": "ee1f66204a754b5e13a99f11a3d3580f3be6d304664bdd802c7b98df3a9b20cf",
+    "animated": false,
+    "changes": {}
+  },
+  "refresh-20261026-motion-fx-lab-panel-style-portal": {
+    "issue": "Only the backgrounds changed style; a single unsegmented glider-like outline did not show one courier pose receiving different art treatments across panel boundaries.",
+    "correction": "The same independently authored courier head/body/cape geometry is clipped into all three gap-free slanted panels, then rendered with solid, wire and dot treatments. No original sprite or source geometry is copied.",
+    "previewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-panel-style-portal.svg",
+    "previewSha256": "318bd8422fac1fbaa582c6f1aa631300057d6f2e44484b6b38d9aebd3959c0dd",
+    "animated": false,
+    "changes": {}
+  }
+}

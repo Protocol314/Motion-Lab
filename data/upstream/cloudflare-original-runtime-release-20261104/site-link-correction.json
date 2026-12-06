@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "observedDirectoryStatus": 404,
+  "observedCanonicalIndexStatus": 200,
+  "changes": [
+    {
+      "path": "dist/index.html",
+      "beforeSha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+      "afterSha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+      "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+    },
+    {
+      "path": "dist/library.html",
+      "beforeSha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+      "afterSha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+      "onlyChange": "Brand anchor now targets explicit index.html, since the deployed /dist/ directory returned404."
+    }
+  ],
+  "catalogAndWorkerSourceUnchanged": true
+}

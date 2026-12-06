@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-03T18:21:27.281868+00:00",
+  "source": "Root build/test reports plus independent offline SQL receipt; this lane repeated no source program or broad test suite.",
+  "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "build": "passed-root",
+  "catalogVerify": "passed-root",
+  "testsReportedByRoot": {
+    "discovery": 13,
+    "sourceReview": 15,
+    "worker": 24,
+    "trustedUi": 3
+  },
+  "postFixFogVisualReview": {
+    "passed": true,
+    "screenshot": "frames/fog-corrected-preview.jpg",
+    "privateReceipt": {
+      "path": ".review-evidence/remaining-runtime-20261104/fog-corrected-preview-receipts.json",
+      "sha256": "fde247da4ae77b3b3c169407ebf4c41130a0bfeac0805ecd0cbdfe9f229c1e3b",
+      "bytes": 252
+    },
+    "finding": "1.00 endpoint contains no ghost shape; labels and axis retained."
+  },
+  "offlineSqlVerification": {
+    "receipt": {
+      "path": ".review-evidence/remaining-runtime-20261104/lane-b/staging-sql-verification.json",
+      "sha256": "7a8568ea8722798eb2c70115c00590c9efafe5da6d2e6b745eac8b736b04d294",
+      "bytes": 2251
+    },
+    "passed": true,
+    "sql": {
+      "bytes": 122356207,
+      "sha256": "c19898c8ce02e8a54e7502cc4b377efcb1a6f65d97d8de9105a8e3782cd8d00d",
+      "statements": 27173,
+      "largestStatementBytes": 98318
+    },
+    "counts": {
+      "items": 13461,
+      "item_search": 13461,
+      "aliases": 243,
+      "metadata": 3
+    },
+    "ftsPostings": {
+      "rows": 1384525,
+      "sha256": "b77542913c5212082f36b5340c67fd4ac513609da23bb1088cbcb3dd7e179b3b"
+    },
+    "allProjectionDigestsExact": true,
+    "sqliteQuickCheck": [
+      [
+        "ok"
+      ]
+    ]
+  },
+  "deployment": {
+    "newD1ImportVerifiedByRoot": true,
+    "liveBindingChanged": false,
+    "state": "New imported database verified; no deployment or live binding update claimed by this draft."
+  },
+  "nativeSourceMechanismVerification": {
+    "successful": 12,
+    "pending": 0,
+    "fullOriginalPresetVerified": 0
+  }
+}

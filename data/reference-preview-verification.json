@@ -1,0 +1,691 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-25T09:38:23.844Z",
+  "status": "verified-and-deployed",
+  "scope": "334 existing non-Takayu references; no dataset expansion",
+  "selectedCount": 334,
+  "survivorCount": 328,
+  "removedCount": 6,
+  "decisions": {
+    "keep": 127,
+    "replace": 201,
+    "remove": 6
+  },
+  "changes": {
+    "previewOrDescriptionRecords": 201,
+    "classificationRecords": 8,
+    "metadataRecords": 16
+  },
+  "removedIds": [
+    "jtech-dji",
+    "jtech-genesis",
+    "jtech-loopfield",
+    "jtech-spacex",
+    "ref-jtech-co-motiongraphic",
+    "ref-rakuten-variable-font"
+  ],
+  "audit": {
+    "path": "data/upstream/reference-live-review/20261023/audit.json",
+    "sha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+    "bytes": 4399289
+  },
+  "buildVerification": {
+    "version": 1,
+    "verifiedAt": "2026-10-25T09:19:46.552315+00:00",
+    "status": "passed",
+    "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+    "auditPath": "data/upstream/reference-live-review/20261023/audit.json",
+    "auditSha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+    "selectedCount": 334,
+    "survivorCount": 328,
+    "removedIds": [
+      "jtech-dji",
+      "jtech-genesis",
+      "jtech-loopfield",
+      "jtech-spacex",
+      "ref-jtech-co-motiongraphic",
+      "ref-rakuten-variable-font"
+    ],
+    "preservedItemsVerified": 12815,
+    "allSurvivorSourcePreviewClassificationHashesMatched": true,
+    "allSurvivorsLinkAuditArtifact": true
+  },
+  "sourceEvidenceKinds": {
+    "original-runtime-playback": 203,
+    "official-content-review": 113,
+    "original-official-media-playback": 3,
+    "original-single-component-runtime-playback": 2,
+    "team-source-comparison": 6,
+    "original-static-design-interaction": 1
+  },
+  "ownEvidenceKinds": {
+    "composed-own-runtime-visual-and-root-source-comparison": 39,
+    "split-runtime-and-visual": 260,
+    "split-static-and-visual": 22,
+    "team-source-comparison": 6,
+    "own-static-visual-review": 1
+  },
+  "preservation": {
+    "canonicalObjectsUnchanged": 12815,
+    "takayuReferenceStudies": 528,
+    "takayuOriginalExamples": 782,
+    "allSurvivorSourcePreviewClassificationHashesMatched": true,
+    "originalLicensesAndReferenceOnlyRestrictionsPreserved": true
+  },
+  "method": "Source-specific works were checked against the actual original or official publisher recording; library, tool, collection and guideline overviews were checked against official content. Independent local previews illustrate documented or observed mechanisms, with per-record limitations. Static designs are recorded as static observations, not motion playback. Prior capture observations and raw source facts remain separately attributed.",
+  "currentSmokeTestLimits": {
+    "totalConcurrentPlayingExamples": 1,
+    "simultaneousImageViews": 1,
+    "browserBatchPreviewRunnerExecuted": false
+  },
+  "tests": {
+    "pythonMotionlab": 16,
+    "pythonReferenceReview": 15,
+    "pythonAnalysis": 14,
+    "worker": 23,
+    "svgSanitizerSecurity": 22,
+    "existingSvgPreviews": 51,
+    "existingSvgLabelsRetained": 205,
+    "seekedEventClockJoinSynthetic": 19
+  },
+  "rendererSha256": "5890c3bf521d2a5da24a206036567a92a1ef4731784e9bd65c5d1db8e0db684b",
+  "catalog": {
+    "total": 13143,
+    "motion": 3943,
+    "design": 8344,
+    "references": 856,
+    "storedAssets": 12287,
+    "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+    "bytes": 136197077
+  },
+  "originalRestrictedReferenceMediaRedistributed": false,
+  "gitPushPerformed": false,
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "e4149698-baee-4a21-b0e3-82c33366c5ae",
+    "wrangler": "4.151.1",
+    "databaseName": "motion-lab-4d8d66c4c4ee",
+    "databaseId": "f4669c61-9230-4331-8bfd-d1e97b0df818",
+    "databaseBytes": 76079104,
+    "databaseQuickCheck": "ok",
+    "databaseRestoreExecuted": false,
+    "stagedAssetFiles": 1658,
+    "workerSha256": "4bd0f214fb08b55f5ffbcd5ffd8157acae4e546bd2e8160c7c314c5ef4f621bc",
+    "sourceCommitBeforeDeployment": "01a174cb0bd6208b2b2e75c083c71214683e3c17",
+    "site": "https://motion-lab.jtech-co.workers.dev/",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "apiStats": "https://motion-lab.jtech-co.workers.dev/api/stats"
+  },
+  "liveVerification": {
+    "api": {
+      "version": 1,
+      "by": "/root",
+      "tool": "bounded-sequential-python-urllib-post-deploy-smoke",
+      "startedAt": "2026-10-25T09:27:13.816042+00:00",
+      "completedAt": "2026-10-25T09:28:04.821801+00:00",
+      "base": "https://motion-lab.jtech-co.workers.dev",
+      "passed": true,
+      "requestCount": 35,
+      "requestHardCap": 39,
+      "streamAttempts": 1,
+      "jsonBodyCapBytes": 2097152,
+      "timeoutSeconds": 25,
+      "bulkTotalTimeCapSeconds": 180,
+      "inputHashes": {
+        "stats": "e1c2bf9b8119c70d6f49b3389fa4ae96ef3a7d1f81609202720a3a24d64dda08",
+        "stage": "6e7e2fc61dc5118c3c86171a9a54b6de8ec26ef012a69d9990f7ace7bfda5acb",
+        "audit": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+        "selection": "69d4506cc7b2a8f41051eaed3a6ad8645ed088bca136122cc5f2953d16fb231e",
+        "builtReceipt": "7b5de8de456a4cfa7affd46aa0e5705d859997225d3cf134171c1395b501324d",
+        "indexHtml": "f525fc18a9bf22ebffb3f18ccbd101a2ab69504158c23c59240092868a13c876",
+        "libraryHtml": "b8739fc78d8bd2326c5a8c2c3ecac4b4beb3f114ded0f0ff11c72bf9f5b56283"
+      },
+      "checks": [
+        {
+          "name": "local-release-prerequisites",
+          "passed": true,
+          "details": {
+            "total": 13143,
+            "referenceCount": 856,
+            "selectedIds": [
+              "ref-bounshy",
+              "ref-mat-voyce-case-study"
+            ],
+            "removedCount": 6,
+            "assetHeadCount": 8,
+            "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+            "catalogBytes": 136197077
+          },
+          "requests": 0,
+          "seconds": 0.056
+        },
+        {
+          "name": "stats-exact",
+          "passed": true,
+          "details": {
+            "exactMatch": true,
+            "bytes": 2447,
+            "total": 13143
+          },
+          "requests": 1,
+          "seconds": 0.31
+        },
+        {
+          "name": "metadata-search-bounshy",
+          "passed": true,
+          "details": {
+            "total": 1,
+            "items": 1,
+            "bytes": 782
+          },
+          "requests": 1,
+          "seconds": 0.355
+        },
+        {
+          "name": "full-search-bounshy",
+          "passed": true,
+          "details": {
+            "total": 1,
+            "items": 1,
+            "bytes": 56500
+          },
+          "requests": 1,
+          "seconds": 0.229
+        },
+        {
+          "name": "item-ref-bounshy",
+          "passed": true,
+          "details": {
+            "id": "ref-bounshy",
+            "sourceSha256": "74045fd99fb65ff247cfa5fc2d79d0abf41c8b671064bdfe3e345e1bf7bd051a",
+            "fullPreviewSha256": "88f7a134d8900b1b9c31bcb7f5061ee54b0fd70d0149a4d5562af0e1053d549a",
+            "previewRenderSha256": "5100d9408938121449e79b3269fd868bc4579adcbed0b549f2a1ee1c823a1275",
+            "classificationExact": true,
+            "bytes": 56457
+          },
+          "requests": 1,
+          "seconds": 0.325
+        },
+        {
+          "name": "item-ref-mat-voyce-case-study",
+          "passed": true,
+          "details": {
+            "id": "ref-mat-voyce-case-study",
+            "sourceSha256": "50c1d465211e236739346954c94906e1ab2d223b4e9b27535514f3cbd5e3ecd7",
+            "fullPreviewSha256": "e0984a2224f43d832ce2b1d45939a1f07c96f767a33a8258715f2c31c30fa1af",
+            "previewRenderSha256": "2e50e64daebdc9bd46ae5ceafc3dc279d6cbe02df74c6b92ca7cc2d00779c29c",
+            "classificationExact": true,
+            "bytes": 15658
+          },
+          "requests": 1,
+          "seconds": 0.34
+        },
+        {
+          "name": "removed-jtech-dji",
+          "passed": true,
+          "details": {
+            "path": "/api/items/jtech-dji",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.343
+        },
+        {
+          "name": "removed-jtech-genesis",
+          "passed": true,
+          "details": {
+            "path": "/api/items/jtech-genesis",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.257
+        },
+        {
+          "name": "removed-jtech-loopfield",
+          "passed": true,
+          "details": {
+            "path": "/api/items/jtech-loopfield",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.222
+        },
+        {
+          "name": "removed-jtech-spacex",
+          "passed": true,
+          "details": {
+            "path": "/api/items/jtech-spacex",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.345
+        },
+        {
+          "name": "removed-ref-jtech-co-motiongraphic",
+          "passed": true,
+          "details": {
+            "path": "/api/items/ref-jtech-co-motiongraphic",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.298
+        },
+        {
+          "name": "removed-ref-rakuten-variable-font",
+          "passed": true,
+          "details": {
+            "path": "/api/items/ref-rakuten-variable-font",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.393
+        },
+        {
+          "name": "unchanged-public-alias-semantics",
+          "passed": true,
+          "details": {
+            "alias": "color-wave-cartocolor-tealrose-2",
+            "canonicalId": "color-wave-cartocolor-temps-2",
+            "variantExactMatch": true,
+            "bytes": 23967
+          },
+          "requests": 1,
+          "seconds": 0.406
+        },
+        {
+          "name": "invalid-limit101",
+          "passed": true,
+          "details": {
+            "path": "/api/search-index?limit=101",
+            "method": "GET",
+            "status": 400
+          },
+          "requests": 1,
+          "seconds": 0.233
+        },
+        {
+          "name": "invalid-duplicate-q",
+          "passed": true,
+          "details": {
+            "path": "/api/search-index?q=x&q=y",
+            "method": "GET",
+            "status": 400
+          },
+          "requests": 1,
+          "seconds": 0.268
+        },
+        {
+          "name": "invalid-stats-query",
+          "passed": true,
+          "details": {
+            "path": "/api/stats?q=x",
+            "method": "GET",
+            "status": 400
+          },
+          "requests": 1,
+          "seconds": 0.197
+        },
+        {
+          "name": "post-read-only405",
+          "passed": true,
+          "details": {
+            "path": "/api/stats",
+            "method": "POST",
+            "status": 405
+          },
+          "requests": 1,
+          "seconds": 0.281
+        },
+        {
+          "name": "private404-/.env",
+          "passed": true,
+          "details": {
+            "path": "/.env",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.207
+        },
+        {
+          "name": "private404-/.git/config",
+          "passed": true,
+          "details": {
+            "path": "/.git/config",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.188
+        },
+        {
+          "name": "private404-/data/motionlab.sqlite",
+          "passed": true,
+          "details": {
+            "path": "/data/motionlab.sqlite",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.192
+        },
+        {
+          "name": "private404-/scripts/build.py",
+          "passed": true,
+          "details": {
+            "path": "/scripts/build.py",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.205
+        },
+        {
+          "name": "private404-/__bulk/4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e/0.bin",
+          "passed": true,
+          "details": {
+            "path": "/__bulk/4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e/0.bin",
+            "method": "GET",
+            "status": 404
+          },
+          "requests": 1,
+          "seconds": 0.177
+        },
+        {
+          "name": "bulk-head",
+          "passed": true,
+          "details": {
+            "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+            "bytes": 136197077
+          },
+          "requests": 1,
+          "seconds": 0.269
+        },
+        {
+          "name": "bulk304",
+          "passed": true,
+          "details": {
+            "status": 304,
+            "bytes": 0
+          },
+          "requests": 1,
+          "seconds": 0.166
+        },
+        {
+          "name": "bulk-single-get-stream",
+          "passed": true,
+          "details": {
+            "bytes": 136197077,
+            "sha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+            "singleStreamAttempt": true,
+            "maximumReadChunk": 1048576,
+            "catalogStoredOrParsed": false
+          },
+          "requests": 1,
+          "seconds": 38.238
+        },
+        {
+          "name": "static-head-/dist/index.html",
+          "passed": true,
+          "details": {
+            "path": "/dist/index.html",
+            "status": 200,
+            "stagedBytes": 12334,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.442
+        },
+        {
+          "name": "static-head-/dist/library.html",
+          "passed": true,
+          "details": {
+            "path": "/dist/library.html",
+            "status": 200,
+            "stagedBytes": 8119,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 1.001
+        },
+        {
+          "name": "static-head-/dist/app.js?v=903ecbdef81b5d4a",
+          "passed": true,
+          "details": {
+            "path": "/dist/app.js?v=903ecbdef81b5d4a",
+            "status": 200,
+            "stagedBytes": 95654,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.176
+        },
+        {
+          "name": "static-head-/dist/home.css?v=7e1cce346ae4dad9",
+          "passed": true,
+          "details": {
+            "path": "/dist/home.css?v=7e1cce346ae4dad9",
+            "status": 200,
+            "stagedBytes": 12039,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.34
+        },
+        {
+          "name": "static-head-/dist/home.js?v=2fac8c9f170ede41",
+          "passed": true,
+          "details": {
+            "path": "/dist/home.js?v=2fac8c9f170ede41",
+            "status": 200,
+            "stagedBytes": 30929,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.273
+        },
+        {
+          "name": "static-head-/dist/navigation.js?v=bee005eb8c2a9443",
+          "passed": true,
+          "details": {
+            "path": "/dist/navigation.js?v=bee005eb8c2a9443",
+            "status": 200,
+            "stagedBytes": 10868,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.278
+        },
+        {
+          "name": "static-head-/dist/performance.js?v=e67e377e4ff644e1",
+          "passed": true,
+          "details": {
+            "path": "/dist/performance.js?v=e67e377e4ff644e1",
+            "status": 200,
+            "stagedBytes": 2272,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.167
+        },
+        {
+          "name": "static-head-/dist/preview.css?v=7dc8b526294d9310",
+          "passed": true,
+          "details": {
+            "path": "/dist/preview.css?v=7dc8b526294d9310",
+            "status": 200,
+            "stagedBytes": 4261,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.169
+        },
+        {
+          "name": "static-head-/dist/preview.js?v=5890c3bf521d2a5d",
+          "passed": true,
+          "details": {
+            "path": "/dist/preview.js?v=5890c3bf521d2a5d",
+            "status": 200,
+            "stagedBytes": 56940,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.226
+        },
+        {
+          "name": "static-head-/dist/styles.css?v=3885410ba21bc24f",
+          "passed": true,
+          "details": {
+            "path": "/dist/styles.css?v=3885410ba21bc24f",
+            "status": 200,
+            "stagedBytes": 21392,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 0.247
+        },
+        {
+          "name": "static-head-/dist/catalog-browse.json",
+          "passed": true,
+          "details": {
+            "path": "/dist/catalog-browse.json",
+            "status": 200,
+            "stagedBytes": 17794721,
+            "reportedContentLength": null
+          },
+          "requests": 1,
+          "seconds": 3.185
+        }
+      ],
+      "browserCalls": 0,
+      "motionExecutions": 0,
+      "mediaDownloadedOrStored": false,
+      "parallelRequests": 0,
+      "productionWrites": 0,
+      "limits": [
+        "HEAD checks prove reachability/headers/available length, not browser rendering or JS/CSS body hash.",
+        "Browse index is HEAD-only; its approximately17MB body is never loaded.",
+        "Only two selected references and one unchanged alias are API detail spot-checks; the separate complete334 audit remains authoritative.",
+        "No rate-limit stress, source playback, screenshots or image decoding is performed."
+      ]
+    },
+    "browser": {
+      "version": 1,
+      "reviewedBy": "/root",
+      "reviewedAt": "2026-10-25T09:35:41.059Z",
+      "passed": true,
+      "tool": "mcp__cua_repl",
+      "newOriginalSourcePlayback": 0,
+      "maximumOwnPreviewsPlayingConcurrently": 1,
+      "home": {
+        "rootUrlResolvedTo": "/dist/index.html",
+        "koAndEnChecked": true,
+        "counts": {
+          "motion": 3943,
+          "design": 8344,
+          "references": 856,
+          "total": 13143
+        },
+        "percentages": {
+          "motion": "30.0%",
+          "design": "63.5%",
+          "references": "6.5%"
+        },
+        "lowSpecCanvasElementsObserved": 0,
+        "highModeToggleAndCurrentTabGithubLabelChecked": true,
+        "lowModeToggleAndNewTabGithubLabelChecked": true
+      },
+      "navigation": {
+        "highModeHomeToLibraryCompleted": true,
+        "lowModeHomeToLibraryCompleted": true,
+        "libraryToHomeBrandLinkCompleted": true,
+        "completedLibraryUrl": "/dist/index.html#library",
+        "exactTransitionDurationMeasured": false
+      },
+      "library": {
+        "directLibraryHtmlRouteLoaded": true,
+        "compatibilityIndexHashRouteLoaded": true,
+        "defaultCards": 20,
+        "globalPausedAriaPressed": "true",
+        "lowSpecCanvasElementsObserved": 0,
+        "referenceTabCount": 856,
+        "searchBounshyResultCount": 1,
+        "searchVoyceResultCount": 1
+      },
+      "previews": {
+        "bounshy": {
+          "playedIndividually": true,
+          "actualSavedImageViewed": true,
+          "observation": "The independently drawn MOTION letters and cue dot rendered with visibly tilted/displaced lettering, and CURSOR / SPRING LETTERS remained readable. The modal button changed to Stop during playback and returned to Play after explicit stop.",
+          "stoppedBeforeNextPreview": true
+        },
+        "mat": {
+          "pausedPosterActualSavedImageViewed": true,
+          "observation": "All six MOTION outline letters were readable and aligned above the 2D TYPE / PORTFOLIO / GSAP caption in the default paused modal.",
+          "authoredPosterTimeMsVerifiedByApi": 2500,
+          "exactSvgClockRead": false
+        }
+      },
+      "browserErrorLogsObserved": [],
+      "cleanup": {
+        "temporaryQaTabClosed": true,
+        "userExistingTabReloadedOnlyAfterEmptySearchConfirmed": true,
+        "userExistingTabPreserved": true,
+        "userExistingTabCountsUpdated": true,
+        "originalLowSpecAndKoreanPreferencesRestored": true,
+        "userExistingTabGlobalMotionPaused": true
+      },
+      "screenshots": [
+        {
+          "path": ".cache/reference-live-review-20261023/live-home-20261025.png",
+          "sha256": "84071a55b6bc90c675ef9eea6bd11eb37830d64e45b64d47279bc90efa85258a",
+          "bytes": 208792,
+          "savedAt": "2026-10-25T09:27:58.359Z"
+        },
+        {
+          "path": ".cache/reference-live-review-20261023/live-home-full-20261025.png",
+          "sha256": "c55d50142edae465f7e10ff475f574dde793b27188f125ecd65ca5e96af1eb00",
+          "bytes": 195230,
+          "savedAt": "2026-10-25T09:31:09.214Z"
+        },
+        {
+          "path": ".cache/reference-live-review-20261023/live-bounshy-playing-20261025.png",
+          "sha256": "7772c97671fd19d534d3e3d6f744f72fcbeb1b6d67748bc63611d8f3238d224d",
+          "bytes": 40419,
+          "savedAt": "2026-10-25T09:29:35.564Z"
+        },
+        {
+          "path": ".cache/reference-live-review-20261023/live-mat-paused-20261025.png",
+          "sha256": "05a2fdbe74cb259b3918052b0d8ad880b7308cfed2e0e3a719c29340d900f376",
+          "bytes": 45551,
+          "savedAt": "2026-10-25T09:30:30.086Z"
+        }
+      ],
+      "limits": [
+        "This release smoke check does not replay the completed334 source audit or the earlier782 Takayu examples.",
+        "SVG SMIL timing methods are not exposed by this read-only browser inspection, so no new exact-pixel or exact-clock timing claim is made.",
+        "Zero canvas elements is a DOM observation, not an independent numerical GPU-context measurement."
+      ]
+    }
+  },
+  "cleanup": {
+    "version": 1,
+    "target": "_cloudflare",
+    "manifestSha256": "6e7e2fc61dc5118c3c86171a9a54b6de8ec26ef012a69d9990f7ace7bfda5acb",
+    "files": 1660,
+    "bytes": 1012993216,
+    "catalogSha256": "4d8d66c4c4ee6f12826aaddd6f699d3dd03145c1c17e7c28e04048ffbabd9a5e",
+    "allOwnershipPathsAndHashesVerifiedBeforeRemoval": true,
+    "scope": "Only regenerable local Cloudflare staging, after successful deployment and live checks. Source corpus, dist, SQLite, private audit evidence, node_modules and remote databases stay in place.",
+    "completedAt": "2026-10-25T09:36:40.712971+00:00",
+    "removed": true,
+    "qaServer8877ListenerRemaining": false,
+    "regenerationCommand": "python -B scripts/build_cloudflare.py --replace"
+  }
+}

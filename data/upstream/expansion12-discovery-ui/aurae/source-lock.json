@@ -1,0 +1,1219 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-11",
+  "researchId": "MSR-20261011-022",
+  "repository": "https://github.com/keyshout/Aurae",
+  "revision": "2fbf5e76f9ae873fce520a275138b0839ea332bb",
+  "treeSha": "2fbf5e76f9ae873fce520a275138b0839ea332bb",
+  "treeTruncated": false,
+  "method": "GitHub official contents API; UTF-8 text only; originals never executed",
+  "canonicalInventoryScope": [
+    "components/backgrounds/bioluminescent-web.tsx",
+    "components/backgrounds/caustic-light.tsx",
+    "components/backgrounds/circuit-fog.tsx",
+    "components/backgrounds/data-sand.tsx",
+    "components/backgrounds/erosion-field.tsx",
+    "components/backgrounds/frost-crystal.tsx",
+    "components/backgrounds/gravity-lens.tsx",
+    "components/backgrounds/liquid-grid-memory.tsx",
+    "components/backgrounds/magnetic-field-lines.tsx",
+    "components/backgrounds/mycelium-network.tsx",
+    "components/backgrounds/navier-stokes-fluid.tsx",
+    "components/backgrounds/quantum-foam.tsx",
+    "components/backgrounds/silk-aurora.tsx",
+    "components/backgrounds/star-warp.tsx",
+    "components/backgrounds/topographical-pulse.tsx",
+    "components/buttons/elastic-border-button.tsx",
+    "components/buttons/glitch-confirm-button.tsx",
+    "components/buttons/graviton-button.tsx",
+    "components/buttons/liquid-fill-button.tsx",
+    "components/buttons/magnetic-snap-button.tsx",
+    "components/buttons/morph-label-button.tsx",
+    "components/buttons/pressure-ink-button.tsx",
+    "components/buttons/split-intent-button.tsx",
+    "components/buttons/tension-string-button.tsx",
+    "components/cards/blueprint-expand-card.tsx",
+    "components/cards/depth-slice-card.tsx",
+    "components/cards/diffraction-card.tsx",
+    "components/cards/hologram-card.tsx",
+    "components/cards/lens-focus-card.tsx",
+    "components/cards/liquid-border-card.tsx",
+    "components/cards/magnetic-card.tsx",
+    "components/cards/memory-foam-card.tsx",
+    "components/cards/orbit-metadata-card.tsx",
+    "components/cards/peel-card.tsx",
+    "components/cards/pressure-card.tsx",
+    "components/cards/radar-scan-card.tsx",
+    "components/cards/seismic-card.tsx",
+    "components/cards/signal-strength-card.tsx",
+    "components/cards/thermal-map-card.tsx",
+    "components/cards/torn-edge-card.tsx",
+    "components/cards/x-ray-card.tsx",
+    "components/chat/message-bubble.tsx",
+    "components/chat/reaction-picker.tsx",
+    "components/chat/stream-text.tsx",
+    "components/chat/thinking-indicator.tsx",
+    "components/decorative/breathing-glow-halo.tsx",
+    "components/decorative/living-divider.tsx",
+    "components/decorative/phase-chip.tsx",
+    "components/decorative/prismatic-underline.tsx",
+    "components/decorative/thread-connector.tsx",
+    "components/loaders/blueprint-loader.tsx",
+    "components/loaders/clay-morph-skeleton.tsx",
+    "components/loaders/dna-loader.tsx",
+    "components/loaders/fluid-fill-loader.tsx",
+    "components/loaders/ghost-layout-loader.tsx",
+    "components/loaders/particle-coalesce-loader.tsx",
+    "components/loaders/pulse-relay-loader.tsx",
+    "components/loaders/signal-acquisition-loader.tsx",
+    "components/loaders/sonar-skeleton.tsx",
+    "components/loaders/thread-weave-loader.tsx",
+    "components/loaders/typewriter-blueprint-loader.tsx",
+    "components/navigation/breadcrumb-morph.tsx",
+    "components/navigation/command-palette.tsx",
+    "components/navigation/magnetic-nav.tsx",
+    "components/sections/bento-grid.tsx",
+    "components/sections/comparison-matrix.tsx",
+    "components/sections/feature-spotlight.tsx",
+    "components/sections/gravity-well-hero.tsx",
+    "components/sections/holographic-pricing-card.tsx",
+    "components/sections/liquid-toggle-pricing.tsx",
+    "components/sections/logo-carousel.tsx",
+    "components/sections/membrane-hero.tsx",
+    "components/sections/particle-collapse-hero.tsx",
+    "components/sections/stat-counter.tsx",
+    "components/sections/terminal-hero.tsx",
+    "components/sections/timeline.tsx",
+    "components/sections/waveform-hero.tsx",
+    "components/text/constellation-letters.tsx",
+    "components/text/depth-of-field-text.tsx",
+    "components/text/echo-trail-headline.tsx",
+    "components/text/fault-line-text.tsx",
+    "components/text/glitch-weave-text.tsx",
+    "components/text/liquid-mercury-text.tsx",
+    "components/text/magnetic-ink-text.tsx",
+    "components/text/neon-flicker-text.tsx",
+    "components/text/origami-unfold-text.tsx",
+    "components/text/pressure-wave-text.tsx",
+    "components/text/refraction-text.tsx",
+    "components/text/scramble-text.tsx",
+    "components/text/semantic-drift-text.tsx",
+    "components/text/shatter-text.tsx",
+    "components/text/signal-noise-text.tsx",
+    "components/text/sonar-ping-text.tsx",
+    "components/text/thermal-scan-text.tsx",
+    "components/text/vapor-trail-text.tsx"
+  ],
+  "notice": {
+    "path": "LICENSE",
+    "sha256": "a589576bc78e334de7828d1ca03ff0388824b484027c1c2510413cc79d9736f4",
+    "license": "MIT",
+    "url": "https://github.com/keyshout/Aurae/blob/2fbf5e76f9ae873fce520a275138b0839ea332bb/LICENSE"
+  },
+  "inspectedFiles": [
+    {
+      "path": "components/backgrounds/bioluminescent-web.tsx",
+      "sha256": "7d5c5b7382050e32d6671733936db16414a02faadc2c9e1cab1d7e37a2489c25",
+      "bytes": 7225,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/caustic-light.tsx",
+      "sha256": "814167e03b311d8f7ea3b1e487afadc5af6ab282e83df1061eb5123a395c6ffd",
+      "bytes": 4294,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/circuit-fog.tsx",
+      "sha256": "e4c209f57e98d849dda014b4123bd3ab2c43076b402f7e494b72f1476e4117c3",
+      "bytes": 11156,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/data-sand.tsx",
+      "sha256": "19e6258be12f3a89b08230d249a7fe1f43a9bed8136e87bef373b90c547c828d",
+      "bytes": 6701,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/erosion-field.tsx",
+      "sha256": "6a42183a23c216794765f55df40e7d0e548503aba0ea0e9855b2b1be0822ea8c",
+      "bytes": 3823,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/frost-crystal.tsx",
+      "sha256": "e8ce85ebe0234ea296aa5b7e2a1eb4ec94d9391254d7072f77a668a7e12318b0",
+      "bytes": 5700,
+      "adopted": true
+    },
+    {
+      "path": "components/backgrounds/gravity-lens.tsx",
+      "sha256": "8484d4e513cddc1e2ed8287529a3b485e09ba349435c832a7b9ce13aa95d108c",
+      "bytes": 5285,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/liquid-grid-memory.tsx",
+      "sha256": "5ac63146b75fe4ae4c8e6302ccd4f813ae6a3e4e3f54d5966a4df051246023af",
+      "bytes": 6405,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/magnetic-field-lines.tsx",
+      "sha256": "d3dc50315e9456211fc82b6cea851dca6f4664e155f9229305f68490602cb06b",
+      "bytes": 6204,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/mycelium-network.tsx",
+      "sha256": "5f66f4d90ea25eb95d353ebfa06b402950bb0ea78ee22533bcf73e58e21ded39",
+      "bytes": 5247,
+      "adopted": true
+    },
+    {
+      "path": "components/backgrounds/navier-stokes-fluid.tsx",
+      "sha256": "440dd36eaa09d1c562d84ecdc0217a22fc8563160ee54e9d3cb7bb9106e46b42",
+      "bytes": 8005,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/quantum-foam.tsx",
+      "sha256": "0176e22e3eb7fcdb1230669427866d4c51fafd6f5a05260b9981cb38a9ce5798",
+      "bytes": 6380,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/silk-aurora.tsx",
+      "sha256": "87b4767bc9b712e2e17e361ab171303b2dd7b75b36666f1af3073d95a3d6d101",
+      "bytes": 4111,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/star-warp.tsx",
+      "sha256": "f98d8a019d6eafd27a7f9708556d81e8835236073dfd3a4fa9b61b15f0888912",
+      "bytes": 6092,
+      "adopted": false
+    },
+    {
+      "path": "components/backgrounds/topographical-pulse.tsx",
+      "sha256": "7d26c5b0d64d9a5ed196e000ad0c5521b8040686628af58a8e83e6d8ce9d5e94",
+      "bytes": 7069,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/elastic-border-button.tsx",
+      "sha256": "f38428ca2da34cb6450a0bd67bd1db76d9e6675e21e3f6beceadacdf814893a4",
+      "bytes": 5030,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/glitch-confirm-button.tsx",
+      "sha256": "30262b9e36de944db6cb796fc4303ce2a4c9dea8db341aec1ddfb9b0f6fd72ab",
+      "bytes": 4809,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/graviton-button.tsx",
+      "sha256": "c5bb1a8ea4a5774fb52a921d73cd71b0a5ff146cb87452a882e452ba1975ee3f",
+      "bytes": 5600,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/liquid-fill-button.tsx",
+      "sha256": "10229cf0a7d87a65f9eca01dc6a1a61bca37045d3d10ff3b2eec50320e2c97f5",
+      "bytes": 3055,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/magnetic-snap-button.tsx",
+      "sha256": "3dfeef62e112010ce842d180ca750404c461a7bb8ed086b1b57f982ccdeea215",
+      "bytes": 2948,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/morph-label-button.tsx",
+      "sha256": "998e25f1b0d2ecad051cf43bcc695661e70ea184dd42265133d3fd74d4be282e",
+      "bytes": 4081,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/pressure-ink-button.tsx",
+      "sha256": "adab29a3ad7496168b6631e0fc97950fed313526747d82e333fe9b47ec178e6a",
+      "bytes": 4047,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/split-intent-button.tsx",
+      "sha256": "3347d342f55290ac5712345eb6cdcbf8970ff860d9bb00b80cd61ba46eab8bd6",
+      "bytes": 3671,
+      "adopted": false
+    },
+    {
+      "path": "components/buttons/tension-string-button.tsx",
+      "sha256": "67fea8bb268697b85bea81d9904f81db30a4202d681a9d6bd9f131238439466b",
+      "bytes": 3078,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/blueprint-expand-card.tsx",
+      "sha256": "45eee3f589417506ef6b45fea3729d02b7474b893a33d982b6d23d059791a17a",
+      "bytes": 5762,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/depth-slice-card.tsx",
+      "sha256": "e611f3174cbcaea9f9a10431f2cf455b6e230ce7a286b0cba4c7d772a2b0475f",
+      "bytes": 4223,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/diffraction-card.tsx",
+      "sha256": "00dff2c7d602b9d85d23fb17cd694c9dd1ac6821c4894c5444238648114b2f9c",
+      "bytes": 3635,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/hologram-card.tsx",
+      "sha256": "c840f6545f2e63609ee807d9d45f8654f03aa54c41e1a00e65a4c8844a432e55",
+      "bytes": 4558,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/lens-focus-card.tsx",
+      "sha256": "eabd9e83b35fef2eb3571121741663c1fa6d828997a1043b4a5ac887338d33f2",
+      "bytes": 4275,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/liquid-border-card.tsx",
+      "sha256": "7b833e6146ab0bf8f8cdd20894a296fe838a7f978882255068110a231f20e8d2",
+      "bytes": 4172,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/magnetic-card.tsx",
+      "sha256": "c2c1b9dacccacfea1b0bce7254cec86fb66331a5342b71fd509b499f1ddb927f",
+      "bytes": 4745,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/memory-foam-card.tsx",
+      "sha256": "1d783dc039c0ad4acfcf60a328973b41fd31fea710f0e88d64eb633426b8e316",
+      "bytes": 4085,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/orbit-metadata-card.tsx",
+      "sha256": "a035f72218d9adf811044f71c2170979a604aeadf825e30f3df4ecd3b493dc9d",
+      "bytes": 6718,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/peel-card.tsx",
+      "sha256": "f1056f739a0c079cf67cc3d214db63f81ba24714f57306ef4ed425dd17761f70",
+      "bytes": 3611,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/pressure-card.tsx",
+      "sha256": "749289721b8763f80037fcecd68337260a2dd7b853c4156a7748b5a4300a8658",
+      "bytes": 4397,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/radar-scan-card.tsx",
+      "sha256": "08cf473e20d09397b42627962f1e7e29c8a13b366601aef68da98d4001f3839e",
+      "bytes": 4071,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/seismic-card.tsx",
+      "sha256": "9ecfc105d5fe05b60d7fb9a9c1c53875691bdb0d6fa6d7c9b193f1075063faba",
+      "bytes": 3412,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/signal-strength-card.tsx",
+      "sha256": "8d6d6906286602e63fa6dfbe47d1f030c4eff976ea050a157218629c942feb89",
+      "bytes": 5997,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/thermal-map-card.tsx",
+      "sha256": "9672d4f6bade3c4790a983712d6d2a055276c0eeb79cf9317f35d47fd0eadb17",
+      "bytes": 2711,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/torn-edge-card.tsx",
+      "sha256": "2e1882b97405f421a741599b45a3e8806a58f12b391ed2aa9b2b43bc28fcd919",
+      "bytes": 3220,
+      "adopted": false
+    },
+    {
+      "path": "components/cards/x-ray-card.tsx",
+      "sha256": "6c28a5012bbfc4a312901b0e217737b2c725f10374ef95f28a4bd45595209dfb",
+      "bytes": 5291,
+      "adopted": false
+    },
+    {
+      "path": "components/chat/message-bubble.tsx",
+      "sha256": "ff421eb5cb1efd1c277bfbe288fb80ca7254513f9741644cd08b72235c6648c8",
+      "bytes": 2846,
+      "adopted": false
+    },
+    {
+      "path": "components/chat/reaction-picker.tsx",
+      "sha256": "3fe80b27b3040a6d14ca62bfa8d63e593da2e52ffe60ecbeaf4f741092cba727",
+      "bytes": 4872,
+      "adopted": false
+    },
+    {
+      "path": "components/chat/stream-text.tsx",
+      "sha256": "06b0f38d1da2eace0bac040aa5537536ff7082978f43101f8e3fda72106b220a",
+      "bytes": 3331,
+      "adopted": false
+    },
+    {
+      "path": "components/chat/thinking-indicator.tsx",
+      "sha256": "179beda16e9e25fe3fc238a13041e3df777355109df6868c185ecd460752239f",
+      "bytes": 5142,
+      "adopted": false
+    },
+    {
+      "path": "components/decorative/breathing-glow-halo.tsx",
+      "sha256": "b510546876c9a45e6cd59b8a1a5d5fc10dc8aa2532bfd044193ba18231b870c0",
+      "bytes": 3903,
+      "adopted": false
+    },
+    {
+      "path": "components/decorative/living-divider.tsx",
+      "sha256": "7ad26e74f60b4f3a1268253642d4fe13b952b281febcf921ff56f6a21fbebf9a",
+      "bytes": 5742,
+      "adopted": false
+    },
+    {
+      "path": "components/decorative/phase-chip.tsx",
+      "sha256": "2a0570f02fa838e2d209fce2ce7e7cd1514f0e7122f50a54ad858e15db6c7b9c",
+      "bytes": 3506,
+      "adopted": false
+    },
+    {
+      "path": "components/decorative/prismatic-underline.tsx",
+      "sha256": "d296492ac1f8c3672e2537235926e8549dacf0ec8bde9f82a4244e27f88ddd15",
+      "bytes": 3655,
+      "adopted": false
+    },
+    {
+      "path": "components/decorative/thread-connector.tsx",
+      "sha256": "d9320055ca4a3f5fb9a9e4f6e297aa3b0e99ba640126a07e85eb32817cdea953",
+      "bytes": 5706,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/blueprint-loader.tsx",
+      "sha256": "527ac92868b8a3ae570a5ecefe34b01172fa1a7acdb8dbc402bcd869271766c8",
+      "bytes": 5756,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/clay-morph-skeleton.tsx",
+      "sha256": "2fe2b081c4426a7bb2ecd2dc29ef619318cb6d60dab23cab56cf8947f167d627",
+      "bytes": 4379,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/dna-loader.tsx",
+      "sha256": "202485c24328db24652b17781de812cde0e30072e982a6c7eb3464c4b80680c4",
+      "bytes": 6842,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/fluid-fill-loader.tsx",
+      "sha256": "2b2c2ef4e17f9dac6af22c5684c82fbcb9c1a3fd7d779071e9c1c195271f8582",
+      "bytes": 3946,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/ghost-layout-loader.tsx",
+      "sha256": "f51bb0680fea101dacf5d377488135eb20a63b745197c8581bce39001cfc3ecd",
+      "bytes": 3315,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/particle-coalesce-loader.tsx",
+      "sha256": "30920f10c2e5f7a847c8d2473cfa5092a3d26c43908390c16389eeaaab569673",
+      "bytes": 5707,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/pulse-relay-loader.tsx",
+      "sha256": "76fe2b0f93f891c526e7c9d74ec414894bbd64f9c174711b59d6aeeab7f87dab",
+      "bytes": 4189,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/signal-acquisition-loader.tsx",
+      "sha256": "741d06155899724eebf2b2f48e3011253749628de10b8ce92b07ef33f6404c49",
+      "bytes": 5855,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/sonar-skeleton.tsx",
+      "sha256": "0b11b3417a75733ddbbd33efd7cf6b1cec8582c257271fb54619b62d48f2600b",
+      "bytes": 3470,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/thread-weave-loader.tsx",
+      "sha256": "30caef8ae2b76aae4469dec08c3c2eec58f7b48abe7ef5a2ffddae825ea00614",
+      "bytes": 6116,
+      "adopted": false
+    },
+    {
+      "path": "components/loaders/typewriter-blueprint-loader.tsx",
+      "sha256": "c641bdc2cb06e5454af900f96134a8f7755eed2014f9358c63db65940b644edb",
+      "bytes": 4204,
+      "adopted": false
+    },
+    {
+      "path": "components/navigation/breadcrumb-morph.tsx",
+      "sha256": "356c446ea7fbe307a8edf5b3f6f3a6ff1f5c7b4422c7c03e3959651b2bf6a870",
+      "bytes": 2983,
+      "adopted": false
+    },
+    {
+      "path": "components/navigation/command-palette.tsx",
+      "sha256": "44d0bf1bb34cdd758c5ff381f9f4d5583abfee5017fb8f41104509473250bc33",
+      "bytes": 8779,
+      "adopted": false
+    },
+    {
+      "path": "components/navigation/magnetic-nav.tsx",
+      "sha256": "4a945b19b2bc992ebc5bab709307919f0c97e1891ef32f3d2deb5785e92e4161",
+      "bytes": 4455,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/bento-grid.tsx",
+      "sha256": "e2f915df6d618dc26454e09729f9660ce2cd40ab53cb27db88db786ad9c61465",
+      "bytes": 4012,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/comparison-matrix.tsx",
+      "sha256": "1910ae7d22b1dd270be4b55c5508cda74a5f7b090a4b3288898d5d81a2d78430",
+      "bytes": 4832,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/feature-spotlight.tsx",
+      "sha256": "fe414bd64d1f3caadf48d7e6fd437b918484489e581f8b4a861e8fc41946e649",
+      "bytes": 4513,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/gravity-well-hero.tsx",
+      "sha256": "951751108e378ad6c054e41c6cc0c98ef612faeb082eed6af9307e127c5e2be8",
+      "bytes": 7061,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/holographic-pricing-card.tsx",
+      "sha256": "9bea32417e1a3545a604e15d25336cdcfc67cac89aab5b52dd79d36153ffd5ca",
+      "bytes": 6448,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/liquid-toggle-pricing.tsx",
+      "sha256": "191a08c8829dff3bd45a4437980e4e6e8e9e1049205ca032fc9bece5ae15085f",
+      "bytes": 6280,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/logo-carousel.tsx",
+      "sha256": "69931316a03dde0be3df473eaf29b1b52ba3788776201c3434d9ff2929754f5c",
+      "bytes": 3627,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/membrane-hero.tsx",
+      "sha256": "338b6f8ef86c0e01c1e76a52c163e02b8953c99d1853a84834e3e1488bc2314b",
+      "bytes": 4465,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/particle-collapse-hero.tsx",
+      "sha256": "8c4e3ae4858a235a988a58e1bd4fe8f5d41fdbd594de167a2010fa2211456130",
+      "bytes": 6513,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/stat-counter.tsx",
+      "sha256": "0a69e525917c95712767f8a668e15f90a0f03b0a8a7c09e462d87c811b4dda25",
+      "bytes": 3027,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/terminal-hero.tsx",
+      "sha256": "1daba75d4bce5de66f1d165a56db5913000c0c6da6c32b0eb14eb8c1b81d9be8",
+      "bytes": 7244,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/timeline.tsx",
+      "sha256": "5f8ed8d73ad3291e117924851549230d66bb6ea3b7dc0a1d8203def5af67485a",
+      "bytes": 3904,
+      "adopted": false
+    },
+    {
+      "path": "components/sections/waveform-hero.tsx",
+      "sha256": "feb71c57426ebe708d30ae70f689db325077ddc538b7cc5d86d2b06588925068",
+      "bytes": 5918,
+      "adopted": false
+    },
+    {
+      "path": "components/text/constellation-letters.tsx",
+      "sha256": "a0f432e86b3bf484f9356a01632cbee43eff751dccca6be56ac9b69df8286c46",
+      "bytes": 8054,
+      "adopted": false
+    },
+    {
+      "path": "components/text/depth-of-field-text.tsx",
+      "sha256": "f7c7e4057ac1ae6dc3ef8929fef76346636fdaa3f8fac905a3abbcbeebbc0609",
+      "bytes": 3296,
+      "adopted": false
+    },
+    {
+      "path": "components/text/echo-trail-headline.tsx",
+      "sha256": "bd30136f393d4b57d18dba07663891b1f173aed9bc6287550a88db80eb785e4f",
+      "bytes": 4866,
+      "adopted": false
+    },
+    {
+      "path": "components/text/fault-line-text.tsx",
+      "sha256": "05d3e99a4b5bc36fbe5eac28e91943ff0e29f5d3922cf502ed5b2bba00f58642",
+      "bytes": 3595,
+      "adopted": false
+    },
+    {
+      "path": "components/text/glitch-weave-text.tsx",
+      "sha256": "f44f1457ec7acb5bd5d56dd3baa35d0163ac14fbfda96bd0965905de598365e9",
+      "bytes": 7479,
+      "adopted": false
+    },
+    {
+      "path": "components/text/liquid-mercury-text.tsx",
+      "sha256": "dc20eba6f61068b29f5b4d5821ac23305736c69861a4bcb42160d269914cea3a",
+      "bytes": 3617,
+      "adopted": false
+    },
+    {
+      "path": "components/text/magnetic-ink-text.tsx",
+      "sha256": "7bd31375822c2d9b585e8c379079bf705996583b30418ac61db34d9f5587c259",
+      "bytes": 5491,
+      "adopted": false
+    },
+    {
+      "path": "components/text/neon-flicker-text.tsx",
+      "sha256": "0c9560206779b02f40da14b3b829d01ce4a073ed91c72761b4fbfd06ee4e5f65",
+      "bytes": 6386,
+      "adopted": false
+    },
+    {
+      "path": "components/text/origami-unfold-text.tsx",
+      "sha256": "008e797c6d2a178fe1090237912e735fafca9fcd8e788138e76d68c05ce313b6",
+      "bytes": 3599,
+      "adopted": false
+    },
+    {
+      "path": "components/text/pressure-wave-text.tsx",
+      "sha256": "4deaaff2d8c0add2e8ae04e87f44f44567d33dd66b4182a5a293a0d6a7906659",
+      "bytes": 4642,
+      "adopted": false
+    },
+    {
+      "path": "components/text/refraction-text.tsx",
+      "sha256": "2bf14bcb202ee72fd525718e1788b3cf7493e0bbc11c79ce498683e11b978333",
+      "bytes": 5623,
+      "adopted": false
+    },
+    {
+      "path": "components/text/scramble-text.tsx",
+      "sha256": "6826a050f97d328a3d9e1e1aee65f03a1121ba86d8762a682c93898a8b9140a4",
+      "bytes": 4945,
+      "adopted": false
+    },
+    {
+      "path": "components/text/semantic-drift-text.tsx",
+      "sha256": "f912245f2b1d2f0445955f224626ce221c65121d8d1c80d99e114f55efd91de3",
+      "bytes": 5972,
+      "adopted": false
+    },
+    {
+      "path": "components/text/shatter-text.tsx",
+      "sha256": "afc7f00f4d03a308ac4a850fd33a22c4c886ddc1a0a6385b813cb7992c616aae",
+      "bytes": 5974,
+      "adopted": false
+    },
+    {
+      "path": "components/text/signal-noise-text.tsx",
+      "sha256": "459e6660d8232183786bb5f0f2570bef3c3797fe2dc56c3f9b98ab86a0289411",
+      "bytes": 3985,
+      "adopted": false
+    },
+    {
+      "path": "components/text/sonar-ping-text.tsx",
+      "sha256": "8f0f9f3d5a2e4e13a935dec0a590e12d0bd7d3247314f7315af06fa4384c9007",
+      "bytes": 4304,
+      "adopted": false
+    },
+    {
+      "path": "components/text/thermal-scan-text.tsx",
+      "sha256": "76aa223d0d9a1b3338156ce5b37005dd3222aeaf12dcf2185205ea0236798ac7",
+      "bytes": 4212,
+      "adopted": false
+    },
+    {
+      "path": "components/text/vapor-trail-text.tsx",
+      "sha256": "f5325654ce7759dd1a90c8804890e11209727588d5ac2fb47f6cd53ece7b31b9",
+      "bytes": 3931,
+      "adopted": false
+    }
+  ],
+  "acceptedAssets": [
+    {
+      "id": "motion-discovery-aurae-mycelium-lifecycle",
+      "path": "components/backgrounds/mycelium-network.tsx",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 159
+      },
+      "sha256": "5f66f4d90ea25eb95d353ebfa06b402950bb0ea78ee22533bcf73e58e21ded39",
+      "dedup": {
+        "byteAndWhitespaceCommentNormalizedExistingMatches": [],
+        "comparedExistingIds": [
+          "cha-explain-workflow-branch-decision"
+        ],
+        "decisionKO": "업무 흐름의 고정 YES/NO 분기가 아니라 임의 방향 성장, 자식 비율, 수명 소멸·재생성 자체를 구성합니다."
+      }
+    },
+    {
+      "id": "motion-discovery-aurae-idle-frost-lifecycle",
+      "path": "components/backgrounds/frost-crystal.tsx",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 159
+      },
+      "sha256": "e8ce85ebe0234ea296aa5b7e2a1eb4ec94d9391254d7072f77a668a7e12318b0",
+      "dedup": {
+        "byteAndWhitespaceCommentNormalizedExistingMatches": [],
+        "comparedExistingIds": [
+          "phase2-motion-meteocons-snowflake"
+        ],
+        "decisionKO": "단일 날씨 아이콘의 루프와 달리 정지 시간으로 여러 씨앗이 생성되고 활동으로 수명이 종료됩니다."
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "components/backgrounds/bioluminescent-web.tsx",
+      "sha256": "7d5c5b7382050e32d6671733936db16414a02faadc2c9e1cab1d7e37a2489c25",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/caustic-light.tsx",
+      "sha256": "814167e03b311d8f7ea3b1e487afadc5af6ab282e83df1061eb5123a395c6ffd",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/circuit-fog.tsx",
+      "sha256": "e4c209f57e98d849dda014b4123bd3ab2c43076b402f7e494b72f1476e4117c3",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/data-sand.tsx",
+      "sha256": "19e6258be12f3a89b08230d249a7fe1f43a9bed8136e87bef373b90c547c828d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/erosion-field.tsx",
+      "sha256": "6a42183a23c216794765f55df40e7d0e548503aba0ea0e9855b2b1be0822ea8c",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/gravity-lens.tsx",
+      "sha256": "8484d4e513cddc1e2ed8287529a3b485e09ba349435c832a7b9ce13aa95d108c",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/liquid-grid-memory.tsx",
+      "sha256": "5ac63146b75fe4ae4c8e6302ccd4f813ae6a3e4e3f54d5966a4df051246023af",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/magnetic-field-lines.tsx",
+      "sha256": "d3dc50315e9456211fc82b6cea851dca6f4664e155f9229305f68490602cb06b",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/navier-stokes-fluid.tsx",
+      "sha256": "440dd36eaa09d1c562d84ecdc0217a22fc8563160ee54e9d3cb7bb9106e46b42",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/quantum-foam.tsx",
+      "sha256": "0176e22e3eb7fcdb1230669427866d4c51fafd6f5a05260b9981cb38a9ce5798",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/silk-aurora.tsx",
+      "sha256": "87b4767bc9b712e2e17e361ab171303b2dd7b75b36666f1af3073d95a3d6d101",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/star-warp.tsx",
+      "sha256": "f98d8a019d6eafd27a7f9708556d81e8835236073dfd3a4fa9b61b15f0888912",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/backgrounds/topographical-pulse.tsx",
+      "sha256": "7d26c5b0d64d9a5ed196e000ad0c5521b8040686628af58a8e83e6d8ce9d5e94",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/elastic-border-button.tsx",
+      "sha256": "f38428ca2da34cb6450a0bd67bd1db76d9e6675e21e3f6beceadacdf814893a4",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/glitch-confirm-button.tsx",
+      "sha256": "30262b9e36de944db6cb796fc4303ce2a4c9dea8db341aec1ddfb9b0f6fd72ab",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/graviton-button.tsx",
+      "sha256": "c5bb1a8ea4a5774fb52a921d73cd71b0a5ff146cb87452a882e452ba1975ee3f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/liquid-fill-button.tsx",
+      "sha256": "10229cf0a7d87a65f9eca01dc6a1a61bca37045d3d10ff3b2eec50320e2c97f5",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/magnetic-snap-button.tsx",
+      "sha256": "3dfeef62e112010ce842d180ca750404c461a7bb8ed086b1b57f982ccdeea215",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/morph-label-button.tsx",
+      "sha256": "998e25f1b0d2ecad051cf43bcc695661e70ea184dd42265133d3fd74d4be282e",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/pressure-ink-button.tsx",
+      "sha256": "adab29a3ad7496168b6631e0fc97950fed313526747d82e333fe9b47ec178e6a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/split-intent-button.tsx",
+      "sha256": "3347d342f55290ac5712345eb6cdcbf8970ff860d9bb00b80cd61ba46eab8bd6",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/buttons/tension-string-button.tsx",
+      "sha256": "67fea8bb268697b85bea81d9904f81db30a4202d681a9d6bd9f131238439466b",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/blueprint-expand-card.tsx",
+      "sha256": "45eee3f589417506ef6b45fea3729d02b7474b893a33d982b6d23d059791a17a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/depth-slice-card.tsx",
+      "sha256": "e611f3174cbcaea9f9a10431f2cf455b6e230ce7a286b0cba4c7d772a2b0475f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/diffraction-card.tsx",
+      "sha256": "00dff2c7d602b9d85d23fb17cd694c9dd1ac6821c4894c5444238648114b2f9c",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/hologram-card.tsx",
+      "sha256": "c840f6545f2e63609ee807d9d45f8654f03aa54c41e1a00e65a4c8844a432e55",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/lens-focus-card.tsx",
+      "sha256": "eabd9e83b35fef2eb3571121741663c1fa6d828997a1043b4a5ac887338d33f2",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/liquid-border-card.tsx",
+      "sha256": "7b833e6146ab0bf8f8cdd20894a296fe838a7f978882255068110a231f20e8d2",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/magnetic-card.tsx",
+      "sha256": "c2c1b9dacccacfea1b0bce7254cec86fb66331a5342b71fd509b499f1ddb927f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/memory-foam-card.tsx",
+      "sha256": "1d783dc039c0ad4acfcf60a328973b41fd31fea710f0e88d64eb633426b8e316",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/orbit-metadata-card.tsx",
+      "sha256": "a035f72218d9adf811044f71c2170979a604aeadf825e30f3df4ecd3b493dc9d",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/peel-card.tsx",
+      "sha256": "f1056f739a0c079cf67cc3d214db63f81ba24714f57306ef4ed425dd17761f70",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/pressure-card.tsx",
+      "sha256": "749289721b8763f80037fcecd68337260a2dd7b853c4156a7748b5a4300a8658",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/radar-scan-card.tsx",
+      "sha256": "08cf473e20d09397b42627962f1e7e29c8a13b366601aef68da98d4001f3839e",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/seismic-card.tsx",
+      "sha256": "9ecfc105d5fe05b60d7fb9a9c1c53875691bdb0d6fa6d7c9b193f1075063faba",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/signal-strength-card.tsx",
+      "sha256": "8d6d6906286602e63fa6dfbe47d1f030c4eff976ea050a157218629c942feb89",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/thermal-map-card.tsx",
+      "sha256": "9672d4f6bade3c4790a983712d6d2a055276c0eeb79cf9317f35d47fd0eadb17",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/torn-edge-card.tsx",
+      "sha256": "2e1882b97405f421a741599b45a3e8806a58f12b391ed2aa9b2b43bc28fcd919",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/cards/x-ray-card.tsx",
+      "sha256": "6c28a5012bbfc4a312901b0e217737b2c725f10374ef95f28a4bd45595209dfb",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/chat/message-bubble.tsx",
+      "sha256": "ff421eb5cb1efd1c277bfbe288fb80ca7254513f9741644cd08b72235c6648c8",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/chat/reaction-picker.tsx",
+      "sha256": "3fe80b27b3040a6d14ca62bfa8d63e593da2e52ffe60ecbeaf4f741092cba727",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/chat/stream-text.tsx",
+      "sha256": "06b0f38d1da2eace0bac040aa5537536ff7082978f43101f8e3fda72106b220a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/chat/thinking-indicator.tsx",
+      "sha256": "179beda16e9e25fe3fc238a13041e3df777355109df6868c185ecd460752239f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/decorative/breathing-glow-halo.tsx",
+      "sha256": "b510546876c9a45e6cd59b8a1a5d5fc10dc8aa2532bfd044193ba18231b870c0",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/decorative/living-divider.tsx",
+      "sha256": "7ad26e74f60b4f3a1268253642d4fe13b952b281febcf921ff56f6a21fbebf9a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/decorative/phase-chip.tsx",
+      "sha256": "2a0570f02fa838e2d209fce2ce7e7cd1514f0e7122f50a54ad858e15db6c7b9c",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/decorative/prismatic-underline.tsx",
+      "sha256": "d296492ac1f8c3672e2537235926e8549dacf0ec8bde9f82a4244e27f88ddd15",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/decorative/thread-connector.tsx",
+      "sha256": "d9320055ca4a3f5fb9a9e4f6e297aa3b0e99ba640126a07e85eb32817cdea953",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/blueprint-loader.tsx",
+      "sha256": "527ac92868b8a3ae570a5ecefe34b01172fa1a7acdb8dbc402bcd869271766c8",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/clay-morph-skeleton.tsx",
+      "sha256": "2fe2b081c4426a7bb2ecd2dc29ef619318cb6d60dab23cab56cf8947f167d627",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/dna-loader.tsx",
+      "sha256": "202485c24328db24652b17781de812cde0e30072e982a6c7eb3464c4b80680c4",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/fluid-fill-loader.tsx",
+      "sha256": "2b2c2ef4e17f9dac6af22c5684c82fbcb9c1a3fd7d779071e9c1c195271f8582",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/ghost-layout-loader.tsx",
+      "sha256": "f51bb0680fea101dacf5d377488135eb20a63b745197c8581bce39001cfc3ecd",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/particle-coalesce-loader.tsx",
+      "sha256": "30920f10c2e5f7a847c8d2473cfa5092a3d26c43908390c16389eeaaab569673",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/pulse-relay-loader.tsx",
+      "sha256": "76fe2b0f93f891c526e7c9d74ec414894bbd64f9c174711b59d6aeeab7f87dab",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/signal-acquisition-loader.tsx",
+      "sha256": "741d06155899724eebf2b2f48e3011253749628de10b8ce92b07ef33f6404c49",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/sonar-skeleton.tsx",
+      "sha256": "0b11b3417a75733ddbbd33efd7cf6b1cec8582c257271fb54619b62d48f2600b",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/thread-weave-loader.tsx",
+      "sha256": "30caef8ae2b76aae4469dec08c3c2eec58f7b48abe7ef5a2ffddae825ea00614",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/loaders/typewriter-blueprint-loader.tsx",
+      "sha256": "c641bdc2cb06e5454af900f96134a8f7755eed2014f9358c63db65940b644edb",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/navigation/breadcrumb-morph.tsx",
+      "sha256": "356c446ea7fbe307a8edf5b3f6f3a6ff1f5c7b4422c7c03e3959651b2bf6a870",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/navigation/command-palette.tsx",
+      "sha256": "44d0bf1bb34cdd758c5ff381f9f4d5583abfee5017fb8f41104509473250bc33",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/navigation/magnetic-nav.tsx",
+      "sha256": "4a945b19b2bc992ebc5bab709307919f0c97e1891ef32f3d2deb5785e92e4161",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/bento-grid.tsx",
+      "sha256": "e2f915df6d618dc26454e09729f9660ce2cd40ab53cb27db88db786ad9c61465",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/comparison-matrix.tsx",
+      "sha256": "1910ae7d22b1dd270be4b55c5508cda74a5f7b090a4b3288898d5d81a2d78430",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/feature-spotlight.tsx",
+      "sha256": "fe414bd64d1f3caadf48d7e6fd437b918484489e581f8b4a861e8fc41946e649",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/gravity-well-hero.tsx",
+      "sha256": "951751108e378ad6c054e41c6cc0c98ef612faeb082eed6af9307e127c5e2be8",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/holographic-pricing-card.tsx",
+      "sha256": "9bea32417e1a3545a604e15d25336cdcfc67cac89aab5b52dd79d36153ffd5ca",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/liquid-toggle-pricing.tsx",
+      "sha256": "191a08c8829dff3bd45a4437980e4e6e8e9e1049205ca032fc9bece5ae15085f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/logo-carousel.tsx",
+      "sha256": "69931316a03dde0be3df473eaf29b1b52ba3788776201c3434d9ff2929754f5c",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/membrane-hero.tsx",
+      "sha256": "338b6f8ef86c0e01c1e76a52c163e02b8953c99d1853a84834e3e1488bc2314b",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/particle-collapse-hero.tsx",
+      "sha256": "8c4e3ae4858a235a988a58e1bd4fe8f5d41fdbd594de167a2010fa2211456130",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/stat-counter.tsx",
+      "sha256": "0a69e525917c95712767f8a668e15f90a0f03b0a8a7c09e462d87c811b4dda25",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/terminal-hero.tsx",
+      "sha256": "1daba75d4bce5de66f1d165a56db5913000c0c6da6c32b0eb14eb8c1b81d9be8",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/timeline.tsx",
+      "sha256": "5f8ed8d73ad3291e117924851549230d66bb6ea3b7dc0a1d8203def5af67485a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/sections/waveform-hero.tsx",
+      "sha256": "feb71c57426ebe708d30ae70f689db325077ddc538b7cc5d86d2b06588925068",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/constellation-letters.tsx",
+      "sha256": "a0f432e86b3bf484f9356a01632cbee43eff751dccca6be56ac9b69df8286c46",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/depth-of-field-text.tsx",
+      "sha256": "f7c7e4057ac1ae6dc3ef8929fef76346636fdaa3f8fac905a3abbcbeebbc0609",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/echo-trail-headline.tsx",
+      "sha256": "bd30136f393d4b57d18dba07663891b1f173aed9bc6287550a88db80eb785e4f",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/fault-line-text.tsx",
+      "sha256": "05d3e99a4b5bc36fbe5eac28e91943ff0e29f5d3922cf502ed5b2bba00f58642",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/glitch-weave-text.tsx",
+      "sha256": "f44f1457ec7acb5bd5d56dd3baa35d0163ac14fbfda96bd0965905de598365e9",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/liquid-mercury-text.tsx",
+      "sha256": "dc20eba6f61068b29f5b4d5821ac23305736c69861a4bcb42160d269914cea3a",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/magnetic-ink-text.tsx",
+      "sha256": "7bd31375822c2d9b585e8c379079bf705996583b30418ac61db34d9f5587c259",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/neon-flicker-text.tsx",
+      "sha256": "0c9560206779b02f40da14b3b829d01ce4a073ed91c72761b4fbfd06ee4e5f65",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/origami-unfold-text.tsx",
+      "sha256": "008e797c6d2a178fe1090237912e735fafca9fcd8e788138e76d68c05ce313b6",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/pressure-wave-text.tsx",
+      "sha256": "4deaaff2d8c0add2e8ae04e87f44f44567d33dd66b4182a5a293a0d6a7906659",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/refraction-text.tsx",
+      "sha256": "2bf14bcb202ee72fd525718e1788b3cf7493e0bbc11c79ce498683e11b978333",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/scramble-text.tsx",
+      "sha256": "6826a050f97d328a3d9e1e1aee65f03a1121ba86d8762a682c93898a8b9140a4",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/semantic-drift-text.tsx",
+      "sha256": "f912245f2b1d2f0445955f224626ce221c65121d8d1c80d99e114f55efd91de3",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/shatter-text.tsx",
+      "sha256": "afc7f00f4d03a308ac4a850fd33a22c4c886ddc1a0a6385b813cb7992c616aae",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/signal-noise-text.tsx",
+      "sha256": "459e6660d8232183786bb5f0f2570bef3c3797fe2dc56c3f9b98ab86a0289411",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/sonar-ping-text.tsx",
+      "sha256": "8f0f9f3d5a2e4e13a935dec0a590e12d0bd7d3247314f7315af06fa4384c9007",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/thermal-scan-text.tsx",
+      "sha256": "76aa223d0d9a1b3338156ce5b37005dd3222aeaf12dcf2185205ea0236798ac7",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "path": "components/text/vapor-trail-text.tsx",
+      "sha256": "f5325654ce7759dd1a90c8804890e11209727588d5ac2fb47f6cd53ece7b31b9",
+      "reasonKO": "고정 커밋의 canonical 목록과 실제 원문을 읽은 뒤 차별적인 조립·상태·수학 구조만 보존합니다. 기본 fade/slide/rotate/spring/glitch, 일반 UI, support/test/docs/packs와 프레임·색상·seed·framework 변형은 제외합니다."
+    },
+    {
+      "scope": "MagneticFieldLines",
+      "comparedExistingIds": [
+        "motion-exp12-radiant-magnetic-field"
+      ],
+      "reasonKO": "기존 Radiant Magnetic Field의 실제 dipole field line/양극 생성과 동일한 시각 기법이므로 Canvas 이동/GLSL axis 회전 차이를 신규 자료로 세지 않습니다."
+    }
+  ],
+  "wholeOriginalRedistributionReview": [
+    {
+      "id": "motion-discovery-aurae-mycelium-lifecycle",
+      "researchId": "MSR-20261011-022",
+      "path": "data/upstream/expansion12-discovery-ui/aurae/source/components/backgrounds/mycelium-network.tsx",
+      "sha256": "5f66f4d90ea25eb95d353ebfa06b402950bb0ea78ee22533bcf73e58e21ded39",
+      "bytes": 5247,
+      "lineCount": 159,
+      "scope": "entire-preserved-original-and-associated-preserved-notice",
+      "decision": "retain",
+      "basisEN": "Full component is a small author-style canvas random-walk branch lifecycle implementation. The header describes L-system inspiration without embedding another implementation. React/framer-motion and the imported local color utility are unstored dependencies.",
+      "reviewMethod": "Full-source manual inspection; cross-checked import/API boundaries, external credits, source URLs, copyright markers and embedded media/library bodies. Upstream code never executed."
+    },
+    {
+      "id": "motion-discovery-aurae-idle-frost-lifecycle",
+      "researchId": "MSR-20261011-022",
+      "path": "data/upstream/expansion12-discovery-ui/aurae/source/components/backgrounds/frost-crystal.tsx",
+      "sha256": "e8ce85ebe0234ea296aa5b7e2a1eb4ec94d9391254d7072f77a668a7e12318b0",
+      "bytes": 5700,
+      "lineCount": 159,
+      "scope": "entire-preserved-original-and-associated-preserved-notice",
+      "decision": "retain",
+      "basisEN": "Full component creates radial branch geometry and timed growth/melt with pointer/activity lifecycle. Its DLA-inspired description is an algorithm inspiration claim, not an embedded attributed implementation. React/framer-motion and the imported local color utility are unstored dependencies.",
+      "reviewMethod": "Full-source manual inspection; cross-checked import/API boundaries, external credits, source URLs, copyright markers and embedded media/library bodies. Upstream code never executed."
+    }
+  ]
+}

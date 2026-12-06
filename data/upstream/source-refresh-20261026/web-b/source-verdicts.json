@@ -1,0 +1,3428 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "lane": "web_b",
+  "assignedSources": 72,
+  "coveredSources": 72,
+  "baselineCatalogSha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+  "sourceStatusCounts": {
+    "unchanged-verified": 46,
+    "reviewed-no-new-eligible-asset-confirmed": 22,
+    "unavailable-original-url": 1,
+    "changed-with-new-assets": 1,
+    "access-restricted": 1,
+    "reviewed-fixed-file-mutation-unverified": 1
+  },
+  "sourceReviewMethod": "Saved official bounded HTTP snapshots and retained document/source hashes, full dataset/pack comparisons, default-branch API pins and source-scoped current-content reading. No original program or multi-demo gallery was executed.",
+  "newRawMaterialCandidates": 2,
+  "originalMotionsExecutedForThisLedger": 0,
+  "records": [
+    {
+      "sourceIndex": 10,
+      "sourceId": "src-c0d7dabb3ed2",
+      "title": "Anime.js",
+      "url": "https://animejs.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-c0d7dabb3ed2.json",
+        "sha256": "64b04a4eb2266cb0fd344096ece8f63ae0a05efdd1adbc133706c3041ffd44ba"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:48.384278+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://animejs.com/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 45925,
+        "sha256": "33347970c72aed36cf6166115fa93a0242fc573f70fc211febd0f4d030d06c48",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-c0d7dabb3ed2.body",
+        "title": "Anime.js | JavaScript Animation Engine"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://animejs.com/",
+            "sha256": "33347970c72aed36cf6166115fa93a0242fc573f70fc211febd0f4d030d06c48",
+            "bytes": 45925
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Anime.js | JavaScript Animation Engine 4.0.0 3.2.2 2.1.0",
+          "All-in-one animation engine .",
+          "The complete animator's toolbox",
+          "Intuitive API",
+          "Enhanced transforms",
+          "Scroll Observer"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 12,
+      "sourceId": "src-239d42adc879",
+      "title": "Motion animate",
+      "url": "https://motion.dev/docs/animate",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-239d42adc879.json",
+        "sha256": "785b8871d7e8305b7ca3cf1df66b4914e12fa7bcdd42e52bee4973c175ee4d2c"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:50.076320+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://motion.dev/docs/animate",
+        "contentType": "text/html",
+        "bytes": 196635,
+        "sha256": "36007b6a8fb857c3c04b379e09ad6b34a4f3f287fe287d0651813ffe21c58cf7",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-239d42adc879.body",
+        "title": "animate() | Create JavaScript, SVG animations | Motion"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "animate",
+          "Usage",
+          "Options",
+          "Controls",
+          "Animate faster with Motion+.",
+          "Motion is supported by"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "library-documentation",
+      "decision": "The current animate API still documents animation, layout/view animation, scroll, gestures, effects and values. Changes to a general API guide are not a dated, independent new motion source. The separate registered Motion repositories supply source-level deltas.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 15,
+      "sourceId": "src-210a3d302c70",
+      "title": "SVGSketch",
+      "url": "https://docs.svgsketch.com/sdk/animation",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-210a3d302c70.json",
+        "sha256": "6c8d6718b6bcfe6570608ea7b6c5b5eb249410afbd25a7f085b35b9d8c702f15"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:50.914802+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://docs.svgsketch.com/sdk/animation/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 30918,
+        "sha256": "86ab1c761ca64cdf7fe3d8f8f6ac456dc966004419e04bfd47f60ad74bec841b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-210a3d302c70.body",
+        "title": "Animation | SVGSketch Docs"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Animation",
+          "Timeline",
+          "Track",
+          "EasingType",
+          "Full Example",
+          "Generated signatures"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "sdk-documentation",
+      "decision": "The SVGSketch SDK animation guide was read, including its builder/shape/filter/animation and export context. This remains a documentation reference; a new generator state or parameter choice is not an independently authored asset.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 17,
+      "sourceId": "src-7d1db4d766ee",
+      "title": "Glaze",
+      "url": "https://glaze.dev/docs/timelines",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-7d1db4d766ee.json",
+        "sha256": "08a061aa077942f4aaad75a2ee7f8a675d28f7a3c5ce58c37f47557c623e32a9"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:52.350545+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://glaze.dev/docs/timelines/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 95759,
+        "sha256": "d979baa1ca2ea39049089923faa7a63b6301ad763c418790eb6ff6715ba67116",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-7d1db4d766ee.body",
+        "title": "Timelines - Glaze"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Timelines",
+          "Basic timeline",
+          "Timeline defaults",
+          "Timing control",
+          "Responsive timelines",
+          "Named timelines"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "timeline-documentation",
+      "decision": "The current Glaze timeline guide documents grouped/ordered animations and scroll integration. Its registered example remains one timeline guide; no independently dated new effect module was established from this document.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 20,
+      "sourceId": "src-f7ad29e2504a",
+      "title": "Blossom Carousel",
+      "url": "https://www.blossom-carousel.com/docs/examples/advanced/custom-scrollbar",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-f7ad29e2504a.json",
+        "sha256": "b04a2d33d6baa41a379d1ae55eb9be9cd34b7f04b7d8a6cac48575a5d2c0e22e"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:55.220011+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.blossom-carousel.com/docs/examples/advanced/custom-scrollbar",
+        "contentType": "text/html",
+        "bytes": 153912,
+        "sha256": "cbe3cc63ec5b2ff3dce0010d1211dfa99c2ed7cb90ea5d8a1dbacbb4cb518239",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-f7ad29e2504a.body",
+        "title": "Custom scrollbar with Blossom Carousel"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Custom Scrollbar"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "single-example",
+      "decision": "The current Blossom custom-scrollbar example uses SVG, offset-path and scroll-timeline. It is the already registered cohesive carousel-plus-scrollbar example, not a newly published independent source identity.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 22,
+      "sourceId": "src-625fa1a81a8a",
+      "title": "Nebula",
+      "url": "https://mafhper.github.io/nebula",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-625fa1a81a8a.json",
+        "sha256": "1290cdbd7cbbf7f7d684ce9a143c50f3b783ca0acce66869a2967627d5c5e00c"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:56.017677+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://mafhper.github.io/nebula/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 1934,
+        "sha256": "6214fe6e33621daf7ad7d603de186944959b2ca6d0d9b7c850fec37052d65d4c",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-625fa1a81a8a.body",
+        "title": "Nebula — WebGL effects for React"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://mafhper.github.io/nebula/",
+            "sha256": "6214fe6e33621daf7ad7d603de186944959b2ca6d0d9b7c850fec37052d65d4c",
+            "bytes": 1934
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 41,
+      "sourceId": "src-dc62b35babac",
+      "title": "Bounshy",
+      "url": "https://www.howardyam.design/projects/bounshy",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-dc62b35babac.json",
+        "sha256": "b2fc10d01375b471bb6af130921320c465b7c7749b9ed980cc91658e60723b47"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:56.714488+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.howardyam.design/projects/bounshy",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 58386,
+        "sha256": "8d417fa7a2ee52e31b4eb44225f21161d8507ad7dc3cac0ab2c0d99b05e5c4c0",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-dc62b35babac.body",
+        "title": "Bounshy Kinetic Typography & Physics | Howard Yam"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "file": ".cache/reference-live-review-20261023/bounshy-official-case-current.html.txt",
+            "sha256": "8d417fa7a2ee52e31b4eb44225f21161d8507ad7dc3cac0ab2c0d99b05e5c4c0"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Bounshy",
+          "Overview and The Spark",
+          "Building Custom Code Components with Claude",
+          "Five Core Interaction Modules",
+          "What I Learned and What Comes Next",
+          "See Other Projects"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 43,
+      "sourceId": "src-13aa3cb785b7",
+      "title": "Codrops Exat Microsite",
+      "url": "https://tympanus.net/codrops/2026/04/10/the-exat-microsite-pushing-a-typography-showcase-to-new-creative-extremes",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-13aa3cb785b7.json",
+        "sha256": "85bf8ac88af8bf996050e633d74c92ab1d6328ad613164441522bbb9b038d570"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:57.526442+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://tympanus.net/codrops/2026/04/10/the-exat-microsite-pushing-a-typography-showcase-to-new-creative-extremes/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 123312,
+        "sha256": "12c9be458b917ee1c65a0284937ecc1ce59b928713008de3535929ebbd4ef8b7",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-13aa3cb785b7.body",
+        "title": "The Exat Microsite: Pushing a Typography Showcase to New Creative Extremes | Codrops Codrops Webzibition"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "The Exat Microsite: Pushing a Typography Showcase to New Creative Extremes",
+          "Design Task",
+          "Structure and Flow",
+          "The Glyph Grid",
+          "Subtle Motion as Context",
+          "Variable Font Exploration"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "dated-case-study",
+      "decision": "The Exat microsite article is still dated April10,2026 and explains the same typography showcase. Its publication date precedes the collection baseline; navigation or publisher-shell updates do not make the case study new.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 46,
+      "sourceId": "src-cf91b3823953",
+      "title": "Mat Voyce Case Study",
+      "url": "https://www.hontran.dev/blog/mat-voyce-case-study-award-winning-portfolio",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-cf91b3823953.json",
+        "sha256": "545597c36d798e378909318b8bfa7c3ffaf40efc83e5679018f3eb37ae77fc0e"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:59.494842+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.hontran.dev/blog/mat-voyce-case-study-award-winning-portfolio",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 100553,
+        "sha256": "c6ca17c2e7193d2ecccf81f47159bba42fffdf6fa11ad68060dd62b595eae046",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-cf91b3823953.body",
+        "title": "Mat Voyce Case Study: Kinetic Typography Portfolio"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://www.hontran.dev/blog/mat-voyce-case-study-award-winning-portfolio",
+            "sha256": "c6ca17c2e7193d2ecccf81f47159bba42fffdf6fa11ad68060dd62b595eae046",
+            "bytes": 100553
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Mat Voyce: Award-Winning Portfolio Case Study",
+          "Who built it — and why a developer credit matters here",
+          "The brief: a portfolio that animates like its owner",
+          "The craft: GSAP, motion, WebGL and the content layer",
+          "The result: the awards (and what they signal)",
+          "What this case study is really about"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 48,
+      "sourceId": "src-f95b68b64cd7",
+      "title": "AI Canvas Playful",
+      "url": "https://aicanvas.me/components/playful",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-f95b68b64cd7.json",
+        "sha256": "ea12f9ed3c1efe2c47e949ef3ad063725fc114186212b2fe2ec4a20955575505"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:18:59.913156+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://aicanvas.me/components/playful",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 138384,
+        "sha256": "24b6b882a57125c75baa3b2a50f68aee6e371c0cde9d9c4a3892646c0de83bbf",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-f95b68b64cd7.body",
+        "title": "Playful - Animated Text React Component | AI Canvas"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Playful",
+          "Add to your project",
+          "Install with AI Canvas MCP",
+          "About Playful",
+          "Built with",
+          "Frequently asked questions"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "single-example",
+      "decision": "The Playful example describes letters jumping, dropping and rotating near the cursor and exposes an installation command. It remains the registered component; no source revision or separately dated new component was proved from the current page.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 50,
+      "sourceId": "src-7c18a2172194",
+      "title": "Crucible Recast",
+      "url": "https://crucibleui.com/components/text/recast",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-7c18a2172194.json",
+        "sha256": "2d89a7505f7b110e995ce37b67ac6690226d647b833af5f3d8f33be04dae3fb1"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:01.573654+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://crucibleui.com/components/text/recast",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 380798,
+        "sha256": "afb1a0f83eff902475fc90681c645c00f5b650e595d9fed7321b7f16fe18f68c",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-7c18a2172194.body",
+        "title": "Recast — Animated Text Effect for React — Crucible"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "backgrounds",
+          "text",
+          "cards",
+          "data",
+          "ai",
+          "buttons"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "single-example",
+      "decision": "The Recast text-effect page and current Crucible catalogue navigation were read. Pro/free navigation entries do not establish a new licensed source module for this registered example. No protected component code is copied.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 52,
+      "sourceId": "src-cfad80ab1b95",
+      "title": "Atlassian Motion",
+      "url": "https://atlassian.design/foundations/motion",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-cfad80ab1b95.json",
+        "sha256": "1b25d221421599aeb6388be17f8e98b850754a8820b0bd18bb87b26c746135c5"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:02.383224+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://atlassian.design/foundations/motion",
+        "contentType": "text/html",
+        "bytes": 419196,
+        "sha256": "078752a76c477e59ee126b3f2444949b4851b767313956380e0bd6f7e807ce82",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-cfad80ab1b95.body",
+        "title": "Overview - Motion - Atlassian Design"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Motion",
+          "Motion in Early Access",
+          "Overview",
+          "Fundamentals of motion",
+          "Tokens",
+          "Best practices"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "design-system",
+      "decision": "Atlassian currently labels its motion tokens Early Access and provides guidance for consistent app feedback. This is one design-system reference; a token or page-shell update is not an additional motion asset.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 54,
+      "sourceId": "src-4f8f2f2bfc63",
+      "title": "GitLab Pajamas Motion",
+      "url": "https://design.gitlab.com/brand-design/motion",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-4f8f2f2bfc63.json",
+        "sha256": "d2a6275416683994b8c9d6b10b19a5b9ef9fa59908cdbbe767b358e24e2df92d"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:02.583076+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://design.gitlab.com/brand-design/motion/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 104595,
+        "sha256": "b8b0d79975e4954d4122d38cfdd749fb7a611b76fd2671134fa694644655da76",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-4f8f2f2bfc63.body",
+        "title": "Motion | Pajamas Design System"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Main navigation",
+          "Motion",
+          "Animation",
+          "Frame composition",
+          "Tanuki + DevOps loop",
+          "Gradients"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "design-system",
+      "decision": "The current GitLab Pajamas brand-motion guide was read. It remains the registered brand/design-system guidance; no distinct newly released reusable animation source was established.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 56,
+      "sourceId": "src-26ff4c09b13c",
+      "title": "GitHub Brand Motion",
+      "url": "https://brand.github.com/motion/principles",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-26ff4c09b13c.json",
+        "sha256": "0841a8a286e45d318fdb2d3c2e61975d049e565f44f1eb82bb69f07e6ffab329"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:04.359084+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://brand.github.com/motion/principles",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 128233,
+        "sha256": "78c58e89904ca6654ef80a22bc8d90f906329999002f0f49747693e964d6653c",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-26ff4c09b13c.body",
+        "title": "Overview - Brand Toolkit"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://brand.github.com/motion/principles",
+            "sha256": "78c58e89904ca6654ef80a22bc8d90f906329999002f0f49747693e964d6653c",
+            "bytes": 128233
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Overview",
+          "One shared language",
+          "What motion should achieve",
+          "Logo animations",
+          "Type animations",
+          "Transitions"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 58,
+      "sourceId": "src-e914a1db735d",
+      "title": "GoCardless Motion",
+      "url": "https://brand.gocardless.com/motion",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-e914a1db735d.json",
+        "sha256": "37895a356b5c2b615d62b9a4b3132fc766c16b297550c870752c6c04b4fb87df"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:04.682481+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://brand.gocardless.com/motion",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 218635,
+        "sha256": "1f8db731a4e2551a9090b375348df69e5aaf89bf77ad65adffd0b15b21c43d54",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-e914a1db735d.body",
+        "title": "Motion - GoCardless Brand Guidelines"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://brand.gocardless.com/motion",
+            "sha256": "1f8db731a4e2551a9090b375348df69e5aaf89bf77ad65adffd0b15b21c43d54",
+            "bytes": 218635
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Product motion",
+          "Motion Principles",
+          "Primary Easing Curves",
+          "Duration Tiers",
+          "Examples",
+          "Playground"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 60,
+      "sourceId": "src-4631169c1e98",
+      "title": "Atlan Motion",
+      "url": "https://atlan.com/brand/motion",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-4631169c1e98.json",
+        "sha256": "78bd8cab608482a83a39a4ac7cde23ac94ffa072af57e5e2e4e99a1a1c0ceeee"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:06.121209+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://atlan.com/brand/motion/",
+        "contentType": "text/html",
+        "bytes": 203794,
+        "sha256": "796baee31328e72cb986aa1c575b4460345b1bfda399be6ff736812a278f8b92",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-4631169c1e98.body",
+        "title": "Motion | Atlan Brand Guidelines"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Bold. Cinematic. Alive.",
+          "Motion principles",
+          "The system",
+          "Typographic animation",
+          "Dynamic backgrounds",
+          "Logo animation"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "brand-guidance",
+      "decision": "The Atlan brand-motion page remains publicly readable. The current global conference/product navigation is not evidence of new independent motion assets in this brand guide.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 62,
+      "sourceId": "src-0034eecafcec",
+      "title": "Designsystems.com",
+      "url": "https://www.designsystems.com/5-steps-for-including-motion-design-in-your-system",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-0034eecafcec.json",
+        "sha256": "c4e92c1f0a49b8429322d5a54c92f1aca06fa4c73f733919bbcc11e4edc200d2"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:07.250958+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.designsystems.com/5-steps-for-including-motion-design-in-your-system/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 123749,
+        "sha256": "7365c2e2443863d0c87a2be25844299bc39bf4fd01c8b3f522b1e5d552115946",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-0034eecafcec.body",
+        "title": "5 steps for systematizing motion design"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://www.designsystems.com/5-steps-for-including-motion-design-in-your-system/",
+            "sha256": "7365c2e2443863d0c87a2be25844299bc39bf4fd01c8b3f522b1e5d552115946",
+            "bytes": 123749
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "5 steps for including motion design in your system",
+          "Step 1 - Start With an Audit",
+          "Step 2 - Create Guiding Principles",
+          "Step 3 - Develop Building Blocks",
+          "Duration (Timing Scales)",
+          "Step 4 - Preparing Translation Specs"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 75,
+      "sourceId": "src-cbc173e5d425",
+      "title": "SupLab",
+      "url": "https://suplab.cc/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-cbc173e5d425.json",
+        "sha256": "38dabdac636daaa054e0d9717eb739086c832acf112639702eaafddf252c245c"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:09.231518+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://suplab.cc/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 69600,
+        "sha256": "f3796e1084246908578b22c7e0e18ee9b010d1affce01d8d774deb29f84dbf2e",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-cbc173e5d425.body",
+        "title": "SupLab Studio"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://suplab.cc/",
+            "sha256": "f3796e1084246908578b22c7e0e18ee9b010d1affce01d8d774deb29f84dbf2e",
+            "bytes": 69600
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "SupLab is a digital design studio grounded in experimentation and technical craft"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 77,
+      "sourceId": "src-e79b23f1819f",
+      "title": "Superfluide",
+      "url": "https://superfluidestudio.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-e79b23f1819f.json",
+        "sha256": "d2dbe0896c320892b9746cfe9cc56f98d58900a0bf5da68e1f58d281678176b5"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:11.318469+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://superfluidestudio.com/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 33664,
+        "sha256": "a3fe8b8b4aa62dfb629422f37b2487d8718c29d5df269f7db88a19f25127299b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-e79b23f1819f.body",
+        "title": "Superfluide. Motion Design Studio Paris"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Superfluide",
+          "Superfluidity is a state where flow occurs without friction. We channel this principle to our creati",
+          "From case studies to explainers, commercial or films, we tell your stories with the best vision we c",
+          "Clients",
+          "Expertise",
+          "Share your project or idea with us"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "portfolio",
+      "decision": "The studio page lists Motion Waves2026, Amazon McWalter and its existing reel. Public portfolio/project presentation does not grant source or video redistribution, and no independently licensed new asset was verified.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 79,
+      "sourceId": "src-831a5681388c",
+      "title": "PEKINGPEKING",
+      "url": "https://pekingpeking.de/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-831a5681388c.json",
+        "sha256": "481442e76af54ca5da670b731cfe64e7f2f4b8044b7634e8f76098b3881ffd70"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:12.715322+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://pekingpeking.de/",
+        "contentType": "text/html",
+        "bytes": 37624,
+        "sha256": "797afcebdbdff3485586670f12236a3052472dc4b482bd6c846da77e0f1190bd",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-831a5681388c.body",
+        "title": "PEKINGPEKING — Motion Design · VFX · 3D · Unreal Engine"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://pekingpeking.de/",
+            "sha256": "797afcebdbdff3485586670f12236a3052472dc4b482bd6c846da77e0f1190bd",
+            "bytes": 37624
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "PEKING PEKING",
+          "RONNY WAGNER"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 81,
+      "sourceId": "src-ab540bfcb3c8",
+      "title": "Nicolas Sordello",
+      "url": "https://sordello.net/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-ab540bfcb3c8.json",
+        "sha256": "06608f083bafde11e2a54a76b067109424360c68bd4da6377f6f8ac8a52ab011"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:14.161140+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://sordello.net/",
+        "contentType": "text/html",
+        "bytes": 25230,
+        "sha256": "95e9aa9c75665c26e1b2d9e2c58282934321c9d31da221973d00d87db3f151e2",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-ab540bfcb3c8.body",
+        "title": "Nicolas Sordello"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://sordello.net/",
+            "sha256": "95e9aa9c75665c26e1b2d9e2c58282934321c9d31da221973d00d87db3f151e2"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Directeur Artistique",
+          "Motion Designer",
+          "La Fabuleuse Histoire de l'Eau de Cologne",
+          "EnsadLab.fr",
+          "Les origines du mot Fresque",
+          "Palais des thés"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 83,
+      "sourceId": "src-0c9d96909092",
+      "title": "GGfx",
+      "url": "https://ggfx.com.br/en",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-0c9d96909092.json",
+        "sha256": "b6f4723c82ed379193287f879273e69924622288587f0fcc232278d83f81d86e"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:15.577831+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://ggfx.com.br/en/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 48360,
+        "sha256": "13d83ec837980fdfad9385e87d38449313f78b0acaa85e051b0074ab8ffde64b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-0c9d96909092.body",
+        "title": "GGfx — 3D Animation, VFX and AI Imagery · Studio in São Paulo"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://ggfx.com.br/en/",
+            "sha256": "13d83ec837980fdfad9385e87d38449313f78b0acaa85e051b0074ab8ffde64b"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "On time. On brand. Built to scale.",
+          "Three crafts. One production pipeline.",
+          "Our own software behind every project.",
+          "Let’s talk about your project."
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 85,
+      "sourceId": "src-5afec08fff45",
+      "title": "VJ Suave",
+      "url": "https://vjsuave.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-5afec08fff45.json",
+        "sha256": "d890871ef27a9f19bed88de5a59ca1839da524cb8b58fb867e7ad36dab0322dc"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:16.881651+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://vjsuave.com/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 184008,
+        "sha256": "47eb8865f9efb4d17bb6b9dbcf958a0d21afa487728228330c263b0c9db76be1",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-5afec08fff45.body",
+        "title": "Home - VJ Suave"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "VJ Suave, New Media Art Studio",
+          "Birds of Northeast Brazil",
+          "Roda de Força",
+          "Tupinambá",
+          "Suaveciclo",
+          "Short Films"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "portfolio",
+      "decision": "The current VJ Suave portfolio describes installations, projection mapping and performances. Project descriptions and multiwall films are references to works, not redistributable motion source packs; no dated new independent licensed source was established.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 87,
+      "sourceId": "src-14e1c727d6a3",
+      "title": "GERONIMO",
+      "url": "https://geronimo-paris.fr/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-14e1c727d6a3.json",
+        "sha256": "18a58afbdc27c6eb2b168b0b2772fa45ca5932a86f86d8682325ca3d54f31858"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:19.642234+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://geronimo-paris.fr/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 253412,
+        "sha256": "dc35d54ad681fb32837346ee650ef9cb9ac58501e0eba362dd6eacfdfbe7075a",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-14e1c727d6a3.body",
+        "title": "GERONIMO - Motion Designer & Director Paris | Film & Television"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "portfolio",
+      "decision": "The current director portfolio contains reels and2026 client projects. These remain portfolio works; the current listing alone supplies neither per-work source rights nor proof of a newly authored reusable asset.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 89,
+      "sourceId": "src-773184f8e018",
+      "title": "MOSTROS",
+      "url": "https://mostros.co/work/audiovisual-portfolio",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-773184f8e018.json",
+        "sha256": "f666f283cfd0d5db3b309d4cb5e4a603363ec3c047f4e7fbeb872ca18819b567"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:21.708245+00:00",
+        "httpStatus": 404,
+        "finalUrl": "https://mostros.co/work/audiovisual-portfolio",
+        "contentType": "text/html",
+        "bytes": 10596,
+        "sha256": "f2ca9b0d777df4abe8deea8cf613b96e70d3b6c2accb9788791cf8245e5295b7",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-773184f8e018.body"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "status": "unavailable-original-url",
+      "scope": "registered audiovisual-portfolio permalink",
+      "decision": "The exact registered public permalink remains HTTP 404. Current generic portfolio/category pages are available, but no explicit canonical move or exact equivalent former audiovisual-portfolio identity was established. Prepare removal of the hash-bound broken reference; do not assert that the whole studio disappeared and do not silently substitute a generic category.",
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-b/evidence/mostros-recovery-final.json",
+          "sha256": "e095d1d36eb0afe21eec4c127355736aeccfcaab4feb2bf719a4fd64a1338d1d",
+          "sourceUrl": "https://mostros.co/work/audiovisual-portfolio/"
+        }
+      ],
+      "officialHomepage": "https://mostros.co/",
+      "limitations": [
+        "The whole studio and its current generic categories remain accessible. The unavailable identity is the registered former audiovisual-portfolio permalink; removal is staged for root to apply."
+      ],
+      "finalRecoveryVerifiedAt": "2026-10-26",
+      "proposedAction": "remove-hash-bound-broken-reference",
+      "genericAlternativeChecks": [
+        {
+          "url": "https://mostros.co/projects/",
+          "httpStatus": 200,
+          "sha256": "f3c4ef6fa2129a550e553a8018c62f98dda2cb0433c5c325cdc6e8c51a1ba9b7"
+        },
+        {
+          "url": "https://mostros.co/motion-animation/",
+          "httpStatus": 200,
+          "sha256": "1a7b59dc5baaf836f792f0d604dfd246f6678ffcbdeb9d4b3d2b84a8f9de9d5a"
+        }
+      ],
+      "currentExactRegisteredUrlCheck": {
+        "url": "https://mostros.co/work/audiovisual-portfolio/",
+        "httpStatus": 404,
+        "sha256": "9936ab46d8a01cb3c9c65902509909fd58199cb7ac9033ffebeaf1097ac847cc"
+      }
+    },
+    {
+      "sourceIndex": 91,
+      "sourceId": "src-5a9875b195c8",
+      "title": "p5.js",
+      "url": "https://p5js.org/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-5a9875b195c8.json",
+        "sha256": "f7a3a62e829f470a392bbec1f49d03c763e3d3701d601787f8b7aca3450f15c1"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:22.066590+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://p5js.org/",
+        "contentType": "text/html",
+        "bytes": 51135,
+        "sha256": "1d27f8f43200a8bb5cdf842176a98b2c4b070a6a8b7fb1f81134acb693f637b6",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-5a9875b195c8.body",
+        "title": "p5.js"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Welcome to p5.js",
+          "Explore the p5.js library reference",
+          "Learn p5.js with examples",
+          "See the p5.js community in action",
+          "Donate to p5.js",
+          "Download p5.js"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "creative-coding-library",
+      "decision": "The p5.js homepage links reference, tutorials, examples and community resources. It is a creative-coding engine reference, not a complete dated comparison of every community sketch; homepage availability does not imply those sketches are unchanged.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 93,
+      "sourceId": "src-b3edae2f8ac3",
+      "title": "The Book of Shaders",
+      "url": "https://thebookofshaders.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-b3edae2f8ac3.json",
+        "sha256": "32ba4da7a66a14d8226b7d96386ea665a6589c0d49af73849f5ba84a9ed06c70"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:23.204618+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://thebookofshaders.com/",
+        "contentType": "text/html",
+        "bytes": 13060,
+        "sha256": "7dc09065ac601f75f6583dbbed465dd41c1ccefb1d44175db424184583ae445f",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-b3edae2f8ac3.body",
+        "title": "The Book of Shaders"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://thebookofshaders.com/",
+            "sha256": "7dc09065ac601f75f6583dbbed465dd41c1ccefb1d44175db424184583ae445f"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "The Book of Shaders",
+          "Contents",
+          "About the Authors",
+          "Acknowledgements",
+          "Get new chapters",
+          "LICENSE"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 95,
+      "sourceId": "src-6f5b453c8cb9",
+      "title": "Rive",
+      "url": "https://rive.app/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-6f5b453c8cb9.json",
+        "sha256": "f86530d8e6e2cf60cf91072c6689034c391374f0ecbbd20cb93daaa420ae9240"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:23.956752+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://rive.app/",
+        "contentType": "text/html",
+        "bytes": 736879,
+        "sha256": "8aec35a73d83c9f537bde40f22e4e373a01511a351bd006cb7a5d04103bb0b9e",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-6f5b453c8cb9.body",
+        "title": "Rive: interactive animation engine for games, apps, and UI"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Build games, apps, and interactive UI",
+          "Direct your agent. Then shape it by hand.",
+          "Rive, written in plain text",
+          "Scripts your engineers can sign off on",
+          "Turn your Figma file into a working app",
+          "Design interactive motion by hand"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "tool-platform",
+      "decision": "The current Rive site describes its editor, CLI, runtimes, format and marketplace. Product/CLI releases are recorded as platform context, rather than copying marketplace art or counting every tool feature as a new motion asset.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 97,
+      "sourceId": "src-0b9ed6cb83f0",
+      "title": "Haikei",
+      "url": "https://haikei.app/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-0b9ed6cb83f0.json",
+        "sha256": "f757bb49718458c630a8ba8c1d4d223d1e182bb3f619d9a1ffa2424b7f672dc7"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:24.177157+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://haikei.app/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 97429,
+        "sha256": "3ccc806e23827b7f06fe3a23cda38f478e966ae4594995d4920d03d55a83e134",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-0b9ed6cb83f0.body",
+        "title": "Generate unique SVG design assets | Haikei"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://haikei.app/",
+            "sha256": "3ccc806e23827b7f06fe3a23cda38f478e966ae4594995d4920d03d55a83e134"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Generate unique SVG design assets",
+          "Discover + create unlimited visuals for your designs",
+          "Use cases",
+          "Get inspired!",
+          "Newsletter"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 99,
+      "sourceId": "src-90b777d56f3d",
+      "title": "Easings Cheat Sheet",
+      "url": "https://easings.net/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-90b777d56f3d.json",
+        "sha256": "b34add49399652d84e46944ad5b972468eab59d6d7bb56451e8f221615c65ec6"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:25.463228+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://easings.net/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 54480,
+        "sha256": "10720a769f341225064833565ee9817a94c84bc3de320784874cfe8d760022c0",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-90b777d56f3d.body",
+        "title": "Easing Functions Cheat Sheet"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://easings.net/",
+            "sha256": "10720a769f341225064833565ee9817a94c84bc3de320784874cfe8d760022c0"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Easing Functions Cheat Sheet"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 101,
+      "sourceId": "src-b2aeb96d5fed",
+      "title": "Color Hunt",
+      "url": "https://colorhunt.co/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-b2aeb96d5fed.json",
+        "sha256": "0f845200077bdc60344edb0666b0966b317da185035828029d93bb30a8f91a96"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:25.780734+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://colorhunt.co/",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 28949,
+        "sha256": "77e100713a0c0f08546cd14101161bc537ed7a14a2bd737c9fbb271afe2defa1",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-b2aeb96d5fed.body",
+        "title": "Color Hunt - Color Palettes for Designers and Artists"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Color Palettes for Designers and Artists",
+          "Discover the newest hand-picked palettes of Color Hunt"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "palette-platform",
+      "decision": "Color Hunt exposes New/Popular/Random palettes and color/season filters. No complete historical palette-ID comparison or independently documented redistribution basis for a newly published palette set was established. Arbitrary colors and near palettes are not added as new cards.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 103,
+      "sourceId": "src-546795e38db3",
+      "title": "CSS Gradient",
+      "url": "https://cssgradient.io/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-546795e38db3.json",
+        "sha256": "534fc43e57aee01ac43f2d378a26879b36514d4b8df311b72a546fc7c0842821"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:26.731237+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://cssgradient.io/",
+        "contentType": "text/html",
+        "bytes": 134253,
+        "sha256": "a2fd722c200a7b0cc4d0ec1e8756d709777b20871f9ad8f95607b92c53b2399f",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-546795e38db3.body",
+        "title": "CSS Gradient – Generator, Maker, and Background"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://cssgradient.io/",
+            "sha256": "a2fd722c200a7b0cc4d0ec1e8756d709777b20871f9ad8f95607b92c53b2399f"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "CSS Gradient",
+          "Why we made this?",
+          "Color Shades",
+          "Swatches",
+          "Examples",
+          "Blog"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 105,
+      "sourceId": "src-43e9ca32c333",
+      "title": "Mesh Gradients",
+      "url": "https://oodesign.github.io/mesh-gradients",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-43e9ca32c333.json",
+        "sha256": "b9dc2be97d5e1414cfaebcffa8cacbfd1dca2198341ab16a6220ca3408e9b580"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:27.589247+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://oodesign.github.io/mesh-gradients/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 114809,
+        "sha256": "03915cee25c6d2d8d7ef3726c8700b738e771fdb88122b44704ba2eb5d1bf98d",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-43e9ca32c333.body",
+        "title": "Mesh gradients"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://oodesign.github.io/mesh-gradients/",
+            "sha256": "03915cee25c6d2d8d7ef3726c8700b738e771fdb88122b44704ba2eb5d1bf98d"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 107,
+      "sourceId": "src-de01ac3290ef",
+      "title": "Paletton",
+      "url": "https://paletton.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-de01ac3290ef.json",
+        "sha256": "8cd41e0b950b1247dcf0bb6824a8c7d593ae8513447933d646440cb06ec9b12c"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:28.219402+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://paletton.com/",
+        "contentType": "text/html",
+        "bytes": 25065,
+        "sha256": "ee945f8bf6d183a4e974218c3ea8e4616d17029aa353d378cb597675203c5d5b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-de01ac3290ef.body",
+        "title": "Paletton - The Color Scheme Designer"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://paletton.com/",
+            "sha256": "ee945f8bf6d183a4e974218c3ea8e4616d17029aa353d378cb597675203c5d5b"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Paletton, the color scheme designer",
+          "1. How To Use Paletton",
+          "2. Explore New Colors With Our Complementary Color Wheel",
+          "3. Everyone Can Use The Paletton Color Wheel",
+          "4. A Tip on How To Use The Paletton Color Scheme",
+          "5. Paletton - Teaching You How to Work with Color Schemes"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 109,
+      "sourceId": "src-803b72c778d1",
+      "title": "Cubic Bezier",
+      "url": "https://cubic-bezier.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-803b72c778d1.json",
+        "sha256": "d81a4ab4c44b6b5cb33d1a13b11591433271587a561724b7db0548827953b517"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:28.938556+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://cubic-bezier.com/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 3317,
+        "sha256": "cf99ae7c7b0999e4789a530bfb5ab437b81c9ddc7ad1854341f6bdbfb43f2edc",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-803b72c778d1.body",
+        "title": "cubic-bezier.com"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://cubic-bezier.com/",
+            "sha256": "cf99ae7c7b0999e4789a530bfb5ab437b81c9ddc7ad1854341f6bdbfb43f2edc"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "cubic-bezier( 0 , 0 , .25 , 1 ) Copy ▾",
+          "Preview & compare Go!",
+          "Library Import Export"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 111,
+      "sourceId": "src-2ae6d03e0af6",
+      "title": "Barba Transitions",
+      "url": "https://barba.js.org/docs/advanced/transitions",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-2ae6d03e0af6.json",
+        "sha256": "fd9ec0c90c97141c2a6a55984a644c75dceb8d523d5cb60b25081def130c0fb3"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:29.244580+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://barba.js.org/docs/advanced/transitions/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 43412,
+        "sha256": "b5330086c46053e00168968d9247bf8a869d01e19bf205154d16715c46a28dbb",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-2ae6d03e0af6.body",
+        "title": "barba.js"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://barba.js.org/docs/advanced/transitions/",
+            "sha256": "b5330086c46053e00168968d9247bf8a869d01e19bf205154d16715c46a28dbb"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Get Started",
+          "Intro",
+          "Install",
+          "Markup",
+          "Basic transition",
+          "Run custom code"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 113,
+      "sourceId": "src-9ced77981010",
+      "title": "Highway",
+      "url": "https://highway.js.org/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-9ced77981010.json",
+        "sha256": "2821ddd25c21ef0c63af477cc5a52f876847ae8281caa23b786fdc1ce0317468"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:31.482777+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://highway.js.org/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 8286,
+        "sha256": "a9b98bf6106d3c65ce474a2fe2336a3ed486e51a5b1824b688f1b6552c10eb8d",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-9ced77981010.body",
+        "title": "Highway - A Modern Javascript Transitions Manager"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://highway.js.org/",
+            "sha256": "a9b98bf6106d3c65ce474a2fe2336a3ed486e51a5b1824b688f1b6552c10eb8d"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Highway",
+          "Browser Support",
+          "With polyfills",
+          "Contributors"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 115,
+      "sourceId": "src-d367e4b4939b",
+      "title": "Magic UI",
+      "url": "https://magicui.design/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-d367e4b4939b.json",
+        "sha256": "ba828d4ec1971d065b4551473950166e7dbaa96d813438bae20a3055028f4292"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:32.029896+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://magicui.design/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 893932,
+        "sha256": "508a428d88a1e022f4e14ce88dc9f4da2a558a81c10041c66d2ab8d64e0a8992",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-d367e4b4939b.body",
+        "title": "Magic UI React Tailwind CSS Motion Play Play Play Play Play"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Command Palette",
+          "UI library for Design Engineers",
+          "Showcase",
+          "What People Are Saying on Twitter",
+          "Featured on YouTube"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "component-library",
+      "decision": "The homepage announces Floating3DParticles and150+ components. Actual official repository source178 is separately inventoried in github_a; website announcements are not duplicate imports of those source-level findings.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ],
+      "relatedSourceIndex": 178,
+      "sourceDeltaOwner": "github_a"
+    },
+    {
+      "sourceIndex": 118,
+      "sourceId": "src-50418b743a5c",
+      "title": "PixiJS",
+      "url": "https://pixijs.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-50418b743a5c.json",
+        "sha256": "5a9074af54f0fd5c998d8eeb9b75882a57fe7edec9e072fa7a5f7caafe331477"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:32.260512+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://pixijs.com/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 23167,
+        "sha256": "691b2f7e3a8a9476462c24552b7aba2c94ad763d0bb110f9354794f78b13c2c8",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-50418b743a5c.body",
+        "title": "PixiJS | The HTML5 Creation Engine | PixiJS"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-08",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://pixijs.com/",
+            "sha256": "691b2f7e3a8a9476462c24552b7aba2c94ad763d0bb110f9354794f78b13c2c8"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "The HTML5 Creation Engine"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 120,
+      "sourceId": "src-21d86b227fe6",
+      "title": "113 Spring - Generative Brand Expressions",
+      "url": "https://field.io/work/113-spring-generative-brand-expressions",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-21d86b227fe6.json",
+        "sha256": "51d2c33caf536dcf77e8e7f347cf4b148fa89d6c1d877c758a3522604abb8157"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:32.615192+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://field.io/work/113-spring-generative-brand-expressions",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 195865,
+        "sha256": "574dfdac807d819b7eac1266e3bacdf8869257bb72bf7f512de7f9a9b931c8e1",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-21d86b227fe6.body",
+        "title": "FIELD.IO x 113 Spring: Generative Brand Expressions"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [
+          {
+            "url": "https://field.io/work/113-spring-generative-brand-expressions",
+            "sha256": "574dfdac807d819b7eac1266e3bacdf8869257bb72bf7f512de7f9a9b931c8e1"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Generative Brand Expressions",
+          "Year",
+          "Generative Brand System",
+          "Living Identity Portraits",
+          "Credits",
+          "Explore related projects"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 122,
+      "sourceId": "src-40e5ab628315",
+      "title": "Airbus - Infotainment Motion Design",
+      "url": "https://www.brand.airbus.com/en/guidelines/imagery-and-audiovisual/motion-design",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-40e5ab628315.json",
+        "sha256": "498a4fd8c01229c49a250a3e1fe0af866190ad7d779ac57227fd0d9e3a435289"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:33.125533+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.brand.airbus.com/en/guidelines/imagery-and-audiovisual/motion-design",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 202059,
+        "sha256": "1ea970f46e13b2fc229a0fc3f94c76b5d3168b8d47a1eb4dd6aea5006d9b9195",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-40e5ab628315.body",
+        "title": "Motion design | Airbus Linkedin X Facebook Instagram Youtube"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Main navigation",
+          "Secondary navigation",
+          "What are you looking for?",
+          "Breadcrumb",
+          "Motion design",
+          "Infotainment"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "brand-guidance",
+      "decision": "The Airbus motion-design guide and its brand-centre context were read. This remains one guide for branded audiovisual work; template navigation or new site copy does not establish additional independently reusable source assets.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 125,
+      "sourceId": "src-e62a0c3321fe",
+      "title": "FRAKT - Generative Brand and Motion Engine",
+      "url": "https://www.animastudio.co.uk/work/frakt-motion-system",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-e62a0c3321fe.json",
+        "sha256": "3025e8fcc3f069b0d61c4635dc506dc9309700403c16ec76b16f5699697f4e17"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:34.807385+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.animastudio.co.uk/work/frakt-motion-system/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 83318,
+        "sha256": "e59cd1904e68f84ead2b7581185da5241944ca8c61f67525245ac4f6f0070f88",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-e62a0c3321fe.body",
+        "title": "FRAKT, Generative Brand & Motion System | Anima Studio"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Motion System",
+          "Guidelines describe a brand. This one runs it.",
+          "An identity with real weight",
+          "Seed, direct, render",
+          "Every format, born native",
+          "What it changes"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "case-study-and-tool",
+      "decision": "The FRAKT page still describes one single-page generative brand engine with linked output renders. The project and its palettes/frames are not split into additional cards solely because the explanatory page changes.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 128,
+      "sourceId": "src-f70d68176ee6",
+      "title": "LiveSVG - Zero-Shot SVG Animation",
+      "url": "https://levymsn.github.io/LiveSVG",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-f70d68176ee6.json",
+        "sha256": "f780ebc3c879c0c50f99837a33fe7abfd00f99eaa2802f44ab21411798318f77"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:35.435507+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://levymsn.github.io/LiveSVG/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 77466,
+        "sha256": "e5eccc374bd4e5cebc9fd996141a1219b6ec6305982c9f0fc15f35cdf6980726",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-f70d68176ee6.body",
+        "title": "LiveSVG: Zero-Shot SVG Animation via Video Generation"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "LiveSVG : Zero-Shot SVG Animation via Video Generation",
+          "Animated motion while preserving editable SVG geometry",
+          "How LiveSVG works",
+          "LiveSVG vs. prior methods",
+          "Multiple plausible motions from a single prompt",
+          "Animated SVGs across diverse subjects"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "research-project",
+      "decision": "The LiveSVG research page now presents SIGGRAPH Asia2026 acceptance, method/results/benchmark/evaluation links and editable SVG animation research. Paper/status/site changes are not a new licensed example module without a concrete new source identity and rights comparison.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 133,
+      "sourceId": "src-33c85709f445",
+      "title": "Xiidra - Character-driven Double-i Kinetic Typography",
+      "url": "https://www.ultratype.tv/xiidra-kinetic-typography-video",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-33c85709f445.json",
+        "sha256": "23fe2df0c04eb08e6dd61c190d2990d1425bd03fa3c4f5a8729ada8c178f7425"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:36.388852+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://www.ultratype.tv/xiidra-kinetic-typography-video",
+        "contentType": "text/html",
+        "bytes": 152433,
+        "sha256": "488bdb6dc23517cca1898fee9bd95851f3f40878877c63995bbafa6b32d2692f",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-33c85709f445.body",
+        "title": "Pharmaceutical Kinetic Typography Video - Xiidra I Ultratype | Ultratype"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [
+          {
+            "file": ".cache/reference-live-review-20261023/single-route-text/xiidra.txt",
+            "sha256": "488bdb6dc23517cca1898fee9bd95851f3f40878877c63995bbafa6b32d2692f"
+          }
+        ],
+        "exactPageSha256Match": true
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Xiidra - Kinetic Typography Video",
+          "Let’s talk?"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "the registered source document",
+      "decision": "The actual current document is byte-identical to a prior reviewed official document. This verifies that document, not every dynamic API response, external link or community asset on the platform."
+    },
+    {
+      "sourceIndex": 138,
+      "sourceId": "src-73a25f710f59",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-73a25f710f59.json",
+        "sha256": "21587d434eec6fb66822b0cb4a85689c3b38afe8d1582bfeac14ebe263828945"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:36.836290+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16085,
+        "sha256": "ad714dd02bb0625bd8751c609000eb734d8a761627f77f581442997347221980",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-73a25f710f59.body",
+        "title": "Liquid Glass Recorder"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "b1a22a6eb0f5e8ffd5a12f2481f1b91b219ccd707c1546081481bbe268fee254",
+        "currentSha256": "ad714dd02bb0625bd8751c609000eb734d8a761627f77f581442997347221980",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 140,
+      "sourceId": "src-2f32020a7b9f",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/vine-overgrowth",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-2f32020a7b9f.json",
+        "sha256": "22fc3514ee6871ad39da351a9c12ddca75ef70c5f1a8719a7675d566cb449b3b"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:37.194534+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/vine-overgrowth",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 15609,
+        "sha256": "e2b5e716b37f986b8c2d449606a0b0d9a70d4cb261a493592380de7eacac2fb2",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-2f32020a7b9f.body",
+        "title": "Vine Overgrowth — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "919bc807592f1e53710fa542acf54b4e391ff2f1de4beef98353fd19745a8e83",
+        "currentSha256": "e2b5e716b37f986b8c2d449606a0b0d9a70d4cb261a493592380de7eacac2fb2",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 142,
+      "sourceId": "src-b431fb42dcbc",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/dot-sphere-card",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-b431fb42dcbc.json",
+        "sha256": "5845e32681c5fdb3ec3fcf3f48dbbe57a8494de5d3b8161cafb0e1e6685599fa"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:37.512379+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/dot-sphere-card",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 17473,
+        "sha256": "e08a98347ac77d9a1bd26eeae9ee17b2fff0f71bc51f6992d84898c7e546c4a9",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-b431fb42dcbc.body",
+        "title": "Dot Sphere Card — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "35a476c2b11fab4f8fb1d662fa375faa8e9217abc6ec73b116b2cdce58a319e8",
+        "currentSha256": "e08a98347ac77d9a1bd26eeae9ee17b2fff0f71bc51f6992d84898c7e546c4a9",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 144,
+      "sourceId": "src-b12ca70b8274",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/pendant-lamp",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-b12ca70b8274.json",
+        "sha256": "dec86cc8a46bc984312d174fb2a1487a12dbb3b6f11a28d711174126522a4221"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:37.875039+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/pendant-lamp",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 17745,
+        "sha256": "1f1c5770728e5aace13d02b497c3f945fb71c44e1922f86085a9adf291bc58b6",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-b12ca70b8274.body",
+        "title": "Pendant Lamp — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "8dfab67c06ce2e59e86b4cb7e01bb9052536c94f769c7039c825a680ebb4cb2f",
+        "currentSha256": "1f1c5770728e5aace13d02b497c3f945fb71c44e1922f86085a9adf291bc58b6",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 146,
+      "sourceId": "src-1dd77cc3a358",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/cuboid-chain",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-1dd77cc3a358.json",
+        "sha256": "90a2c96d4d20da342176beb40b59e7368385e8656d8025daa83b91f103afbd40"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:38.272266+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/cuboid-chain",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 18477,
+        "sha256": "603fd6ed2a6228ae4a882d25399d961d82c3e1b89b78e44bdb17befd3d6e9a82",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-1dd77cc3a358.body",
+        "title": "Cuboid Chain — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "51cde5d0f1a761b5a12e9c22f61e6581945262e13e26e1beb6ee0d4f75eb5a9d",
+        "currentSha256": "603fd6ed2a6228ae4a882d25399d961d82c3e1b89b78e44bdb17befd3d6e9a82",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 148,
+      "sourceId": "src-af4f2f8b00c1",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/pattern-cards",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-af4f2f8b00c1.json",
+        "sha256": "f77c4d77b1715d3d725a46ee041aaab21eab7b2e985d1a03c6400e2598e3b0a7"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:39.660050+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/pattern-cards",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16364,
+        "sha256": "5fc3efd6147300f65d05c8be7adc4187f511bb70451fbbe96801971f31b4e612",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-af4f2f8b00c1.body",
+        "title": "Pattern Cards — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "7f0dc58692dff1321b38ae777d1bb1c7e47d77d51f0e7ab27555be5da4167463",
+        "currentSha256": "5fc3efd6147300f65d05c8be7adc4187f511bb70451fbbe96801971f31b4e612",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 150,
+      "sourceId": "src-7b3e4faa24e5",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/dot-form",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-7b3e4faa24e5.json",
+        "sha256": "30ca5cefdae952d0ad72b441a9b9eb3039c1120a2be4b2191cca98588084da1c"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:39.958268+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/dot-form",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 18149,
+        "sha256": "7738630a46a02a032907a1d9f8a585f20448366fc1e5e6b472fdab9cf3132537",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-7b3e4faa24e5.body",
+        "title": "Dot Form 3D — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "689d3e6f4081d1264a19220ecea709dc248566949086c6ed7124fe961d77afa0",
+        "currentSha256": "7738630a46a02a032907a1d9f8a585f20448366fc1e5e6b472fdab9cf3132537",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 152,
+      "sourceId": "src-e402bf574f21",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/code-slice-hero",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-e402bf574f21.json",
+        "sha256": "d216d4b0098929df6ccebb351194f405e262437a33ce944e21ccf8c99505f61f"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:40.318703+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/code-slice-hero",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 18555,
+        "sha256": "4979ecd759bb8c7303843d5249bb99d6ffda3ff6f0dd090e859cbb38af409f2b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-e402bf574f21.body",
+        "title": "Code Slice Hero — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "dedd863a6d679eff2469a273497638efa6b021f77574bb3363aadcd62670616e",
+        "currentSha256": "4979ecd759bb8c7303843d5249bb99d6ffda3ff6f0dd090e859cbb38af409f2b",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 154,
+      "sourceId": "src-58edf167753c",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/cursor-nav",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-58edf167753c.json",
+        "sha256": "87ba94dfff3b04dcbca9ff7f687aca609da207310b6f6d529810bcec40cf1bdf"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:40.647883+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/cursor-nav",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 17375,
+        "sha256": "b4efc3534f7ae977f81e11189bd2a3e1ac00b248557b984b937cc0645760c01d",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-58edf167753c.body",
+        "title": "Cursor Nav — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "ecdd2f94085116b3d71589a5e852df580823a6c00c7598023527729f134e09a1",
+        "currentSha256": "b4efc3534f7ae977f81e11189bd2a3e1ac00b248557b984b937cc0645760c01d",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 156,
+      "sourceId": "src-296791f1ab84",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/dot-hover-cards",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-296791f1ab84.json",
+        "sha256": "473361baf2dbfddcc99700f73fd5722a653e918076cd46eae8222a4d2715e81d"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:40.972756+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/dot-hover-cards",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16420,
+        "sha256": "1e6e161e2ab983ff87807c49e7d596665852f206bf35ee3d10268673fff0388c",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-296791f1ab84.body",
+        "title": "Dot Hover Cards — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "4d9358bbbcc0bd421d9da8526c4eb8abd9428d176067c1060a04f825d6d02395",
+        "currentSha256": "1e6e161e2ab983ff87807c49e7d596665852f206bf35ee3d10268673fff0388c",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 158,
+      "sourceId": "src-ec6b7a0f24af",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/mobius-strip",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-ec6b7a0f24af.json",
+        "sha256": "96d1eabb6010b8d4363062d4b4035b3972a9fd1176f0bd0340983baa85746aaa"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:41.309827+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/mobius-strip",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16694,
+        "sha256": "c81638254aa3db68d305ce2bb14859778c44894b696051df3c93e1cdd3020c9a",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-ec6b7a0f24af.body",
+        "title": "Mobius Strip — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "440106b89957199a3a6344a4502d37f73a726352ab3fc9f9d8243225f942e12d",
+        "currentSha256": "c81638254aa3db68d305ce2bb14859778c44894b696051df3c93e1cdd3020c9a",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 160,
+      "sourceId": "src-abe4e0e94898",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/html-in-canvas",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-abe4e0e94898.json",
+        "sha256": "ca8c5d496f9b6c9f0dcde59d544ddfab5689af20f4b9e239efdbce99a9c5ce91"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:41.605519+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/html-in-canvas",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16440,
+        "sha256": "9ff6f2f428cfb1fe5d9a2dd6500e2b9d11740211fe2cca052a29d021eb20896b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-abe4e0e94898.body",
+        "title": "HTML in Canvas — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "35cf97f897c6e674605194c39d707e701065f6940aa0f8f9b50f35ccb2cef768",
+        "currentSha256": "9ff6f2f428cfb1fe5d9a2dd6500e2b9d11740211fe2cca052a29d021eb20896b",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 162,
+      "sourceId": "src-4ae570a44824",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/viewport-transition",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-4ae570a44824.json",
+        "sha256": "6cf59accd6a31a7d0fe3255ff00ce23fd13cf52f058244d4090f27ac55667a7b"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:41.917059+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/viewport-transition",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16702,
+        "sha256": "92385347fa9f4763948a461e6c68560203630b40306852da570d1422f0074fc4",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-4ae570a44824.body",
+        "title": "Viewport Transition — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "89aa8d2314cecec017df26281bab61ca76987d55216585d2927e80304a117839",
+        "currentSha256": "92385347fa9f4763948a461e6c68560203630b40306852da570d1422f0074fc4",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 164,
+      "sourceId": "src-e6a908aa66cb",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/clay-toggle",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-e6a908aa66cb.json",
+        "sha256": "281a341a407e7579ddcafe5605fe2a051788cc17b039916e08056ca3ef247c10"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:42.213760+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/clay-toggle",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 16161,
+        "sha256": "10a1873cc8d399e6916088beb38ceb52e045225cf62416f31d1d2a5644b3fa35",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-e6a908aa66cb.body",
+        "title": "Clay Toggle — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "bba1f51da488440831d40372d4758275dfbe311636a18a77add034c2e57677cc",
+        "currentSha256": "10a1873cc8d399e6916088beb38ceb52e045225cf62416f31d1d2a5644b3fa35",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 166,
+      "sourceId": "src-a9b41a62af94",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/neural-burst",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-a9b41a62af94.json",
+        "sha256": "8f12121a14cc63b9de3ae2f7529d5da97a5ae5045b5452af44982b599ac51175"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:42.583858+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/neural-burst",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 15597,
+        "sha256": "49dd96e6576d236cd9faa25ffe91a437fbbfdc37c306bf2554f6a4539002236d",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-a9b41a62af94.body",
+        "title": "Neural Burst — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "23d3be48b540a6f9c4218d89d999e688ddb0451afb5cdbb496d9514f0068e20b",
+        "currentSha256": "49dd96e6576d236cd9faa25ffe91a437fbbfdc37c306bf2554f6a4539002236d",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 168,
+      "sourceId": "src-55ccf309c09e",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://experiments.thisiswhitespace.com/elastic-bars",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-55ccf309c09e.json",
+        "sha256": "4f058701c3f974a9c249198ba86ca6334856ecb6ef17b865b16b6c69289ae93e"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:43.001246+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://experiments.thisiswhitespace.com/elastic-bars",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 15459,
+        "sha256": "b5d9cf2d25f96295ac2d71214ba3781f277c988ec507726dbcc5c49322686741",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-55ccf309c09e.body",
+        "title": "Elastic Bars — Zsolt Kacso"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "22a3c72f61f67f3ba38d93cc5d7da75c92152780169fe2ce1a4cedcf31efc8fd",
+        "currentSha256": "b5d9cf2d25f96295ac2d71214ba3781f277c988ec507726dbcc5c49322686741",
+        "samePageBytes": false
+      }
+    },
+    {
+      "sourceIndex": 170,
+      "sourceId": "src-052896ba01a5",
+      "title": "Whitespace Experiments - Zsolt Kacso",
+      "url": "https://aphelion-seven.vercel.app/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-052896ba01a5.json",
+        "sha256": "9dfbdb90a708b43549e502aece982b1a0bc6090c63939a44e3ca478857d8e19e"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:43.289658+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://aphelion-seven.vercel.app/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 32633,
+        "sha256": "ee6a8612366c9555ceca5ca228dfbf4dfda5945084ea724cf3b8dc085407a67f",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-052896ba01a5.body",
+        "title": "APHELION — Catch your agents mid-fall"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-19",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Catch your agents mid-fall.",
+          "Know what happens after you hit run.",
+          "See it. Bound it. Step in.",
+          "Bring your agent. Connect the controls.",
+          "Before you let it run.",
+          "Take the controls."
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "published experiment membership only",
+      "decision": "The author index still lists exactly34 experiments (33 internal plus external Aphelion) with zero new or missing identities. Document bytes may differ; internal implementations are not asserted unchanged.",
+      "implementationRevisionVerified": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-a/whitespace-membership.json",
+          "sha256": "9507e5cc17e04f9b40109b5c5f8cbc4f295eeed0b197dfe3c6603ce27bfd6c55"
+        }
+      ],
+      "individualDocumentComparison": {
+        "baselineSha256": "ee6a8612366c9555ceca5ca228dfbf4dfda5945084ea724cf3b8dc085407a67f",
+        "currentSha256": "ee6a8612366c9555ceca5ca228dfbf4dfda5945084ea724cf3b8dc085407a67f",
+        "samePageBytes": true
+      }
+    },
+    {
+      "sourceIndex": 200,
+      "sourceId": "src-0ea1791d5ec5",
+      "title": "Hero Patterns",
+      "url": "https://heropatterns.com/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 69,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-0ea1791d5ec5.json",
+        "sha256": "b4ef892d15ca6f5f075a5989a9fe047f1707f681f0828ebb42bc5509903d91eb"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:43.506203+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://heropatterns.com/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 20391,
+        "sha256": "5dc30815ec5283c3d185b08cfc811b5cb38e9c9c48a92ebea0d08e9e6672ce8b",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-0ea1791d5ec5.body",
+        "title": "Hero Patterns | Free repeatable SVG background patterns for your web projects close"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-09",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Hero Patterns",
+          "About",
+          "{{ selectedPattern.name }}"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "complete application-embedded pattern dataset",
+      "decision": "The entire current app.js has exactly the same SHA256 as the retained original pattern source; no new dataset body or independent pattern identity was introduced. The existing69 adopted patterns are not reimported.",
+      "exactSourceSha256": "74163aa77c7f8be88129334d3484d1d6457b097e097922422f8981472ae57b5b",
+      "evidence": [
+        {
+          "path": "data/upstream/phase2-design/heropatterns/app.js",
+          "sha256": "74163aa77c7f8be88129334d3484d1d6457b097e097922422f8981472ae57b5b"
+        },
+        {
+          "privatePath": ".cache/source-refresh-20261026/heropatterns-current-app.js",
+          "sha256": "74163aa77c7f8be88129334d3484d1d6457b097e097922422f8981472ae57b5b"
+        }
+      ]
+    },
+    {
+      "sourceIndex": 206,
+      "sourceId": "src-5006130de9d1",
+      "title": "Poly Haven",
+      "url": "https://polyhaven.com",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 152,
+      "newEligibleAssets": 2,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-5006130de9d1.json",
+        "sha256": "7f4e29e00fd4a4fc92859cbd59619f31f0483296a6b572f5181965b4e5b06825"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:43.779089+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://polyhaven.com",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 102195,
+        "sha256": "7bc98bc2f8cc76a953decf83c05377535ab7f6e40e8ec4cbbac437e7010a1f3a",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-5006130de9d1.body",
+        "title": "Poly Haven"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-09",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Poly Haven",
+          "Poly Haven Roadmap",
+          "HDRIs",
+          "Textures",
+          "Models",
+          "100% Free"
+        ]
+      },
+      "status": "changed-with-new-assets",
+      "scope": "complete official texture ID listing plus original diffuse maps",
+      "decision": "The complete texture API changes867 ->869, adding only gravel_embedded_concrete_02 and raw_wooden_floor_01 after the Oct10 baseline. Root acquired their actual1K diffuse maps, verified CC0 and owns image-family/duplicate integration.",
+      "addedIds": [
+        "gravel_embedded_concrete_02",
+        "raw_wooden_floor_01"
+      ],
+      "baselineCount": 867,
+      "currentCount": 869,
+      "evidence": [
+        {
+          "path": "data/upstream/phase2-materials/metadata/poly-textures.json",
+          "sha256": "6d0646d411dbbfede6d23eff84b47d3b6240db8a0a5c66ee426bfca71301c18c"
+        },
+        {
+          "privatePath": ".cache/source-refresh-20261026/polyhaven-current.json",
+          "sha256": "011371fcd8369c96f864f42fdc56a07374065d98b89cce87f08a21d9fde69963"
+        }
+      ],
+      "acquisitionAndIntegrationOwner": "root"
+    },
+    {
+      "sourceIndex": 214,
+      "sourceId": "src-9a56053fe69e",
+      "title": "Transhumans",
+      "url": "https://cdn.prod.website-files.com/64c73d04a946980a4476537e/64d4551598ae5081740c276c_Chilly.svg",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-9a56053fe69e.json",
+        "sha256": "6cafdb4e4086c2af4e9989f4a3142933476db8b1f88727c1d24f7637ab6ee50f"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:44.396162+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://cdn.prod.website-files.com/64c73d04a946980a4476537e/64d4551598ae5081740c276c_Chilly.svg",
+        "contentType": "image/svg+xml",
+        "bytes": 66010,
+        "sha256": "630e42c762375c0950ea13a4ac5a4f8d565140f33dd1d91a81cc4ab8986948d6",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-9a56053fe69e.body"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-10",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "status": "access-restricted",
+      "scope": "fixed SVG source with a prior raw snapshot and blocked browser access",
+      "decision": "The raw SVG request shown in the saved receipt occurred before the Webflow CDN browser policy block was learned. No further CDN fetch or browser workaround was attempted after that explicit block. Preserve the existing licensed asset; current browser availability and unrestricted refresh are not asserted.",
+      "blocker": "browser-site-safety-policy-block",
+      "currentBrowserAccessVerified": false,
+      "limitations": [
+        "The earlier HTTP200 receipt is retained transparently, but it does not override the later explicit site-safety restriction."
+      ]
+    },
+    {
+      "sourceIndex": 216,
+      "sourceId": "src-8ad81e883d5f",
+      "title": "Kenney",
+      "url": "https://kenney.nl",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 49,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-8ad81e883d5f.json",
+        "sha256": "de003173d9738fb875a24132aec7c6090cb067d4ba66d90a341eb9093c943847"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:45.140730+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://kenney.nl",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 10118,
+        "sha256": "f3031b40482947fe230e819c6a723f900efd87ff0bb7019fef8a713ae449c338",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-8ad81e883d5f.body",
+        "title": "Home · Kenney"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-10",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Thousands of completely free game assets for you to use.",
+          "Get exclusives",
+          "Get started quickly",
+          "Let's create together",
+          "Subscribe to the newsletter",
+          "Coming to Steam!"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "all six actual registered VFX/pattern pack ZIPs plus official release feed",
+      "decision": "Root compared all six actual ZIP byte streams: every SHA256 equals its previous pack. Official feed dates TinyCityOct19 and MiniSkateOct12 as game-world sprite/model packs outside the registered VFX/pattern scope; SpaceSkyboxesOct1 predates prior acquisition. No newly eligible registered-scope pack was added.",
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-b/evidence/kenney-pack-comparison.json",
+          "sha256": "20456f7d6f75086699d966c559823cccf1eef4cc09ecfc4242d09fa7dbdc766f"
+        },
+        {
+          "path": "data/upstream/source-refresh-20261026/web-b/evidence/kenney-release-feed-review.json",
+          "sha256": "cd476b83b1bf644cc63f0511f0f1f790ea25820576242b05979e17b2283c7264"
+        }
+      ],
+      "outOfScopeNewPacks": [
+        "Tiny City (2026-10-19)",
+        "Mini Skate (2026-10-12)"
+      ]
+    },
+    {
+      "sourceIndex": 219,
+      "sourceId": "src-bb5d1a16873c",
+      "title": "ctrlv.design",
+      "url": "https://ctrlv.design/",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 19,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-bb5d1a16873c.json",
+        "sha256": "220a862b4cad7e50328f143868061a72772b95048c4572662332d9235fec2baa"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:46.314259+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://ctrlv.design/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 66743,
+        "sha256": "d8b4338a28b374a7c9dca79ed823344ab8a5f101fb9da43b9355408ba57fb847",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-bb5d1a16873c.body",
+        "title": "ctrlv — Free Illustrations | 1100+ Copy-Paste Ready SVG, PNG, GIF"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-10",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "ctrlv — Free SVG Illustrations Library | ctrl+v to use | Copy-paste vector illustrations for web & d",
+          "Illustration Reference",
+          "The ultimate free illustration library for creators",
+          "Sign In",
+          "Limit Reached"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "entire illustration dataset",
+      "decision": "The full illustrations-data.js is byte-identical to the retained original. Previously unadopted/reserve illustrations are not treated as newly released assets; the19 existing admitted illustrations are not added again.",
+      "exactSourceSha256": "aed04eb87a907c67e8583205d683f6eb34640e7df336b09b943b9697d9c422cc",
+      "evidence": [
+        {
+          "path": "data/upstream/expansion12-ctrlv/illustrations-data.js",
+          "sha256": "aed04eb87a907c67e8583205d683f6eb34640e7df336b09b943b9697d9c422cc"
+        },
+        {
+          "privatePath": ".cache/source-refresh-20261026/ctrlv-current-illustrations.js",
+          "sha256": "aed04eb87a907c67e8583205d683f6eb34640e7df336b09b943b9697d9c422cc"
+        }
+      ]
+    },
+    {
+      "sourceIndex": 221,
+      "sourceId": "src-f0e02cc1c822",
+      "title": "JOY / note inc. (Figma Community author originals)",
+      "url": "https://drive.google.com/file/d/1yWUz8tVINGEAuBYrOuKu5ydujC9OPdek/view",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 12,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-f0e02cc1c822.json",
+        "sha256": "00decc11a5d191e2d5929efcbaf0c166cc7a5da05a61c88c2db5207660228702"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:46.722727+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://drive.google.com/file/d/1yWUz8tVINGEAuBYrOuKu5ydujC9OPdek/view",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 83615,
+        "sha256": "de48cd82b84d368b8ffbbb040e41f19194b7bc6e7ffd1eadd2dba7875b700d36",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-f0e02cc1c822.body",
+        "title": "JOY_Illustration Assets.zip - Google Drive"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-10",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "reviewed-fixed-file-mutation-unverified",
+      "scope": "registered author-shared Google Drive ZIP identity",
+      "decision": "The public Drive view still identifies JOY_Illustration Assets.zip at the same file ID. A current ZIP byte stream/revision mutation proof was not obtained, so unchanged file contents or new illustration supply are not claimed.",
+      "limitations": [
+        "The retained source ZIP is42,418,458 bytes, larger than the explicit32MiB current-download bound. No partial download was attempted and no current ZIP digest was inferred.",
+        "The current accessible file-view page and filename do not prove unchanged archive bytes or newly available illustrations."
+      ],
+      "baselineArchive": {
+        "path": "data/upstream/expansion12-grok/figma/sources/JOY-Illustration-Assets.zip",
+        "bytes": 42418458,
+        "sha256": "2785ba85dc843f8704e13bdca34a48603c82cdd0fe97ab6adece214612c3bfd0",
+        "manifestPath": "data/upstream/expansion12-grok/figma/evidence-manifest.json",
+        "manifestEntryMatchesActualRetainedBytes": true
+      },
+      "currentStreamByteBound": 33554432,
+      "currentArchiveStreamAttempted": false,
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-b/evidence/joy-archive-bound-review.json",
+          "sha256": "ad2722ce54d9ec236fac5a5d7106f5da0774fafcb1dc8b2325508eb855946d51",
+          "sourceUrl": "https://drive.google.com/file/d/1yWUz8tVINGEAuBYrOuKu5ydujC9OPdek/view"
+        }
+      ]
+    },
+    {
+      "sourceIndex": 223,
+      "sourceId": "src-0d85dad7cd85",
+      "title": "Pixabay CC0 via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Light_grey_stones.jpg",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-0d85dad7cd85.json",
+        "sha256": "e147c55d99ef39694a21d27544d905e1cb0b3c54943d3ac5df2a6f16c5ce9c2d"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:47.501539+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://commons.wikimedia.org/wiki/File:Light_grey_stones.jpg",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 94490,
+        "sha256": "08a46aea701fb2adf33642f17e807c0e9e494554eeccd72b9b5919c3e6fa62cf",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-0d85dad7cd85.body",
+        "title": "File:Light grey stones.jpg - Wikimedia Commons"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-10",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Contents",
+          "File : Light grey stones.jpg",
+          "Captions",
+          "Summary",
+          "Licensing",
+          "File history"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "single-image-file",
+      "decision": "The Light grey stones Wikimedia page identifies one fixed texture image, not a growing source collection. File-page metadata edits do not constitute additional materials; no new distinct source image identity was established.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 225,
+      "sourceId": "src-f668c9dc8c75",
+      "title": "Pixabay CC0 via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Material_Non-Woven_Fabric.jpg",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-f668c9dc8c75.json",
+        "sha256": "43a99074819b57311362c5441c839597834f7caa6eaa6f6de2f4165844dcd545"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:48.917441+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://commons.wikimedia.org/wiki/File:Material_Non-Woven_Fabric.jpg",
+        "contentType": "text/html; charset=UTF-8",
+        "bytes": 106254,
+        "sha256": "57db6a9aa58fd8bbde9dfe5c318f7bd212a4d9ed6d828ca0af5c9b945cf5499f",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-f668c9dc8c75.body",
+        "title": "File:Material Non-Woven Fabric.jpg - Wikimedia Commons"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-10",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "Contents",
+          "File : Material Non-Woven Fabric.jpg",
+          "Captions",
+          "Summary",
+          "Licensing",
+          "File history"
+        ]
+      },
+      "status": "reviewed-no-new-eligible-asset-confirmed",
+      "scope": "single-image-file",
+      "decision": "The Material Non-Woven Fabric Wikimedia page identifies one fixed texture image. Metadata changes or new wiki revisions alone are not an additional independently authored fabric material.",
+      "limitations": [
+        "No complete historical asset-ID catalogue is retained for this registered reference. Current HTTP200 or changed HTML alone is not a claim of globally unchanged content or a newly usable asset."
+      ]
+    },
+    {
+      "sourceIndex": 243,
+      "sourceId": "src-60e513716915",
+      "title": "wdf.gost/proceduraltextures",
+      "url": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-60e513716915.json",
+        "sha256": "bfa1ba4d7adaf337f987e07f0f1e66625f171576cfe07d1cc49b1b777d103ae8"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:50.353355+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 46107,
+        "sha256": "73d261a013c1a8ba5d5dc0882c7a42a290a5c13165821bccd29a1d024cc176e1",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-60e513716915.body",
+        "title": "ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal · 3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b · George Ostrobrod / ProceduralTextures · GitLab"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "official GitLab project default-branch HEAD",
+      "decision": "The actual default-branch HEAD exactly equals the pinned source revision; reading a fixed commit page alone was not used to infer the repository state.",
+      "currentRevision": "3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b",
+      "defaultBranch": "master",
+      "projectId": 9652280,
+      "evidence": [
+        {
+          "privatePath": ".cache/source-refresh-20261026/gitlab-procedural-current.json",
+          "sha256": "e00f62742325c84e888e7acfa6bb95243f37f4af191d9ae8a45eb7aaab84683f"
+        },
+        {
+          "privatePath": ".cache/source-refresh-20261026/gitlab-procedural-project.json",
+          "sha256": "6b94d2409ed82dd2f0e25d151a3b0d5d594bc5a3e34a07ebe1ace03c5008cfe3"
+        }
+      ]
+    },
+    {
+      "sourceIndex": 255,
+      "sourceId": "src-2239102f4cc1",
+      "title": "richardnagy/webprojects/webgl-fractals",
+      "url": "https://gitlab.com/richardnagy/webprojects/webgl-fractals/-/blob/37d059d0dfdaa6b041b50e15153da8cb6b76c2fe/source/shaders/mandelbulb.frag",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 1,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-2239102f4cc1.json",
+        "sha256": "f7027eca0ee503024f5e6e25e721c9b4015f5f310159bbeeac020aed70ed66a7"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:51.132360+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://gitlab.com/richardnagy/webprojects/webgl-fractals/-/blob/37d059d0dfdaa6b041b50e15153da8cb6b76c2fe/source/shaders/mandelbulb.frag",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 51885,
+        "sha256": "692ac359702d86358ebdc432b7e6ab20a3d477c4c5ce9cd77354f35f446cad41",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-2239102f4cc1.body",
+        "title": "source/shaders/mandelbulb.frag · 37d059d0dfdaa6b041b50e15153da8cb6b76c2fe · richardnagy / Web Projects / WebGL Fractals · GitLab"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-11",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": []
+      },
+      "status": "unchanged-verified",
+      "scope": "official GitLab project default-branch HEAD",
+      "decision": "The actual default-branch HEAD exactly equals the pinned source revision; reading a fixed commit page alone was not used to infer the repository state.",
+      "currentRevision": "37d059d0dfdaa6b041b50e15153da8cb6b76c2fe",
+      "defaultBranch": "master",
+      "projectId": 26146891,
+      "evidence": [
+        {
+          "privatePath": ".cache/source-refresh-20261026/gitlab-fractal-current.json",
+          "sha256": "62e55bedd8a25329aaef29f35304c8d1e8f0fa0bd7713be10ed77540904d31d3"
+        },
+        {
+          "privatePath": ".cache/source-refresh-20261026/gitlab-fractal-project.json",
+          "sha256": "f1e2496554edc2e05b996bd24a8171fac4f14c7fc19636ef5ebe4967f7050b86"
+        }
+      ]
+    },
+    {
+      "sourceIndex": 269,
+      "sourceId": "src-d0f4997e39fa",
+      "title": "Lucian Icons",
+      "url": "https://lucianlabs.dev/icons",
+      "reviewedAt": "2026-10-26",
+      "originalRecordCount": 211,
+      "newEligibleAssets": 0,
+      "requestEvidence": {
+        "path": "data/upstream/source-refresh-20261026/web-b/src-d0f4997e39fa.json",
+        "sha256": "7e4c0e03aa7054c80a8fb40180bc1ce5a7fba8ec3fea49b78d17114157c35a7d"
+      },
+      "currentDocument": {
+        "checkedAt": "2026-10-26T11:19:51.825740+00:00",
+        "httpStatus": 200,
+        "finalUrl": "https://lucianlabs.dev/icons/",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 19476,
+        "sha256": "bd3c66b20a8077395cbcfbcd76a310b0a1b2ad12f059afea0ae64e231c2b379d",
+        "rawResponse": ".cache/source-refresh-20261026/web-b/responses/src-d0f4997e39fa.body",
+        "title": "Lucian Icons"
+      },
+      "oldBasis": {
+        "sourceVerifiedAt": "2026-10-21",
+        "matchingBaselineDocuments": [],
+        "exactPageSha256Match": false
+      },
+      "originalProgramExecuted": false,
+      "motionPlayback": false,
+      "currentPublicFacts": {
+        "headings": [
+          "눌러 보고 싶은 아이콘 211개",
+          "이렇게 가져가세요"
+        ]
+      },
+      "status": "unchanged-verified",
+      "scope": "official default-branch commit and earlier same-day complete module review",
+      "decision": "The current official commit equals db039f677ea56905f3cbc320aec7fca5774e79a9, already used for the complete211-module byte review earlier today. No module is new relative to that completed update.",
+      "currentRevision": "db039f677ea56905f3cbc320aec7fca5774e79a9",
+      "evidence": [
+        {
+          "path": "data/upstream/source-refresh-20261026/web-b/evidence/lucian-icons-current-ref.json",
+          "sha256": "fa3111afb8aa48d20cf1c408b21e789d70b73620ee4cfab0f3ed90261685cbcb"
+        }
+      ]
+    }
+  ]
+}

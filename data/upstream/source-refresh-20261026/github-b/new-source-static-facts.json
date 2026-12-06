@@ -1,0 +1,3461 @@
+[
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/annotations-pass.ts",
+    "sha256": "959c2c41195f31f21f061b9d46792ebc0bf4859c45d9f6003a13cbb5cb6ca7d6",
+    "bytes": 25347,
+    "lines": 682,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import {",
+      "import {",
+      "import { buildLabelAtlas, LABEL_CHARS } from \"./blob-label-atlas\"",
+      "import { type CellPaintMask, decodeCellPaintMask } from \"./cell-paint-mask\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class AnnotationsPass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "band",
+      "fill",
+      "rectDistance",
+      "line",
+      "isKind",
+      "luma",
+      "luma",
+      "read",
+      "value"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  atan,\n  attribute,\n  clamp,\n  cos,\n  dot,\n  Fn,\n  float,\n  floor,\n  fract,\n  If,\n  length,\n  max,\n  min,\n  positionLocal,\n  select,\n  sin,\n  smoothstep,\n  step,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport {\n  type AnnotationConfig,\n  type AnnotationElement,\n  type AnnotationGlyph,\n  ANNOTATION_KIND,\n  ANNOTATION_PALETTE_SIZE,\n  type EdgeField,\n  layoutAnnotations,\n  MAX_ANNOTATION_ELEMENTS,\n  MAX_ANNOTATION_GLYPHS,\n  parseAnnotationConfig,\n} from \"./annotations-layout\"\nimport {\n  type AnnotationRegions,\n  edgeTangents,\n  segmentAnnotationRegions,\n} from \"./annotations-regions\"\nimport { buildLabelAtlas, LABEL_CHARS } from \"./blob-label-atlas\"\nimport { type CellPaintMask, decodeCellPaintMask } from \"./cell-paint-mask\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst EDGE_WIDTH = 128\nconst EDGE_HEIGHT = 72\n\nconst RT_OPTIONS = {\n  depthBuffer: false,\n  format: THREE.RGBAFormat,\n  generateMipmaps: false,\n  magFilter: THREE.LinearFilter,\n  minFilter: THREE.LinearFilter,\n  stencilBuffer: false,",
+    "controls": [
+      {
+        "line": 23,
+        "text": "uniform,"
+      },
+      {
+        "line": 67,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 113,
+        "text": "private readonly aspectUniform = uniform(16 / 9)"
+      },
+      {
+        "line": 114,
+        "text": "private readonly edgeSoftUniform = uniform(1.5 / 1080)"
+      },
+      {
+        "line": 117,
+        "text": "() => uniform(new THREE.Color(\"#d7d2c8\"))"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/connected-dots-pass.ts",
+    "sha256": "206f832b4bcd5fc886b3d816258e2206a1e417caef92ca1dfc2a5ccbbd259836",
+    "bytes": 31257,
+    "lines": 784,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import {",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class ConnectedDotsPass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "hash2",
+      "perceptualLuma",
+      "readNumber",
+      "srgbToLinear",
+      "buildBandedColorMap",
+      "snapping",
+      "meshShader",
+      "read",
+      "site",
+      "siteColor",
+      "mergeField",
+      "addShape",
+      "meshSite",
+      "diagonalSide",
+      "pickPoint",
+      "cross",
+      "segment",
+      "centerIndex",
+      "along",
+      "distanceAlong",
+      "color",
+      "pick"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  cos,\n  dot,\n  exp,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  Loop,\n  length,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport {\n  COLOR_MAP_LUT_SIZE,\n  DEFAULT_CONNECTED_DOTS_STOPS,\n  type GradientMapStop,\n  hexToRgb,\n  parseGradientMapStops,\n  serializeGradientMapStops,\n} from \"./color-map-lut\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst MODES: Record<string, number> = { blobs: 1, graph: 0, mesh: 3, plexus: 2 }\nconst SHAPES: Record<string, number> = { circle: 0, plus: 2, ring: 3, square: 1 }\nconst COLOR_MODES: Record<string, number> = { ink: 2, palette: 0, source: 1 }\nconst BACKGROUNDS: Record<string, number> = { color: 0, image: 1, transparent: 2 }\nconst LINK_DIRECTIONS = [\n  [1, 0],\n  [1, 1],\n  [0, 1],\n  [-1, 1],\n  [-1, 0],\n  [-1, -1],\n  [0, -1],\n  [1, -1],\n] as const\n\nfunction renderTargetUv(): Node {\n  return vec2(uv().x, float(1).sub(uv().y))\n}\n\nfunction hash2(p: Node): Node {\n  const q = vec2(dot(p, vec2(127.1, 311",
+    "controls": [
+      {
+        "line": 23,
+        "text": "uniform,"
+      },
+      {
+        "line": 58,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 168,
+        "text": "this.modeUniform = uniform(0)"
+      },
+      {
+        "line": 169,
+        "text": "this.spacingUniform = uniform(12)"
+      },
+      {
+        "line": 170,
+        "text": "this.jitterUniform = uniform(0.85)"
+      },
+      {
+        "line": 171,
+        "text": "this.shapeUniform = uniform(0)"
+      },
+      {
+        "line": 172,
+        "text": "this.minSizeUniform = uniform(0.18)"
+      },
+      {
+        "line": 173,
+        "text": "this.maxSizeUniform = uniform(0.42)"
+      },
+      {
+        "line": 174,
+        "text": "this.cutoffUniform = uniform(0.05)"
+      },
+      {
+        "line": 175,
+        "text": "this.invertUniform = uniform(0)"
+      },
+      {
+        "line": 176,
+        "text": "this.linksUniform = uniform(0.7)"
+      },
+      {
+        "line": 177,
+        "text": "this.linkThresholdUniform = uniform(0.3)"
+      },
+      {
+        "line": 178,
+        "text": "this.linkMinUniform = uniform(0.12)"
+      },
+      {
+        "line": 179,
+        "text": "this.linkMaxUniform = uniform(0.55)"
+      },
+      {
+        "line": 180,
+        "text": "this.blobinessUniform = uniform(0.5)"
+      },
+      {
+        "line": 181,
+        "text": "this.rangeUniform = uniform(1.6)"
+      },
+      {
+        "line": 182,
+        "text": "this.lineWidthUniform = uniform(0.8)"
+      },
+      {
+        "line": 183,
+        "text": "this.colorModeUniform = uniform(0)"
+      },
+      {
+        "line": 184,
+        "text": "this.inkUniform = uniform(new THREE.Color(\"#111111\"))"
+      },
+      {
+        "line": 185,
+        "text": "this.backgroundModeUniform = uniform(0)"
+      },
+      {
+        "line": 186,
+        "text": "this.backgroundUniform = uniform(new THREE.Color(\"#c4c4c4\"))"
+      },
+      {
+        "line": 187,
+        "text": "this.driftUniform = uniform(0)"
+      },
+      {
+        "line": 188,
+        "text": "this.fillUniform = uniform(1)"
+      },
+      {
+        "line": 189,
+        "text": "this.wireUniform = uniform(0.6)"
+      },
+      {
+        "line": 190,
+        "text": "this.wireColorUniform = uniform(new THREE.Color(\"#ffffff\"))"
+      },
+      {
+        "line": 191,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 192,
+        "text": "this.edgeSnapUniform = uniform(0)"
+      },
+      {
+        "line": 193,
+        "text": "this.timeUniform = uniform(0)"
+      },
+      {
+        "line": 194,
+        "text": "this.documentSizeUniform = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 195,
+        "text": "this.siteGridUniform = uniform(new THREE.Vector2(1, 1))"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/displaced-rings-pass.ts",
+    "sha256": "ff484e030d09c2b5dfddd2162b8f0fe072d7eb32713ce42083f67e08c96ad9cf",
+    "bytes": 13765,
+    "lines": 417,
+    "imports": [
+      "import * as THREE from \"three/webgpu\"",
+      "import {",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class DisplacedRingsPass extends PassNode {"
+    ],
+    "functions": [
+      "clamp01",
+      "number"
+    ],
+    "references": [],
+    "headers": "import * as THREE from \"three/webgpu\"\nimport {\n  abs,\n  atan,\n  cos,\n  float,\n  Fn,\n  fract,\n  If,\n  int,\n  length,\n  Loop,\n  max,\n  min,\n  mix,\n  mod,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  step,\n  texture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nfunction clamp01(value: Node): Node {\n  return min(max(value, float(0)), float(1))\n}\n\nfunction number(\n  value: unknown,\n  fallback: number,\n  low: number,\n  high: number\n): number {\n  return typeof value === \"number\" && Number.isFinite(value)\n    ? Math.max(low, Math.min(high, value))\n    : fallback\n}\n\nexport class DisplacedRingsPass extends PassNode {\n  private readonly count = uniform(8)\n  private readonly radius = uniform(0.9)\n  private readonly distribution = uniform(1)\n  private readonly center = uniform(new THREE.Vector2(0.5, 0.5))\n  private readonly offset = uniform(new THREE.Vector2(0.045, 0))\n  private readonly rotation = uniform(0)\n  private readonly rotationStep = uniform((12 * Math.PI) / 180)\n  private readonly scaleStep = uniform(0)\n  private readonly gap = uniform(0.04",
+    "controls": [
+      {
+        "line": 24,
+        "text": "uniform,"
+      },
+      {
+        "line": 51,
+        "text": "private readonly count = uniform(8)"
+      },
+      {
+        "line": 52,
+        "text": "private readonly radius = uniform(0.9)"
+      },
+      {
+        "line": 53,
+        "text": "private readonly distribution = uniform(1)"
+      },
+      {
+        "line": 54,
+        "text": "private readonly center = uniform(new THREE.Vector2(0.5, 0.5))"
+      },
+      {
+        "line": 55,
+        "text": "private readonly offset = uniform(new THREE.Vector2(0.045, 0))"
+      },
+      {
+        "line": 56,
+        "text": "private readonly rotation = uniform(0)"
+      },
+      {
+        "line": 57,
+        "text": "private readonly rotationStep = uniform((12 * Math.PI) / 180)"
+      },
+      {
+        "line": 58,
+        "text": "private readonly scaleStep = uniform(0)"
+      },
+      {
+        "line": 59,
+        "text": "private readonly gap = uniform(0.04)"
+      },
+      {
+        "line": 60,
+        "text": "private readonly softness = uniform(0)"
+      },
+      {
+        "line": 61,
+        "text": "private readonly halfDiscs = uniform(0)"
+      },
+      {
+        "line": 62,
+        "text": "private readonly cutout = uniform(0)"
+      },
+      {
+        "line": 63,
+        "text": "private readonly pattern = uniform(0)"
+      },
+      {
+        "line": 64,
+        "text": "private readonly seed = uniform(1)"
+      },
+      {
+        "line": 65,
+        "text": "private readonly sides = uniform(0)"
+      },
+      {
+        "line": 66,
+        "text": "private readonly rotationJitter = uniform(0)"
+      },
+      {
+        "line": 67,
+        "text": "private readonly widthJitter = uniform(0)"
+      },
+      {
+        "line": 68,
+        "text": "private readonly lineMode = uniform(0)"
+      },
+      {
+        "line": 69,
+        "text": "private readonly lineWidth = uniform(0.002)"
+      },
+      {
+        "line": 70,
+        "text": "private readonly lineColor = uniform(new THREE.Color(\"#2f7bff\"))"
+      },
+      {
+        "line": 71,
+        "text": "private readonly lineOpacity = uniform(1)"
+      },
+      {
+        "line": 74,
+        "text": "private readonly aspect = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 75,
+        "text": "private readonly resolution = uniform(new THREE.Vector2(1, 1))"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/dot-grid-pass.ts",
+    "sha256": "bfff559ed7ddf18f04627014167a337ba842805ae390e7ed42d00076d1b41999",
+    "bytes": 7480,
+    "lines": 239,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class DotGridPass extends PassNode {"
+    ],
+    "functions": [
+      "perceptualLuma",
+      "readNumber"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  dot,\n  float,\n  floor,\n  Fn,\n  If,\n  length,\n  max,\n  mix,\n  mod,\n  pow,\n  select,\n  smoothstep,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst UNDERLAY_TAPS = 12\nconst GOLDEN_ANGLE = 2.399963229728653\nconst UNDERLAY_OFFSETS = Array.from({ length: UNDERLAY_TAPS }, (_, index) => {\n  const radius = Math.sqrt((index + 0.5) / UNDERLAY_TAPS)\n  const angle = index * GOLDEN_ANGLE\n  return [Math.cos(angle) * radius, Math.sin(angle) * radius] as const\n})\nconst TONE_OFFSETS = [\n  [0, 0],\n  [1, 0],\n  [-1, 0],\n  [0, 1],\n  [0, -1],\n] as const\n\nfunction perceptualLuma(color: Node): Node {\n  const luma = clamp(\n    dot(vec3(color.r, color.g, color.b), vec3(0.2126, 0.7152, 0.0722)),\n    0,\n    1\n  )\n  return select(\n    luma.lessThanEqual(float(0.0031308)),\n    luma.mul(12.92),\n    pow(luma, float(1 / 2.4)).mul(1.055).sub(0.055)\n  )\n}\n\nfunction readNumber(\n  value: unknown,\n  fallback: number,\n  minimum: number,\n  maximum: number\n): number {\n  return typeo",
+    "controls": [
+      {
+        "line": 18,
+        "text": "uniform,"
+      },
+      {
+        "line": 90,
+        "text": "this.spacingUniform = uniform(14)"
+      },
+      {
+        "line": 91,
+        "text": "this.minDotUniform = uniform(0.14)"
+      },
+      {
+        "line": 92,
+        "text": "this.maxDotUniform = uniform(1.05)"
+      },
+      {
+        "line": 93,
+        "text": "this.contrastUniform = uniform(1.4)"
+      },
+      {
+        "line": 94,
+        "text": "this.levelUniform = uniform(0.5)"
+      },
+      {
+        "line": 95,
+        "text": "this.softnessUniform = uniform(0.8)"
+      },
+      {
+        "line": 96,
+        "text": "this.squareUniform = uniform(0)"
+      },
+      {
+        "line": 97,
+        "text": "this.sourceInkUniform = uniform(0)"
+      },
+      {
+        "line": 98,
+        "text": "this.invertUniform = uniform(0)"
+      },
+      {
+        "line": 99,
+        "text": "this.inkColorUniform = uniform(new THREE.Color(\"#111111\"))"
+      },
+      {
+        "line": 100,
+        "text": "this.backgroundColorUniform = uniform(new THREE.Color(\"#ffffff\"))"
+      },
+      {
+        "line": 101,
+        "text": "this.underlayUniform = uniform(0)"
+      },
+      {
+        "line": 102,
+        "text": "this.underlayBlurUniform = uniform(24)"
+      },
+      {
+        "line": 103,
+        "text": "this.logicalWidthUniform = uniform(1)"
+      },
+      {
+        "line": 104,
+        "text": "this.logicalHeightUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/erosion-pass.ts",
+    "sha256": "c03b8e32866031ecdedb47cd7789ef4f0dfb7943db414197381e7dfdc7c9ab0d",
+    "bytes": 9367,
+    "lines": 295,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class ErosionPass extends PassNode {"
+    ],
+    "functions": [
+      "toMode",
+      "hash",
+      "valueNoise",
+      "perceptualLuma",
+      "readNumber"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  min,\n  mix,\n  pow,\n  select,\n  smoothstep,\n  step,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst MODE_EDGES = 0\nconst MODE_LIGHT = 1\nconst MODE_DARK = 2\nconst MODE_ALPHA = 3\n\nfunction toMode(value: unknown): number {\n  switch (value) {\n    case \"light\":\n      return MODE_LIGHT\n    case \"dark\":\n      return MODE_DARK\n    case \"alpha\":\n      return MODE_ALPHA\n    default:\n      return MODE_EDGES\n  }\n}\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction valueNoise(p: Node): Node {\n  const cell = floor(p)\n  const local = fract(p)\n  const eased = local.mul(local).mul(float(3).sub(local.mul(2)))\n  const a = hash(cell)\n  const b = hash(cell.add(vec2(1, 0)))\n  const c = hash(cell.add(vec2(0, 1)))\n  const d = hash(cell.add(vec2(1, 1)))\n ",
+    "controls": [
+      {
+        "line": 18,
+        "text": "uniform,"
+      },
+      {
+        "line": 108,
+        "text": "this.modeUniform = uniform(MODE_EDGES)"
+      },
+      {
+        "line": 109,
+        "text": "this.erodeUniform = uniform(0)"
+      },
+      {
+        "line": 110,
+        "text": "this.edgeWidthUniform = uniform(6)"
+      },
+      {
+        "line": 111,
+        "text": "this.speckleUniform = uniform(3)"
+      },
+      {
+        "line": 112,
+        "text": "this.clumpingUniform = uniform(0.4)"
+      },
+      {
+        "line": 113,
+        "text": "this.scatterUniform = uniform(0)"
+      },
+      {
+        "line": 114,
+        "text": "this.transparentUniform = uniform(0)"
+      },
+      {
+        "line": 115,
+        "text": "this.paperColorUniform = uniform(new THREE.Color(\"#f2efe8\"))"
+      },
+      {
+        "line": 116,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 117,
+        "text": "this.timeUniform = uniform(0)"
+      },
+      {
+        "line": 118,
+        "text": "this.logicalWidthUniform = uniform(1)"
+      },
+      {
+        "line": 119,
+        "text": "this.logicalHeightUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/flares-pass.ts",
+    "sha256": "36f0d14a370de13e65ca7f08762d1d593ecac3114c3740c524d43610d2c41d9f",
+    "bytes": 13152,
+    "lines": 398,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class FlaresPass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "perceptualLuma",
+      "readNumber"
+    ],
+    "references": [],
+    "headers": "import {\n  clamp,\n  cos,\n  dot,\n  exp,\n  float,\n  floor,\n  fract,\n  Fn,\n  If,\n  int,\n  Loop,\n  max,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  step,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst FIELD_DIVISOR = 4\nconst MAX_RAYS = 16\nconst MAX_RAY_TAPS = 320\n\nconst TARGET_OPTIONS = {\n  depthBuffer: false,\n  format: THREE.RGBAFormat,\n  generateMipmaps: false,\n  magFilter: THREE.LinearFilter,\n  minFilter: THREE.LinearFilter,\n  stencilBuffer: false,\n  type: THREE.HalfFloatType,\n} as const\n\nconst POINT_TARGET_OPTIONS = {\n  ...TARGET_OPTIONS,\n  format: THREE.RedFormat,\n} as const\n\nconst BOX_TAPS = Array.from(\n  { length: 16 },\n  (_, index) => [(index % 4) - 1.5, Math.floor(index / 4) - 1.5] as const\n)\nconst RING = Array.from(\n  { length: 8 },\n  (_, index) =>\n    [\n      Math.cos((index / 8) * Math.PI * 2),\n      Math.sin((index / 8) * Math.PI * 2),\n    ] as const\n)\n\nfunction renderTargetUv(): Node {\n  return vec2(uv().x, float(1).sub(uv().y))\n}\n\nfunction perceptualLum",
+    "controls": [
+      {
+        "line": 22,
+        "text": "uniform,"
+      },
+      {
+        "line": 66,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 140,
+        "text": "this.thresholdUniform = uniform(0.85)"
+      },
+      {
+        "line": 141,
+        "text": "this.isolationUniform = uniform(10)"
+      },
+      {
+        "line": 142,
+        "text": "this.thicknessUniform = uniform(1)"
+      },
+      {
+        "line": 143,
+        "text": "this.raysUniform = uniform(4)"
+      },
+      {
+        "line": 144,
+        "text": "this.rotationUniform = uniform(0)"
+      },
+      {
+        "line": 145,
+        "text": "this.lengthUniform = uniform(120)"
+      },
+      {
+        "line": 146,
+        "text": "this.secondaryUniform = uniform(1)"
+      },
+      {
+        "line": 147,
+        "text": "this.jitterUniform = uniform(0)"
+      },
+      {
+        "line": 148,
+        "text": "this.falloffUniform = uniform(1.5)"
+      },
+      {
+        "line": 149,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 150,
+        "text": "this.coreSizeUniform = uniform(6)"
+      },
+      {
+        "line": 151,
+        "text": "this.intensityUniform = uniform(4)"
+      },
+      {
+        "line": 152,
+        "text": "this.coreGlowUniform = uniform(1)"
+      },
+      {
+        "line": 153,
+        "text": "this.colorUniform = uniform(new THREE.Color(\"#ff7a3d\"))"
+      },
+      {
+        "line": 154,
+        "text": "this.coreColorUniform = uniform(new THREE.Color(\"#fff3e0\"))"
+      },
+      {
+        "line": 155,
+        "text": "this.documentTexelUniform = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 156,
+        "text": "this.inputTexelUniform = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 157,
+        "text": "this.tapSpacingUniform = uniform(3)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/focus-blur-pass.ts",
+    "sha256": "f18f5b8c04bd2bc5cd326d7882ff7bc1bec2b29662069e870b4b5d5a01b69d0d",
+    "bytes": 12898,
+    "lines": 361,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { BlurPyramid } from \"./blur-pyramid\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\n\nexport class FocusBlurPass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "perceptualLuma",
+      "hash",
+      "readNumber",
+      "radius",
+      "fromDistance",
+      "outputTexel",
+      "sharp"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  cos,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  Loop,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  sqrt,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { BlurPyramid } from \"./blur-pyramid\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst LENS_TAPS = 24\nconst MOTION_TAPS = 24\nconst GOLDEN_ANGLE = 2.399963229728653\n\nconst SOURCE_MODES: Record<string, number> = {\n  depth: 1,\n  linear: 2,\n  luminance: 4,\n  radial: 3,\n  uniform: 0,\n}\nconst KIND_MODES: Record<string, number> = { gaussian: 0, lens: 1, motion: 2 }\n\n\nfunction renderTargetUv(): Node {\n  return vec2(uv().x, float(1).sub(uv().y))\n}\n\nfunction perceptualLuma(color: Node): Node {\n  const luma = clamp(\n    dot(vec3(color.r, color.g, color.b), vec3(0.2126, 0.7152, 0.0722)),\n    0,\n    1\n  )\n  return select(\n    luma.lessThanEqual(float(0.0031308)),\n    luma.mul(12.92),\n    pow(luma, float(1 / 2.4)).mul(1.055).sub(0.055)\n  )\n}\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n ",
+    "controls": [
+      {
+        "line": 22,
+        "text": "uniform,"
+      },
+      {
+        "line": 44,
+        "text": "uniform: 0,"
+      },
+      {
+        "line": 49,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 114,
+        "text": "this.sourceUniform = uniform(0)"
+      },
+      {
+        "line": 115,
+        "text": "this.kindUniform = uniform(0)"
+      },
+      {
+        "line": 116,
+        "text": "this.radiusUniform = uniform(24)"
+      },
+      {
+        "line": 117,
+        "text": "this.focusUniform = uniform(0.8)"
+      },
+      {
+        "line": 118,
+        "text": "this.rangeUniform = uniform(0.15)"
+      },
+      {
+        "line": 119,
+        "text": "this.transitionUniform = uniform(0.4)"
+      },
+      {
+        "line": 120,
+        "text": "this.centerUniform = uniform(new THREE.Vector2(0, 0))"
+      },
+      {
+        "line": 121,
+        "text": "this.angleUniform = uniform(0)"
+      },
+      {
+        "line": 122,
+        "text": "this.invertUniform = uniform(0)"
+      },
+      {
+        "line": 123,
+        "text": "this.motionAngleUniform = uniform(0)"
+      },
+      {
+        "line": 124,
+        "text": "this.highlightsUniform = uniform(0)"
+      },
+      {
+        "line": 125,
+        "text": "this.grainUniform = uniform(0)"
+      },
+      {
+        "line": 126,
+        "text": "this.grainSizeUniform = uniform(1.2)"
+      },
+      {
+        "line": 127,
+        "text": "this.grainFollowUniform = uniform(0.5)"
+      },
+      {
+        "line": 128,
+        "text": "this.hasDepthUniform = uniform(0)"
+      },
+      {
+        "line": 129,
+        "text": "this.outputPerDocumentUniform = uniform(1)"
+      },
+      {
+        "line": 130,
+        "text": "this.aspectUniform = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 131,
+        "text": "this.documentSizeUniform = uniform(new THREE.Vector2(1, 1))"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/glass-pass.ts",
+    "sha256": "9389e73c86ffec8ce28b9de647b7b1a44f573bf58988d88d288e8609c5b1ef9f",
+    "bytes": 14487,
+    "lines": 394,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { BlurPyramid } from \"./blur-pyramid\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class GlassPass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "hash2",
+      "hash",
+      "valueNoise",
+      "readNumber",
+      "useCell"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  cos,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  sqrt,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { BlurPyramid } from \"./blur-pyramid\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst PATTERNS: Record<string, number> = {\n  frosted: 4,\n  hammered: 1,\n  hex: 3,\n  pyramid: 2,\n  reeded: 0,\n}\n\nfunction renderTargetUv(): Node {\n  return vec2(uv().x, float(1).sub(uv().y))\n}\n\nfunction hash2(p: Node): Node {\n  const q = vec2(dot(p, vec2(127.1, 311.7)), dot(p, vec2(269.5, 183.3)))\n  return fract(sin(q).mul(43758.5453))\n}\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction valueNoise(p: Node): Node {\n  const cell = floor(p)\n  const local = fract(p)\n  const eased = local.mul(local).mul(float(3).sub(local.mul(2)))\n  const a = hash(cell)\n  const b = hash(cell.add",
+    "controls": [
+      {
+        "line": 21,
+        "text": "uniform,"
+      },
+      {
+        "line": 42,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 111,
+        "text": "this.patternUniform = uniform(0)"
+      },
+      {
+        "line": 112,
+        "text": "this.sharpUniform = uniform(0)"
+      },
+      {
+        "line": 113,
+        "text": "this.cellSizeUniform = uniform(22)"
+      },
+      {
+        "line": 114,
+        "text": "this.angleUniform = uniform(0)"
+      },
+      {
+        "line": 115,
+        "text": "this.irregularityUniform = uniform(0.7)"
+      },
+      {
+        "line": 116,
+        "text": "this.refractionUniform = uniform(1)"
+      },
+      {
+        "line": 117,
+        "text": "this.distanceUniform = uniform(10)"
+      },
+      {
+        "line": 118,
+        "text": "this.fromDepthUniform = uniform(0)"
+      },
+      {
+        "line": 119,
+        "text": "this.frostUniform = uniform(0)"
+      },
+      {
+        "line": 120,
+        "text": "this.frostSizeUniform = uniform(1.5)"
+      },
+      {
+        "line": 121,
+        "text": "this.highlightsUniform = uniform(0.8)"
+      },
+      {
+        "line": 122,
+        "text": "this.lightAngleUniform = uniform((135 * Math.PI) / 180)"
+      },
+      {
+        "line": 123,
+        "text": "this.edgesUniform = uniform(0.3)"
+      },
+      {
+        "line": 124,
+        "text": "this.dispersionUniform = uniform(0)"
+      },
+      {
+        "line": 125,
+        "text": "this.tintUniform = uniform(new THREE.Color(\"#ffffff\"))"
+      },
+      {
+        "line": 126,
+        "text": "this.tintAmountUniform = uniform(0)"
+      },
+      {
+        "line": 127,
+        "text": "this.hasDepthUniform = uniform(0)"
+      },
+      {
+        "line": 128,
+        "text": "this.outputPerDocumentUniform = uniform(1)"
+      },
+      {
+        "line": 129,
+        "text": "this.documentSizeUniform = uniform(new THREE.Vector2(1, 1))"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/gradient-map-pass.ts",
+    "sha256": "4b8389e0d8b7ad7d154e60c88495a8d147691ee489a1098a029b35c99c7e90e6",
+    "bytes": 3315,
+    "lines": 122,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import {",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class GradientMapPass extends PassNode {"
+    ],
+    "functions": [],
+    "references": [],
+    "headers": "import {\n  clamp,\n  dot,\n  float,\n  mix,\n  pow,\n  select,\n  texture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport {\n  COLOR_MAP_LUT_SIZE,\n  parseGradientMapStops,\n  serializeGradientMapStops,\n  writeLinearColorMap,\n} from \"./color-map-lut\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nexport class GradientMapPass extends PassNode {\n  private readonly amountUniform: Node\n  private readonly invertUniform: Node\n  private readonly lut: THREE.DataTexture\n  private readonly sourceNode: Node\n  private readonly sourcePlaceholder = new THREE.Texture()\n  private stopsKey = \"\"\n  private stopsSource: string | null = null\n\n  constructor(layerId: string) {\n    super(layerId)\n    this.amountUniform = uniform(1)\n    this.invertUniform = uniform(0)\n    this.lut = new THREE.DataTexture(\n      new Float32Array(COLOR_MAP_LUT_SIZE * 4),\n      COLOR_MAP_LUT_SIZE,\n      1,\n      THREE.RGBAFormat,\n      THREE.FloatType\n    )\n    this.lut.magFilter = THREE.LinearFilter\n    this.lut.minFilter = THREE.LinearFilter\n    this.lut.generateMipmaps = false\n    this.",
+    "controls": [
+      {
+        "line": 10,
+        "text": "uniform,"
+      },
+      {
+        "line": 39,
+        "text": "this.amountUniform = uniform(1)"
+      },
+      {
+        "line": 40,
+        "text": "this.invertUniform = uniform(0)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/grain-pass.ts",
+    "sha256": "9ca5e0dc9cf9a50f90ca82dc77e1833789101a1087eebf330c7d1ce8318ba7e4",
+    "bytes": 9423,
+    "lines": 299,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class GrainPass extends PassNode {"
+    ],
+    "functions": [
+      "hash",
+      "rotate",
+      "createNoiseTexture",
+      "readNumber",
+      "structure",
+      "headroom"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  smoothstep,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst FILM_FRAME_RATE = 24\nconst FRAME_CYCLE = 4096\nconst NOISE_SIZE = 256\nconst LATTICES = [0.61, 2.7044, 4.7988] as const\nconst BLEND_MODES: Record<string, number> = {\n  \"soft-light\": 0,\n  overlay: 1,\n  add: 2,\n}\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction rotate(p: Node, angle: number): Node {\n  const c = Math.cos(angle)\n  const s = Math.sin(angle)\n  return vec2(p.x.mul(c).sub(p.y.mul(s)), p.x.mul(s).add(p.y.mul(c)))\n}\n\nfunction createNoiseTexture(): THREE.DataTexture {\n  const data = new Uint8Array(NOISE_SIZE * NOISE_SIZE * 4)\n  let state = 0x9e3779b9\n  for (let index = 0; index < data.length; index += 1) {\n    state = (state + ",
+    "controls": [
+      {
+        "line": 18,
+        "text": "uniform,"
+      },
+      {
+        "line": 107,
+        "text": "this.amountUniform = uniform(0.35)"
+      },
+      {
+        "line": 108,
+        "text": "this.sizeUniform = uniform(1.2)"
+      },
+      {
+        "line": 109,
+        "text": "this.roughnessUniform = uniform(0.4)"
+      },
+      {
+        "line": 110,
+        "text": "this.clumpingUniform = uniform(0.2)"
+      },
+      {
+        "line": 111,
+        "text": "this.chromaUniform = uniform(0)"
+      },
+      {
+        "line": 112,
+        "text": "this.responseUniform = uniform(0.5)"
+      },
+      {
+        "line": 113,
+        "text": "this.blendUniform = uniform(0)"
+      },
+      {
+        "line": 114,
+        "text": "this.frameUniform = uniform(0)"
+      },
+      {
+        "line": 115,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 116,
+        "text": "this.logicalWidthUniform = uniform(1)"
+      },
+      {
+        "line": 117,
+        "text": "this.logicalHeightUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/group-pass.ts",
+    "sha256": "b864f08597be77f5e4760b1af52414af6b2da6222f1efcfcd298ecd35f38373a",
+    "bytes": 3468,
+    "lines": 126,
+    "imports": [
+      "import { float, texture, type TSLNode, uv, vec2 } from \"three/tsl\"",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\""
+    ],
+    "exports": [
+      "\nexport type RenderChildPass = (",
+      "\nexport class GroupPass extends PassNode {"
+    ],
+    "functions": [],
+    "references": [],
+    "headers": "import { float, texture, type TSLNode, uv, vec2 } from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\n\nexport type RenderChildPass = (\n  pass: PassNode,\n  input: THREE.Texture,\n  output: THREE.WebGLRenderTarget,\n  time: number,\n  delta: number,\n  timelineTime: number\n) => boolean\n\nexport class GroupPass extends PassNode {\n  private children: PassNode[] = []\n  private readonly rtA: THREE.WebGLRenderTarget\n  private readonly rtB: THREE.WebGLRenderTarget\n  private readonly groupInput: TSLNode\n  private readonly clearColor = new THREE.Color()\n  private outputSceneDepth: THREE.Texture | null = null\n\n  constructor(\n    id: string,\n    private readonly isActive: (pass: PassNode) => boolean,\n    private readonly renderChild: RenderChildPass\n  ) {\n    super(id)\n    const options = {\n      depthBuffer: false,\n      stencilBuffer: false,\n      type: THREE.HalfFloatType,\n      format: THREE.RGBAFormat,\n      minFilter: THREE.NearestFilter,\n      magFilter: THREE.NearestFilter,\n      generateMipmaps: false,\n    }\n    this.rtA = new THREE.WebGLRenderTarget(1, 1, options)\n    this.rtB = new THREE.WebGLRenderTarget(1, 1, options)\n    this.groupInput = text",
+    "controls": []
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/lumen-print-pass.ts",
+    "sha256": "c4211c10eaaaa455a4ecfd37069eec6e1773eb7cd30a14ba64e2955eff96ef30",
+    "bytes": 11937,
+    "lines": 353,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import {",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class LumenPrintPass extends PassNode {"
+    ],
+    "functions": [
+      "hash",
+      "valueNoise",
+      "perceptualLuma",
+      "readNumber"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  cos,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport {\n  buildLinearColorMap,\n  COLOR_MAP_LUT_SIZE,\n  DEFAULT_LUMEN_PRINT_STOPS,\n  parseGradientMapStops,\n  serializeGradientMapStops,\n} from \"./color-map-lut\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst TAP_COUNT = 16\nconst GOLDEN_ANGLE = 2.399963229728653\nconst TAPS = Array.from({ length: TAP_COUNT }, (_, index) => {\n  const radius = Math.sqrt((index + 0.5) / TAP_COUNT)\n  const angle = index * GOLDEN_ANGLE\n  return [Math.cos(angle) * radius, Math.sin(angle) * radius] as const\n})\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction valueNoise(p: Node): Node {\n  const cell = floor(p)\n  const local = fract(p)\n  const eased = local.mul(local).mul(float(3).sub(local",
+    "controls": [
+      {
+        "line": 20,
+        "text": "uniform,"
+      },
+      {
+        "line": 113,
+        "text": "this.amountUniform = uniform(1)"
+      },
+      {
+        "line": 114,
+        "text": "this.exposureUniform = uniform(0)"
+      },
+      {
+        "line": 115,
+        "text": "this.contrastUniform = uniform(1)"
+      },
+      {
+        "line": 116,
+        "text": "this.solarizeUniform = uniform(0)"
+      },
+      {
+        "line": 117,
+        "text": "this.pivotUniform = uniform(0.5)"
+      },
+      {
+        "line": 118,
+        "text": "this.edgeLinesUniform = uniform(0)"
+      },
+      {
+        "line": 119,
+        "text": "this.diffusionUniform = uniform(0)"
+      },
+      {
+        "line": 120,
+        "text": "this.halationUniform = uniform(0)"
+      },
+      {
+        "line": 121,
+        "text": "this.radiusUniform = uniform(12)"
+      },
+      {
+        "line": 122,
+        "text": "this.washoutUniform = uniform(0)"
+      },
+      {
+        "line": 123,
+        "text": "this.raggedUniform = uniform(0.5)"
+      },
+      {
+        "line": 124,
+        "text": "this.edgeBurnUniform = uniform(0)"
+      },
+      {
+        "line": 125,
+        "text": "this.grainUniform = uniform(0)"
+      },
+      {
+        "line": 126,
+        "text": "this.grainSizeUniform = uniform(1.5)"
+      },
+      {
+        "line": 127,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 128,
+        "text": "this.logicalWidthUniform = uniform(1)"
+      },
+      {
+        "line": 129,
+        "text": "this.logicalHeightUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/outline-pass.ts",
+    "sha256": "80929977ac15f88a106101127876610bbe10e43452ca6421a7da4315c2901e40",
+    "bytes": 13958,
+    "lines": 390,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class OutlinePass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "perceptualLuma",
+      "readNumber",
+      "readColor",
+      "at"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  int,\n  length,\n  Loop,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  smoothstep,\n  step,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst FAR = 1e5\nconst MAX_REACH = 4096\nconst SOURCES: Record<string, number> = { alpha: 0, dark: 1, light: 2 }\nconst STYLES: Record<string, number> = { dashed: 2, double: 1, scalloped: 3, solid: 0 }\n\nconst SEED_OPTIONS = {\n  depthBuffer: false,\n  format: THREE.RGBAFormat,\n  generateMipmaps: false,\n  magFilter: THREE.NearestFilter,\n  minFilter: THREE.NearestFilter,\n  stencilBuffer: false,\n  type: THREE.FloatType,\n} as const\n\nconst FULL_SEED_OPTIONS = { ...SEED_OPTIONS, format: THREE.RGFormat } as const\n\nfunction renderTargetUv(): Node {\n  return vec2(uv().x, float(1).sub(uv().y))\n}\n\nfunction perceptualLuma(color: Node): Node {\n  const luma = clamp(\n    dot(vec3(color.r, color.g, color.b), vec3(0.2126, 0.7152, 0.0722)),\n    0,\n    1\n  )\n  return select(\n    luma.lessThanEqual",
+    "controls": [
+      {
+        "line": 22,
+        "text": "uniform,"
+      },
+      {
+        "line": 51,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 127,
+        "text": "this.sourceUniform = uniform(0)"
+      },
+      {
+        "line": 128,
+        "text": "this.thresholdUniform = uniform(0.5)"
+      },
+      {
+        "line": 129,
+        "text": "this.styleUniform = uniform(0)"
+      },
+      {
+        "line": 130,
+        "text": "this.offsetUniform = uniform(6)"
+      },
+      {
+        "line": 131,
+        "text": "this.widthUniform = uniform(2)"
+      },
+      {
+        "line": 132,
+        "text": "this.ringsUniform = uniform(1)"
+      },
+      {
+        "line": 133,
+        "text": "this.ringGapUniform = uniform(8)"
+      },
+      {
+        "line": 134,
+        "text": "this.spacingUniform = uniform(18)"
+      },
+      {
+        "line": 135,
+        "text": "this.lineColorUniform = uniform(new THREE.Color(\"#111111\"))"
+      },
+      {
+        "line": 136,
+        "text": "this.fillUniform = uniform(0)"
+      },
+      {
+        "line": 137,
+        "text": "this.fillColorUniform = uniform(new THREE.Color(\"#ffffff\"))"
+      },
+      {
+        "line": 138,
+        "text": "this.showImageUniform = uniform(1)"
+      },
+      {
+        "line": 139,
+        "text": "this.scaleUniform = uniform(1)"
+      },
+      {
+        "line": 140,
+        "text": "this.texelUniform = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 141,
+        "text": "this.stepUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/photocopy-pass.ts",
+    "sha256": "18f357bf6541ef98f92b9059f84bf815cfbff94f8eab004efa6c8586e4a20a90",
+    "bytes": 11033,
+    "lines": 314,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { BlurPyramid } from \"./blur-pyramid\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class PhotocopyPass extends PassNode {"
+    ],
+    "functions": [
+      "renderTargetUv",
+      "perceptualLuma",
+      "hash",
+      "valueNoise",
+      "readNumber",
+      "readColor",
+      "extra",
+      "blur"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  clamp,\n  cos,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  step,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { BlurPyramid } from \"./blur-pyramid\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst CREASES = 4\n\nfunction renderTargetUv(): Node {\n  return vec2(uv().x, float(1).sub(uv().y))\n}\n\nfunction perceptualLuma(color: Node): Node {\n  const luma = clamp(\n    dot(vec3(color.r, color.g, color.b), vec3(0.2126, 0.7152, 0.0722)),\n    0,\n    1\n  )\n  return select(\n    luma.lessThanEqual(float(0.0031308)),\n    luma.mul(12.92),\n    pow(luma, float(1 / 2.4)).mul(1.055).sub(0.055)\n  )\n}\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction valueNoise(p: Node): Node {\n  const cell = floor(p)\n  const local = fract(p)\n  const eased = local.mul(local).mul(float(3).sub(local.mu",
+    "controls": [
+      {
+        "line": 21,
+        "text": "uniform,"
+      },
+      {
+        "line": 36,
+        "text": "function renderTargetUv(): Node {"
+      },
+      {
+        "line": 112,
+        "text": "this.thresholdUniform = uniform(0.5)"
+      },
+      {
+        "line": 113,
+        "text": "this.contrastUniform = uniform(0.7)"
+      },
+      {
+        "line": 114,
+        "text": "this.generationsUniform = uniform(2)"
+      },
+      {
+        "line": 115,
+        "text": "this.fillUniform = uniform(0.4)"
+      },
+      {
+        "line": 116,
+        "text": "this.speckleUniform = uniform(0.3)"
+      },
+      {
+        "line": 117,
+        "text": "this.streaksUniform = uniform(0.2)"
+      },
+      {
+        "line": 118,
+        "text": "this.shiftUniform = uniform(1)"
+      },
+      {
+        "line": 119,
+        "text": "this.grainUniform = uniform(0.4)"
+      },
+      {
+        "line": 120,
+        "text": "this.creasesUniform = uniform(0)"
+      },
+      {
+        "line": 121,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 122,
+        "text": "this.tonerUniform = uniform(new THREE.Color(\"#141414\"))"
+      },
+      {
+        "line": 123,
+        "text": "this.paperUniform = uniform(new THREE.Color(\"#efece4\"))"
+      },
+      {
+        "line": 124,
+        "text": "this.transparentUniform = uniform(0)"
+      },
+      {
+        "line": 125,
+        "text": "this.amountUniform = uniform(1)"
+      },
+      {
+        "line": 126,
+        "text": "this.documentSizeUniform = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 127,
+        "text": "this.outputPerDocumentUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/photographic-cells-pass.ts",
+    "sha256": "f64a19ae6f8e4ddcd73db4c35f7e76921006928fc81923c40fc679d1a4303e90",
+    "bytes": 15163,
+    "lines": 440,
+    "imports": [
+      "import * as THREE from \"three/webgpu\"",
+      "import {",
+      "import { CELL_PAINT_SIZE, decodeCellPaintMask } from \"./cell-paint-mask\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class PhotographicCellsPass extends PassNode {"
+    ],
+    "functions": [
+      "number",
+      "hash",
+      "sampleTone",
+      "rowGeometry"
+    ],
+    "references": [],
+    "headers": "import * as THREE from \"three/webgpu\"\nimport {\n  abs,\n  clamp,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  int,\n  length,\n  Loop,\n  max,\n  min,\n  mix,\n  select,\n  sin,\n  smoothstep,\n  step,\n  texture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport { CELL_PAINT_SIZE, decodeCellPaintMask } from \"./cell-paint-mask\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\nfunction number(\n  value: unknown,\n  fallback: number,\n  low: number,\n  high: number\n): number {\n  return typeof value === \"number\" && Number.isFinite(value)\n    ? Math.max(low, Math.min(high, value))\n    : fallback\n}\n\nexport class PhotographicCellsPass extends PassNode {\n  private readonly painted = uniform(0)\n  private readonly paintGuide = uniform(0)\n  private readonly paintAspect = uniform(new THREE.Vector2(1, 1))\n  private readonly paintTexture = new THREE.DataTexture(\n    new Uint8Array(CELL_PAINT_SIZE ** 2),\n    CELL_PAINT_SIZE,\n    CELL_PAINT_SIZE,\n    THREE.RedFormat\n  )\n  private readonly paintSource = texture(this.paintTexture)\n  private paintValue = \"\"\n  private readonly regions = uniform(0)\n  private rea",
+    "controls": [
+      {
+        "line": 23,
+        "text": "uniform,"
+      },
+      {
+        "line": 46,
+        "text": "private readonly painted = uniform(0)"
+      },
+      {
+        "line": 47,
+        "text": "private readonly paintGuide = uniform(0)"
+      },
+      {
+        "line": 48,
+        "text": "private readonly paintAspect = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 57,
+        "text": "private readonly regions = uniform(0)"
+      },
+      {
+        "line": 58,
+        "text": "private readonly regionSize = uniform(0.35)"
+      },
+      {
+        "line": 59,
+        "text": "private readonly edgeScatter = uniform(0)"
+      },
+      {
+        "line": 60,
+        "text": "private readonly outlineMode = uniform(2)"
+      },
+      {
+        "line": 61,
+        "text": "private readonly size = uniform(0.1)"
+      },
+      {
+        "line": 62,
+        "text": "private readonly cellAspect = uniform(1)"
+      },
+      {
+        "line": 63,
+        "text": "private readonly irregularity = uniform(0.35)"
+      },
+      {
+        "line": 64,
+        "text": "private readonly seed = uniform(1)"
+      },
+      {
+        "line": 65,
+        "text": "private readonly selection = uniform(0)"
+      },
+      {
+        "line": 66,
+        "text": "private readonly threshold = uniform(0.35)"
+      },
+      {
+        "line": 67,
+        "text": "private readonly invert = uniform(0)"
+      },
+      {
+        "line": 68,
+        "text": "private readonly gap = uniform(0.08)"
+      },
+      {
+        "line": 69,
+        "text": "private readonly softness = uniform(0)"
+      },
+      {
+        "line": 70,
+        "text": "private readonly outline = uniform(0)"
+      },
+      {
+        "line": 71,
+        "text": "private readonly outlineColor = uniform(new THREE.Color(\"#e8e5dc\"))"
+      },
+      {
+        "line": 72,
+        "text": "private readonly cutout = uniform(1)"
+      },
+      {
+        "line": 73,
+        "text": "private readonly aspect = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 74,
+        "text": "private readonly resolution = uniform(new THREE.Vector2(1, 1))"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/relief-pass.ts",
+    "sha256": "45a9e943ceea8d06fbb4d0cef389e0ec37e9cdd91bd0c735e4c43b90430aacc2",
+    "bytes": 11637,
+    "lines": 343,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class ReliefPass extends PassNode {"
+    ],
+    "functions": [
+      "hash",
+      "valueNoise",
+      "perceptualLuma",
+      "readNumber"
+    ],
+    "references": [],
+    "headers": "import {\n  atan,\n  clamp,\n  cos,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nconst HEIGHT_LUMINANCE = 0\nconst HEIGHT_DEPTH = 1\nconst HEIGHT_ALPHA = 2\nconst ENGRAVE_NONE = 0\nconst ENGRAVE_PARALLEL = 1\nconst ENGRAVE_RADIAL = 2\nconst HEIGHT_MODES: Record<string, number> = {\n  alpha: HEIGHT_ALPHA,\n  depth: HEIGHT_DEPTH,\n  luminance: HEIGHT_LUMINANCE,\n}\nconst ENGRAVE_MODES: Record<string, number> = {\n  none: ENGRAVE_NONE,\n  parallel: ENGRAVE_PARALLEL,\n  radial: ENGRAVE_RADIAL,\n}\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction valueNoise(p: Node): Node {\n  const cell = floor(p)\n  const local = fract(p)\n  const eased = local.mul(local).mul(float(3).sub(local.mul(2)))\n  const a = hash(cell)\n  const b = ha",
+    "controls": [
+      {
+        "line": 20,
+        "text": "uniform,"
+      },
+      {
+        "line": 118,
+        "text": "this.heightModeUniform = uniform(HEIGHT_LUMINANCE)"
+      },
+      {
+        "line": 119,
+        "text": "this.debossUniform = uniform(0)"
+      },
+      {
+        "line": 120,
+        "text": "this.depthUniform = uniform(1)"
+      },
+      {
+        "line": 121,
+        "text": "this.bevelUniform = uniform(3)"
+      },
+      {
+        "line": 122,
+        "text": "this.lightAngleUniform = uniform(135)"
+      },
+      {
+        "line": 123,
+        "text": "this.elevationUniform = uniform(40)"
+      },
+      {
+        "line": 124,
+        "text": "this.ambientUniform = uniform(0.35)"
+      },
+      {
+        "line": 125,
+        "text": "this.sourceSurfaceUniform = uniform(0)"
+      },
+      {
+        "line": 126,
+        "text": "this.colorUniform = uniform(new THREE.Color(\"#9c9ea1\"))"
+      },
+      {
+        "line": 127,
+        "text": "this.specularUniform = uniform(0.5)"
+      },
+      {
+        "line": 128,
+        "text": "this.shininessUniform = uniform(24)"
+      },
+      {
+        "line": 129,
+        "text": "this.engraveUniform = uniform(ENGRAVE_NONE)"
+      },
+      {
+        "line": 130,
+        "text": "this.engraveDepthUniform = uniform(0)"
+      },
+      {
+        "line": 131,
+        "text": "this.lineSpacingUniform = uniform(5)"
+      },
+      {
+        "line": 132,
+        "text": "this.engraveAngleUniform = uniform(0)"
+      },
+      {
+        "line": 133,
+        "text": "this.grainUniform = uniform(0)"
+      },
+      {
+        "line": 134,
+        "text": "this.grainSizeUniform = uniform(1.5)"
+      },
+      {
+        "line": 135,
+        "text": "this.amountUniform = uniform(1)"
+      },
+      {
+        "line": 136,
+        "text": "this.logicalWidthUniform = uniform(1)"
+      },
+      {
+        "line": 137,
+        "text": "this.logicalHeightUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/shape-pass.ts",
+    "sha256": "43d5ac57641a4f7cfd19e888a5a63141eed105115b19959c1a53a71d05b6868c",
+    "bytes": 14703,
+    "lines": 423,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import { parseSvgPalette, serializeSvgPalette } from \"./svg-palette\"",
+      "import { buildSvgShapeField, type SvgShapeField } from \"./svg-shape-field\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport const SHAPE_KINDS = [",
+      "export type ShapeKind = (typeof SHAPE_KINDS)[number]",
+      "\nexport class ShapePass extends PassNode {"
+    ],
+    "functions": [
+      "number",
+      "atan2",
+      "angle",
+      "polygonRadius"
+    ],
+    "references": [],
+    "headers": "import {\n  abs,\n  atan,\n  clamp,\n  cos,\n  float,\n  Fn,\n  If,\n  length,\n  max,\n  min,\n  mod,\n  PI,\n  pow,\n  select,\n  sin,\n  smoothstep,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport { parseSvgPalette, serializeSvgPalette } from \"./svg-palette\"\nimport { buildSvgShapeField, type SvgShapeField } from \"./svg-shape-field\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nexport const SHAPE_KINDS = [\n  \"ellipse\",\n  \"rectangle\",\n  \"triangle\",\n  \"polygon\",\n  \"star\",\n  \"ring\",\n  \"blades\",\n  \"svg\",\n] as const\nexport type ShapeKind = (typeof SHAPE_KINDS)[number]\n\nfunction number(value: unknown, fallback: number, low: number, high: number) {\n  return typeof value === \"number\" && Number.isFinite(value)\n    ? Math.min(high, Math.max(low, value))\n    : fallback\n}\n\nexport class ShapePass extends PassNode {\n  private readonly shape = uniform(0)\n  private readonly center = uniform(new THREE.Vector2(0, 0))\n  private readonly size = uniform(new THREE.Vector2(0.6, 0.6))\n  private readonly rotation = uniform(0)\n  private readonly color",
+    "controls": [
+      {
+        "line": 20,
+        "text": "uniform,"
+      },
+      {
+        "line": 53,
+        "text": "private readonly shape = uniform(0)"
+      },
+      {
+        "line": 54,
+        "text": "private readonly center = uniform(new THREE.Vector2(0, 0))"
+      },
+      {
+        "line": 55,
+        "text": "private readonly size = uniform(new THREE.Vector2(0.6, 0.6))"
+      },
+      {
+        "line": 56,
+        "text": "private readonly rotation = uniform(0)"
+      },
+      {
+        "line": 57,
+        "text": "private readonly color = uniform(new THREE.Color(\"#ff4a2a\"))"
+      },
+      {
+        "line": 58,
+        "text": "private readonly softness = uniform(0)"
+      },
+      {
+        "line": 59,
+        "text": "private readonly outline = uniform(0)"
+      },
+      {
+        "line": 60,
+        "text": "private readonly cornerRadius = uniform(0.1)"
+      },
+      {
+        "line": 61,
+        "text": "private readonly sides = uniform(6)"
+      },
+      {
+        "line": 62,
+        "text": "private readonly points = uniform(5)"
+      },
+      {
+        "line": 63,
+        "text": "private readonly innerRadius = uniform(0.45)"
+      },
+      {
+        "line": 64,
+        "text": "private readonly thickness = uniform(0.3)"
+      },
+      {
+        "line": 65,
+        "text": "private readonly blades = uniform(4)"
+      },
+      {
+        "line": 66,
+        "text": "private readonly twist = uniform(0.6)"
+      },
+      {
+        "line": 67,
+        "text": "private readonly bladeWidth = uniform(0.7)"
+      },
+      {
+        "line": 68,
+        "text": "private readonly hub = uniform(0.12)"
+      },
+      {
+        "line": 69,
+        "text": "private readonly aspect = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 70,
+        "text": "private readonly pixel = uniform(1 / 1080)"
+      },
+      {
+        "line": 71,
+        "text": "private readonly svgActive = uniform(0)"
+      },
+      {
+        "line": 72,
+        "text": "private readonly svgOriginal = uniform(1)"
+      },
+      {
+        "line": 73,
+        "text": "private readonly svgTextureSize = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 74,
+        "text": "private readonly svgContentOffset = uniform(new THREE.Vector2(0, 0))"
+      },
+      {
+        "line": 75,
+        "text": "private readonly svgContentScale = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 76,
+        "text": "private readonly svgContentTexels = uniform(new THREE.Vector2(1, 1))"
+      },
+      {
+        "line": 329,
+        "text": "If(kind.equal(float(1)), () => {"
+      },
+      {
+        "line": 338,
+        "text": "If(kind.equal(float(2)), () => {"
+      },
+      {
+        "line": 341,
+        "text": "If(kind.equal(float(3)), () => {"
+      },
+      {
+        "line": 344,
+        "text": "If(kind.equal(float(4)), () => {"
+      },
+      {
+        "line": 353,
+        "text": "If(kind.equal(float(5)), () => {"
+      },
+      {
+        "line": 359,
+        "text": "If(kind.equal(float(6)), () => {"
+      },
+      {
+        "line": 371,
+        "text": "If(kind.equal(float(7)), () => {"
+      },
+      {
+        "line": 373,
+        "text": "If(this.svgActive.greaterThan(float(0.5)), () => {"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-d7e16829f442",
+    "path": "packages/shader-lab-react/src/renderer/signal-rot-pass.ts",
+    "sha256": "3f2e9bbe473bf162cdcc2711870c27e17b2e7e3e62a0ff67b6c98cc7b77c5424",
+    "bytes": 11137,
+    "lines": 328,
+    "imports": [
+      "import {",
+      "import * as THREE from \"three/webgpu\"",
+      "import { PassNode } from \"./pass-node\"",
+      "import type { LayerParameterValues } from \"../types/editor\""
+    ],
+    "exports": [
+      "\nexport class SignalRotPass extends PassNode {"
+    ],
+    "functions": [
+      "hash",
+      "noise1",
+      "fbm1",
+      "readNumber",
+      "toUv"
+    ],
+    "references": [],
+    "headers": "import {\n  clamp,\n  dot,\n  float,\n  floor,\n  Fn,\n  fract,\n  If,\n  max,\n  min,\n  mix,\n  pow,\n  select,\n  step,\n  texture as tslTexture,\n  type TSLNode,\n  uniform,\n  uv,\n  vec2,\n  vec3,\n  vec4,\n} from \"three/tsl\"\nimport * as THREE from \"three/webgpu\"\nimport { PassNode } from \"./pass-node\"\nimport type { LayerParameterValues } from \"../types/editor\"\n\ntype Node = TSLNode\n\nfunction hash(p: Node): Node {\n  const p3 = fract(vec3(p.x, p.y, p.x).mul(0.1031))\n  const shifted = p3.add(dot(p3, vec3(p3.y, p3.z, p3.x).add(33.33)))\n  return fract(shifted.x.add(shifted.y).mul(shifted.z))\n}\n\nfunction noise1(x: Node, lane: number): Node {\n  const cell = floor(x)\n  const local = fract(x)\n  const eased = local.mul(local).mul(float(3).sub(local.mul(2)))\n  return mix(hash(vec2(cell, lane)), hash(vec2(cell.add(1), lane)), eased)\n}\n\nfunction fbm1(x: Node, lane: number): Node {\n  return noise1(x, lane)\n    .mul(0.6)\n    .add(noise1(x.mul(2.3).add(17.1), lane + 1).mul(0.3))\n    .add(noise1(x.mul(5.1).add(3.7), lane + 2).mul(0.1))\n}\n\nfunction readNumber(\n  value: unknown,\n  fallback: number,\n  minimum: number,\n  maximum: number\n): number {\n  return typeof value === \"number\" && Number.isFinite(value)\n    ? Mat",
+    "controls": [
+      {
+        "line": 17,
+        "text": "uniform,"
+      },
+      {
+        "line": 84,
+        "text": "this.verticalUniform = uniform(1)"
+      },
+      {
+        "line": 85,
+        "text": "this.dragUniform = uniform(0)"
+      },
+      {
+        "line": 86,
+        "text": "this.dragLengthUniform = uniform(0.3)"
+      },
+      {
+        "line": 87,
+        "text": "this.stretchUniform = uniform(0)"
+      },
+      {
+        "line": 88,
+        "text": "this.wobbleUniform = uniform(0)"
+      },
+      {
+        "line": 89,
+        "text": "this.wobbleScaleUniform = uniform(0.5)"
+      },
+      {
+        "line": 90,
+        "text": "this.tearUniform = uniform(0)"
+      },
+      {
+        "line": 91,
+        "text": "this.bandSizeUniform = uniform(0.12)"
+      },
+      {
+        "line": 92,
+        "text": "this.dropoutUniform = uniform(0)"
+      },
+      {
+        "line": 93,
+        "text": "this.dropoutColorUniform = uniform(new THREE.Color(\"#ffffff\"))"
+      },
+      {
+        "line": 94,
+        "text": "this.chromaUniform = uniform(0)"
+      },
+      {
+        "line": 95,
+        "text": "this.crushUniform = uniform(0)"
+      },
+      {
+        "line": 96,
+        "text": "this.lineNoiseUniform = uniform(0)"
+      },
+      {
+        "line": 97,
+        "text": "this.seedUniform = uniform(0)"
+      },
+      {
+        "line": 98,
+        "text": "this.timeUniform = uniform(0)"
+      },
+      {
+        "line": 99,
+        "text": "this.logicalWidthUniform = uniform(1)"
+      },
+      {
+        "line": 100,
+        "text": "this.logicalHeightUniform = uniform(1)"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/character/motion.js",
+    "sha256": "0289557353397c4424b816015b1c4053849b766aac8123f666fb0d8449be6e16",
+    "bytes": 6002,
+    "lines": 78,
+    "imports": [
+      "import { clamp, lerp, smooth, solveIK, sampleTrack, distance } from './math.js';",
+      "import { restPose } from './rig.js';"
+    ],
+    "exports": [
+      "export function sampleMotion(rig, nameOrSpec, time, overrides = {}) {"
+    ],
+    "functions": [
+      "resolve",
+      "chain",
+      "place",
+      "sampleMotion",
+      "legs",
+      "wiggle"
+    ],
+    "references": [],
+    "headers": "import { clamp, lerp, smooth, solveIK, sampleTrack, distance } from './math.js';\nimport { restPose } from './rig.js';\n\nfunction resolve(rig, spec) {\n  const s = typeof spec === 'string' ? rig.motions?.[spec] : spec;\n  if (!s) throw new Error(`Motion is not configured for ${rig.name || 'this rig'}: ${spec}`);\n  return s;\n}\nfunction chain(rig, leg) {\n  for (const id of [leg.root, leg.knee, leg.foot]) if (!rig.joints[id]) throw new Error(`Motion references unknown joint: ${id}`);\n  return { ...leg, upper: leg.upper ?? distance(rig.joints[leg.root], rig.joints[leg.knee]), lower: leg.lower ?? distance(rig.joints[leg.knee], rig.joints[leg.foot]), bend: leg.bend ?? 1 };\n}\nfunction place(pose, c, target) {\n  const s = solveIK(pose.joints[c.root], target, c.upper, c.lower, c.bend);\n  pose.joints[c.knee] = s.knee; pose.joints[c.foot] = s.foot;\n  if (!s.reachable) pose.meta.unreachable.push(c.foot);\n  return s;\n}\nexport function sampleMotion(rig, nameOrSpec, time, overrides = {}) {\n  if (!Number.isFinite(time)) throw new TypeError('Motion time must be finite');\n  const spec = { ...resolve(rig, nameOrSpec), ...overrides }, pose = restPose(rig);\n  pose.meta = { type: spec.type, worldX: 0, conta",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/character/rig.js",
+    "sha256": "a6b73509beccd6d8bba2873bbf79daa74bf00d7e571811cfc232f02b609b52dd",
+    "bytes": 12006,
+    "lines": 156,
+    "imports": [
+      "import { point, distance, clamp, lerp, smooth } from './math.js';"
+    ],
+    "exports": [
+      "export function validateRig(d) {",
+      "export function restPose(d) { return { joints: structuredClone(d.joints), transform: { x: 0, y: 0, rotation: 0, scaleX: 1, scaleY: 1 }, meta: {} }; }",
+      "export function skinVertex(v, mesh, joints, index = 0) {",
+      "export class CutoutRig {",
+      "export async function loadRig(input, { baseURL } = {}) {"
+    ],
+    "functions": [
+      "number",
+      "validateRig",
+      "restPose",
+      "makeCanvas",
+      "mapping",
+      "u",
+      "skinVertex",
+      "triangle",
+      "A",
+      "C",
+      "loadRig"
+    ],
+    "references": [],
+    "headers": "import { point, distance, clamp, lerp, smooth } from './math.js';\n\nfunction number(n, name, positive = false) {\n  if (!Number.isFinite(n) || positive && n <= 0) throw new TypeError(`${name} must be ${positive ? 'positive and ' : ''}finite`);\n}\nexport function validateRig(d) {\n  if (!d || d.version !== 1) throw new TypeError('Rig version must be 1');\n  if (!d.canvas || !Number.isInteger(d.canvas.width) || !Number.isInteger(d.canvas.height) || d.canvas.width < 1 || d.canvas.height < 1) throw new TypeError('Rig canvas requires positive integer width/height');\n  point(d.canvas.origin, 'canvas.origin');\n  if (!d.assets || !d.joints || !Array.isArray(d.parts) || d.parts.length === 0) throw new TypeError('Rig requires assets, joints and parts');\n  for (const [id, p] of Object.entries(d.joints)) point(p, `joint ${id}`);\n  const joint = id => { if (!Object.hasOwn(d.joints, id)) throw new Error(`Unknown joint: ${id}`); };\n  for (const bone of d.bones || []) {\n    if (!Array.isArray(bone) || bone.length !== 2) throw new Error('Debug bones must name two joints');\n    bone.forEach(joint);\n  }\n  const names = new Set();\n  for (const p of d.parts) {\n    if (!p.id || names.has(p.id)) throw new Err",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/dialogue/captions.js",
+    "sha256": "1e7be7e7994332f973654aaaf335de1d7cec1b2fc58fbd1c32e6ff917d55c619",
+    "bytes": 4185,
+    "lines": 67,
+    "imports": [
+      "import {clamp, smooth, wordIndex} from './data.js';"
+    ],
+    "exports": [
+      "export function drawCaption(ctx, turn, t, {size = 40, y = 676, colour = '#ffd166', max = 1040, box = 'rgba(6,18,24,.78)', ink = '#132026'} = {}) {",
+      "export function drawCueStrip(ctx, id, {x = 1240, y = 700, size = 24, label = 'mouth cue', speaking = true} = {}) {",
+      "export function label(ctx, text, x, y, {size = 14, colour = '#f1d9b0', align = 'left', weight = 700, spacing = 3} = {}) {",
+      "export {FONT, clamp};"
+    ],
+    "functions": [
+      "drawCaption",
+      "drawCueStrip",
+      "label"
+    ],
+    "references": [],
+    "headers": "// Word-highlighted captions and a mouth-cue strip, drawn on a 2D canvas in 1280 x 720 design units\n// (the caller scales the context). Both read the same manifest as the mouths, so they cannot drift.\nimport {clamp, smooth, wordIndex} from './data.js';\n\nconst FONT = 'Arial, Helvetica, sans-serif';\n/**\n * Draw the caption of `turn` at time t. Spoken words are white, the current word sits on a coloured\n * pill, coming words are dim. opts: {size, y (bottom), colour, max (line width), box}.\n */\nexport function drawCaption(ctx, turn, t, {size = 40, y = 676, colour = '#ffd166', max = 1040, box = 'rgba(6,18,24,.78)', ink = '#132026'} = {}) {\n  if (!turn) return null;\n  const a = smooth((t - turn.start + .08) / .14) * (1 - smooth((t - turn.end - .18) / .18));\n  if (a <= 0) return null;\n  const words = turn.words || turn.text.split(' ').map(text => ({text, start: 0, end: 0}));\n  const current = wordIndex(turn, t), live = t < turn.end + .02 ? current : words.length - 1;\n  ctx.save(); ctx.globalAlpha = a; ctx.font = `700 ${size}px ${FONT}`; ctx.textBaseline = 'middle';\n  const space = ctx.measureText(' ').width, pad = size * .22;\n  // Lay the words out in lines.\n  const lines = [[]]; let widt",
+    "controls": [
+      {
+        "line": 10,
+        "text": "export function drawCaption(ctx, turn, t, {size = 40, y = 676, colour = '#ffd166', max = 1040, box = 'rgba(6,18,24,.78)', ink = '#132026'} = {}) {"
+      },
+      {
+        "line": 49,
+        "text": "export function drawCueStrip(ctx, id, {x = 1240, y = 700, size = 24, label = 'mouth cue', speaking = true} = {}) {"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/dialogue/lipsync.js",
+    "sha256": "aff1613a1af5807e8f6ee1a18a7c2da7e23fd27fd4b6f600e5b4d50c5a6fa541",
+    "bytes": 15165,
+    "lines": 181,
+    "imports": [
+      "import * as T from 'three';",
+      "import {createStage} from '../plush/stage.js';",
+      "import {createPlushBear, VISEMES, animator} from '../plush/bear.js';",
+      "import {loadPhotoSet} from '../plush/textures.js';",
+      "import {robot, poseActor, PIP_MOUTHS, drawPipFace} from './actors.js';",
+      "import {clamp, smooth, lerp, env, spring, mouthAt, turnFor, activeTurn, byGesture, wordTime, wordIndex} from './data.js';",
+      "import {drawCaption, drawCueStrip, label} from './captions.js';"
+    ],
+    "exports": [
+      "\nexport async function create(spec, data, {width = 1280, height = 720, mode = 'film'} = {}) {"
+    ],
+    "functions": [
+      "create",
+      "w",
+      "bearPerformance",
+      "pipState",
+      "bearCam",
+      "buildBoard",
+      "frame"
+    ],
+    "references": [],
+    "headers": "// \"Say it. Mean it.\": one generated voice track drives a plush bear's puppet mouth in close-up, then the same\n// cues drive Pip's screen face in a split screen. Captions highlight each word as it is spoken and a\n// strip shows the current mouth cue. Every value is a function of the absolute time t.\nimport * as T from 'three';\nimport {createStage} from '../plush/stage.js';\nimport {createPlushBear, VISEMES, animator} from '../plush/bear.js';\nimport {loadPhotoSet} from '../plush/textures.js';\nimport {robot, poseActor, PIP_MOUTHS, drawPipFace} from './actors.js';\nimport {clamp, smooth, lerp, env, spring, mouthAt, turnFor, activeTurn, byGesture, wordTime, wordIndex} from './data.js';\nimport {drawCaption, drawCueStrip, label} from './captions.js';\n\nexport async function create(spec, data, {width = 1280, height = 720, mode = 'film'} = {}) {\n  const W = width, H = height, S = W / 1280;\n  const photo = await loadPhotoSet();\n  const stage = createStage({width: W, height: H, set: 'bedroom'});\n  const bear = createPlushBear({features: 'all', photo, viewHeight: H});\n  stage.scene.add(bear.root); stage.addContact(bear.shared);\n  const pip = robot(stage.scene); pip.root.position.set(2.35, 0, .15",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/graphic/fields.js",
+    "sha256": "19e9427769da422922ba4fba7086edaf32974d9c72a562501d8f8166a70f491a",
+    "bytes": 3731,
+    "lines": 48,
+    "imports": [
+      "import {W,H,C,TAU,clamp,mix,smooth,phase,hash,clock,output,disc,line,text,furniture} from './common.js';"
+    ],
+    "exports": [
+      "export function attractor(t){return{x:640+302*Math.sin(t*.91),y:360+138*Math.sin(t*1.43+.3)}}",
+      "export function fieldPoint(x,y,t,{strength=1,radius=250}={}){",
+      "export function networkPoints(t){",
+      "export function networkEdges(points,threshold){",
+      "export function create(mode,options={}){"
+    ],
+    "functions": [
+      "attractor",
+      "fieldPoint",
+      "networkPoints",
+      "networkEdges",
+      "create",
+      "x",
+      "u"
+    ],
+    "references": [],
+    "headers": "import {W,H,C,TAU,clamp,mix,smooth,phase,hash,clock,output,disc,line,text,furniture} from './common.js';\nexport function attractor(t){return{x:640+302*Math.sin(t*.91),y:360+138*Math.sin(t*1.43+.3)}}\nexport function fieldPoint(x,y,t,{strength=1,radius=250}={}){\n const a=attractor(t),dx=a.x-x,dy=a.y-y,d=Math.hypot(dx,dy),envelope=phase(t,0,.7)*(1-phase(t,3.3,4.6));\n const weight=Math.exp(-d*d/(radius*radius)),twist=Math.sin(t*1.5)*.38;\n return{x:x+envelope*strength*weight*(dx*.64-dy*twist),y:y+envelope*strength*weight*(dy*.64+dx*twist),weight,envelope};\n}\nexport function networkPoints(t){\n return Array.from({length:64},(_,i)=>{const a=hash(i+8)*TAU,r=100+hash(i+300)*265;\n return{x:640+Math.cos(a+t*(.11+hash(i+700)*.12))*r*1.4+28*Math.sin(t*1.7+i),y:365+Math.sin(a+t*(.13+hash(i+800)*.15))*r*.72+20*Math.cos(t*1.2+i),r:2.1+hash(i+900)*2.5}});\n}\nexport function networkEdges(points,threshold){\n const out=[];for(let i=0;i<points.length;i++)for(let j=i+1;j<points.length;j++){const d=Math.hypot(points[i].x-points[j].x,points[i].y-points[j].y);if(d<threshold)out.push({a:i,b:j,d,alpha:1-d/threshold})}return out;\n}\nexport function create(mode,options={}){\n const out=output(options),g=out.g;let ",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/graphic/spatial.js",
+    "sha256": "891cd3bc6752776b2969f828626562642c5f737c61ddc67a32be32d9b934a4af",
+    "bytes": 4534,
+    "lines": 53,
+    "imports": [
+      "import * as THREE from 'three';",
+      "import {W,H,C,TAU,clock,font,word,wordPath,surface,output,furniture} from './common.js';"
+    ],
+    "exports": [
+      "export async function create(options={}){"
+    ],
+    "functions": [
+      "create",
+      "texture",
+      "plane"
+    ],
+    "references": [],
+    "headers": "import * as THREE from 'three';\nimport {W,H,C,TAU,clock,font,word,wordPath,surface,output,furniture} from './common.js';\nexport async function create(options={}){\n const data=await font(),out=output(options),renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,alpha:false});\n renderer.setPixelRatio(1);renderer.setSize(out.canvas.width,out.canvas.height);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;\n window.__fxRenderers=window.__fxRenderers||[];window.__fxRenderers.push(renderer);\n const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(48,W/H,.05,120),groups={},meshes=[];\n scene.add(new THREE.HemisphereLight('#ffffff','#555047',2.2));const key=new THREE.DirectionalLight('#ffffff',2);key.position.set(4,4,8);scene.add(key);\n function texture(message,color,{outline=false}={}){\n  const s=surface(2048,512),p={width:1900,height:450,x:1024,y:440};\n  if(outline){s.g.lineWidth=7;s.g.strokeStyle=color;s.g.stroke(wordPath(data,message,p));}\n  else word(s.g,data,message,p,color);\n  const t=new THREE.CanvasTexture(s.canvas);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=renderer.capabilities.getMaxAnisotropy();return t;",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/graphic/tiles.js",
+    "sha256": "c095246e45e34e714a7359a3e433d286df16803f506ac3ef8849ba96fc8cb3c6",
+    "bytes": 1807,
+    "lines": 20,
+    "imports": [
+      "import {C,TAU,hash,phase,clock,output,rounded,furniture} from './common.js';"
+    ],
+    "exports": [
+      "export function create(options={}){"
+    ],
+    "functions": [
+      "create",
+      "col",
+      "dx"
+    ],
+    "references": [],
+    "headers": "import {C,TAU,hash,phase,clock,output,rounded,furniture} from './common.js';\nexport function create(options={}){\n const out=output(options),g=out.g;let proof={};\n return{canvas:out.canvas,proof:()=>proof,frame(time,o={}){\n  const t=clock(time)%9.6,mode=o.mode??(['fill','shift','triangle'][Math.floor(t/3.2)]),local=t%3.2;out.begin(C.ink);const size=67,cols=18,rows=8;\n  if(mode==='shift')for(let r=0;r<rows;r++){const y=92+r*size,u=phase(local,r*.07,.65+r*.07),v=phase(local,1.55+r*.07,2.5+r*.07),dx=(r%2?1:-1)*size*2.6*(u-v);g.save();g.beginPath();g.rect(38,y,cols*size,size);g.clip();for(let c=-4;c<cols+4;c++){const col=((c%cols)+cols)%cols,color=[C.paper,C.acid,C.orange][Math.floor(hash(r*cols+col+300)*3)];rounded(g,38+c*size+dx+3,y+3,size-6,size-6,4,color)}g.restore()}\n  if(mode!=='shift')for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){\n   const i=r*cols+c,x=38+c*size,y=92+r*size,delay=(c+r)*.032,u=phase(local,delay,delay+.7),v=phase(local,1.7+delay,2.5+delay),pulse=u-v;\n   const color=[C.paper,C.acid,C.orange][Math.floor(hash(i+300)*3)];\n   g.save();g.beginPath();g.rect(x,y,size,size);g.clip();\n   if(mode==='fill'){const s=.13+.87*pulse;rounded(g,x+3,y+3,(size-6)*s,size-6,7,pulse>.2?",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/graphic/type.js",
+    "sha256": "03ae232bc2f030dd5ad1a80142492c48575ef89e551b60396d2afe596ec7c53e",
+    "bytes": 8233,
+    "lines": 90,
+    "imports": [
+      "import {W,H,C,TAU,clamp,mix,phase,smooth,clock,surface,output,font,wordPath,word,disc,line,text,rounded,furniture} from './common.js';"
+    ],
+    "exports": [
+      "export async function create(mode,options={}){"
+    ],
+    "functions": [
+      "create",
+      "mask",
+      "clipped",
+      "x",
+      "face",
+      "offset"
+    ],
+    "references": [],
+    "headers": "import {W,H,C,TAU,clamp,mix,phase,smooth,clock,surface,output,font,wordPath,word,disc,line,text,rounded,furniture} from './common.js';\nexport async function create(mode,options={}){\n const data=await font(),out=output(options),g=out.g,layer=surface(),lg=layer.g,ink=surface(),ig=ink.g;let proof={};\n const cache=new Map();\n function mask(message){if(cache.has(message))return cache.get(message);const m=surface();m.g.fillStyle='#fff';m.g.fill(wordPath(data,message,{height:290,width:1110,y:460}));cache.set(message,m.canvas);return m.canvas}\n function clipped(message,draw){\n  lg.setTransform(1,0,0,1,0,0);lg.globalCompositeOperation='source-over';lg.clearRect(0,0,W,H);draw(lg);\n  lg.globalCompositeOperation='destination-in';lg.drawImage(mask(message),0,0);lg.globalCompositeOperation='source-over';g.drawImage(layer.canvas,0,0);\n }\n return{canvas:out.canvas,proof:()=>proof,frame(time,o={}){\n  const t=clock(time),q=t%9.6,strength=o.strength??1,message=o.text??(mode==='fill'?'流動':mode==='shadow'?'FORM':'MOVE');\n  if(mode==='fill'){\n   const style=o.mode??(q<3.2?'stripe':q<6.4?'liquid':'split');out.begin(style==='liquid'?C.ink:C.paper);\n   const p=wordPath(data,message,{height:290,width:1110,y",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/mechanical/geometry.js",
+    "sha256": "7139bb36faa7a6598e51fe72a314ab036c9435bbe0528bf1353de44b5e7c7d3b",
+    "bytes": 3162,
+    "lines": 35,
+    "imports": [
+      "import {THREE,GEO} from './vendor.js';",
+      "import {sectionPolygons} from './model.js';"
+    ],
+    "exports": [
+      "export function closedLathe(profile,segments=96,phi=-Math.PI/2,span=Math.PI){",
+      "export function capGeometry(profile,z){",
+      "export function heatGlow(material,T=800){",
+      "export function sectionMaterial(){",
+      "export function linkBetween(mesh,a,b){const aa=new THREE.Vector3(...a),bb=new THREE.Vector3(...b);mesh.position.copy(aa).add(bb).multiplyScalar(.5);mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),bb.clone().sub(aa).normalize());mesh.scale.y=aa.distanceTo(bb);}"
+    ],
+    "functions": [
+      "closedLathe",
+      "capGeometry",
+      "heatGlow",
+      "sectionMaterial",
+      "linkBetween"
+    ],
+    "references": [],
+    "headers": "import {THREE,GEO} from './vendor.js';\nimport {sectionPolygons} from './model.js';\n// Closed angular halves have actual planar end faces. They can leave radially without\n// pulling an intact ring through a rotor, as an arbitrary explode vector would do.\nexport function closedLathe(profile,segments=96,phi=-Math.PI/2,span=Math.PI){\n const base=GEO.lathe(profile,segments,{phi0:phi,phiLen:span});\n const poly=profile.map(([r,y])=>new THREE.Vector2(r,y)),tri=THREE.ShapeUtils.triangulateShape(poly,[]),caps=[];\n for(const [angle,reverse] of [[phi,false],[phi+span,true]]){\n  const pos=[];for(const face of tri)for(const k of reverse?[face[2],face[1],face[0]]:face){const[r,y]=profile[k];pos.push(r*Math.sin(angle),y,r*Math.cos(angle));}\n  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(pos.flatMap((v,i)=>i%3===2?[]:[v]),2));g.computeVertexNormals();caps.push(g);\n }\n const geometry=GEO.merge([base,...caps]);geometry.userData.profile=profile.map(p=>[...p]);base.dispose();caps.forEach(g=>g.dispose());return geometry;\n}\nexport function capGeometry(profile,z){\n const pos=[];for(const polygon o",
+    "controls": [
+      {
+        "line": 32,
+        "text": "sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\\nvarying vec3 sectionPoint;').replace('#include <color_fragment>','#include <color_fragment>\\nfloat h=abs(fract((sectionPoint.x+sectionPoint.y)*32.)-.5);diffuseColor.rgb*=mix(.62,1.,smoothstep(.08,.16,h));');"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/mechanical/mechanism.js",
+    "sha256": "e3bfc6b16433918c08ba7865be048ae8b5d4d873bf39fd59fe803c006d6f3f29",
+    "bytes": 7961,
+    "lines": 80,
+    "imports": [
+      "import {THREE,GEO,MAT} from './vendor.js';",
+      "import {closedLathe} from './geometry.js';",
+      "import {DRIVE,mechanismAt,TAU} from './model.js';"
+    ],
+    "exports": [
+      "export function createMechanism(){"
+    ],
+    "functions": [
+      "createMechanism",
+      "mesh",
+      "disc",
+      "hex",
+      "bolts",
+      "pose"
+    ],
+    "references": [],
+    "headers": "import {THREE,GEO,MAT} from './vendor.js';\nimport {closedLathe} from './geometry.js';\nimport {DRIVE,mechanismAt,TAU} from './model.js';\n// A complete, original geared reciprocating demonstrator. Pin centres and the\n// rendered rod use the same dimensions as the analytic slider-crank model.\nexport function createMechanism(){\n const root=new THREE.Group(),named=[];\n const steel=MAT.steel({roughness:.24}),brass=MAT.brass({roughness:.24}),chrome=MAT.chrome({roughness:.15}),dark=MAT.anodised({color:[.085,.105,.12]}),al=MAT.aluminiumMachined({roughness:.27}),red=MAT.paint({color:[.7,.10,.045]}),copper=MAT.copper({roughness:.27});\n function mesh(g,m,parent=root,name){const o=new THREE.Mesh(g,m);parent.add(o);o.castShadow=true;o.receiveShadow=true;if(name){o.name=name;named.push(o)}return o;}\n function disc(r,h,m,x,y,z,parent=root,axis='z'){const o=mesh(GEO.disc(r,h,Math.min(.008,h*.12),64),m,parent);o.position.set(x,y,z);if(axis==='z')o.rotation.x=Math.PI/2;return o;}\n function hex(x,y,z,r=.026,h=.035,parent=root){const o=mesh(new THREE.CylinderGeometry(r,r,h,6),chrome,parent);o.rotation.x=Math.PI/2;o.position.set(x,y,z);const recess=disc(r*.42,h*.16,dark,x,y,z+h*.55,parent);return o;}\n f",
+    "controls": []
+  },
+  {
+    "sourceId": "src-95ecb351795e",
+    "path": "fx/spark-form.js",
+    "sha256": "bfe7ca0ecf9711c0b4ec8e2e23377db45c340505c7bec6b9f360a8fc76a613ef",
+    "bytes": 13038,
+    "lines": 134,
+    "imports": [
+      "import {font as loadFont,create as createSolidType} from './material-studies/type.js?v=engraved-1';"
+    ],
+    "exports": [],
+    "functions": [
+      "txt",
+      "line",
+      "circle",
+      "cross",
+      "rule",
+      "dim",
+      "grid",
+      "frame",
+      "spark",
+      "age",
+      "traces",
+      "blueprint",
+      "portal",
+      "project",
+      "path3",
+      "solid",
+      "end",
+      "draw",
+      "render",
+      "tick"
+    ],
+    "references": [
+      {
+        "line": 129,
+        "text": "for(const d of spec.path.match(/M[^M]+/g)){const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',d);const length=path.getTotalLength(),n=Math.ceil(length/6),points=[];for(let i=0;i<=n;i++){const p=path.getPointAtLength(i/n*length);points.push([p.x+x,p.y])}contours.push(points);all.push(points);total+=points.length}"
+      }
+    ],
+    "headers": "import {font as loadFont,create as createSolidType} from './material-studies/type.js?v=engraved-1';\n/* Drawing, ember tracing, camera travel and engraved type, using the\n * public library's Noto Sans TC outline asset. */\n(() => {\n'use strict';\nconst W=1920,H=1080,D=16.8,TAU=Math.PI*2;\nconst canvas=document.getElementById('film'),g=canvas.getContext('2d',{alpha:false});\nconst work=document.createElement('canvas');work.width=W;work.height=H;\nconst c=work.getContext('2d',{alpha:false});\nconst C={ink:'#111211',bone:'#e9e3d4',ash:'#b8b2a3',orange:'#f36027',red:'#933f25'};\nconst cl=x=>Math.max(0,Math.min(1,x)),sm=x=>{x=cl(x);return x*x*(3-2*x)},out=x=>1-(1-cl(x))**4,lerp=(a,b,p)=>a+(b-a)*p;\nconst hash=n=>{const x=Math.sin(n*127.1+31.17)*43758.5453;return x-Math.floor(x)};\nconst noise=document.createElement('canvas');noise.width=480;noise.height=270;\nconst ng=noise.getContext('2d'),im=ng.createImageData(480,270);\nfor(let i=0;i<480*270;i++){const v=Math.floor(hash(i)*255);im.data[i*4]=im.data[i*4+1]=im.data[i*4+2]=v;im.data[i*4+3]=255}ng.putImageData(im,0,0);\nlet letters=[],all=[],total=0,solidType;\nfunction txt(s,x,y,size=18,color=C.bone,font='mono',align='left'){\n c.fillStyle=color;c.fon",
+    "controls": [
+      {
+        "line": 110,
+        "text": "function draw(t){t=Math.max(0,Math.min(D,t));if(t<5.25)blueprint(t);else if(t<9.6)portal(t);else if(t<14.4)solid(t);else end(t);"
+      },
+      {
+        "line": 115,
+        "text": "async function render(t){"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-0c691dc9031d",
+    "path": "2026/10_October/20261013.frag",
+    "sha256": "e55b5f1cdfa5602e3b675beede2894b062b4fe9c67fea978b43e892ae762c08a",
+    "bytes": 19323,
+    "lines": 611,
+    "imports": [],
+    "exports": [],
+    "functions": [],
+    "references": [],
+    "headers": "// GYROID MANTA RAY\n// TouchDesigner GLSL TOP fragment shader | Seamless 10-second loop\n// Refactor only: preserve palette, controls, animation, framing and output.\n// Set EXTERNAL_CONTROLS to 1 only after binding every CONTROL uniform.\n\n#define EXTERNAL_CONTROLS 0\n#define MAX_STEPS 160\n#define TAIL_SEGMENTS 10\n\nout vec4 fragColor;\nuniform float uTimeSeconds;\n\n#if EXTERNAL_CONTROLS\n    #define CONTROL(name, value) uniform float name\n#else\n    #define CONTROL(name, value) const float name = value\n#endif\n\n// -----------------------------------------------------------------------------\n// Controls (original names and defaults)\n// -----------------------------------------------------------------------------\nCONTROL(uBodyScale,          1.0);\nCONTROL(uGyroidFrequency,    8.0);\nCONTROL(uGyroidThickness,    0.42);\nCONTROL(uPorosity,           0.82);\nCONTROL(uStructuralDensity,  1.0);\nCONTROL(uSurfaceDeformation, 0.025);\nCONTROL(uPatternSpeed,       1.0);\n\nCONTROL(uWingAmplitude,      0.44);\nCONTROL(uWingSpeed,          2.0);\nCONTROL(uWingPhase,          1.5);\nCONTROL(uTailMotion,         0.16);\nCONTROL(uTailSpeed,          2.0);\nCONTROL(uBreathingAmount,    0.025);\nCONTROL(uBreathingSpeed",
+    "controls": [
+      {
+        "line": 4,
+        "text": "// Set EXTERNAL_CONTROLS to 1 only after binding every CONTROL uniform."
+      },
+      {
+        "line": 11,
+        "text": "uniform float uTimeSeconds;"
+      },
+      {
+        "line": 14,
+        "text": "#define CONTROL(name, value) uniform float name"
+      },
+      {
+        "line": 16,
+        "text": "#define CONTROL(name, value) const float name = value"
+      },
+      {
+        "line": 49,
+        "text": "const float TAU = 6.28318530718;"
+      },
+      {
+        "line": 50,
+        "text": "const float LOOP_SECONDS = 10.0;"
+      },
+      {
+        "line": 80,
+        "text": "float c = cos(angle);"
+      },
+      {
+        "line": 81,
+        "text": "float s = sin(angle);"
+      },
+      {
+        "line": 91,
+        "text": "float h = clamp(0.5 + 0.5 * (b - a) / softness, 0.0, 1.0);"
+      },
+      {
+        "line": 96,
+        "text": "float k0 = length(p / radius);"
+      },
+      {
+        "line": 97,
+        "text": "float k1 = length(p / (radius * radius));"
+      },
+      {
+        "line": 104,
+        "text": "float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0);"
+      },
+      {
+        "line": 121,
+        "text": "float s = sign(e0.x * e2.y - e0.y * e2.x);"
+      },
+      {
+        "line": 137,
+        "text": "float seconds = uTimeSeconds;"
+      },
+      {
+        "line": 150,
+        "text": "float w = smoothstep(0.38, 2.85, abs(x));"
+      },
+      {
+        "line": 166,
+        "text": "float ph = phase * harmonic(uTailSpeed) - 3.5 * w - 0.9;"
+      },
+      {
+        "line": 198,
+        "text": "float x = abs(p.x);"
+      },
+      {
+        "line": 199,
+        "text": "float w = clamp(x / 2.85, 0.0, 1.0);"
+      },
+      {
+        "line": 200,
+        "text": "float planar = triangle("
+      },
+      {
+        "line": 206,
+        "text": "float height = mix(0.145, 0.045, w);"
+      },
+      {
+        "line": 212,
+        "text": "float d = 1e3;"
+      },
+      {
+        "line": 214,
+        "text": "float a = float(i) / float(TAIL_SEGMENTS);"
+      },
+      {
+        "line": 215,
+        "text": "float b = float(i + 1) / float(TAIL_SEGMENTS);"
+      },
+      {
+        "line": 226,
+        "text": "float a = capsule("
+      },
+      {
+        "line": 230,
+        "text": "float b = capsule("
+      },
+      {
+        "line": 238,
+        "text": "float f = clamp(uGyroidFrequency, 4.0, 12.0)"
+      },
+      {
+        "line": 240,
+        "text": "float t = phase * harmonic(uPatternSpeed);"
+      },
+      {
+        "line": 249,
+        "text": "float g = dot(sin(q), cos(q.yzx));"
+      },
+      {
+        "line": 250,
+        "text": "float thick = clamp(uGyroidThickness, 0.25, 0.8)"
+      },
+      {
+        "line": 259,
+        "text": "float scale = max(uBodyScale, 0.2)"
+      },
+      {
+        "line": 265,
+        "text": "float bound = max("
+      },
+      {
+        "line": 274,
+        "text": "float wing = wingGeometry(q);"
+      },
+      {
+        "line": 275,
+        "text": "float body = bodyGeometry(q);"
+      },
+      {
+        "line": 276,
+        "text": "float envelope = smoothUnion(body, wing, 0.18);"
+      },
+      {
+        "line": 277,
+        "text": "float lattice = max(envelope, gyroidField(q));"
+      },
+      {
+        "line": 280,
+        "text": "float edge = triangle("
+      },
+      {
+        "line": 286,
+        "text": "float spar = max(wing, abs(edge) - 0.065);"
+      },
+      {
+        "line": 287,
+        "text": "float core = ellipsoid("
+      },
+      {
+        "line": 290,
+        "text": "float solid = max(envelope, min(spar, core));"
+      },
+      {
+        "line": 291,
+        "text": "float pores = smoothUnion(lattice, solid, 0.018);"
+      },
+      {
+        "line": 293,
+        "text": "float d = mix(envelope, pores, clamp(uPorosity, 0.0, 1.0));"
+      },
+      {
+        "line": 296,
+        "text": "float material = 1.0;"
+      },
+      {
+        "line": 297,
+        "text": "float tailDistance = tailGeometry(p);"
+      },
+      {
+        "line": 306,
+        "text": "float socket = ellipsoid("
+      },
+      {
+        "line": 311,
+        "text": "float eye = ellipsoid("
+      },
+      {
+        "line": 349,
+        "text": "float occlusion = 0.0;"
+      },
+      {
+        "line": 351,
+        "text": "float height = 0.035 * float(i);"
+      },
+      {
+        "line": 363,
+        "text": "float diffuse = max(dot(normal, lightDirection), 0.0);"
+      },
+      {
+        "line": 364,
+        "text": "float fill = max(dot(normal, normalize(vec3(0.65, 0.3, -0.65))), 0.0);"
+      },
+      {
+        "line": 365,
+        "text": "float fresnel = pow(1.0 - max(dot(normal, -rayDirection), 0.0), 2.6);"
+      },
+      {
+        "line": 366,
+        "text": "float ao = ambientOcclusion(p, normal);"
+      },
+      {
+        "line": 367,
+        "text": "float specular = pow("
+      },
+      {
+        "line": 372,
+        "text": "float sweep = pow("
+      },
+      {
+        "line": 397,
+        "text": "float iris = exp("
+      },
+      {
+        "line": 403,
+        "text": "float lensSpecular = pow("
+      },
+      {
+        "line": 423,
+        "text": "float width = 0.0;"
+      },
+      {
+        "line": 424,
+        "text": "float height = 0.0;"
+      },
+      {
+        "line": 425,
+        "text": "float depth = 0.0;"
+      },
+      {
+        "line": 428,
+        "text": "float side = (i % 2) == 0 ? -1.0 : 1.0;"
+      },
+      {
+        "line": 469,
+        "text": "float yaw = radians(12.0 + clamp(uCameraOrbit, 0.0, 8.0) * sin(phase));"
+      },
+      {
+        "line": 477,
+        "text": "float roll = radians(uCameraRoll);"
+      },
+      {
+        "line": 483,
+        "text": "float distance = cameraFitDistance("
+      },
+      {
+        "line": 510,
+        "text": "float radius = 4.25 * max(uBodyScale, 0.2);"
+      },
+      {
+        "line": 511,
+        "text": "float b = dot(rayOrigin, rayDirection);"
+      },
+      {
+        "line": 512,
+        "text": "float h = b * b - dot(rayOrigin, rayOrigin) + radius * radius;"
+      },
+      {
+        "line": 522,
+        "text": "float stop = -b + sqrt(h);"
+      },
+      {
+        "line": 528,
+        "text": "float epsilon = max(0.00045, result.distance * 0.000045);"
+      },
+      {
+        "line": 597,
+        "text": "float aspect = resolution.x / max(resolution.y, 1.0);"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-0c691dc9031d",
+    "path": "2026/10_October/20261020.frag",
+    "sha256": "5ff2bd888b63d1681fa6df2931bb82e8307b81d9be9d3711a7ef92302c57720c",
+    "bytes": 18733,
+    "lines": 505,
+    "imports": [],
+    "exports": [],
+    "functions": [],
+    "references": [],
+    "headers": "// FRACTAL BLUE DRAGON\n// TouchDesigner GLSL TOP fragment shader | Seamless 8-second loop\n// Glaucus atlanticus (blue dragon sea slug) built as a recursive distance field.\n// Target: 1080x1920, 30 fps, 240 frames. Host resolution is never changed.\n// Set EXTERNAL_CONTROLS to 1 only after binding every CONTROL uniform.\n\n#define EXTERNAL_CONTROLS 0\n#define MAX_STEPS 140   // raymarch iterations per pixel\n#define MAX_DEPTH 6     // maximum branch recursion levels\n#define PAIRS 3         // bilateral branch pairs (cerata)\n\nout vec4 fragColor;\nuniform float uTimeSeconds;\n\n#if EXTERNAL_CONTROLS\n    #define CONTROL(name, value) uniform float name\n#else\n    #define CONTROL(name, value) const float name = value\n#endif\n\n// -----------------------------------------------------------------------------\n// Controls\n// -----------------------------------------------------------------------------\nCONTROL(uBreathing,       1.0);   // 0..2  body + branch breathing\nCONTROL(uBranchExpansion, 1.0);   // 0..1  peak unfurl of the fractal\nCONTROL(uUndulation,      1.0);   // 0..2  spine wave + appendage stroke\nCONTROL(uGlowIntensity,   1.0);   // 0..3  traveling bioluminescence\nCONTROL(uDetailDensity,   0",
+    "controls": [
+      {
+        "line": 5,
+        "text": "// Set EXTERNAL_CONTROLS to 1 only after binding every CONTROL uniform."
+      },
+      {
+        "line": 13,
+        "text": "uniform float uTimeSeconds;"
+      },
+      {
+        "line": 16,
+        "text": "#define CONTROL(name, value) uniform float name"
+      },
+      {
+        "line": 18,
+        "text": "#define CONTROL(name, value) const float name = value"
+      },
+      {
+        "line": 44,
+        "text": "const float PI           = 3.14159265359;"
+      },
+      {
+        "line": 45,
+        "text": "const float TAU          = 6.28318530718;"
+      },
+      {
+        "line": 46,
+        "text": "const float LOOP_SECONDS = 8.0;"
+      },
+      {
+        "line": 58,
+        "text": "const float MAT_BODY   = 1.0;"
+      },
+      {
+        "line": 59,
+        "text": "const float MAT_BRANCH = 2.0;"
+      },
+      {
+        "line": 60,
+        "text": "const float MAT_TIP    = 3.0;"
+      },
+      {
+        "line": 63,
+        "text": "const float STEP_SAFETY = 0.70;"
+      },
+      {
+        "line": 95,
+        "text": "float c = cos(a), s = sin(a);"
+      },
+      {
+        "line": 107,
+        "text": "float h = clamp(0.5 + 0.5 * (b - a) / k, 0.0, 1.0);"
+      },
+      {
+        "line": 114,
+        "text": "float h = clamp(dot(pa, ba) / dot(ba, ba), 0.0, 1.0);"
+      },
+      {
+        "line": 141,
+        "text": "float t = clamp((z + 1.25) / 3.05, 0.0, 1.0);"
+      },
+      {
+        "line": 142,
+        "text": "float swell = mix(0.075, 0.205, smoothstep(0.0, 0.16, t));"
+      },
+      {
+        "line": 143,
+        "text": "float taper = 1.0 - 0.89 * smoothstep(0.22, 1.0, t);"
+      },
+      {
+        "line": 149,
+        "text": "float zc = clamp(s.z, -1.25, 1.8);"
+      },
+      {
+        "line": 150,
+        "text": "float r  = bodyRadius(zc);"
+      },
+      {
+        "line": 174,
+        "text": "const float SCALE = 0.68;  // child / parent size"
+      },
+      {
+        "line": 177,
+        "text": "float sc  = size;"
+      },
+      {
+        "line": 178,
+        "text": "float d   = 1e3;"
+      },
+      {
+        "line": 179,
+        "text": "float u   = 0.0;"
+      },
+      {
+        "line": 180,
+        "text": "float len = 0.42;"
+      },
+      {
+        "line": 181,
+        "text": "float rad = 0.055;"
+      },
+      {
+        "line": 185,
+        "text": "float g = clamp(depthEff - float(i), 0.0, 1.0);"
+      },
+      {
+        "line": 189,
+        "text": "float L  = len * g;"
+      },
+      {
+        "line": 190,
+        "text": "float h  = clamp(p.y / max(L, 1e-4), 0.0, 1.0);"
+      },
+      {
+        "line": 191,
+        "text": "float r  = rad * mix(1.0, 0.78, h) * mix(0.45, 1.0, g);"
+      },
+      {
+        "line": 192,
+        "text": "float di = (length(p - vec3(0.0, L * h, 0.0)) - r) * sc;"
+      },
+      {
+        "line": 206,
+        "text": "float tip = (length(p) - rad * 1.55) * sc;"
+      },
+      {
+        "line": 217,
+        "text": "float S = max(uBodyScale, 0.2);"
+      },
+      {
+        "line": 230,
+        "text": "float d = smoothUnion(bodyGeometry(s), rhinophores(m), 0.04);"
+      },
+      {
+        "line": 232,
+        "text": "float branchD = 1e3, branchU = 0.0, tipD = 1e3;"
+      },
+      {
+        "line": 275,
+        "text": "float occ = 0.0;"
+      },
+      {
+        "line": 278,
+        "text": "float h = 0.03 * float(i);"
+      },
+      {
+        "line": 288,
+        "text": "float mat = gMat;"
+      },
+      {
+        "line": 289,
+        "text": "float u   = gU;"
+      },
+      {
+        "line": 294,
+        "text": "float dif  = max(dot(n, L), 0.0);"
+      },
+      {
+        "line": 295,
+        "text": "float rim  = pow(max(dot(n, R), 0.0), 2.0);"
+      },
+      {
+        "line": 296,
+        "text": "float F    = pow(1.0 - max(dot(n, -rd), 0.0), 3.0);"
+      },
+      {
+        "line": 297,
+        "text": "float ao   = ambientOcclusion(p, n);"
+      },
+      {
+        "line": 298,
+        "text": "float spec = pow(max(dot(n, normalize(L - rd)), 0.0), 90.0);"
+      },
+      {
+        "line": 301,
+        "text": "float travel = 2.0 * phase * speedH;"
+      },
+      {
+        "line": 314,
+        "text": "float k        = u / max(depthEff, 1.0);"
+      },
+      {
+        "line": 315,
+        "text": "float glowBase = 0.10 + 0.9 * glowEnv;"
+      },
+      {
+        "line": 377,
+        "text": "float fi = float(i);"
+      },
+      {
+        "line": 378,
+        "text": "float z  = -0.62 + 0.46 * fi;"
+      },
+      {
+        "line": 380,
+        "text": "float stroke = uUndulation * swim * sin(2.0 * theta * speedH - 0.95 * fi);"
+      },
+      {
+        "line": 381,
+        "text": "float yaw    = -0.30 + 0.42 * fi + 0.14 * stroke;"
+      },
+      {
+        "line": 382,
+        "text": "float pitch  = 0.10 + 0.05 * uUndulation * swim * sin(2.0 * theta * speedH - 0.95 * fi + 1.3) + 0.03 * breath;"
+      },
+      {
+        "line": 401,
+        "text": "float seconds = uTimeSeconds;"
+      },
+      {
+        "line": 412,
+        "text": "float aspect = res.x / max(res.y, 1.0);"
+      },
+      {
+        "line": 413,
+        "text": "float S      = max(uBodyScale, 0.2);"
+      },
+      {
+        "line": 420,
+        "text": "float tu   = clamp((phase - 0.04) / 0.92, 0.0, 1.0);"
+      },
+      {
+        "line": 421,
+        "text": "float tour = (0.5 - 0.5 * cos(TAU * tu)) * clamp(uCameraTour, 0.0, 1.0);"
+      },
+      {
+        "line": 423,
+        "text": "float az = radians(30.0 + 115.0 * tour + clamp(uCameraOrbit, 0.0, 12.0) * sin(theta));"
+      },
+      {
+        "line": 424,
+        "text": "float el = radians(40.0 - 58.0 * tour + 1.5 * sin(theta));"
+      },
+      {
+        "line": 433,
+        "text": "float roll  = radians((-8.0 + 1.5 * sin(theta)) * (1.0 - tour));"
+      },
+      {
+        "line": 439,
+        "text": "float tanH = tan(radians(30.0) * 0.5);"
+      },
+      {
+        "line": 440,
+        "text": "float D    = max(1.75 / tanH, 1.30 / (tanH * aspect)) * S * max(uCameraDistance, 0.6) * (1.0 + 0.08 * tour);"
+      },
+      {
+        "line": 450,
+        "text": "float R  = 2.4 * S;"
+      },
+      {
+        "line": 452,
+        "text": "float b  = dot(oc, rd);"
+      },
+      {
+        "line": 453,
+        "text": "float h  = b * b - dot(oc, oc) + R * R;"
+      },
+      {
+        "line": 455,
+        "text": "float tr = 0.0, hit = 0.0, minB = 1e3;"
+      },
+      {
+        "line": 459,
+        "text": "float stop = -b + sqrt(h);"
+      },
+      {
+        "line": 463,
+        "text": "float eps = max(0.0004, tr * 0.00022);"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/02-entrance-and-exit/ink-spread-reveal/index.html",
+    "sha256": "052933da1770b7792a85620db6bbe4551b698fbc6ccc2f3ddca98508dd13f96a",
+    "bytes": 29523,
+    "lines": 374,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "later",
+      "stopTimers",
+      "art",
+      "rng",
+      "unitBlot",
+      "pathOf",
+      "q",
+      "shown",
+      "build",
+      "g",
+      "placeLabels",
+      "open",
+      "bez",
+      "timeFor",
+      "total",
+      "blots",
+      "layout",
+      "play",
+      "fade",
+      "end",
+      "rest",
+      "notes",
+      "resumed",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/02-entrance-and-exit/ink-spread-reveal/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/02-entrance-and-exit/ink-spread-reveal/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Ink Spread Reveal\", \"name\": \"Ink Spread Reveal\", \"description\": \"Ink drops spread and merge until the picture shows. Best for art and intros.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/02-entrance-and-exit/ink-spread-reveal/\", \"inLanguage\": \"en\", \"articleSection\": \"Entrance & Exit\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Entrance & Exit, Ink Spread Reveal\"}</script>"
+      },
+      {
+        "line": 61,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 160,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 181,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Ink Spread Reveal — Animation Handbook</title>\n  <meta name=\"description\" content=\"Ink drops spread and merge until the picture shows. Best for art and intros.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/02-entrance-and-exit/ink-spread-reveal/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Ink Spread Reveal — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Ink drops spread and merge until the picture shows. Best for art and intros.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/02-entrance-and-exit/ink-spread-reveal/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handb",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Ink Spread Reveal — Animation Handbook</title>"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/03-page-transitions/pixelate-transition/index.html",
+    "sha256": "92269f21a61790cce7b838e1c960d8f12954bf67bb7d9c529cf250547c27ad8e",
+    "bytes": 25929,
+    "lines": 313,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "pic",
+      "blockAt",
+      "blocks",
+      "draw",
+      "drawInside",
+      "ax",
+      "loop",
+      "dur",
+      "navigate",
+      "updateNav",
+      "later",
+      "stopRun",
+      "resize",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/pixelate-transition/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/pixelate-transition/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Pixelate Transition\", \"name\": \"Pixelate Transition\", \"description\": \"The page breaks into big pixels, then sharpens into the next. Best for galleries.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/pixelate-transition/\", \"inLanguage\": \"en\", \"articleSection\": \"Page Transitions\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Page Transitions, Pixelate Transiti"
+      },
+      {
+        "line": 46,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 138,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 159,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Pixelate Transition — Animation Handbook</title>\n  <meta name=\"description\" content=\"The page breaks into big pixels, then sharpens into the next. Best for galleries.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/pixelate-transition/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Pixelate Transition — Animation Handbook\">\n  <meta property=\"og:description\" content=\"The page breaks into big pixels, then sharpens into the next. Best for galleries.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/pixelate-transition/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Pixelate Transition — Animation Handbook</title>"
+      },
+      {
+        "line": 207,
+        "text": "function draw(){"
+      },
+      {
+        "line": 226,
+        "text": "function drawInside(show,p){"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/04-micro-interactions/before-after-slider/index.html",
+    "sha256": "19188f7d806a0425f2e2719bda64ce1e3e1b5a241c39d9587fd3410c8ff7c778",
+    "bytes": 29752,
+    "lines": 382,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "isVert",
+      "setV",
+      "tagStates",
+      "glide",
+      "later",
+      "stopRun",
+      "take",
+      "capPlaces",
+      "hits",
+      "makeTwin",
+      "findMovers",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/before-after-slider/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/before-after-slider/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Before/After Slider\", \"name\": \"Before/After Slider\", \"description\": \"Drag a line across two pictures to compare them. Best for photo edits.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/before-after-slider/\", \"inLanguage\": \"en\", \"articleSection\": \"Micro-Interactions\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Micro-Interactions, Before/After Slider\"}<"
+      },
+      {
+        "line": 92,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 209,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 230,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Before/After Slider — Animation Handbook</title>\n  <meta name=\"description\" content=\"Drag a line across two pictures to compare them. Best for photo edits.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/before-after-slider/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Before/After Slider — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Drag a line across two pictures to compare them. Best for photo edits.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/before-after-slider/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handboo",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Before/After Slider — Animation Handbook</title>"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/04-micro-interactions/card-deck-swipe/index.html",
+    "sha256": "1a074b2c8f11ee2ca01d04b9f477d7ece8b0d3a39c52fb934652905196b575a7",
+    "bytes": 36109,
+    "lines": 449,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "notes",
+      "decks",
+      "cardEl",
+      "restack",
+      "build",
+      "follow",
+      "restX",
+      "settle",
+      "send",
+      "undo",
+      "scale",
+      "release",
+      "later",
+      "running",
+      "runDrag",
+      "stopRun",
+      "placeCaps",
+      "area",
+      "makeTwin",
+      "measure",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/card-deck-swipe/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/card-deck-swipe/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Card Deck Swipe\", \"name\": \"Card Deck Swipe\", \"description\": \"Swipe the top card left or right; the next one rises. Best for quick choices.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/card-deck-swipe/\", \"inLanguage\": \"en\", \"articleSection\": \"Micro-Interactions\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Micro-Interactions, Card Deck Swipe\"}</script>"
+      },
+      {
+        "line": 86,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 197,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 218,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Card Deck Swipe — Animation Handbook</title>\n  <meta name=\"description\" content=\"Swipe the top card left or right; the next one rises. Best for quick choices.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/card-deck-swipe/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Card Deck Swipe — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Swipe the top card left or right; the next one rises. Best for quick choices.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/card-deck-swipe/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Card Deck Swipe — Animation Handbook</title>"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/04-micro-interactions/magnifier-lens/index.html",
+    "sha256": "1e1c90282c6f7a0e00c1cb9018efeff8dd586ec0f866514a3bcc6a214d2f68ce",
+    "bytes": 29257,
+    "lines": 377,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "frames",
+      "measure",
+      "place",
+      "spot",
+      "pose",
+      "rest",
+      "running",
+      "idle",
+      "aimAt",
+      "glide",
+      "later",
+      "stopRun",
+      "placeCaps",
+      "fit",
+      "hit",
+      "makeTwin",
+      "paintSmall",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/magnifier-lens/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/magnifier-lens/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Magnifier Lens\", \"name\": \"Magnifier Lens\", \"description\": \"A lens follows your pointer and shows the picture up close. Best for product photos.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/magnifier-lens/\", \"inLanguage\": \"en\", \"articleSection\": \"Micro-Interactions\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Micro-Interactions, Magnifier Lens\"}</scrip"
+      },
+      {
+        "line": 67,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 196,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 217,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      },
+      {
+        "line": 353,
+        "text": "img.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"${w}\" height=\"${h}\" viewBox=\"0 0 1000 500\" preserveAspectRatio=\"xMidYMid slice\" font-family=\"sans-serif\">${defs.innerHTML}<use href=\"#mg-watch\" width=\"1000\" height=\"500\"/></svg>`);"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Magnifier Lens — Animation Handbook</title>\n  <meta name=\"description\" content=\"A lens follows your pointer and shows the picture up close. Best for product photos.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/magnifier-lens/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Magnifier Lens — Animation Handbook\">\n  <meta property=\"og:description\" content=\"A lens follows your pointer and shows the picture up close. Best for product photos.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/04-micro-interactions/magnifier-lens/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Magnifier Lens — Animation Handbook</title>"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/06-3d-advanced/audio-visualizer/index.html",
+    "sha256": "168991ed28291616dbaa213e00a0af7080bd0cdbe4be841b3093b28f11d281f7",
+    "bytes": 37001,
+    "lines": 473,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "bars",
+      "since",
+      "note",
+      "parts",
+      "near",
+      "fill",
+      "tone",
+      "makeRow",
+      "build",
+      "aim",
+      "settle",
+      "waveSize",
+      "waves",
+      "ph",
+      "wave",
+      "grad",
+      "stripFor",
+      "drawBars",
+      "drawCircle",
+      "drawWave",
+      "drawRow",
+      "drawBeat",
+      "layout",
+      "draw",
+      "frame",
+      "loop",
+      "start",
+      "startAudio",
+      "play",
+      "env",
+      "schedule",
+      "each",
+      "place",
+      "setText",
+      "notes",
+      "resize",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/audio-visualizer/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/audio-visualizer/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Audio Visualizer\", \"name\": \"Audio Visualizer\", \"description\": \"Bars dance to the music, from bass to treble. Best for music players.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/audio-visualizer/\", \"inLanguage\": \"en\", \"articleSection\": \"3D & Advanced\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, 3D & Advanced, Audio Visualizer\"}</script>"
+      },
+      {
+        "line": 52,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 160,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 181,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Audio Visualizer — Animation Handbook</title>\n  <meta name=\"description\" content=\"Bars dance to the music, from bass to treble. Best for music players.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/audio-visualizer/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Audio Visualizer — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Bars dance to the music, from bass to treble. Best for music players.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/audio-visualizer/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">\n  <meta nam",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Audio Visualizer — Animation Handbook</title>"
+      },
+      {
+        "line": 288,
+        "text": "function drawBars(row,x,y,w,h,split){"
+      },
+      {
+        "line": 304,
+        "text": "function drawCircle(row,cx,cy,r0,len,split){"
+      },
+      {
+        "line": 328,
+        "text": "function drawWave(pts,x,y,w,h,color,width,step=1){"
+      },
+      {
+        "line": 333,
+        "text": "function drawRow(row,x,y,w,h,split,s,live){"
+      },
+      {
+        "line": 344,
+        "text": "function drawBeat(y){"
+      },
+      {
+        "line": 354,
+        "text": "function draw(){"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/06-3d-advanced/water-ripple/index.html",
+    "sha256": "52366841bddff0430324d8c2792e11a22592080f52501c16048d3251c9f4b5d9",
+    "bytes": 33656,
+    "lines": 414,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "Water",
+      "step",
+      "v",
+      "push",
+      "gx",
+      "pond",
+      "View",
+      "slopes",
+      "glint",
+      "paint",
+      "i",
+      "paintInside",
+      "draw",
+      "loop",
+      "wake",
+      "calm",
+      "touchAt",
+      "stillRings",
+      "placeSpot",
+      "span",
+      "later",
+      "stopRun",
+      "trace",
+      "freeze",
+      "build",
+      "resize",
+      "choices",
+      "notes"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/water-ripple/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/water-ripple/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Water Ripple\", \"name\": \"Water Ripple\", \"description\": \"Ripples spread from your finger and bend the picture below. Best for hero images.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/water-ripple/\", \"inLanguage\": \"en\", \"articleSection\": \"3D & Advanced\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, 3D & Advanced, Water Ripple\"}</script>"
+      },
+      {
+        "line": 53,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 154,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 175,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      },
+      {
+        "line": 316,
+        "text": "const r=document.createElementNS('http://www.w3.org/2000/svg','svg');r.setAttribute('viewBox','-60 -60 120 120');r.setAttribute('class','still-rings');r.setAttribute('aria-hidden','true');"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Water Ripple — Animation Handbook</title>\n  <meta name=\"description\" content=\"Ripples spread from your finger and bend the picture below. Best for hero images.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/water-ripple/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Water Ripple — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Ripples spread from your finger and bend the picture below. Best for hero images.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/water-ripple/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">\n  <",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Water Ripple — Animation Handbook</title>"
+      },
+      {
+        "line": 282,
+        "text": "function draw(){"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/07-ambient-background/fire-effect/index.html",
+    "sha256": "e63b5f947ff46b631706038bfcfb84657c02a9fb1f6448a8845e1fdccc03d072",
+    "bytes": 29594,
+    "lines": 370,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "rng",
+      "makeLut",
+      "Fire",
+      "base",
+      "step",
+      "sparks",
+      "build",
+      "make",
+      "paint",
+      "paintInside",
+      "layout",
+      "place",
+      "draw",
+      "loop",
+      "start",
+      "resize",
+      "changed",
+      "choices",
+      "notes"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/fire-effect/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/fire-effect/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Fire Effect\", \"name\": \"Fire Effect\", \"description\": \"Flames flicker and rise as heat climbs and cools. Best for game and event pages.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/fire-effect/\", \"inLanguage\": \"en\", \"articleSection\": \"Ambient & Background\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Ambient & Background, Fire Effect\"}</script>"
+      },
+      {
+        "line": 50,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 157,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 178,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Fire Effect — Animation Handbook</title>\n  <meta name=\"description\" content=\"Flames flicker and rise as heat climbs and cools. Best for game and event pages.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/fire-effect/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Fire Effect — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Flames flicker and rise as heat climbs and cools. Best for game and event pages.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/fire-effect/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.p",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Fire Effect — Animation Handbook</title>"
+      },
+      {
+        "line": 312,
+        "text": "function draw(){"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/07-ambient-background/ken-burns/index.html",
+    "sha256": "c27f8ed5c4024cee671bd08cc40e8f742dfa14b1b93eb91d17a6985b5662b8bd",
+    "bytes": 32681,
+    "lines": 378,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "x",
+      "slideOf",
+      "fit",
+      "viewAt",
+      "framings",
+      "apply",
+      "placeLabels",
+      "anchor",
+      "pointT",
+      "meets",
+      "drawArrows",
+      "notes",
+      "choices"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/ken-burns/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/ken-burns/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Ken Burns Effect\", \"name\": \"Ken Burns Effect\", \"description\": \"Photos slowly zoom and pan, then fade into the next. Best for hero slideshows.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/ken-burns/\", \"inLanguage\": \"en\", \"articleSection\": \"Ambient & Background\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Ambient & Background, Ken Burns Effect\"}</script"
+      },
+      {
+        "line": 102,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 193,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 214,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Ken Burns Effect — Animation Handbook</title>\n  <meta name=\"description\" content=\"Photos slowly zoom and pan, then fade into the next. Best for hero slideshows.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/ken-burns/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Ken Burns Effect — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Photos slowly zoom and pan, then fade into the next. Best for hero slideshows.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/ken-burns/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Ken Burns Effect — Animation Handbook</title>"
+      },
+      {
+        "line": 329,
+        "text": "function drawArrows(){"
+      }
+    ]
+  },
+  {
+    "sourceId": "src-1437590a4b14",
+    "path": "animations/07-ambient-background/lightning/index.html",
+    "sha256": "c965ea5823ff26384334cd25fba77a08e583bbeaf03c8d695e25e8d4d96fe06b",
+    "bytes": 36586,
+    "lines": 478,
+    "imports": [],
+    "exports": [],
+    "functions": [
+      "rand",
+      "split",
+      "zigzag",
+      "makeBolt",
+      "fitX",
+      "bolts",
+      "strikeNow",
+      "redrawBolts",
+      "bright",
+      "stroke",
+      "strokeAll",
+      "drawBolt",
+      "drawRounds",
+      "numSpots",
+      "drawRain",
+      "drawBolts",
+      "draw",
+      "boltKey",
+      "placeLabels",
+      "layout",
+      "hit",
+      "fit",
+      "makeRain",
+      "loop",
+      "start",
+      "ask",
+      "resize",
+      "choices",
+      "notes",
+      "stillBolt",
+      "followReduce"
+    ],
+    "references": [
+      {
+        "line": 8,
+        "text": "<link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/lightning/\">"
+      },
+      {
+        "line": 16,
+        "text": "<meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/lightning/\">"
+      },
+      {
+        "line": 17,
+        "text": "<meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 21,
+        "text": "<meta name=\"twitter:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png\">"
+      },
+      {
+        "line": 22,
+        "text": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Lightning\", \"name\": \"Lightning\", \"description\": \"Jagged bolts strike from the clouds and light up the sky. Best for dramatic intros.\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/lightning/\", \"inLanguage\": \"en\", \"articleSection\": \"Ambient & Background\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Animation Handbook\", \"url\": \"https://matinmonshizadeh.github.io/animation-handbook/\"}, \"author\": {\"@type\": \"Person\", \"name\": \"matinmonshizadeh\"}, \"keywords\": \"web animation, CSS animation, Ambient & Background, Lightning\"}</script>"
+      },
+      {
+        "line": 50,
+        "text": "<a class=\"hb-star\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\" aria-label=\"Star on GitHub\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg><span>Star on GitHub</span></a>"
+      },
+      {
+        "line": 157,
+        "text": "<div class=\"hb-star-row\"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class=\"hb-star-btn\" href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\"><svg class=\"hb-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z\"/></svg>Star on GitHub</a></div>"
+      },
+      {
+        "line": 178,
+        "text": "<footer class=\"hb-foot\"><span>Animation Handbook</span><a href=\"https://github.com/matinmonshizadeh/animation-handbook\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a><a href=\"#top\">Back to top ↑</a></footer>"
+      }
+    ],
+    "headers": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Lightning — Animation Handbook</title>\n  <meta name=\"description\" content=\"Jagged bolts strike from the clouds and light up the sky. Best for dramatic intros.\">\n  <link rel=\"canonical\" href=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/lightning/\">\n  <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"../../../favicon.png\">\n  <link rel=\"icon\" type=\"image/svg+xml\" href=\"../../../favicon.svg\">\n  <link rel=\"apple-touch-icon\" href=\"../../../apple-touch-icon.png\">\n  <meta property=\"og:type\" content=\"article\">\n  <meta property=\"og:site_name\" content=\"Animation Handbook\">\n  <meta property=\"og:title\" content=\"Lightning — Animation Handbook\">\n  <meta property=\"og:description\" content=\"Jagged bolts strike from the clouds and light up the sky. Best for dramatic intros.\">\n  <meta property=\"og:url\" content=\"https://matinmonshizadeh.github.io/animation-handbook/animations/07-ambient-background/lightning/\">\n  <meta property=\"og:image\" content=\"https://matinmonshizadeh.github.io/animation-handbook/og-image.png",
+    "controls": [
+      {
+        "line": 6,
+        "text": "<title>Lightning — Animation Handbook</title>"
+      },
+      {
+        "line": 266,
+        "text": "function drawBolt(b,a){"
+      },
+      {
+        "line": 273,
+        "text": "function drawRounds(b,age){"
+      },
+      {
+        "line": 301,
+        "text": "function drawRain(){"
+      },
+      {
+        "line": 307,
+        "text": "function drawBolts(){"
+      },
+      {
+        "line": 324,
+        "text": "function draw(){drawRain();drawBolts();shownKey=boltKey()}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "sourceIndex": 226,
+  "sourceId": "src-8ad81e883d5f",
+  "url": "https://kenney.nl",
+  "title": "Kenney",
+  "reviewedAt": "2026-11-03T11:12:02.628084+00:00",
+  "originalRecordCount": 49,
+  "newEligibleAssets": 0,
+  "originalProgramExecuted": false,
+  "motionPlayback": false,
+  "scope": "Registered public source document and extracted visible text/link inventory; dynamic applications not executed.",
+  "robots": {
+    "url": "https://kenney.nl/robots.txt",
+    "request": {
+      "status": 200,
+      "finalUrl": "https://kenney.nl/robots.txt",
+      "contentType": "text/plain",
+      "bytes": 400,
+      "sha256": "b864760faecbd685745bb8e05e5f44a842699f9fdf13a2407c34407848c86091",
+      "elapsedSeconds": 1.118
+    },
+    "policy": "parsed"
+  },
+  "currentDocument": {
+    "status": 200,
+    "finalUrl": "https://kenney.nl",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 10214,
+    "sha256": "8592c11fcc44d10b720584a604452d3097431a1478cd8f633d2c52cc49ce85e0",
+    "elapsedSeconds": 0.898,
+    "privateSnapshot": ".review-evidence/refresh-web-20261103/raw/src-8ad81e883d5f.body"
+  },
+  "priorDocument": {
+    "reviewedAt": "2026-10-26",
+    "sha256": "f3031b40482947fe230e819c6a723f900efd87ff0bb7019fef8a713ae449c338",
+    "bytes": 10118
+  },
+  "currentFacts": {
+    "title": "Home · Kenney",
+    "headings": [
+      "Thousands of completely free game assets for you to use.",
+      "Get exclusives",
+      "Get started quickly",
+      "Let's create together",
+      "Subscribe to the newsletter",
+      "Coming to Steam!"
+    ],
+    "textSha256": "d00ea8f1e668b2839888171aee4d67813084046b4ac0370096075185f0fa4618",
+    "visibleTextCharacters": 1095,
+    "links": [
+      "https://kenney.itch.io/kenney-game-assets",
+      "https://kenney.nl/",
+      "https://kenney.nl/assets",
+      "https://kenney.nl/donate",
+      "https://kenney.nl/games",
+      "https://kenney.nl/knowledge-base",
+      "https://kenney.nl/privacy-policy",
+      "https://kenney.nl/starter-kits",
+      "https://kenney.nl/support",
+      "https://kenney.nl/terms-of-service",
+      "https://kenney.nl/tools",
+      "https://mastodon.gamedev.place/@kenney",
+      "https://store.steampowered.com/app/4059160/Kenney_Game_Assets_Allin1",
+      "https://www.patreon.com/kenney"
+    ]
+  },
+  "baselineArchive": {
+    "archive": ".review-evidence/source-refresh-review-20261027.zip",
+    "originalPath": ".cache/source-refresh-20261026/web-b/responses/src-8ad81e883d5f.body",
+    "sha256": "f3031b40482947fe230e819c6a723f900efd87ff0bb7019fef8a713ae449c338",
+    "bytes": 10118
+  },
+  "comparison": {
+    "visibleTextEqual": true,
+    "linksEqual": true,
+    "addedLinks": [],
+    "removedLinks": [],
+    "previousTitle": "Home · Kenney",
+    "previousHeadings": [
+      "Thousands of completely free game assets for you to use.",
+      "Get exclusives",
+      "Get started quickly",
+      "Let's create together",
+      "Subscribe to the newsletter",
+      "Coming to Steam!"
+    ]
+  },
+  "status": "current-collection-access-restricted",
+  "decision": "Homepage/feed are accessible and feed adds Mini Shop (game sprite/model pack outside the registered VFX/pattern scope). Robots now denies /assets/*, so current versions of all six existing packs are unverified and were not downloaded.",
+  "firstPassStatus": "document-shell-changed-content-stable",
+  "collectionEvidence": "collection-checks.json"
+}

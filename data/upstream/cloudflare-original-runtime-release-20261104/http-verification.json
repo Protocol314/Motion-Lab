@@ -1,0 +1,1308 @@
+{
+  "version": 1,
+  "startedAt": "2026-11-03T18:32:52.028448+00:00",
+  "baseUrl": "https://motion-lab.jtech-co.workers.dev",
+  "userAgent": "MotionLab-Deployment-Check/1.0",
+  "maximumConcurrentRequests": 1,
+  "apiMinimumIntervalSeconds": 0.95,
+  "scope": "HTTP bytes, parsed objects and hashes only. No original source, SVG, HTML, image, audio, video or motion program is executed or rendered.",
+  "githubPushPerformed": false,
+  "checks": [
+    {
+      "name": "all13461 immutable original-source invariants",
+      "passed": true,
+      "details": {
+        "canonicalRecords": 13461,
+        "allOriginalAndVariantSourcesUnchanged": true,
+        "sourceAggregateSha256": "5affe60ae9b792d72d5b62c4200a2e5b28115a6915ec7208e9d309617ad7e1c3",
+        "aliasesUnchanged": true,
+        "baselineCatalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+        "method": "Read-only per-row immutable source projections; no preview/runtime execution."
+      },
+      "elapsedSeconds": 3.644
+    },
+    {
+      "name": "root redirects to main",
+      "passed": true,
+      "details": {
+        "status": 307,
+        "location": "/dist/index.html"
+      },
+      "elapsedSeconds": 1.289
+    },
+    {
+      "name": "D1 API stats match current local catalog",
+      "passed": true,
+      "details": {
+        "total": 13461,
+        "objectSha256": "4c48a005c943612b02e227a37903ff0db1985a8f53bd433575c196014c7b4503",
+        "exactObjectEquality": true
+      },
+      "elapsedSeconds": 0.386
+    },
+    {
+      "name": "full item refresh-20261103-kansei-distance-fog",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-distance-fog",
+        "exactObjectEquality": true,
+        "objectSha256": "21ad368e29be5dabb2c909948aa3347aa75e34726bfcd1269f304811d6fd68aa",
+        "codeSha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e",
+        "licenseTextSha256": "d6a2e673586fb632dc872f5e34a64b661ba9955e12c7569248aea16f60395f93",
+        "previewSha256": "f787c88309a74619666daaaa8fb8f124788312afd582fbcfdcbeec68960f112a"
+      },
+      "elapsedSeconds": 0.965
+    },
+    {
+      "name": "search index refresh-20261103-kansei-distance-fog",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-distance-fog",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.089
+    },
+    {
+      "name": "full item refresh-20261103-kansei-screen-space-glass",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-screen-space-glass",
+        "exactObjectEquality": true,
+        "objectSha256": "96cc00607cfbe8ed861e0d4f49e14876123dd36b8685a0b2bc18db0ed67dad35",
+        "codeSha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918",
+        "licenseTextSha256": "d6a2e673586fb632dc872f5e34a64b661ba9955e12c7569248aea16f60395f93",
+        "previewSha256": "ae629ed55888c538d4b77bb7c0f6192909369dbf41da7ac8ef6b2929af303511"
+      },
+      "elapsedSeconds": 0.81
+    },
+    {
+      "name": "search index refresh-20261103-kansei-screen-space-glass",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-screen-space-glass",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.058
+    },
+    {
+      "name": "full item refresh-20261103-kansei-particle-sdf-flow",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-particle-sdf-flow",
+        "exactObjectEquality": true,
+        "objectSha256": "c6716118492afdb5184530628b20d192ac41a4d86ecf4b627b07c98fb4ad85e5",
+        "codeSha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640",
+        "licenseTextSha256": "d6a2e673586fb632dc872f5e34a64b661ba9955e12c7569248aea16f60395f93",
+        "previewSha256": "6dc0f68d147eb1d8c50ab165357b13d94b532503cc097f5b0a3e2884bee12210"
+      },
+      "elapsedSeconds": 0.85
+    },
+    {
+      "name": "search index refresh-20261103-kansei-particle-sdf-flow",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-particle-sdf-flow",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.997
+    },
+    {
+      "name": "full item refresh-20261103-rikiya-20261027",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261027",
+        "exactObjectEquality": true,
+        "objectSha256": "333be6e226d2e9f43412e4e6ead73286b2d015e666e5d0e3d379d60209abee51",
+        "codeSha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95",
+        "licenseTextSha256": "f517cea4c1746c2d7831c9d42f77318567b35e765f8da48c32c458bb13d692e1",
+        "previewSha256": "adc38223bd7a7ce10df8202ee5796c88ee2b0a3b91ceccef73f502747c95f6b6"
+      },
+      "elapsedSeconds": 0.941
+    },
+    {
+      "name": "search index refresh-20261103-rikiya-20261027",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261027",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.951
+    },
+    {
+      "name": "full item refresh-20261103-rikiya-20261103",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261103",
+        "exactObjectEquality": true,
+        "objectSha256": "87df00193d0f97cebc660e96519462b43205116fe79a59a89e7cea51149af4f1",
+        "codeSha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550",
+        "licenseTextSha256": "f517cea4c1746c2d7831c9d42f77318567b35e765f8da48c32c458bb13d692e1",
+        "previewSha256": "cefc1aa7495bcf70e464c00803e1b73ae5290f8e11bfd53f5f5cef88163c71d8"
+      },
+      "elapsedSeconds": 0.901
+    },
+    {
+      "name": "search index refresh-20261103-rikiya-20261103",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261103",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 2
+      },
+      "elapsedSeconds": 1.127
+    },
+    {
+      "name": "full item refresh-20261103-motion-fx-chrome-type",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-chrome-type",
+        "exactObjectEquality": true,
+        "objectSha256": "2fad78064c94f1004a36b867e4d74c65541b17b68111cfbff2c3688185b96040",
+        "codeSha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20",
+        "licenseTextSha256": "538c33c69dea7a655ea3db84b998360811c18100b0596e1b1c280edab05a6922",
+        "previewSha256": "2addae01208e706ffec44b76d1f4bd78ea226bff22cbf18439c9d046e6134f32"
+      },
+      "elapsedSeconds": 0.902
+    },
+    {
+      "name": "search index refresh-20261103-motion-fx-chrome-type",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-chrome-type",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.873
+    },
+    {
+      "name": "full item refresh-20261103-motion-fx-mural",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-mural",
+        "exactObjectEquality": true,
+        "objectSha256": "3d510cd981a2e6a483c3d5e931e1e04a552ecf3d2c0b47eba83bbb1785c73e90",
+        "codeSha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd",
+        "licenseTextSha256": "538c33c69dea7a655ea3db84b998360811c18100b0596e1b1c280edab05a6922",
+        "previewSha256": "646012682dc7e248c7b8c82806d89944853a4fa6216550f9983e433d62c07dd6"
+      },
+      "elapsedSeconds": 0.908
+    },
+    {
+      "name": "search index refresh-20261103-motion-fx-mural",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-mural",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.025
+    },
+    {
+      "name": "full item refresh-20261103-framefields-swarm3d-pipeline",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-framefields-swarm3d-pipeline",
+        "exactObjectEquality": true,
+        "objectSha256": "329c92cef588e8ecbc36199e7ca595e327f9e7d6026939d1c42bb2e01d41f196",
+        "codeSha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396",
+        "licenseTextSha256": "f7a3d7d7c271b9d6e2e9c18eac55bd89e8bedadc9ceeb7ece781366214c93369",
+        "previewSha256": "4cbd56e8b26bca13d04e197b328497ce83056b14780dd744e8d85f74bbbe9756"
+      },
+      "elapsedSeconds": 0.848
+    },
+    {
+      "name": "search index refresh-20261103-framefields-swarm3d-pipeline",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-framefields-swarm3d-pipeline",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.007
+    },
+    {
+      "name": "full item refresh-20261103-spektral-fragment",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-spektral-fragment",
+        "exactObjectEquality": true,
+        "objectSha256": "95ce0ae1aa89a05e2a2651d461b088a8afeca5ae2a010966baaf65d85de3eb73",
+        "codeSha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0",
+        "licenseTextSha256": "dd395a152fc3b9ea1d24a17966d576a9151142b058c3db364ae21eb0d20af3f4",
+        "previewSha256": "193676b801d96615d4d6c73e7e611eeead74a1945f5f15250833fcd37b5a8339"
+      },
+      "elapsedSeconds": 0.933
+    },
+    {
+      "name": "search index refresh-20261103-spektral-fragment",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-spektral-fragment",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.944
+    },
+    {
+      "name": "full item refresh-20261103-shaders-jpeg-block-compute",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-shaders-jpeg-block-compute",
+        "exactObjectEquality": true,
+        "objectSha256": "cc0801a03ce9236edb26271141816b5d68794aac92f745526aed85356925caa6",
+        "codeSha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729",
+        "licenseTextSha256": "17b1908eef0064b8a239ea5edec088fc21db94dfd3389323bbf95e25fc90b6fb",
+        "previewSha256": "498c334a0bea4818b69c46a4c5169d42a4dd3f4f82b0c05165438d5b6e49d47a"
+      },
+      "elapsedSeconds": 0.841
+    },
+    {
+      "name": "search index refresh-20261103-shaders-jpeg-block-compute",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-shaders-jpeg-block-compute",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.093
+    },
+    {
+      "name": "full item refresh-20261026-framefields-focus-zoom",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-framefields-focus-zoom",
+        "exactObjectEquality": true,
+        "objectSha256": "628869c7b3275364118383a3049a6dd2c9eef9685ff163dcecdb210934a43ba6",
+        "codeSha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74",
+        "licenseTextSha256": "f7a3d7d7c271b9d6e2e9c18eac55bd89e8bedadc9ceeb7ece781366214c93369",
+        "previewSha256": "8f51243caf45d309d1cf4eaca4872cb72f611a0e6c1bbcc40f79682c12068313"
+      },
+      "elapsedSeconds": 0.862
+    },
+    {
+      "name": "search index refresh-20261026-framefields-focus-zoom",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-framefields-focus-zoom",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.983
+    },
+    {
+      "name": "full item refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+        "exactObjectEquality": true,
+        "objectSha256": "e2b14df7ba0b4302a848a79c4474aaa7eb326c0b3d04532f3d6d78e4cbf9ca35",
+        "codeSha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97",
+        "licenseTextSha256": "538c33c69dea7a655ea3db84b998360811c18100b0596e1b1c280edab05a6922",
+        "previewSha256": "19c7feab5291d4b1d2f4fff98fa5dc43fc9864ea1b0035a7b97d5abbb56c1448"
+      },
+      "elapsedSeconds": 0.886
+    },
+    {
+      "name": "search index refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.006
+    },
+    {
+      "name": "existing variant alias remains exact",
+      "passed": true,
+      "details": {
+        "alias": "animate-bounceinleft",
+        "canonicalId": "animate-bounceindown",
+        "exactObjectEquality": true,
+        "objectSha256": "30f3b894047dd56518246bf7c5e03f3ee090ed8f3831ee30800e15bef8879f27"
+      },
+      "elapsedSeconds": 0.959
+    },
+    {
+      "name": "static index.html",
+      "passed": true,
+      "details": {
+        "path": "index.html",
+        "localPath": "index.html",
+        "bytes": 11939,
+        "sha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/html",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.695
+    },
+    {
+      "name": "static library.html",
+      "passed": true,
+      "details": {
+        "path": "library.html",
+        "localPath": "library.html",
+        "bytes": 7914,
+        "sha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/html",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 1.004
+    },
+    {
+      "name": "static /dist/styles.css?v=f9996a0f35043c92",
+      "passed": true,
+      "details": {
+        "path": "/dist/styles.css?v=f9996a0f35043c92",
+        "localPath": "styles.css",
+        "bytes": 21106,
+        "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/css",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.865
+    },
+    {
+      "name": "static /dist/preview.css?v=a92fba2a6636bb32",
+      "passed": true,
+      "details": {
+        "path": "/dist/preview.css?v=a92fba2a6636bb32",
+        "localPath": "preview.css",
+        "bytes": 4764,
+        "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/css",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.936
+    },
+    {
+      "name": "static /dist/home.css?v=4c5e21c95b415054",
+      "passed": true,
+      "details": {
+        "path": "/dist/home.css?v=4c5e21c95b415054",
+        "localPath": "home.css",
+        "bytes": 11605,
+        "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/css",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.945
+    },
+    {
+      "name": "static /dist/performance.js?v=41feff66fc5412a8",
+      "passed": true,
+      "details": {
+        "path": "/dist/performance.js?v=41feff66fc5412a8",
+        "localPath": "performance.js",
+        "bytes": 2224,
+        "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.992
+    },
+    {
+      "name": "static /dist/preview.js?v=720e50da914eeb16",
+      "passed": true,
+      "details": {
+        "path": "/dist/preview.js?v=720e50da914eeb16",
+        "localPath": "preview.js",
+        "bytes": 57082,
+        "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.936
+    },
+    {
+      "name": "static /dist/app.js?v=77d38207d463a796",
+      "passed": true,
+      "details": {
+        "path": "/dist/app.js?v=77d38207d463a796",
+        "localPath": "app.js",
+        "bytes": 95482,
+        "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 1.024
+    },
+    {
+      "name": "static /dist/home.js?v=9c3e34febeb78371",
+      "passed": true,
+      "details": {
+        "path": "/dist/home.js?v=9c3e34febeb78371",
+        "localPath": "home.js",
+        "bytes": 30860,
+        "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.854
+    },
+    {
+      "name": "static llms.txt",
+      "passed": true,
+      "details": {
+        "path": "llms.txt",
+        "localPath": "llms.txt",
+        "bytes": 4595,
+        "sha256": "c9c0fff000e3e58b2b4b216f54e4d57c5bed800073d83275a97d681880d7eeed",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/plain",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.912
+    },
+    {
+      "name": "main page composition data matches API",
+      "passed": true,
+      "details": {
+        "exactBytes": true,
+        "sameStatsAsAPI": true,
+        "sha256": "634faf3c623f5839d81d17d2c7af543fc69fef19e244e0ad2c3a5f275ac65090",
+        "total": 13461
+      },
+      "elapsedSeconds": 0.984
+    },
+    {
+      "name": "library browse index and aliases match current catalogue",
+      "passed": true,
+      "details": {
+        "sha256": "23d771a7ba15c413ebe104fd042a3ffb6258f6133a3900a55510b4c6994cb6bd",
+        "bytes": 18760631,
+        "all12IdentitiesPresent": true,
+        "allAliasMappingsPreserved": true,
+        "total": 13461
+      },
+      "elapsedSeconds": 3.321
+    },
+    {
+      "name": "static detail shard catalog-details/9792e0852fac0c707d5b6739aee25b592fe56866a647d0c2a6fc4b4e187f2f4c.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/9792e0852fac0c707d5b6739aee25b592fe56866a647d0c2a6fc4b4e187f2f4c.json",
+        "sha256": "9792e0852fac0c707d5b6739aee25b592fe56866a647d0c2a6fc4b4e187f2f4c",
+        "sampleIds": [
+          "refresh-20261103-kansei-distance-fog"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.278
+    },
+    {
+      "name": "static detail shard catalog-details/1b913660977ad3feea45eb4d9c60248e558a992b0002ad22e76dc204e1e55dbf.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/1b913660977ad3feea45eb4d9c60248e558a992b0002ad22e76dc204e1e55dbf.json",
+        "sha256": "1b913660977ad3feea45eb4d9c60248e558a992b0002ad22e76dc204e1e55dbf",
+        "sampleIds": [
+          "refresh-20261103-kansei-screen-space-glass",
+          "refresh-20261103-kansei-particle-sdf-flow",
+          "refresh-20261103-rikiya-20261027"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.907
+    },
+    {
+      "name": "static detail shard catalog-details/f14889ab0294c19f74e15fa269932ba2331f4db7c75798c08141b52b95101e93.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/f14889ab0294c19f74e15fa269932ba2331f4db7c75798c08141b52b95101e93.json",
+        "sha256": "f14889ab0294c19f74e15fa269932ba2331f4db7c75798c08141b52b95101e93",
+        "sampleIds": [
+          "refresh-20261103-rikiya-20261103",
+          "refresh-20261103-motion-fx-chrome-type",
+          "refresh-20261103-motion-fx-mural",
+          "refresh-20261103-framefields-swarm3d-pipeline",
+          "refresh-20261103-spektral-fragment",
+          "refresh-20261103-shaders-jpeg-block-compute"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.955
+    },
+    {
+      "name": "static detail shard catalog-details/cb7b82a1b41918d5fbbb7beaa981d4bd72d32d2e80e46495d8989c0594f144d0.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/cb7b82a1b41918d5fbbb7beaa981d4bd72d32d2e80e46495d8989c0594f144d0.json",
+        "sha256": "cb7b82a1b41918d5fbbb7beaa981d4bd72d32d2e80e46495d8989c0594f144d0",
+        "sampleIds": [
+          "refresh-20261026-framefields-focus-zoom"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.965
+    },
+    {
+      "name": "static detail shard catalog-details/1fac3a838639bd1f83fde9790629ed57d064f6e321ecfd474af7ecb893acef2f.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/1fac3a838639bd1f83fde9790629ed57d064f6e321ecfd474af7ecb893acef2f.json",
+        "sha256": "1fac3a838639bd1f83fde9790629ed57d064f6e321ecfd474af7ecb893acef2f",
+        "sampleIds": [
+          "refresh-20261026-motion-fx-lab-clear-drink-sequence"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.948
+    },
+    {
+      "name": "lightweight AI SKILL ZIP matches sources",
+      "passed": true,
+      "details": {
+        "sha256": "808f68e4c99825231c072dbb639f4714b57662af687d92f074902936e22b5992",
+        "bytes": 9040,
+        "entries": [
+          "motion-lab/SKILL.md",
+          "motion-lab/scripts/retrieve.py",
+          "motion-lab/LICENSE"
+        ],
+        "fullDatabaseBundled": false,
+        "codeExecuted": false
+      },
+      "elapsedSeconds": 0.866
+    },
+    {
+      "name": "site OG image exact bytes",
+      "passed": true,
+      "details": {
+        "path": "assets/og-site.png",
+        "localPath": "assets/og-site.png",
+        "bytes": 1461436,
+        "sha256": "b90f594889ac1bc3d9e01340ce1014d454813ebbaad63dea43bd2e2fed27a056",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "image/png",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.982
+    },
+    {
+      "name": "private path blocked /data/catalog.json",
+      "passed": true,
+      "details": {
+        "path": "/data/catalog.json",
+        "status": 404
+      },
+      "elapsedSeconds": 0.903
+    },
+    {
+      "name": "private path blocked /catalog.sql",
+      "passed": true,
+      "details": {
+        "path": "/catalog.sql",
+        "status": 404
+      },
+      "elapsedSeconds": 0.947
+    },
+    {
+      "name": "private path blocked /cloudflare/generated/bulk.json",
+      "passed": true,
+      "details": {
+        "path": "/cloudflare/generated/bulk.json",
+        "status": 404
+      },
+      "elapsedSeconds": 0.946
+    },
+    {
+      "name": "private path blocked /.git/config",
+      "passed": true,
+      "details": {
+        "path": "/.git/config",
+        "status": 404
+      },
+      "elapsedSeconds": 0.953
+    },
+    {
+      "name": "private path blocked /__bulk/invalid.bin",
+      "passed": true,
+      "details": {
+        "path": "/__bulk/invalid.bin",
+        "status": 404
+      },
+      "elapsedSeconds": 0.943
+    },
+    {
+      "name": "complete catalogue streamed once and SHA256 verified",
+      "passed": true,
+      "details": {
+        "bytes": 146667897,
+        "sha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+        "singleDownload": true,
+        "responseRetainedInMemory": false,
+        "exactBytes": true
+      },
+      "elapsedSeconds": 6.978
+    }
+  ],
+  "complete": true,
+  "transport": {
+    "library": "requests.Session",
+    "poolConnections": 1,
+    "poolMaximumSize": 1,
+    "connectTimeoutSeconds": 15,
+    "readTimeoutSeconds": 30,
+    "certificateVerificationEnabled": true,
+    "environmentProxySettingsPreserved": true
+  },
+  "httpRequests": 52,
+  "requestAttempts": [
+    {
+      "path": "/",
+      "attempt": 1,
+      "status": 307,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsedSeconds": 1.289
+    },
+    {
+      "path": "/api/stats",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2475,
+      "sha256": "872f7f9065c173cdac09aa53b2e85e1085088bf53fc83a28d97134ed13f251f4",
+      "elapsedSeconds": 0.385
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-distance-fog",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12693,
+      "sha256": "d034b39812d2bf4826a25e64c3c27ca6a34137037003d6c6a4e1fad3e3922c8e",
+      "elapsedSeconds": 0.404
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-kansei-distance-fog&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 692,
+      "sha256": "4ee7a223ac0f6c5dcf90786d3f83a3647913a1cb214d97a5404be2df3dddaf46",
+      "elapsedSeconds": 0.546
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-screen-space-glass",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16930,
+      "sha256": "fb5962fe715f788776a6a46b3f14a913351a83ec832eb885df992a1458a98865",
+      "elapsedSeconds": 0.41
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-kansei-screen-space-glass&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 712,
+      "sha256": "44353b6fef2089b6968a9baa3b5844917b94000b186f042c7cea6598898ab10e",
+      "elapsedSeconds": 0.522
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-particle-sdf-flow",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 31894,
+      "sha256": "0f625f7279e9217d7dab8628958598b812f5e5486869066b13a0a19af7b89e55",
+      "elapsedSeconds": 0.424
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-kansei-particle-sdf-flow&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 757,
+      "sha256": "2807b44592d9ca04de96b1396e3562afa2b37f5d903c22ccee335fb1852d6008",
+      "elapsedSeconds": 0.474
+    },
+    {
+      "path": "/api/items/refresh-20261103-rikiya-20261027",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 48048,
+      "sha256": "e1ccf81696577e5582d20bee10057ad1edc53a16261d5cbf8741713999cbd7dc",
+      "elapsedSeconds": 0.467
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-rikiya-20261027&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 731,
+      "sha256": "c369ceae056a9534ac7688f31c661e1565374b39c90ac4e41b494519a93dd7dd",
+      "elapsedSeconds": 0.472
+    },
+    {
+      "path": "/api/items/refresh-20261103-rikiya-20261103",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 52281,
+      "sha256": "9f810fb19a288e3bf747804dd9f69d5db4f90dfba79069d1adc9ddc0674050e5",
+      "elapsedSeconds": 0.424
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-rikiya-20261103&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1417,
+      "sha256": "5d0e119c7b9a3dc0798faad3904eefcc562e35655d0dd1eaad69045cf105ecea",
+      "elapsedSeconds": 0.606
+    },
+    {
+      "path": "/api/items/refresh-20261103-motion-fx-chrome-type",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 53101,
+      "sha256": "2feb212befe8a251c8b1bd3492e0cfcfbb7edb8113f2024e7209426c1041e31f",
+      "elapsedSeconds": 0.56
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-motion-fx-chrome-type&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 713,
+      "sha256": "55ddd32ae36031c272a4764ff0558b23300b960ecc046f32157f9a47977bab5e",
+      "elapsedSeconds": 0.488
+    },
+    {
+      "path": "/api/items/refresh-20261103-motion-fx-mural",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 67213,
+      "sha256": "29fdab17489c1fa9ba2666cf7f8915b97bc8598b0a2fa3bb752936ad5156c63b",
+      "elapsedSeconds": 0.448
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-motion-fx-mural&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 723,
+      "sha256": "679e0fe008918a10e0ebb02bf248f18db79b6bf1413e9351c335d7fa562c5bd7",
+      "elapsedSeconds": 0.528
+    },
+    {
+      "path": "/api/items/refresh-20261103-framefields-swarm3d-pipeline",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 58243,
+      "sha256": "6cb487251c7758459f6c7244f601ab2e2cf96a0cbbbd6f7748d08937de8fdd3a",
+      "elapsedSeconds": 0.431
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-framefields-swarm3d-pipeline&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 790,
+      "sha256": "ce111d3518b83cc65196457f86c437e5ab805a2c4087ad0cb2ed696d8b88b1f6",
+      "elapsedSeconds": 0.493
+    },
+    {
+      "path": "/api/items/refresh-20261103-spektral-fragment",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 21631,
+      "sha256": "7ccb3054d8c61d0db8c8d930a82a066bf0371bfd77907ec53e126533f047b400",
+      "elapsedSeconds": 0.483
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-spektral-fragment&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 707,
+      "sha256": "004d439b08fb926d1c405c0824fbc93b12f571f694539815cac9768395287469",
+      "elapsedSeconds": 0.48
+    },
+    {
+      "path": "/api/items/refresh-20261103-shaders-jpeg-block-compute",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 24975,
+      "sha256": "4dd54f2b01c748fe6c195ac1acb523c23c753ac0bc6042b7f947906e1f85766c",
+      "elapsedSeconds": 0.375
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-shaders-jpeg-block-compute&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 767,
+      "sha256": "b8a6fbdf3d4f89850de7fe4c209fdc880acaaabed2b69271029d0ebd407a04c9",
+      "elapsedSeconds": 0.524
+    },
+    {
+      "path": "/api/items/refresh-20261026-framefields-focus-zoom",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 31834,
+      "sha256": "1f5c309ec54cf0366826c50fb3bef13a13fa30173fe460c34317a6e7fcb904cc",
+      "elapsedSeconds": 0.438
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-framefields-focus-zoom&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 712,
+      "sha256": "4a4ff8907faa432b2428166621d9f75fa2596f711ecad738e67a54d79d9cb8ed",
+      "elapsedSeconds": 0.475
+    },
+    {
+      "path": "/api/items/refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 48744,
+      "sha256": "7da8fce59f5403e49176fa1bbb4a874363e15d8103d5bb3068eccd8da67c9da8",
+      "elapsedSeconds": 0.413
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-motion-fx-lab-clear-drink-sequence&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 733,
+      "sha256": "6bef1aa5f521b4ae0e451fc0391aacfd0c86b7cb659e4016e5c6407bd86b397c",
+      "elapsedSeconds": 0.476
+    },
+    {
+      "path": "/api/items/animate-bounceinleft",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 5308,
+      "sha256": "b9384818dd338584cc683375d531fcc51548be15518f7bfa4a21808df7d446ca",
+      "elapsedSeconds": 0.489
+    },
+    {
+      "path": "/dist/index.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11939,
+      "sha256": "b23a580285181a918c93fe23460f8a813a21ae5a01e34201e7fc1afedcd41e94",
+      "elapsedSeconds": 0.237
+    },
+    {
+      "path": "/dist/library.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7914,
+      "sha256": "7ed652ed2d45fc046ae0a500bd874e8e8a2096a3f4bdc02309b8478313f99b71",
+      "elapsedSeconds": 0.293
+    },
+    {
+      "path": "/dist/styles.css?v=f9996a0f35043c92",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 21106,
+      "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+      "elapsedSeconds": 0.212
+    },
+    {
+      "path": "/dist/preview.css?v=a92fba2a6636bb32",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4764,
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "elapsedSeconds": 0.204
+    },
+    {
+      "path": "/dist/home.css?v=4c5e21c95b415054",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11605,
+      "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+      "elapsedSeconds": 0.202
+    },
+    {
+      "path": "/dist/performance.js?v=41feff66fc5412a8",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2224,
+      "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+      "elapsedSeconds": 0.248
+    },
+    {
+      "path": "/dist/preview.js?v=720e50da914eeb16",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 57082,
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "elapsedSeconds": 0.238
+    },
+    {
+      "path": "/dist/app.js?v=77d38207d463a796",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 95482,
+      "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+      "elapsedSeconds": 0.314
+    },
+    {
+      "path": "/dist/home.js?v=9c3e34febeb78371",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 30860,
+      "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+      "elapsedSeconds": 0.223
+    },
+    {
+      "path": "/dist/llms.txt",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4595,
+      "sha256": "c9c0fff000e3e58b2b4b216f54e4d57c5bed800073d83275a97d681880d7eeed",
+      "elapsedSeconds": 0.189
+    },
+    {
+      "path": "/dist/catalog-stats.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2523,
+      "sha256": "634faf3c623f5839d81d17d2c7af543fc69fef19e244e0ad2c3a5f275ac65090",
+      "elapsedSeconds": 0.227
+    },
+    {
+      "path": "/dist/catalog-browse.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 18760631,
+      "sha256": "23d771a7ba15c413ebe104fd042a3ffb6258f6133a3900a55510b4c6994cb6bd",
+      "elapsedSeconds": 2.578
+    },
+    {
+      "path": "/dist/catalog-details/9792e0852fac0c707d5b6739aee25b592fe56866a647d0c2a6fc4b4e187f2f4c.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 524026,
+      "sha256": "9792e0852fac0c707d5b6739aee25b592fe56866a647d0c2a6fc4b4e187f2f4c",
+      "elapsedSeconds": 0.274
+    },
+    {
+      "path": "/dist/catalog-details/1b913660977ad3feea45eb4d9c60248e558a992b0002ad22e76dc204e1e55dbf.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 513044,
+      "sha256": "1b913660977ad3feea45eb4d9c60248e558a992b0002ad22e76dc204e1e55dbf",
+      "elapsedSeconds": 0.235
+    },
+    {
+      "path": "/dist/catalog-details/f14889ab0294c19f74e15fa269932ba2331f4db7c75798c08141b52b95101e93.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 347356,
+      "sha256": "f14889ab0294c19f74e15fa269932ba2331f4db7c75798c08141b52b95101e93",
+      "elapsedSeconds": 0.246
+    },
+    {
+      "path": "/dist/catalog-details/cb7b82a1b41918d5fbbb7beaa981d4bd72d32d2e80e46495d8989c0594f144d0.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 514523,
+      "sha256": "cb7b82a1b41918d5fbbb7beaa981d4bd72d32d2e80e46495d8989c0594f144d0",
+      "elapsedSeconds": 0.264
+    },
+    {
+      "path": "/dist/catalog-details/1fac3a838639bd1f83fde9790629ed57d064f6e321ecfd474af7ecb893acef2f.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 515188,
+      "sha256": "1fac3a838639bd1f83fde9790629ed57d064f6e321ecfd474af7ecb893acef2f",
+      "elapsedSeconds": 0.267
+    },
+    {
+      "path": "/dist/motion-lab-skill.zip",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9040,
+      "sha256": "808f68e4c99825231c072dbb639f4714b57662af687d92f074902936e22b5992",
+      "elapsedSeconds": 0.19
+    },
+    {
+      "path": "/dist/assets/og-site.png",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1461436,
+      "sha256": "b90f594889ac1bc3d9e01340ce1014d454813ebbaad63dea43bd2e2fed27a056",
+      "elapsedSeconds": 0.225
+    },
+    {
+      "path": "/data/catalog.json",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.185
+    },
+    {
+      "path": "/catalog.sql",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.186
+    },
+    {
+      "path": "/cloudflare/generated/bulk.json",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.186
+    },
+    {
+      "path": "/.git/config",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.192
+    },
+    {
+      "path": "/__bulk/invalid.bin",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.189
+    },
+    {
+      "path": "/dist/catalog.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 146667897,
+      "sha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+      "elapsedSeconds": 6.22
+    }
+  ],
+  "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "targetItems": 12,
+  "targetIds": [
+    "refresh-20261103-kansei-distance-fog",
+    "refresh-20261103-kansei-screen-space-glass",
+    "refresh-20261103-kansei-particle-sdf-flow",
+    "refresh-20261103-rikiya-20261027",
+    "refresh-20261103-rikiya-20261103",
+    "refresh-20261103-motion-fx-chrome-type",
+    "refresh-20261103-motion-fx-mural",
+    "refresh-20261103-framefields-swarm3d-pipeline",
+    "refresh-20261103-spektral-fragment",
+    "refresh-20261103-shaders-jpeg-block-compute",
+    "refresh-20261026-framefields-focus-zoom",
+    "refresh-20261026-motion-fx-lab-clear-drink-sequence"
+  ],
+  "aliasProbe": "animate-bounceinleft",
+  "activeHtmlAssetReferences": [
+    {
+      "page": "index.html",
+      "htmlReference": "./styles.css?v=f9996a0f35043c92",
+      "asset": "styles.css",
+      "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./preview.css?v=a92fba2a6636bb32",
+      "asset": "preview.css",
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./home.css?v=4c5e21c95b415054",
+      "asset": "home.css",
+      "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./performance.js?v=41feff66fc5412a8",
+      "asset": "performance.js",
+      "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./preview.js?v=720e50da914eeb16",
+      "asset": "preview.js",
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./app.js?v=77d38207d463a796",
+      "asset": "app.js",
+      "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./home.js?v=9c3e34febeb78371",
+      "asset": "home.js",
+      "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./styles.css?v=f9996a0f35043c92",
+      "asset": "styles.css",
+      "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./preview.css?v=a92fba2a6636bb32",
+      "asset": "preview.css",
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./home.css?v=4c5e21c95b415054",
+      "asset": "home.css",
+      "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./performance.js?v=41feff66fc5412a8",
+      "asset": "performance.js",
+      "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./preview.js?v=720e50da914eeb16",
+      "asset": "preview.js",
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./app.js?v=77d38207d463a796",
+      "asset": "app.js",
+      "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+      "presentInStagingManifest": true
+    }
+  ],
+  "fullCatalogueDownloads": 1,
+  "catalogStreamProgress": {
+    "bytes": 134217728,
+    "updatedAt": "2026-11-03T18:33:51.977805+00:00"
+  },
+  "finishedAt": "2026-11-03T18:33:52.531491+00:00",
+  "allPassed": true,
+  "passed": 53,
+  "failed": 0,
+  "sourceProgramsExecuted": false,
+  "motionScenesStarted": 0
+}

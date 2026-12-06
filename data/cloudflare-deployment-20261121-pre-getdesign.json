@@ -1,0 +1,72 @@
+{
+  "version": 14,
+  "verifiedAt": "2026-11-10T21:16:09Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "dd33f9f4-a82b-4897-9f16-fd74f44c7f8b",
+    "sourceCommitBeforeDeployment": "016aa44c1e4bc9275c678f4796e44e5e577ea451",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseId": "b03fc744-d4f5-4dae-a5e1-925f2a6b96ea",
+    "databaseBytes": 79724544,
+    "databaseQuickCheck": "ok",
+    "databaseUpdateMode": "existing-database-unchanged-site-only",
+    "databaseSeedCatalogSha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1710,
+    "sqlSha256": "87f7a9d3967ac82971308d8f2eb2cce82bf1e478cea2db7bd5a95eabc2440490",
+    "stageManifestSha256": "e7dbc49c2e2b8d44d4a173ab0274ad656d9112e461a2e836f8ce41e74361a412"
+  },
+  "previousDeployment": {
+    "workerVersionId": "42d407bc-3c5e-403b-baac-7ecaf5f4190e",
+    "sourceCommitBeforeDeployment": "b9411a210e874189a2df8af8356486756149f614",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261111-pre-ai-validation.json",
+    "fullRecordSha256": "8f38f85522a7f447196d603f87e2f91a58307b274212a9ccde69b2c0e98f7961"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt"
+  },
+  "catalog": {
+    "total": 13494,
+    "motion": 4170,
+    "design": 8454,
+    "references": 870,
+    "storedAssets": 12624,
+    "aliases": 243,
+    "bytes": 147451495,
+    "sha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "updatedAt": "2026-11-11"
+  },
+  "verification": {
+    "sourceEvidence": "data/ai-access-validation-20261111.json",
+    "deployedSearch": "overshoot, domain motion, limit 2: 200, two results",
+    "deployedItem": "ml-original-overshoot-arrival: 200, code length 2572, MIT",
+    "deployedSkillZipSha256": "3a34196acc5ccd8c4708bfa51f5660bc54b16064796d3c252716eaf26ca4dd23",
+    "deployedLlmsGuidance": true,
+    "actualClaudeWeb": "Search and selected item with MIT license and code excerpt worked. Custom skill installation and execution were not verified.",
+    "actualCodex": "Published skill instructions and helper search/get worked when network access was authorized; default sandbox network was blocked.",
+    "actualChatGptWeb": "Not verified: browser control timed out during prompt entry",
+    "actualGemini": "Not verified: browser control disconnected or timed out before sending a test prompt",
+    "parallelFetch": "Connected Parallel tool returned search and selected full-content JSON; distinct from the named product tests",
+    "chatGptWebReader": "Current web reader could not open the workers.dev URLs; HTTP status not exposed.",
+    "tests": "19 skill retrieval and packaging tests passed with two Windows link tests skipped; 25 Worker checks passed.",
+    "securityReview": "Focused VSF medium-or-higher pattern scan on helper found no findings. No additional runtime API changes; prior Worker security checks retained."
+  },
+  "reviewEvidence": "data/upstream/expansion12-ztd-charts/preview-review-20261111.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "temporarySkillZipRemoved": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

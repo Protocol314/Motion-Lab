@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-11",
+  "researchId": "MSR-20261011-036",
+  "repository": "https://github.com/sgomez-dev/NudaUI",
+  "revision": "b7b2842a666b9e9709bdb68628ea8bd2eb0dc686",
+  "treeSha": "b7b2842a666b9e9709bdb68628ea8bd2eb0dc686",
+  "treeTruncated": false,
+  "method": "GitHub official contents API; UTF-8 text only; originals never executed",
+  "canonicalInventoryScope": [
+    "src/components/showcase/registry/audio-waveforms.tsx",
+    "src/components/showcase/registry/backgrounds.tsx",
+    "src/components/showcase/registry/cards-hover.tsx",
+    "src/components/showcase/registry/charts.tsx",
+    "src/components/showcase/registry/confetti-celebration-extra.tsx",
+    "src/components/showcase/registry/confetti-celebration.tsx",
+    "src/components/showcase/registry/css-only-interactions-extra.tsx",
+    "src/components/showcase/registry/css-only-interactions.tsx",
+    "src/components/showcase/registry/cursors-extra.tsx",
+    "src/components/showcase/registry/cursors.tsx",
+    "src/components/showcase/registry/dividers.tsx",
+    "src/components/showcase/registry/galleries-carousels-extra.tsx",
+    "src/components/showcase/registry/galleries-carousels.tsx",
+    "src/components/showcase/registry/glassmorphism.tsx",
+    "src/components/showcase/registry/glitch-distortion-extra.tsx",
+    "src/components/showcase/registry/glitch-distortion.tsx",
+    "src/components/showcase/registry/gradient-animations-extra.tsx",
+    "src/components/showcase/registry/gradient-animations.tsx",
+    "src/components/showcase/registry/image-effects-extra.tsx",
+    "src/components/showcase/registry/image-effects.tsx",
+    "src/components/showcase/registry/loaders.tsx",
+    "src/components/showcase/registry/marquees-extra.tsx",
+    "src/components/showcase/registry/marquees.tsx",
+    "src/components/showcase/registry/micro-interactions.tsx",
+    "src/components/showcase/registry/morphing-shapes-extra.tsx",
+    "src/components/showcase/registry/morphing-shapes.tsx",
+    "src/components/showcase/registry/neon-glow-extra.tsx",
+    "src/components/showcase/registry/neon-glow.tsx",
+    "src/components/showcase/registry/noise-grain-extra.tsx",
+    "src/components/showcase/registry/noise-grain.tsx",
+    "src/components/showcase/registry/particles-extra.tsx",
+    "src/components/showcase/registry/particles.tsx",
+    "src/components/showcase/registry/scroll-driven-extra.tsx",
+    "src/components/showcase/registry/scroll-driven.tsx",
+    "src/components/showcase/registry/scroll-effects-extra.tsx",
+    "src/components/showcase/registry/scroll-effects.tsx",
+    "src/components/showcase/registry/text-effects.tsx",
+    "src/components/showcase/registry/three-d-extra.tsx",
+    "src/components/showcase/registry/three-d.tsx",
+    "src/components/showcase/registry/view-transitions-extra.tsx",
+    "src/components/showcase/registry/view-transitions.tsx",
+    "src/components/showcase/registry/weather-ambient-extra.tsx",
+    "src/components/showcase/registry/weather-ambient.tsx"
+  ],
+  "notice": {
+    "path": "LICENSE",
+    "sha256": "a4df213198e9e01640db5a4cd73e7dc6b77faed78dbfb79ffbc292db3a75dc37",
+    "license": "MIT",
+    "url": "https://github.com/sgomez-dev/NudaUI/blob/b7b2842a666b9e9709bdb68628ea8bd2eb0dc686/LICENSE"
+  },
+  "inspectedFiles": [
+    {
+      "path": "src/components/showcase/registry/audio-waveforms.tsx",
+      "sha256": "448b5d1954796539bb2a108b7c16804d7d5abcc0475c72a60a2a91cb5e78b111",
+      "bytes": 37118,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/backgrounds.tsx",
+      "sha256": "64e71b8fed46fc7a182d8aa198a9b47d7010fb8f09e28c661a81439d935747e3",
+      "bytes": 35970,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/cards-hover.tsx",
+      "sha256": "d002f7651dcff82fe2e8bb17e08a53a2fd18fb178c424c4c821bdc0736ae3020",
+      "bytes": 71036,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/charts.tsx",
+      "sha256": "cbbfc4355aad7cd4fd3a54858948f31253fa7b66629acd6e959d8dd7327254d2",
+      "bytes": 35555,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/confetti-celebration-extra.tsx",
+      "sha256": "959c689fb9e017173f123da09ff0aa99333b6f6dc7b8da4c1809f08a44031c7a",
+      "bytes": 27869,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/confetti-celebration.tsx",
+      "sha256": "41ec808ac654f3128341434fbd184a4f0f7b8d1bc92df24ccde4834fdfe0bc26",
+      "bytes": 60534,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/css-only-interactions-extra.tsx",
+      "sha256": "03d1c0c047f680f5da823252d86ed5044d71a3b8a741d5df15e8f92a4b357163",
+      "bytes": 37977,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/css-only-interactions.tsx",
+      "sha256": "3f1c4f9877f448ec4bca5b320c90c56776f22501454c8001b89f88c6b1eb9354",
+      "bytes": 57065,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/cursors-extra.tsx",
+      "sha256": "a9f78413aab0b5ef8d29e298311b881205c73e98022dcaed912af00a5602d527",
+      "bytes": 32597,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/cursors.tsx",
+      "sha256": "5ab3b4aa184724833da2b87468135d74cedd650917a69763911b89ff0d295a4c",
+      "bytes": 25659,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/dividers.tsx",
+      "sha256": "49170c6eca6ccb61eb740b20f0333c53598cf7df5ebfcac7add96fa6ccfbefd3",
+      "bytes": 25990,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/galleries-carousels-extra.tsx",
+      "sha256": "2bdcfc04eb081c4e52b86f763d14004b57f1b223ae82123a9cc9ce91ab94304e",
+      "bytes": 29313,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/galleries-carousels.tsx",
+      "sha256": "f9dbaea6dd91ac7a00e3328a1561c577ad8693583abec89da86a7a546dd6f8f6",
+      "bytes": 27892,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/glassmorphism.tsx",
+      "sha256": "c027f6f9de4e164ab4741b95a8174f2ca3433bd9853b95c86058d63da8dd48d0",
+      "bytes": 50724,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/glitch-distortion-extra.tsx",
+      "sha256": "bca3b68f0d5e7cbd23eb91ad177ee8f13e29f7e92f0e067b2296b9ad1ae613f2",
+      "bytes": 20599,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/glitch-distortion.tsx",
+      "sha256": "08ad676d7b2e0b1be375a4263b4d25c3fb0e3b7c29943f0bf0a548193f997b1d",
+      "bytes": 40881,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/gradient-animations-extra.tsx",
+      "sha256": "30439053d1c68bf6871b4b3974d90ca7fe388142e089335d219e16f2e612078a",
+      "bytes": 9388,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/gradient-animations.tsx",
+      "sha256": "31f3e0dfee47c4f4898dc3a490b3099fdd2a92c931d42d40cea6170ed4380450",
+      "bytes": 15905,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/image-effects-extra.tsx",
+      "sha256": "e2c0810ac28ba67f0216542d4a25653a9f49466d914f5af8760b7e1c39d1b1f8",
+      "bytes": 18664,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/image-effects.tsx",
+      "sha256": "04c2d4f62cb3eb954cd06bd338ebe692068f0b9de20e70bc6b915a2524a90bf9",
+      "bytes": 29793,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/loaders.tsx",
+      "sha256": "f2668d90d4c480e37061a1ecd68c4bea6ad2a1c4436e30b9b513a3b1ecf39ac8",
+      "bytes": 59847,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/marquees-extra.tsx",
+      "sha256": "62eb170ee3407fa2d4ffa1a11fac7f093c95d741d4dbd6480ccc2b0ecdb49958",
+      "bytes": 41742,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/marquees.tsx",
+      "sha256": "ee0d452dbed1a5f88f354fc7696bdf59291d0792a6d6d2e72e19cedb80aa01f5",
+      "bytes": 18404,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/micro-interactions.tsx",
+      "sha256": "100592949bd9ef3029208d41d2a4fe7ef13b8a3e6f4a14520fde7c821e5c0336",
+      "bytes": 65707,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/morphing-shapes-extra.tsx",
+      "sha256": "ef864adda7190b5beb76260404c14c40f3a6df3ce84f2da2fec69a01981d5567",
+      "bytes": 15297,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/morphing-shapes.tsx",
+      "sha256": "167b0fbc989ed072788e907842f0e6e0d9779865cbdb763ca52aa46169d06e5c",
+      "bytes": 32559,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/neon-glow-extra.tsx",
+      "sha256": "b70d6a99cfeb01c0344be79d12fc44221f41674f4b35e5ba7321456882f1a75c",
+      "bytes": 17263,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/neon-glow.tsx",
+      "sha256": "106bade81e5fd994b06d3d5a2ce2e09af1a2a07b45510156cfcd65578b0b6db2",
+      "bytes": 30624,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/noise-grain-extra.tsx",
+      "sha256": "0f262691d9cad04beeff755e7305d036ce360ed4c909cf687967b159eb752992",
+      "bytes": 28516,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/noise-grain.tsx",
+      "sha256": "4fed5d8ddc88f72336689bf6cdbef2c752845eafff7d1c90500a8fe2e1de4a1c",
+      "bytes": 17430,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/particles-extra.tsx",
+      "sha256": "044e06a01259393cfa1db04f92e420dd4f35a8fc4adf891502519d72929460c6",
+      "bytes": 25741,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/particles.tsx",
+      "sha256": "9870df143a5b13e5961732355cd20d88811751e4442639c7a759d035dae0d802",
+      "bytes": 35187,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-driven-extra.tsx",
+      "sha256": "c23b77d0b0916915eb0f793d3fb51fa6410a15b60356eb2b02ec183d3acde7e2",
+      "bytes": 24108,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-driven.tsx",
+      "sha256": "7cccaa9279094638cbc7e2d5f2e13852340fbb3ecd9e8dcd6708a783e47aecb8",
+      "bytes": 30214,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-effects-extra.tsx",
+      "sha256": "7e05d19b66f7d40a1cf9ef182a42b7e0272309c74a56a516ba3ee384fc1fb58c",
+      "bytes": 22260,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-effects.tsx",
+      "sha256": "5fb7db1c353fe6a9e8b07d7a4dd3b86e25efc5b7d9fa06fe2929ebbefce63442",
+      "bytes": 12368,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/text-effects.tsx",
+      "sha256": "1294bd308383664c9e4413fe841cbfd6ede672cac1afdc4fc49b2dc62d01c181",
+      "bytes": 55150,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/three-d-extra.tsx",
+      "sha256": "70c6d39ca83e65ba5d248dc3fca2e5189ffff99c018173f95ab43ed45ee8f999",
+      "bytes": 36696,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/three-d.tsx",
+      "sha256": "61829cc1dc30135dd7a49cf6fa5b7353f3a13127746eb6d42aa8263646684321",
+      "bytes": 28967,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/view-transitions-extra.tsx",
+      "sha256": "e1fd4eefc8fb2da6a20c070e19d15bfbfe951aa69cf418effc0559fb76ab8982",
+      "bytes": 55481,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/view-transitions.tsx",
+      "sha256": "cf876176900443c5fd1899e0103cad0ac4082dd43a7bffecde0de8d8ee5d49c3",
+      "bytes": 41429,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/weather-ambient-extra.tsx",
+      "sha256": "d4541a9c2a986f141421581c2eea814fd2bfd502f3cab9c8b3e2095b141ac0eb",
+      "bytes": 44373,
+      "adopted": false
+    },
+    {
+      "path": "src/components/showcase/registry/weather-ambient.tsx",
+      "sha256": "14b8403730b225ffddbc55eb205f7e8b3e4ff34e75f04c7a3b68677a3b6db3b3",
+      "bytes": 33437,
+      "adopted": false
+    }
+  ],
+  "acceptedAssets": [],
+  "exclusions": [
+    {
+      "path": "src/components/showcase/registry/audio-waveforms.tsx",
+      "sha256": "448b5d1954796539bb2a108b7c16804d7d5abcc0475c72a60a2a91cb5e78b111",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/backgrounds.tsx",
+      "sha256": "64e71b8fed46fc7a182d8aa198a9b47d7010fb8f09e28c661a81439d935747e3",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/cards-hover.tsx",
+      "sha256": "d002f7651dcff82fe2e8bb17e08a53a2fd18fb178c424c4c821bdc0736ae3020",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/charts.tsx",
+      "sha256": "cbbfc4355aad7cd4fd3a54858948f31253fa7b66629acd6e959d8dd7327254d2",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/confetti-celebration-extra.tsx",
+      "sha256": "959c689fb9e017173f123da09ff0aa99333b6f6dc7b8da4c1809f08a44031c7a",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/confetti-celebration.tsx",
+      "sha256": "41ec808ac654f3128341434fbd184a4f0f7b8d1bc92df24ccde4834fdfe0bc26",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/css-only-interactions-extra.tsx",
+      "sha256": "03d1c0c047f680f5da823252d86ed5044d71a3b8a741d5df15e8f92a4b357163",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/css-only-interactions.tsx",
+      "sha256": "3f1c4f9877f448ec4bca5b320c90c56776f22501454c8001b89f88c6b1eb9354",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/cursors-extra.tsx",
+      "sha256": "a9f78413aab0b5ef8d29e298311b881205c73e98022dcaed912af00a5602d527",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/cursors.tsx",
+      "sha256": "5ab3b4aa184724833da2b87468135d74cedd650917a69763911b89ff0d295a4c",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/dividers.tsx",
+      "sha256": "49170c6eca6ccb61eb740b20f0333c53598cf7df5ebfcac7add96fa6ccfbefd3",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/galleries-carousels-extra.tsx",
+      "sha256": "2bdcfc04eb081c4e52b86f763d14004b57f1b223ae82123a9cc9ce91ab94304e",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/galleries-carousels.tsx",
+      "sha256": "f9dbaea6dd91ac7a00e3328a1561c577ad8693583abec89da86a7a546dd6f8f6",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/glassmorphism.tsx",
+      "sha256": "c027f6f9de4e164ab4741b95a8174f2ca3433bd9853b95c86058d63da8dd48d0",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/glitch-distortion-extra.tsx",
+      "sha256": "bca3b68f0d5e7cbd23eb91ad177ee8f13e29f7e92f0e067b2296b9ad1ae613f2",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/glitch-distortion.tsx",
+      "sha256": "08ad676d7b2e0b1be375a4263b4d25c3fb0e3b7c29943f0bf0a548193f997b1d",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/gradient-animations-extra.tsx",
+      "sha256": "30439053d1c68bf6871b4b3974d90ca7fe388142e089335d219e16f2e612078a",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/gradient-animations.tsx",
+      "sha256": "31f3e0dfee47c4f4898dc3a490b3099fdd2a92c931d42d40cea6170ed4380450",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/image-effects-extra.tsx",
+      "sha256": "e2c0810ac28ba67f0216542d4a25653a9f49466d914f5af8760b7e1c39d1b1f8",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/image-effects.tsx",
+      "sha256": "04c2d4f62cb3eb954cd06bd338ebe692068f0b9de20e70bc6b915a2524a90bf9",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/loaders.tsx",
+      "sha256": "f2668d90d4c480e37061a1ecd68c4bea6ad2a1c4436e30b9b513a3b1ecf39ac8",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/marquees-extra.tsx",
+      "sha256": "62eb170ee3407fa2d4ffa1a11fac7f093c95d741d4dbd6480ccc2b0ecdb49958",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/marquees.tsx",
+      "sha256": "ee0d452dbed1a5f88f354fc7696bdf59291d0792a6d6d2e72e19cedb80aa01f5",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/micro-interactions.tsx",
+      "sha256": "100592949bd9ef3029208d41d2a4fe7ef13b8a3e6f4a14520fde7c821e5c0336",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/morphing-shapes-extra.tsx",
+      "sha256": "ef864adda7190b5beb76260404c14c40f3a6df3ce84f2da2fec69a01981d5567",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/morphing-shapes.tsx",
+      "sha256": "167b0fbc989ed072788e907842f0e6e0d9779865cbdb763ca52aa46169d06e5c",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/neon-glow-extra.tsx",
+      "sha256": "b70d6a99cfeb01c0344be79d12fc44221f41674f4b35e5ba7321456882f1a75c",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/neon-glow.tsx",
+      "sha256": "106bade81e5fd994b06d3d5a2ce2e09af1a2a07b45510156cfcd65578b0b6db2",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/noise-grain-extra.tsx",
+      "sha256": "0f262691d9cad04beeff755e7305d036ce360ed4c909cf687967b159eb752992",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/noise-grain.tsx",
+      "sha256": "4fed5d8ddc88f72336689bf6cdbef2c752845eafff7d1c90500a8fe2e1de4a1c",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/particles-extra.tsx",
+      "sha256": "044e06a01259393cfa1db04f92e420dd4f35a8fc4adf891502519d72929460c6",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/particles.tsx",
+      "sha256": "9870df143a5b13e5961732355cd20d88811751e4442639c7a759d035dae0d802",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-driven-extra.tsx",
+      "sha256": "c23b77d0b0916915eb0f793d3fb51fa6410a15b60356eb2b02ec183d3acde7e2",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-driven.tsx",
+      "sha256": "7cccaa9279094638cbc7e2d5f2e13852340fbb3ecd9e8dcd6708a783e47aecb8",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-effects-extra.tsx",
+      "sha256": "7e05d19b66f7d40a1cf9ef182a42b7e0272309c74a56a516ba3ee384fc1fb58c",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/scroll-effects.tsx",
+      "sha256": "5fb7db1c353fe6a9e8b07d7a4dd3b86e25efc5b7d9fa06fe2929ebbefce63442",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/text-effects.tsx",
+      "sha256": "1294bd308383664c9e4413fe841cbfd6ede672cac1afdc4fc49b2dc62d01c181",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/three-d-extra.tsx",
+      "sha256": "70c6d39ca83e65ba5d248dc3fca2e5189ffff99c018173f95ab43ed45ee8f999",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/three-d.tsx",
+      "sha256": "61829cc1dc30135dd7a49cf6fa5b7353f3a13127746eb6d42aa8263646684321",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/view-transitions-extra.tsx",
+      "sha256": "e1fd4eefc8fb2da6a20c070e19d15bfbfe951aa69cf418effc0559fb76ab8982",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/view-transitions.tsx",
+      "sha256": "cf876176900443c5fd1899e0103cad0ac4082dd43a7bffecde0de8d8ee5d49c3",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/weather-ambient-extra.tsx",
+      "sha256": "d4541a9c2a986f141421581c2eea814fd2bfd502f3cab9c8b3e2095b141ac0eb",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    },
+    {
+      "path": "src/components/showcase/registry/weather-ambient.tsx",
+      "sha256": "14b8403730b225ffddbc55eb205f7e8b3e4ff34e75f04c7a3b68677a3b6db3b3",
+      "reasonKO": "43개 모션 분야 registry(하위 snippet id 포함)를 읽었습니다. 기본 typewriter/glitch/blur/particle/marquee/hover/loader 재표현과 프레임·스타일 변형을 제외하며, 일반 UI 1,503개 전체를 모션 공급량으로 세지 않습니다."
+    }
+  ]
+}

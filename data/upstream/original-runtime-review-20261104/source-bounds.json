@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "scopeCatalogSha256": "87f90f9d7e4dfab49689c01f262aa47f37d5c367d9ff31649a6aa02cdae4594a",
+  "baselineCommit": "571bc327",
+  "authoritativeInputsAtDraft": [
+    {
+      "path": "data/refresh-november-items.json",
+      "sha256": "1c95f72e86beed58d7dcedfc5ec362ea530de35a12e01fca4c3cc9a87b6c4851",
+      "bytes": 818904
+    },
+    {
+      "path": "data/expansion12-source-refresh-items.json",
+      "sha256": "b756bb51d3997ed76b33d7d1a2eb504d25d4edb015e7bee859ee9ae77b5baf4f",
+      "bytes": 7384988
+    },
+    {
+      "path": "data/upstream/expansion12-refresh-november/accepted-manifest.json",
+      "sha256": "6221312a04f4c6e842559ad760eb6b26aeb4a73028e4002251a1a428d11112e6",
+      "bytes": 297311
+    },
+    {
+      "path": "data/upstream/expansion12-source-refresh/accepted-manifest.json",
+      "sha256": "eb10f1e88fba0e65e02ad0d6ecc456e342894a33075b951b2e0dbacfdad1888a",
+      "bytes": 5544207
+    }
+  ],
+  "records": [
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/rust/kansei-core/src/shaders/distance_fog.wgsl",
+          "sha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+          "sha256": "d066ac4a79b89a4b5547fb1220978de940171022a65bf81036f3666a59e55e89"
+        },
+        "storedCodeSha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e",
+        "revision": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 75
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/siroko/kansei/blob/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "bb227d238ce3448fe20d1a052a07674b2842f842dc96a067d05a6cfb9e6eaa16",
+      "previewSha256": "5f3273f4bc029ca5ee0eb884e8a81095e462191c9e2ecd37ff6b4b437a7d52f6"
+    },
+    {
+      "id": "refresh-20261103-kansei-screen-space-glass",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/rust/kansei-core/src/shaders/screen_space_glass.wgsl",
+          "sha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+          "sha256": "d066ac4a79b89a4b5547fb1220978de940171022a65bf81036f3666a59e55e89"
+        },
+        "storedCodeSha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918",
+        "revision": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 139
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/siroko/kansei/blob/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "fe38ca5c13145535f0e543cee9bc76bebf01482c79dd3e025ecec326d4ae10a6",
+      "previewSha256": "7068017ee630191cec45cd5a6cb7b3d9bac6a5ee2eb6f1d8fd26aa07c2d76e2d"
+    },
+    {
+      "id": "refresh-20261103-kansei-particle-sdf-flow",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/rust/kansei-wasm/demos/glass-particles/src/shaders/particles_sim.wgsl",
+          "sha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-a/kansei/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+          "sha256": "d066ac4a79b89a4b5547fb1220978de940171022a65bf81036f3666a59e55e89"
+        },
+        "storedCodeSha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640",
+        "revision": "90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 430
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/siroko/kansei/blob/90d05b416f217d9ef7a0e35af2d8ab1e29a8bfb8/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "67ba6d120d4ad99e611d1332645fdae65010bde2eb2f67b50cd2ca8c2ac97ab8",
+      "previewSha256": "84748f7f2f2ef17545cafef79d9f84d256c8e2f7ea577972ebdb9fc2ad9606b7"
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/20261027.frag",
+          "sha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/LICENSE",
+          "sha256": "75c48060180b91d8839a415a0aeabbba2a61b6674421a11fdc526656756ee27c"
+        },
+        "storedCodeSha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95",
+        "revision": "cbde03b89a24357a166c42650eb0c0fb2ef7e094",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 575
+        },
+        "language": "glsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/rikiya89/glsl_daily_practice/blob/cbde03b89a24357a166c42650eb0c0fb2ef7e094/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "8eae84834f03f2e94f0ee6463462e694fc48fcd7956c5e238a7d2f8379c00f4b",
+      "previewSha256": "74869cb4023502d9b0e8470c13f49b12d6b234aa58c287ad82b271ff9ddf3e55"
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261103",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/20261103.frag",
+          "sha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/rikiya/LICENSE",
+          "sha256": "75c48060180b91d8839a415a0aeabbba2a61b6674421a11fdc526656756ee27c"
+        },
+        "storedCodeSha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550",
+        "revision": "cbde03b89a24357a166c42650eb0c0fb2ef7e094",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 892
+        },
+        "language": "glsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/rikiya89/glsl_daily_practice/blob/cbde03b89a24357a166c42650eb0c0fb2ef7e094/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "2c1e834fe983dd4a2e0ce49560094834368bc356b9a8fb0aa354c2ca3621b0d0",
+      "previewSha256": "bb5ad20bb39a7d4d0698d191a358a9c0cd9b44a3e67628c5fd6c0cbe207ba926"
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/chrome-type.js",
+          "sha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/LICENSE",
+          "sha256": "e734a3e8aa2adc9547a6eb251216eb008e85b34c03a840e42f05b9c1889ce2ca"
+        },
+        "storedCodeSha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20",
+        "revision": "bfdcc7f8bfbbaff451bd8179290679dae0c76f5d",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 894
+        },
+        "language": "javascript",
+        "license": "0BSD",
+        "licenseUrl": "https://github.com/howardc38/motion-fx-lab/blob/bfdcc7f8bfbbaff451bd8179290679dae0c76f5d/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "1e31ea2cbab55cbf61003293172d20ae69ca87aee293ee922d4e7f8ffef49f75",
+      "previewSha256": "4aa2f90ce4378559a3237e16530a26bd9f9c1e1bdf6db62480852c5f11787800"
+    },
+    {
+      "id": "refresh-20261103-motion-fx-mural",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/mural.js",
+          "sha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/LICENSE",
+          "sha256": "e734a3e8aa2adc9547a6eb251216eb008e85b34c03a840e42f05b9c1889ce2ca"
+        },
+        "storedCodeSha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd",
+        "revision": "bfdcc7f8bfbbaff451bd8179290679dae0c76f5d",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 1260
+        },
+        "language": "javascript",
+        "license": "0BSD",
+        "licenseUrl": "https://github.com/howardc38/motion-fx-lab/blob/bfdcc7f8bfbbaff451bd8179290679dae0c76f5d/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "e2c4288d9e922175db9a5ec9a62275a83e29a6b9fe315b7351eae7264f760c25",
+      "previewSha256": "b4b9cd9f1fcf4a233e563adb769a957fa716b1a8aaa10d7039cdc71bf4909412"
+    },
+    {
+      "id": "refresh-20261103-framefields-swarm3d-pipeline",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/swarm3d-pipeline.ts",
+          "sha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/LICENCE",
+          "sha256": "67cb23a71efc4c79b620b205abd05a59021eabf09c2e7bf2414b0c2f4830d26d"
+        },
+        "storedCodeSha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396",
+        "revision": "0c3ae0725012a9b5c5124f151c5e1385c4ceb539",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 1073
+        },
+        "language": "typescript",
+        "license": "Apache-2.0",
+        "licenseUrl": "https://github.com/gatewai-dev/framefields/blob/0c3ae0725012a9b5c5124f151c5e1385c4ceb539/LICENCE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "a352135b8a223752ea0131ade1983a620064f5d782c9150b9a8d672b31cd4e1c",
+      "previewSha256": "d3e2794721f9326b86786c26b2a9204fc6c7f26632b1dd3a3bbab9d592546a02"
+    },
+    {
+      "id": "refresh-20261103-spektral-fragment",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/fragment.wgsl",
+          "sha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/LICENSE",
+          "sha256": "30a3bfa1dc947b3fe74cd39fe8f47ccfdec59caa49a48a0a66dc831c62d8293d"
+        },
+        "storedCodeSha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0",
+        "revision": "4acb4c50005e953fa60d1dff3edc90e68f5e9564",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 186
+        },
+        "language": "wgsl",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/kaltwrk/spektral/blob/4acb4c50005e953fa60d1dff3edc90e68f5e9564/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "d9da202a8d53e7e81d1b1a5b0a0a01867775f2562040cac60a882729fbe528f5",
+      "previewSha256": "1a53f41ff139789aca8bff0c982587f1a9117577df0dd3adab04f6ae90ee18f6"
+    },
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/discovery/shaders/CompressionArtifacts/index.ts",
+          "sha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/discovery/shaders/LICENSE",
+          "sha256": "eeaaa26f5c65cb6dfebf1c098ac2375fdcdb497cebf105b0542f229482b106f4"
+        },
+        "storedCodeSha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729",
+        "revision": "9eb037d8db63a0783f67d58ce7291726d698933f",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 162
+        },
+        "language": "typescript",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/shader-effects-inc/shaders/blob/9eb037d8db63a0783f67d58ce7291726d698933f/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "70bb8f750bd2b0dce73f3dde0e7e66aba5d33dd4aeb4a74eb23de6f57296c5b6",
+      "previewSha256": "61164528c867516ce2c4f36b6e8e560cdb1445ffa98f82ac9d56aaba6456f481"
+    },
+    {
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/focus-zoom.ts",
+          "sha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/LICENCE",
+          "sha256": "67cb23a71efc4c79b620b205abd05a59021eabf09c2e7bf2414b0c2f4830d26d"
+        },
+        "storedCodeSha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74",
+        "revision": "0c3ae0725012a9b5c5124f151c5e1385c4ceb539",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 270
+        },
+        "language": "typescript",
+        "license": "Apache-2.0",
+        "licenseUrl": "https://github.com/gatewai-dev/framefields/blob/0c3ae0725012a9b5c5124f151c5e1385c4ceb539/LICENCE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "1513231f259e160afbdc40f9d71bec9f873210828b6c4cb67e9abb0bfb815ede",
+      "previewSha256": "0ad659ceb571529b48c7b1b83d174ddd48f8b9d9a34d125abcd7ef99f26d93ca"
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "source": {
+        "original": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/stable-material-studies-clear.js",
+          "sha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97"
+        },
+        "notice": {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/LICENSE",
+          "sha256": "e734a3e8aa2adc9547a6eb251216eb008e85b34c03a840e42f05b9c1889ce2ca"
+        },
+        "storedCodeSha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97",
+        "revision": "bfdcc7f8bfbbaff451bd8179290679dae0c76f5d",
+        "sourceRange": {
+          "startLine": 1,
+          "endLine": 610
+        },
+        "language": "javascript",
+        "license": "0BSD",
+        "licenseUrl": "https://github.com/howardc38/motion-fx-lab/blob/bfdcc7f8bfbbaff451bd8179290679dae0c76f5d/LICENSE",
+        "sourceAndFullNoticeUnchangedAtDraft": true
+      },
+      "classificationSha256": "f2d62c1bac5eaca00956876a2824d0319bd557ea422a25ddf2623beca857f1fb",
+      "previewSha256": "07b20328a5a65e9a08a065aa169fdb177f36dcf62474a128af8ed7da9c7f5d4e"
+    }
+  ],
+  "productionOriginalsEdited": false,
+  "sourceSpecCorrectionsAppliedAt": "2026-11-03T17:34:40.477886+00:00",
+  "fullCatalogBuildPending": false,
+  "currentCatalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "allTwelveOriginalCodeFullNoticeAndClassificationUnchanged": true,
+  "updatedAt": "2026-11-03T18:21:27.281868+00:00",
+  "status": "verified",
+  "nativeProgramExecutedSuccessful": 12,
+  "originalFullPresetVerified": 0,
+  "verifiedAt": "2026-11-03T18:21:27.281868+00:00",
+  "authoritativeInputsAtFinalVerification": [
+    {
+      "path": "data/refresh-november-items.json",
+      "sha256": "1c95f72e86beed58d7dcedfc5ec362ea530de35a12e01fca4c3cc9a87b6c4851",
+      "bytes": 818904
+    },
+    {
+      "path": "data/expansion12-source-refresh-items.json",
+      "sha256": "b756bb51d3997ed76b33d7d1a2eb504d25d4edb015e7bee859ee9ae77b5baf4f",
+      "bytes": 7384988
+    },
+    {
+      "path": "data/upstream/expansion12-refresh-november/accepted-manifest.json",
+      "sha256": "6221312a04f4c6e842559ad760eb6b26aeb4a73028e4002251a1a428d11112e6",
+      "bytes": 297311
+    },
+    {
+      "path": "data/upstream/expansion12-source-refresh/accepted-manifest.json",
+      "sha256": "eb10f1e88fba0e65e02ad0d6ecc456e342894a33075b951b2e0dbacfdad1888a",
+      "bytes": 5544207
+    }
+  ]
+}

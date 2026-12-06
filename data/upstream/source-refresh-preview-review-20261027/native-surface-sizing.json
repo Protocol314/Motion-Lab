@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-27T00:54:17.407466+00:00",
+  "issue": "Explicit dark native SVG previews used the small generic icon dimensions because the enlarged native rule matched light surfaces only.",
+  "change": "The closed native-SVG light/dark surface values are retained as data-surface; both use the existing larger native SVG dimensions. Original SVG bodies and all unrelated renderers are unchanged.",
+  "sourceFiles": [
+    {
+      "path": "dist/preview.js",
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "bytes": 57082
+    },
+    {
+      "path": "dist/preview.css",
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "bytes": 4764
+    }
+  ],
+  "sourceCodeChanged": false,
+  "catalogSha256Unchanged": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+  "nodeSyntaxPassed": true,
+  "closedSurfaceValidationTestsPassed": 3,
+  "finalLiveVisualVerification": "passed",
+  "workerVersionId": "7c57a560-8852-40b0-a3cb-fa7b01d6e962",
+  "evidence": {
+    "path": "data/upstream/source-refresh-preview-review-20261027/live-ui-check.json",
+    "sha256": "36a5acb57f3fbf3be40cbf98c76b34dcac09d7cae09dad139e325809e1fa78f8",
+    "bytes": 1031
+  }
+}

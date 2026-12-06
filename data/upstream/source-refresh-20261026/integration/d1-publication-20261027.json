@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-26T23:13:29.354516+00:00",
+  "userApproval": "2026-10-27: user replied 진행합니다 to the concrete one-database retirement and deployment approval request.",
+  "deletedDatabase": {
+    "name": "motion-lab-1ecffae1040a",
+    "id": "3c5fe59a-0b2d-45f3-b4d4-062f3fd3e210",
+    "deleted": true,
+    "backupReceipt": "data/upstream/source-refresh-20261026/integration/d1-rollback-backup.json",
+    "backupSha256": "02925215a5bbc6c23ed3079da3d9199d20b07540a4e069f453fa3ace48e2ba05",
+    "backupHashRecheckedBeforeDeletion": true
+  },
+  "newDatabase": {
+    "name": "motion-lab-d7d88b40bc46",
+    "id": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+    "importStatus": "complete",
+    "bytes": 78913536,
+    "items": 13418,
+    "searchRows": 13418,
+    "aliases": 243,
+    "metadataRows": 3,
+    "metadataMatchesLocal": true,
+    "quickCheck": "ok",
+    "importStatements": 27087,
+    "importRowsWritten": 54176,
+    "importServedByRegion": "APAC",
+    "remoteReadOnlyCheckChangedDatabase": false,
+    "listReportedBytesImmediatelyAfterDeployment": 8192,
+    "queryReportedBytesAfterDeployment": 78913536,
+    "postDeploymentQueryVerified": true,
+    "listSizeLimitation": "D1 list reported the initial 8192-byte metadata after import. Direct SQL returned13,418 items,243 aliases,quick_check ok and an authoritative query size_after. List size is not used as the data size."
+  },
+  "preservedDatabases": [
+    {
+      "name": "motion-lab-c16e8474b7b8",
+      "id": "099a6fe6-0bcb-44d2-b863-0d21500e7f0d",
+      "presenceRecheckedAfterDeployment": true,
+      "bytes": 75313152
+    },
+    {
+      "name": "motion-lab-4d8d66c4c4ee",
+      "id": "f4669c61-9230-4331-8bfd-d1e97b0df818",
+      "presenceRecheckedAfterDeployment": true,
+      "bytes": 76079104
+    }
+  ],
+  "staging": {
+    "catalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+    "sql": {
+      "path": "catalog.sql",
+      "bytes": 121563777,
+      "sha256": "74e0cccc1bb93e46cd942c6332ce2d2a73fa16415b603c4fa0884ca678ca8d64",
+      "items": 13418,
+      "searchRows": 13418,
+      "metadata": 3,
+      "aliases": 243,
+      "statements": 27087,
+      "largestStatementBytes": 98318
+    },
+    "counts": {
+      "sourceFiles": 1662,
+      "assetFiles": 1704,
+      "items": 13418,
+      "aliases": 243,
+      "bulkRoutes": 5,
+      "bulkParts": 44
+    }
+  },
+  "operatingWorkerChanged": true,
+  "githubPushed": false,
+  "workerVersionId": "241b5d9e-e8d0-4b21-9769-2890951c425c",
+  "postDeploymentDatabaseCount": 10,
+  "exactApprovedDatabaseAbsent": true,
+  "unrelatedDatabasePreserved": true
+}

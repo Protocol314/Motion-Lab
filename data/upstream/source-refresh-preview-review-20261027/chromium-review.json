@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-27T00:34:20.951Z",
+  "target": "http://127.0.0.1:8885/review.html",
+  "catalogSha256": "1c5d95bf0f4b34af2e97bfef449d68400940d6cb94e6ab56b9104f60ef2101aa",
+  "maximumConcurrentMotionScenes": 1,
+  "originalHostProgramsExecuted": false,
+  "nativeSvgOriginalAndLocalPlayback": {
+    "originals": 261,
+    "locals": 261,
+    "secondsPerTimeline": 0.45,
+    "comparisonPhasesSeconds": [
+      0,
+      0.8,
+      2.4,
+      4.9,
+      8.1
+    ],
+    "numericPrecision": 0.001
+  },
+  "correctedConcepts": {
+    "records": 119,
+    "animatedSvgScenes": 16,
+    "unavailable": 0,
+    "maximumConcurrentPlaying": 1
+  },
+  "visualChecks": {
+    "alphaMasksAvalancheAndFallingRocks": true,
+    "gridZoomCellClipping": true,
+    "liquidGlassLensClipping": true,
+    "whiteWindmillContrastOnDark": true,
+    "typeFillInsideGlyph": true,
+    "gearedRadiusAndRotationRatio": true,
+    "printHalftoneAndOrderedDither": true,
+    "softBackdropRadialFields": true,
+    "chromeReflectionClippedToGlyph": true,
+    "pixelTrailRevealsSparseCellsAtActualPoint8SecondPoster": true,
+    "lissajousHundredTilesAndTwoToThreeCurve": true,
+    "matrixFallingStrokesAndPhasedGlyphTrail": true,
+    "sharpFocusBandAndBlurredOuterCircles": true,
+    "colorChannelsWrapToDifferentBands": true,
+    "nestedDisplacedImageRings": true
+  },
+  "limitations": [
+    "Source-host programs in108items were reviewed as inert code and independently authored SVG studies; their full original application runtime was not executed.",
+    "The native comparison samples five times and a bounded live interval. It does not claim complete-cycle pixel equality or original timing verification for every concept.",
+    "MuPDF static contact sheets do not support all clipping, pattern, gradient, filter or SMIL behavior; actual Chromium checks resolve those cases.",
+    "Early inspection-only QA snapshots reset the clock to0; final poster checks use the actual site0.8second poster. The native time-sampling comparisons explicitly set their own phases."
+  ],
+  "consoleErrors": [],
+  "ownQaTabClosed": true
+}

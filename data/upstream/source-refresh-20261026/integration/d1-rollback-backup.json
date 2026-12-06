@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-26T16:23:52.775906+00:00",
+  "sourceDatabase": {
+    "name": "motion-lab-1ecffae1040a",
+    "id": "3c5fe59a-0b2d-45f3-b4d4-062f3fd3e210",
+    "createdAt": "2026-10-18T22:50:26.890Z"
+  },
+  "backup": {
+    "path": ".review-evidence/d1-rollback-1ecffae1040a-20261027.zip",
+    "sha256": "02925215a5bbc6c23ed3079da3d9199d20b07540a4e069f453fa3ace48e2ba05",
+    "bytes": 46090396,
+    "manifestSha256": "94ff4633aa4b43a3ac8cf6bb274388042d19b9afb015ef8c83f77f010760cdd0",
+    "memberRule": "objects/<sha256 first 2>/<sha256>",
+    "fileIndexColumns": [
+      "originalPath",
+      "sha256",
+      "bytes"
+    ],
+    "originalFileCount": 5,
+    "originalBytes": 94615305,
+    "uniqueObjects": 5,
+    "uniqueObjectBytes": 94615305,
+    "everyObjectReadBackAndSha256Verified": true,
+    "scope": {
+      "databaseName": "motion-lab-1ecffae1040a",
+      "databaseId": "3c5fe59a-0b2d-45f3-b4d4-062f3fd3e210",
+      "dataBackupOnly": true,
+      "sourceDatabaseModified": false,
+      "databaseDeleted": false,
+      "restoreAndMaintainedD1ReExportVerified": true
+    }
+  },
+  "authoritativeSql": {
+    "originalPath": ".review-evidence/motion-lab-1ecffae1040a-authoritative.sql",
+    "sha256": "960b7c68093fc3842c64485281fbd53d003f774697be39d34456edb30cc1e61b",
+    "bytes": 94603324
+  },
+  "restoration": {
+    "version": 1,
+    "verifiedAt": "2026-10-26T16:19:37.339376+00:00",
+    "items": 12211,
+    "aliases": 34,
+    "packedPayloadBytes": 41661423,
+    "allPayloadsDecoded": 12211,
+    "originalVariantNoticesPresent": 11917,
+    "legacyReferenceNoticeAbsencePreserved": true,
+    "metadataMatchesRemote": true,
+    "ftsRebuiltAndQueryVerified": true,
+    "normalizedFacetsRebuilt": true,
+    "localSchemaSupportsMaintainedD1ReExport": true,
+    "sqliteQuickCheck": "ok",
+    "orderedPayloadDigest": "5d16d1eb4e6ad30e07b1e628e26b2e7d6c2fb26e1766935b98f910ca7a77bb06",
+    "importStatements": 12252,
+    "originalD1Changed": false,
+    "databaseDeleted": false,
+    "notes": "The authoritative three tables are exported exactly. The FTS index is derived and rebuilt from complete retained records. This proves data/search recovery; recreating a deleted Cloudflare D1 resource uses a new resource ID and requires rebinding."
+  },
+  "maintainedReExport": {
+    "version": 1,
+    "maintainedExporter": "scripts.build_cloudflare.export_d1",
+    "exportCounts": {
+      "items": 12211,
+      "searchRows": 12211,
+      "metadata": 3,
+      "aliases": 34,
+      "statements": 24464,
+      "largestStatementBytes": 98318
+    },
+    "reimportedItems": 12211,
+    "reimportedAliases": 34,
+    "allPayloadBytesMatchAuthoritativeBackup": true,
+    "ftsSearchWorks": true,
+    "sqliteQuickCheck": "ok",
+    "orderedPayloadDigest": "5d16d1eb4e6ad30e07b1e628e26b2e7d6c2fb26e1766935b98f910ca7a77bb06"
+  },
+  "restoreProjectCommit": "caac8f627bd7a4513a48ede8fcd2a8f00b30e846",
+  "restoreInstructions": "Recover the SQL, helper and remote-check objects to their manifest paths under .review-evidence; run the helper with SQL path, a new output SQLite path and remote-check path. It rebuilds FTS and normalized facets. The maintained D1 exporter can then create a fresh D1 import from the restored local schema.",
+  "limitations": [
+    "This is data/search recovery. A deleted Cloudflare D1 resource ID cannot be recreated; an older Worker must be rebound to a new resource for rollback.",
+    "Static assets are versioned separately and are not part of the D1 SQL backup."
+  ],
+  "databaseDeleted": false,
+  "currentOperatingDatabasePreserved": "motion-lab-c16e8474b7b8",
+  "immediatePreviousDatabasePreserved": "motion-lab-4d8d66c4c4ee"
+}

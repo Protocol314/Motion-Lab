@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-27T00:34:42.125556+00:00",
+  "scope": "All21 final independently authored concept SVG patches, after the root review corrections.",
+  "patchCollection": {
+    "path": "data/upstream/source-refresh-preview-review-20261027/host-motion/preview-patches.json",
+    "sha256": "dfd6f62f9f9bbc0645a92b36d638fef412ec814bf4c83d7ec84827dfa9037615",
+    "items": 21
+  },
+  "sourceItemsSnapshot": {
+    "path": "data/expansion12-source-refresh-items.json",
+    "sha256": "5838e4f8b00bd4aaebad30196510f13467d151889ed5ace52e76bf7e27c44993"
+  },
+  "method": [
+    "Linked every final preview SVG to its exact21-patch collection record and unchanged original source-code SHA.",
+    "Rendered21 corrected SVGs statically with MuPDF and visually inspected all4 two-column/three-row contact sheets.",
+    "Checked distinct state/geometry representation, title/annotation layout and serious text overlap.",
+    "Separated MuPDF clip/pattern/gradient/filter/SMIL limitations from actual Chromium failures; root actual display observations resolve those apparent differences."
+  ],
+  "coverage": {
+    "correctedPreviews": 21,
+    "staticVisualChecks": 21,
+    "newBlockingIssues": 0,
+    "contactSheets": 4
+  },
+  "safety": {
+    "motionsPlayed": 0,
+    "browserTabsOpened": 0,
+    "sourceOrSharedInputChanges": false,
+    "staticRasterConcurrency": 1
+  },
+  "rootBrowserResolutions": {
+    "source": "Root messages reporting sequential Chromium inspection; formal screenshots/runtime receipts are maintained by root.",
+    "confirmed": [
+      "type-material glyph clipping",
+      "chrome-monogram reflection clipping",
+      "robot-print patterns",
+      "backdrop soft fields",
+      "pixel-image-trail0.8s paused sampled cells",
+      "lissajous tile movement",
+      "focus-blur sharp middle and blurred outer discs",
+      "color-wrap channel bands at0.8s",
+      "displaced-rings clipped image coordinates"
+    ],
+    "scopeLimitation": "This report is static QA and incorporates root-reported specific browser checks. It does not claim independent replay of all21 diagrams or every source program."
+  },
+  "items": [
+    {
+      "id": "refresh-20261026-motion-fx-lab-gait",
+      "sourceCodeSha256": "0289557353397c4424b816015b1c4053849b766aac8123f666fb0d8449be6e16",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-gait.svg",
+      "finalPreviewSha256": "1cdf339f7d6ec9fd24c06dc5505b32758cdab2a22f12ea5ed28d8902b2ce2241",
+      "patchRecordSha256": "8f1c0dde08b7dc1799c7ed2c6b7296a8ca65467bf0e6f7e13d6d04f6b6ccf05d",
+      "previousIssue": "All three labelled phases repeated one identical pose.",
+      "intendedCorrection": "Three distinct leg targets now separate floor contact, lifted swing and landing. The sketch does not claim original IK playback.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/01.png",
+        "rasterSha256": "68bd02d825c071c4ae293315707fd1ba5eb5a15e5ba6c3ebe40e667fdb45edf2",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-01.png",
+        "contactCell": 1,
+        "notes": "Three different planted/lifted/landing leg poses are visibly distinct; the ground and labels are legible."
+      },
+      "codeStructure": {
+        "svgNodes": 25,
+        "textNodes": 5,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-fields",
+      "sourceCodeSha256": "19e9427769da422922ba4fba7086edaf32974d9c72a562501d8f8166a70f491a",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-fields.svg",
+      "finalPreviewSha256": "e93697542b63a11af6f8f3727b5f1170494d79a204050d1a24f68cec6c4ece8a",
+      "patchRecordSha256": "104e910fcb640a7a3877147e82fba7db76cfea151693a28c2c42da7b8ecd6045",
+      "previousIssue": "Only a nearly uniform grid and circle represented both attraction and proximity-network modes.",
+      "intendedCorrection": "A visibly contracted local grid and a separate threshold-connected network now show both source mechanisms.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/02.png",
+        "rasterSha256": "75583a95ebba689896b800b4b0f7fee03891d83408343b8992ca62925493d1e5",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-01.png",
+        "contactCell": 2,
+        "notes": "Contracted local point field and separate proximity-edge network are visibly different mechanisms."
+      },
+      "codeStructure": {
+        "svgNodes": 75,
+        "textNodes": 4,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-spatial",
+      "sourceCodeSha256": "891cd3bc6752776b2969f828626562642c5f737c61ddc67a32be32d9b934a4af",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-spatial.svg",
+      "finalPreviewSha256": "42a39a812567c1b5126fcdb15185a93515ad6f655e38440d9a89118b7e26c388",
+      "patchRecordSha256": "168fb95e060a512439dcca97a40a1e401ac0d310c574a71633a95cef82b7ea08",
+      "previousIssue": "Only nested tunnel frames represented a source with cylinder, tunnel and corridor modes.",
+      "intendedCorrection": "Three separate diagram panels now show cylindrical rows with opposite directions, repeated depth frames and side-wall typography.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/03.png",
+        "rasterSha256": "b24736f191eb799bf2aaeca88a4e3c6cfc12d7a7c1e6f798c54d4df40361e732",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-01.png",
+        "contactCell": 3,
+        "notes": "Cylinder rows with opposed directions, depth tunnel frames and side-wall typography occupy separate labelled panels."
+      },
+      "codeStructure": {
+        "svgNodes": 34,
+        "textNodes": 18,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-type-material",
+      "sourceCodeSha256": "03ae232bc2f030dd5ad1a80142492c48575ef89e551b60396d2afe596ec7c53e",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-type-material.svg",
+      "finalPreviewSha256": "480f4ac98b132a95882d4a2e942dbe90fce725100fbea1eafcc24b2590b4dcd2",
+      "patchRecordSha256": "3e7cff7b4fa4eeaa37213d34fe4868b4d5fcfba744a2bace3294621d2458879e",
+      "previousIssue": "Stripes crossed the rectangular area outside letters instead of being clipped to word glyphs.",
+      "intendedCorrection": "Independently drawn block glyphs now clip the moving stripe fill. This isolates the fill mode; other suite modes stay documented.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/04.png",
+        "rasterSha256": "5f187b4ca35202a811e456022925d18a6bb13b49ea23e8a4fc08422f5db985d5",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-01.png",
+        "contactCell": 4,
+        "notes": "Glyph clipping is semantically correct. MuPDF displays uncut stripes; root Chromium confirmed stripes stay within letter silhouettes."
+      },
+      "codeStructure": {
+        "svgNodes": 31,
+        "textNodes": 2,
+        "animatedAsDeclared": true,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-mechanism",
+      "sourceCodeSha256": "e3bfc6b16433918c08ba7865be048ae8b5d4d873bf39fd59fe803c006d6f3f29",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-mechanism.svg",
+      "finalPreviewSha256": "ccd5e4b09269210b8eeaf6a61c5a30dbee008fdb135e5a419dfbe9dd5ec8a040",
+      "patchRecordSha256": "3f3bf2f5fc70ddf6806c8d135af311e3a8e9e51283f36b599fb691280e596d02",
+      "previousIssue": "The smaller output disc was driven by a larger input disc, reversing the source20/40 gear size ratio.",
+      "intendedCorrection": "20-tooth input is half the40-tooth output pitch radius; their opposite2:1 turns drive a vertical slider-crank with constant connecting-rod length.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/05.png",
+        "rasterSha256": "e04d59990844bdcbf9b085c21059fcc29dda2f66c7a3495bea02bec0b3af6dde",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-01.png",
+        "contactCell": 5,
+        "notes": "20T input radius is half40T output. Input/output discs, crank rod and vertical slider are separated and labelled."
+      },
+      "codeStructure": {
+        "svgNodes": 26,
+        "textNodes": 4,
+        "animatedAsDeclared": true,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-gl-transitions-lissajous-tiles",
+      "sourceCodeSha256": "648216f14cf2c2980ef552d6e252349033195d0741e5a9e876c1693716860649",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-gl-transitions-lissajous-tiles.svg",
+      "finalPreviewSha256": "79c3cc7a1d9ecf640da98f63ae1fb7260fff08bcc2f30743d9533fc0f2ff1d22",
+      "patchRecordSha256": "fe3e1c0d5d18eb0640000c8a42f4193d74cc29e4883c04c0462cd455e161c9de",
+      "previousIssue": "A simple eight-sided ring omitted the actual2:3 Lissajous motion and10x10 tile composition.",
+      "intendedCorrection": "All100 tile identities now leave a grid along2:3 phased offsets, switch fill and return to an aligned grid. Geometry/timing are an independent mathematical study, not the original shader playback.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/06.png",
+        "rasterSha256": "dee49eb55e25bb2fa1a0ad66407fb30713b261ea4febd6fc4ef6e87e9cdd842c",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-01.png",
+        "contactCell": 6,
+        "notes": "10x10 tile grid and2:3 offset guides communicate the non-linear arrangement; root Chromium playback verified tile motion."
+      },
+      "codeStructure": {
+        "svgNodes": 405,
+        "textNodes": 2,
+        "animatedAsDeclared": true,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh20261026-nxui-pixel-image-trail",
+      "sourceCodeSha256": "3702d9abf408168dc510911faa01b063ead13d3abc11e205c323575b5cc27e0c",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh20261026-nxui-pixel-image-trail.svg",
+      "finalPreviewSha256": "3e76d898a419fbde8fe3d1bab57bdc58175b1199769bc5bc16733ef4c83e9041",
+      "patchRecordSha256": "8365d0a7fe4120a56ba763f54dbe72c2fa20ec776aba769aa952bf47312b293a",
+      "previousIssue": "The entire source image was visible, obscuring the essential otherwise-hidden image and expiring pointer-painted cells.",
+      "intendedCorrection": "A bounded sparse trail now reveals separate image cells and fades older cells back to the blank surface; the image is an independent placeholder.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/07.png",
+        "rasterSha256": "d47e5ac47c31e4027f1a0717266869bd60293f4937dd40324e943ae49ac53a83",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-02.png",
+        "contactCell": 1,
+        "notes": "Pixel/image clipping differs in MuPDF. Root verified the actual0.8s paused poster shows several faint sampled cells along the pointer trail. The t0 blank mount was a clock-reset QA artefact."
+      },
+      "codeStructure": {
+        "svgNodes": 54,
+        "textNodes": 2,
+        "animatedAsDeclared": true,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-chrome-monogram",
+      "sourceCodeSha256": "417c279a95bf18f6a9ffbd8f4228f3ebb2f9f1e1dbf2ee03e88f251a0e66b063",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-chrome-monogram.svg",
+      "finalPreviewSha256": "7db19432038bf0cc2cf61cc996c09827248c5eda0a6a0d1e0bda6ebad05ce971",
+      "patchRecordSha256": "47d721b56e2cfd2874c6879c0eb9d0b37a03db89f70af0a309fce0a6dc88e836",
+      "previousIssue": "Reflection stripes extended outside an unshaded letter, failing to identify a reflective beveled surface.",
+      "intendedCorrection": "Independent block-M geometry clips moving bright reflection bands and includes light/dark bevel strokes.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/08.png",
+        "rasterSha256": "87c9a7a798732f5a059be00b983e69536470fb5f0883aa68f795bd8576f3c6d2",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-02.png",
+        "contactCell": 2,
+        "notes": "One continuous monogram outline and clipped reflection bands retain bevel/reflection semantics. Root Chromium confirmed clipping; MuPDF leaves bands outside the glyph."
+      },
+      "codeStructure": {
+        "svgNodes": 20,
+        "textNodes": 2,
+        "animatedAsDeclared": true,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-shader-lab-grain",
+      "sourceCodeSha256": "9ca5e0dc9cf9a50f90ca82dc77e1833789101a1087eebf330c7d1ce8318ba7e4",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-grain.svg",
+      "finalPreviewSha256": "635bf112fc14a828689feac4b8f703d41361ddb52bcf26a91c4bc42998d5e0b1",
+      "patchRecordSha256": "0b3a2e615555a610cdb08801e8dea9624809a09969bd1bddf98469cc848fc9e5",
+      "previousIssue": "Regularly spaced dot rows suggested a dot grid, whereas the source combines stochastic, rotated noise lattices and clumps.",
+      "intendedCorrection": "An irregular, multi-scale low-contrast point field replaces the orderly dot lattice; this is a static explanatory sample, not original grain output.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/09.png",
+        "rasterSha256": "856327a0c2305cda9cbf1653cfa508445b95ce1b79b25bb1f9ea276630de7c0c",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-02.png",
+        "contactCell": 3,
+        "notes": "Irregular fine points and clumps represent stochastic grain, rather than a uniform regular dot grid."
+      },
+      "codeStructure": {
+        "svgNodes": 278,
+        "textNodes": 2,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-framefields-confetti",
+      "sourceCodeSha256": "2f8794fee3285f66930ce196a21be9251fbb0ca4b6c40e6ccccb0f773773692f",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-framefields-confetti.svg",
+      "finalPreviewSha256": "002cdb01281c2733d097aae7d3b7f64119302aaefdf2a43e231f63130b0453db",
+      "patchRecordSha256": "70d697b7c395aadc401575e189ec00671ed966ecc12f8daaab8347562d9558fa",
+      "previousIssue": "Only circular points made the burst resemble a dot fountain rather than paper, ribbons and glints.",
+      "intendedCorrection": "Rotated paper strips, curling ribbons and separate glint crosses now distinguish the source particle systems, with a gravity direction cue.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/10.png",
+        "rasterSha256": "d75e19ed48cb3aac68494e0a65b7d3c2b11c34108c67d598ff52b338a9832731",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-02.png",
+        "contactCell": 4,
+        "notes": "Different paper-like particles, ribbon curves, glints and a downward direction cue are visibly present."
+      },
+      "codeStructure": {
+        "svgNodes": 48,
+        "textNodes": 2,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-framefields-counter",
+      "sourceCodeSha256": "35408dcf76ac1667529e90d02866457717045637d0896467b399885ec3bbc360",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-framefields-counter.svg",
+      "finalPreviewSha256": "432c8c253b58f42c9f9db5a717ae2a1da7a1532f052d09b4df22ee36529979ed",
+      "patchRecordSha256": "d12f44f56e311d355b0a5f1250e1940eb052cb9cfb942b5fad668cbd9fc9f8cd",
+      "previousIssue": "Five adjacent cells read as99100 without distinguishing the change of digit-place count.",
+      "intendedCorrection": "Two clearly separated states99→100 expose the carry and widening number layout rather than one misleading five-digit value.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/11.png",
+        "rasterSha256": "af573c937f5e37297aff0c7de704002704a0eff0401f105d1ecce63eec327f4c",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-02.png",
+        "contactCell": 5,
+        "notes": "Two digits99 becoming three digits100, plus separate cell reels and width reflow, is legible."
+      },
+      "codeStructure": {
+        "svgNodes": 19,
+        "textNodes": 9,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-skinned-bokeh-cloud",
+      "sourceCodeSha256": "25bde3d069f1edf3eff46fb5bd7cf4e6994b40fb7dadb9c0e723a5826a27dcee",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-skinned-bokeh-cloud.svg",
+      "finalPreviewSha256": "f35add29becfe04740175c8aa8658465d8614666df60fe8937effa06fa99cbc2",
+      "patchRecordSha256": "9821fa18a0ad52dfcfa01a5d0c2bb5bff0d566e6956d902099af7080bf3a1660",
+      "previousIssue": "Uniform scattered points did not express body-attached samples, lens expansion or reassembly.",
+      "intendedCorrection": "Two limb-shaped sample clouds bracket expanded near-lens bokeh, with arrows showing body→lens→body; no original body mesh is copied.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/12.png",
+        "rasterSha256": "d908a1aadf2516fbc570a8a4146a1fa7b8312dadeaf5883d6459956d8b840be0",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-02.png",
+        "contactCell": 6,
+        "notes": "Same point-cloud figure, expanded near-lens bubbles and the returning figure form three explicit phases."
+      },
+      "codeStructure": {
+        "svgNodes": 105,
+        "textNodes": 5,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-burn-word-dissolve",
+      "sourceCodeSha256": "af9157b99778be40c824bc262583a9fd7da525e9b12d355241b22e891820d199",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-burn-word-dissolve.svg",
+      "finalPreviewSha256": "ff802c0f48b49ee169f265f5035db57bbffacb11f465910042ba78e0cbbc97d8",
+      "patchRecordSha256": "28e4e4245b6b4dbd244bd6710e4f09ad38e624f4bd655e22747097b9b73707ed",
+      "previousIssue": "The single word and particles omitted the replacement-word reassembly that defines the source sequence.",
+      "intendedCorrection": "The outgoing GONE word, traversing burn front/embers and replacement BACK word are now shown as distinct ordered states.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/13.png",
+        "rasterSha256": "00345c90cad2047449eba739c4186de690bdabedc4a25fd8ac1071701bb02484",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-03.png",
+        "contactCell": 1,
+        "notes": "Solid word, diagonal burn front, released particles and replacement word are all present and labelled."
+      },
+      "codeStructure": {
+        "svgNodes": 38,
+        "textNodes": 4,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-robot-print-shading",
+      "sourceCodeSha256": "c196bdad0200833ab7f21c6384cef8e703a899607d40cfe5036a3b7898f4c4a9",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-robot-print-shading.svg",
+      "finalPreviewSha256": "a812aa8e7b97f4415310208f660b85db6f70ffde3fb91941d922e83528f9f27f",
+      "patchRecordSha256": "af0266c205980bbbfff6fe236cf6089183b29a95fc548dcfdcb7b7584d60376e",
+      "previousIssue": "A plain robot silhouette did not show the source print-shading distinction.",
+      "intendedCorrection": "Three identical independently drawn robot poses use solid toon, halftone and ordered-dither fills so material-style comparison is visible.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/14.png",
+        "rasterSha256": "26060a74a01e1fbb6a965a0ef7a456bc27be2d37bdfd8461e0fa7fb4115a2d64",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-03.png",
+        "contactCell": 2,
+        "notes": "The same robot pose repeats in toon/halftone/dither treatment. MuPDF omits dots/dither patterns; root Chromium confirmed all treatments."
+      },
+      "codeStructure": {
+        "svgNodes": 34,
+        "textNodes": 5,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-shell-fur",
+      "sourceCodeSha256": "a263c7eda5c39e3e04a5b0d80237f3b74de5ed207b26dcb514cdb4bde2335df1",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-shell-fur.svg",
+      "finalPreviewSha256": "e1a54fc08ac18206e7fdd90b97206468b77e0f805f634e04b08cb21a1bff50d8",
+      "patchRecordSha256": "6d3fe9bc0704d2acb187697b9051a7d3ebb64b68fc52daf4858ac89d0070cf07",
+      "previousIssue": "Parallel loose strands did not distinguish the layered shell surfaces from silhouette fins.",
+      "intendedCorrection": "Five offset shell contours carry short pile strokes, and separate edge fins close the side silhouette.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/15.png",
+        "rasterSha256": "f56f067693d45c5006307d38e153bb651da01b8334f95416129620ec21b4cef2",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-03.png",
+        "contactCell": 3,
+        "notes": "Offset curved shell layers with connecting fins and a silhouette boundary distinguish shell/fur geometry."
+      },
+      "codeStructure": {
+        "svgNodes": 34,
+        "textNodes": 4,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-framefields-backdrop",
+      "sourceCodeSha256": "27449cdbf05e14e13d91acd1b6ec371b61c5c365c5003a3154edd41b83b14313",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-framefields-backdrop.svg",
+      "finalPreviewSha256": "9dad29108c5e887e4e654516c9121ce4ea40f39ddc2ddb6f68a2dd62bc7b440c",
+      "patchRecordSha256": "1911dba85edc51edf2fac6e59585d9a6f4fbde6b311892f3826bf585cde1ff50",
+      "previousIssue": "Opaque hard-edged circles failed to express the source soft mesh/light fields.",
+      "intendedCorrection": "Soft overlapping radial fields and a restrained grid replace hard circles; loop arrows indicate periodic motion without claiming exact renderer output.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/16.png",
+        "rasterSha256": "a3153b3ae3e1f02ea2d567c2909c703972c54c6ade6253f771d53207990f9f1a",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-03.png",
+        "contactCell": 4,
+        "notes": "Periodic soft fields plus grid overlay retain the background mechanism. MuPDF lacks filter/gradient compositing; root Chromium confirmed the actual soft-field result."
+      },
+      "codeStructure": {
+        "svgNodes": 43,
+        "textNodes": 2,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-gl-transitions-color-wrap",
+      "sourceCodeSha256": "12fa1d8ea0241ffd45e403c67e8c92148eb09a16d874e1b6658631ff745fa8fa",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-gl-transitions-color-wrap.svg",
+      "finalPreviewSha256": "dec6ac6a5ab1c3dd4ffb621fe1429057cbf18a4c3901ae568aad23db23fdf86e",
+      "patchRecordSha256": "f211cf19f0b75e0a19cb13beb8dd93c0d0166b6577674417a5eb7972466d34f8",
+      "previousIssue": "A fixed palette of cyan bars did not distinguish modulo-channel wrapping from an ordinary crossfade.",
+      "intendedCorrection": "Animated independent strip colors now wrap each channel before blending toward an incoming ramp, with a progress cue. This is a mathematical illustration, not original shader execution.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/17.png",
+        "rasterSha256": "85b406aff7c9cdc98bec80005b38c8a40429c1c331d4ba2b64e23ed3f60936d3",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-03.png",
+        "contactCell": 5,
+        "notes": "Source SVG has12 bands with13 distinct per-channel colour keyframes over6s. MuPDF ignores SMIL and uses uniform base paint. Root confirmed green/purple channel bands at0.8s and prior sequential multi-time checks."
+      },
+      "codeStructure": {
+        "svgNodes": 31,
+        "textNodes": 2,
+        "animatedAsDeclared": true,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-shader-lab-displaced-rings",
+      "sourceCodeSha256": "ff484e030d09c2b5dfddd2162b8f0fe072d7eb32713ce42083f67e08c96ad9cf",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-displaced-rings.svg",
+      "finalPreviewSha256": "2a858e3c7fd5d5229a737805947e5744ea1091b32fb37f5b16f8114fdc9d677b",
+      "patchRecordSha256": "3e7c1c735c725269a7ee1ddb8ee599293e2b634513db40f407935dd2f98d5545",
+      "previousIssue": "Bare elliptical outlines did not identify image sampling or the discontinuous coordinate offsets between rings.",
+      "intendedCorrection": "Separate annular clips now show an independently drawn source grid displaced by a different offset per ring. No source media is copied.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/18.png",
+        "rasterSha256": "f3ed25a30a1a949358f692a7bd1a7d808bfbc1004fac7992959d67e885e60976",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-03.png",
+        "contactCell": 6,
+        "notes": "Nested ring/band masks sample different image coordinates. MuPDF lacks clipping; root Chromium confirmed displaced checker bands and outline."
+      },
+      "codeStructure": {
+        "svgNodes": 100,
+        "textNodes": 2,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-shader-lab-glass",
+      "sourceCodeSha256": "9389e73c86ffec8ce28b9de647b7b1a44f573bf58988d88d288e8609c5b1ef9f",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-glass.svg",
+      "finalPreviewSha256": "1bcf904a33b084c63a40c57f61565af93b6476d40dd35cb1e0b305ac21d786ea",
+      "patchRecordSha256": "92fb89669652800cf156ab6ea45515a9e7f691e0e6004e077d3dff6fbf107c40",
+      "previousIssue": "A diamond tiling alone represented a refractive source-image pass, hiding the cell-dependent image displacement.",
+      "intendedCorrection": "Straight source lines and their displaced, slanted samples within separate glass cells now expose the refraction mechanism.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/19.png",
+        "rasterSha256": "273dad5df76d767063b75fc3b61568128eaaeb4567fcf60fbafbad7c9184df4e",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-04.png",
+        "contactCell": 1,
+        "notes": "Incoming parallel lines are displaced independently across a repeated cell grid; text does not overlap the diagram."
+      },
+      "codeStructure": {
+        "svgNodes": 88,
+        "textNodes": 2,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-shader-lab-focus-blur",
+      "sourceCodeSha256": "f18f5b8c04bd2bc5cd326d7882ff7bc1bec2b29662069e870b4b5d5a01b69d0d",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-shader-lab-focus-blur.svg",
+      "finalPreviewSha256": "ee1f66204a754b5e13a99f11a3d3580f3be6d304664bdd802c7b98df3a9b20cf",
+      "patchRecordSha256": "c4fcd23f511da0d23a5cb3adab16c7c70b7db1c858f6d35d1b8b3fe814194efa",
+      "previousIssue": "Out-of-focus objects were drawn as fully sharp outline circles, suggesting radius changes rather than defocus.",
+      "intendedCorrection": "A center focus stripe keeps its objects sharp while distant objects use soft edges. Kernel shape and exact source blur are not reproduced.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/20.png",
+        "rasterSha256": "d69543bf1154d76585e6a6c32d8f745f8df3d9edb399cda27f2a09176f955d12",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-04.png",
+        "contactCell": 2,
+        "notes": "Four peripheral circles have Gaussian filters while the middle two do not. MuPDF ignores Gaussian blur; root Chromium confirmed soft outer edges and sharp central circles."
+      },
+      "codeStructure": {
+        "svgNodes": 20,
+        "textNodes": 3,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-panel-style-portal",
+      "sourceCodeSha256": "4357d6fc353a2769b87a4cbe806dde7b81356ec1dabc134486016bb5263e0561",
+      "finalPreviewFile": "data/upstream/source-refresh-preview-review-20261027/host-motion/refresh-20261026-motion-fx-lab-panel-style-portal.svg",
+      "finalPreviewSha256": "318bd8422fac1fbaa582c6f1aa631300057d6f2e44484b6b38d9aebd3959c0dd",
+      "patchRecordSha256": "29d415d45f4cd620ff65bc0e7645f3c85642c309015d467602df340ea496ac78",
+      "previousIssue": "Only the backgrounds changed style; a single unsegmented glider-like outline did not show one courier pose receiving different art treatments across panel boundaries.",
+      "intendedCorrection": "The same independently authored courier head/body/cape geometry is clipped into all three gap-free slanted panels, then rendered with solid, wire and dot treatments. No original sprite or source geometry is copied.",
+      "staticVisualReview": {
+        "completed": true,
+        "rasterPath": "data/upstream/source-refresh-preview-review-20261027/corrected-static/21.png",
+        "rasterSha256": "df6e9b668c90af7fde22128fce34df8ca41ec669c1ce88b4bc449ddc1fa9068e",
+        "contactSheet": "data/upstream/source-refresh-preview-review-20261027/corrected-static/contact-04.png",
+        "contactCell": 3,
+        "notes": "One courier pose crosses three clipped art-direction regions: filled, outlined and dotted. Root runtime supports clip/pattern; MuPDF omissions are not counted as a source/host error."
+      },
+      "codeStructure": {
+        "svgNodes": 30,
+        "textNodes": 2,
+        "animatedAsDeclared": false,
+        "noCollectedSourceExecuted": true
+      },
+      "verdict": "pass-corrected-static-geometry-and-labels",
+      "newBlockingIssue": false
+    }
+  ]
+}

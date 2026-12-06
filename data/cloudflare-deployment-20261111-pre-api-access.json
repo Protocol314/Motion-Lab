@@ -1,0 +1,64 @@
+{
+  "version": 14,
+  "verifiedAt": "2026-11-10T20:30:39Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "8bb6c1d3-c240-4536-9e06-f6161d4d47a8",
+    "sourceCommitBeforeDeployment": "f82b59df36ce34a4989a7ef7f0320b3c1dbfc07b",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseId": "b03fc744-d4f5-4dae-a5e1-925f2a6b96ea",
+    "databaseBytes": 79724544,
+    "databaseQuickCheck": "ok",
+    "databaseUpdateMode": "existing-database-unchanged-site-only",
+    "databaseSeedCatalogSha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1710,
+    "sqlSha256": "87f7a9d3967ac82971308d8f2eb2cce82bf1e478cea2db7bd5a95eabc2440490",
+    "stageManifestSha256": "d93dbecb8ba8fe527f882d7bb4fe0c42e26b3cc33e7fa61167b9db8295251bf7"
+  },
+  "previousDeployment": {
+    "workerVersionId": "0eeb74f5-f3ff-4382-84c3-8472e4c00da8",
+    "sourceCommitBeforeDeployment": "099c5180d9878977023fe5a47793a11dfc9f8900",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261111-pre-repository.json",
+    "fullRecordSha256": "c49b9dbfc0c35002a433abfc803583ded62ea44f5df2d89972301e29e8e1b0eb"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository"
+  },
+  "catalog": {
+    "total": 13494,
+    "motion": 4170,
+    "design": 8454,
+    "references": 870,
+    "storedAssets": 12624,
+    "aliases": 243,
+    "bytes": 147451495,
+    "sha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "updatedAt": "2026-11-11"
+  },
+  "verification": {
+    "browser": "Hosted repository redirect, category totals, bounded search, source code, license, individual JSON, home and library checked. Low mode entry and high mode Event Horizon/CrazyParametricFun 5000 ms configuration checked. One CSS preview and one unavailable-source case checked individually.",
+    "statsTotal": 13494,
+    "repositorySearchZtdCandlestick": 1,
+    "directItemApi": "ztd-charts-candlestick",
+    "localChecks": "27 Python tests passed (one Windows symlink test skipped); 24 Worker checks; repository, reference, variant and preview lifecycle tests passed.",
+    "securityReview": "Six changed executable files passed focused VSF pattern scanning at medium or higher. Worker tests check headers and private paths. Full scan was not repeated to limit load. CLI HTTP probes returned 403 in this environment; browser requests worked, but deployed response headers were not independently rechecked.",
+    "originalShaderPolicy": "Six individually reviewed loop-free original shader sources are hash pinned; changed, unverified or unavailable sources fail closed. CSS and SVG previews use existing sanitization and isolation."
+  },
+  "reviewEvidence": "data/upstream/expansion12-ztd-charts/preview-review-20261111.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "researchId": "MSR-20261011-087",
+  "checkedAt": "2026-10-11",
+  "sourceUrl": "https://levymsn.github.io/LiveSVG/",
+  "primaryEvidenceUrls": [
+    "https://levymsn.github.io/LiveSVG/",
+    "https://arxiv.org/abs/2605.30174",
+    "https://research.google/pubs/livesvg-zero-shot-svg-animation-via-video-generation/"
+  ],
+  "documentAccess": {
+    "researchId": "MSR-20261011-087",
+    "url": "https://levymsn.github.io/LiveSVG/",
+    "checkedAt": "2026-10-11",
+    "status": 200,
+    "finalUrl": "https://levymsn.github.io/LiveSVG/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 77058,
+    "title": "LiveSVG: Zero-Shot SVG Animation via Video Generation",
+    "textCharacters": 6555,
+    "documentSha256": "002e6462641686bf37134d566beb7aecd1a1a6dac2663704cb4a7fd975f78b04",
+    "sourceSignals": [
+      "SVG",
+      "motion"
+    ]
+  },
+  "licenseEvidence": {},
+  "independentlyWrittenFacts": [
+    "먼저 목표 영상을 만들고 SVG 요소를 그룹화·임시 재색칠한 뒤 그룹 homography와 국소 Bezier 오프셋으로 원래 벡터를 그 움직임에 맞춥니다.",
+    "A previewable target video guides grouped homographies and local Bezier offsets after SVG grouping and temporary correspondence recoloring.",
+    "기존 직접 시간 보간과 달리 목표 영상 생성과 벡터 fitting을 분리합니다. LiveSketch의 in-loop prior 최적화와도 explicit target 및 correspondence 처리가 다릅니다.",
+    "This is a factual research reference. Unpublished or unverified code, benchmark assets and model outputs are not stored and are not counted as usable assets."
+  ],
+  "rightsBasis": "Motion Lab stores only independently written factual annotations, a source URL and independently authored CC0 diagram; no source HTML, screenshots, logos, media, fonts, model files, datasets or third-party implementation is redistributed. The diagram is not a substitute licensed copy of the referenced work.",
+  "existingMechanismsCompared": [
+    "ref-svgsketch",
+    "ref-vectormotion"
+  ],
+  "distinctCompositionKO": "기존 직접 시간 보간과 달리 목표 영상 생성과 벡터 fitting을 분리합니다. LiveSketch의 in-loop prior 최적화와도 explicit target 및 correspondence 처리가 다릅니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. No primary document content or source media retained."
+}

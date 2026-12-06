@@ -1,0 +1,371 @@
+{
+  "reviewedAt": "2026-11-03",
+  "repository": "https://github.com/gl-transitions/gl-transitions",
+  "revision": "b417645b93e8b4049be848e329c4032ad990a1a8",
+  "totalNewShaders": 45,
+  "adopted": 22,
+  "excluded": 23,
+  "exclusionMeaning": "Conservative mechanism-family curation, not a claim of byte identity or exhaustive original frame equivalence.",
+  "records": [
+    {
+      "path": "transitions/ApertureWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A camera aperture opens its turning blades to reveal the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Geometric iris wipe family; existing iris/reveal mechanisms already cover the core operation.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Accordion.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image folds up like a pleated paper toward one side while the incoming one unfolds out of the other, both in 3D with lit and shadowed pleats",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Ascii.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The image turns into text-mode characters, denser where it is brighter, the characters scramble into those of the incoming image, then resolve back into it",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/BlockCover.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "Blocks of a solid color pop in at random over the outgoing image until they cover the frame, then pop out in another random order to show the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Random cell cover/reveal family; no additional grid-cover asset adopted.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/BokehDissolve.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The image falls out of focus like a camera lens, its highlights swelling into large bright bokeh discs, and the incoming image sharpens back out of its own bokeh",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/BloomDissolve.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The highlights of the outgoing image blow out into a soft, wide glow that floods the frame; under it the incoming image takes over, then the glow subsides back into its highlights while the image stays sharp",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/BrushWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A few broad brush strokes sweep across the frame in turn, back and forth, painting in the incoming image with streaky bristle edges and dry, ragged ends",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Comb.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The frame is cut into interleaved strips that slide in opposite directions, each pushing the outgoing image out and the incoming one in",
+      "decision": "similar-family-not-adopted",
+      "reason": "Alternating strip push family; directions and strip arrangement are catalogue variants.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/CurvedWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image is pulled away by its middle: the wipe edge bulges into a smooth curve that leads the way, then flattens as it reaches the far side",
+      "decision": "similar-family-not-adopted",
+      "reason": "Directional curved wipe family; same moving mask operation with edge/shadow styling.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Curtains.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image parts in the middle like stage curtains, gathering into shaded folds as it is pulled to the sides",
+      "decision": "similar-family-not-adopted",
+      "reason": "Pleated split/fold family; selected Accordion represents the more general alternating shaded pleat mechanism.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/DiamondWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A soft-edged diamond grows from the center to reveal the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Geometric growing mask family; diamond shape alone does not justify another core asset.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/CylinderRoll.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The frame wraps around a drum that rolls up, the outgoing image turning away over its top in a motion blur and the incoming one coming around from below and unrolling flat",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Disintegrate.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image crumbles into fine dust from one side, its grains blown away by the wind and fading out, revealing the incoming image underneath",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/DitherDissolve.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The incoming image appears through a regular 8x8 ordered dither pattern, like a retro computer screen",
+      "decision": "similar-family-not-adopted",
+      "reason": "Ordered Bayer threshold dissolve family already covered in existing dithering references/assets.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/FilmDissolve.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A cross-dissolve blended in linear light, as light adds up on film: the frame keeps its brightness all the way through and the highlights of each image shine through the other",
+      "decision": "similar-family-not-adopted",
+      "reason": "Color-space-aware crossfade family; not counted as an additional mechanism in this pass.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/FallOver.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image falls over backward, hinged on its bottom edge, revealing the incoming one behind it",
+      "decision": "similar-family-not-adopted",
+      "reason": "Hinged image flip family; existing 3D page/plane flips cover the core motion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Fisheye.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image bulges toward the viewer through a strong fisheye lens, then the incoming one flattens back into place",
+      "decision": "similar-family-not-adopted",
+      "reason": "Radial lens bulge and blend family; existing radial zoom/distortion mechanisms retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/FilmStrip.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The picture slips like film in a projector gate: it shrinks to show the sprocket holes, the strip runs down with motion blur and a slight weave, then the incoming frame lands in place",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/FlameWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A wall of flames sweeps across the frame, scorching the outgoing image ahead of it and leaving the incoming image under a fading warm glow",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/GooeyWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "Soft, glossy blobs of liquid pop up over the outgoing image, swell and melt into each other, revealing the incoming image until they cover the whole frame",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Honeycomb.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The image splits into hexagons that spin and shrink away in a wave from the center, uncovering the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Cellular tile shrink/spin family; cell shape and wave order treated as variants.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Halftone.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The image breaks into printed halftone dots whose size follows its shades, the dots reshape into the incoming image, then merge back into it",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/LensFlare.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A bright light sweeps across the frame and flares the lens: a long thin horizontal streak, a glowing core and a trail of colored ghost reflections; at its peak the incoming image spreads out from the light under its glare",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/InkBleed.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The incoming image spreads over the outgoing one like drops of ink in water, blooming from a few points with curling, wispy edges and a darker rim, until it fills the frame",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/LightStreaks.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The highlights of the outgoing image flare into long horizontal (or vertical) lens streaks while it smears with motion blur; at the peak the incoming image takes over and its streaks shrink back into its highlights as it sharpens",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/LightRays.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "Shafts of light burst from the highlights of the outgoing image and stream outward from a slowly drifting center; at their peak the incoming image takes over and its own rays shrink back into its highlights",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/PaperTear.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image tears in two along a ragged line, and the halves are pulled apart to reveal the incoming one",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/LightWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A band of intense light sweeps across the frame like a glint on glass, blooming the highlights of both images, and leaves the incoming image behind it",
+      "decision": "similar-family-not-adopted",
+      "reason": "Luminous sweep/bloom family; selected LensFlare and light transitions cover the optical sweep mechanism.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/PixelStretch.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A line sweeps across the frame and drags the outgoing image's pixels behind it as long streaks, which shorten as it goes and reveal the incoming image",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/PhotoDevelop.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image washes out to a blank cream card, then the incoming image develops on it like an instant photo: shadows first, faint and tinted, then its contrast and colors come up and it settles",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Prisms.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The frame is cut into 3D prisms that turn in a cascade, like a rotating billboard, from the outgoing image on one face to the incoming one on the next",
+      "decision": "similar-family-not-adopted",
+      "reason": "Staggered rotating slat/tile family; existing rotating billboard/cube/flip sources retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/PlusWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A plus-shaped cross grows from the center and widens its arms until the incoming image fills the frame",
+      "decision": "similar-family-not-adopted",
+      "reason": "Geometric growing mask family; plus-shaped boundary alone is a shape variant.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Refraction.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The frame is seen through flowing liquid glass that bends the outgoing image more and more, with rainbow fringes, flares up as the incoming image takes over, then calms down and clears",
+      "decision": "similar-family-not-adopted",
+      "reason": "Liquid glass distortion/crossfade family; existing refraction and chromatic warp sources retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Puzzle.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The image is cut into jigsaw puzzle pieces that lift one after another and fall away, revealing the incoming image",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/SmokeDissolve.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "Billowing smoke drifts in across the outgoing image, with lit tops, darker folds and wispy edges, and thickens until it covers the frame; as it thins out and drifts away, the incoming image shows through",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Shred.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image is cut into paper strips that drop away at uneven speeds, tilting as they fall, revealing the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Falling vertical strip family; existing strip screen-break mechanisms retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/SpiralWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A spiral arm winds out from the center and widens to reveal the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Polar progressive reveal family; existing angular/spiral wipe mechanisms retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/SplatterWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "Splats of paint land one after another, each popping in with a spiky outline, flung droplets and a few drips running down, revealing the incoming image until they cover the frame",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/TvRoll.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image rolls faster and faster, like an old TV losing its vertical hold, then the roll slows down and locks on the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Analog vertical-roll/scanline family already represented by existing TV signal work.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/Tunnel.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The camera flies down a tunnel lined with the outgoing image toward the incoming one, which opens at its far end and grows to fill the frame",
+      "decision": "similar-family-not-adopted",
+      "reason": "Radial tunnel zoom/warp family; existing radial warp/zoom mechanisms retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/TvTurnOff.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The outgoing image collapses into a glowing line and a dot, like an old TV turned off, then the incoming image powers on from the dot",
+      "decision": "adopted",
+      "reason": "Distinctive source mechanism selected for catalogue expansion.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/WedgeWipe.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "Two hands sweep away from each other around the center, opening a widening wedge that reveals the incoming image",
+      "decision": "similar-family-not-adopted",
+      "reason": "Angular radial mask family; angular opening direction is a variant.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/WhipPan.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "A fast camera pan that streaks both images with motion blur, the incoming one arriving from the opposite side",
+      "decision": "similar-family-not-adopted",
+      "reason": "Directional blurred camera push family; existing directional motion-blur sources retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/WhipSpin.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The camera rolls faster and faster around the center of the frame, streaking the outgoing image in a spin blur, then the incoming one takes over mid-spin and slows to a stop",
+      "decision": "similar-family-not-adopted",
+      "reason": "Rotational blur camera transition family; existing rotation/zoom mechanisms retained.",
+      "sourceExecuted": false
+    },
+    {
+      "path": "transitions/WhipTilt.glsl",
+      "licenseHeader": "License: MIT",
+      "mechanismDescription": "The camera tilts fast from the outgoing image to the incoming one, set edge to edge at an angle above it, streaking both in perspective with a vertical motion blur",
+      "decision": "similar-family-not-adopted",
+      "reason": "Perspective variant of the whip camera family; no additional camera-axis variant adopted.",
+      "sourceExecuted": false
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="./favicon.ico?v=3850bbceae1a1029" sizes="16x16 32x32 48x48">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a0c">
+  <meta name="description" content="Motion Lab is a library of motion code, patterns, shapes, materials and color, with local previews, sources and licenses. Browse on the web or connect through CLI, local MCP, JSON and SKILL.">
+  <meta property="og:site_name" content="Motion Lab">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Motion Lab - Motion and Design for People and AI">
+  <meta property="og:description" content="Explore motion code and design assets with local previews, recorded sources and original licenses. Connect through CLI, local MCP, JSON or the included SKILL.">
+  <meta property="og:url" content="https://motion-lab.jtech-co.workers.dev/dist/library.html">
+  <meta property="og:image" content="https://motion-lab.jtech-co.workers.dev/dist/assets/og-site.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1731">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Motion Lab - a motion and design library for people and AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Motion Lab - Motion and Design for People and AI">
+  <meta name="twitter:description" content="Explore motion code and design assets with local previews, recorded sources and original licenses. Connect through CLI, local MCP, JSON or the included SKILL.">
+  <meta name="twitter:image" content="https://motion-lab.jtech-co.workers.dev/dist/assets/og-site.png">
+  <meta name="twitter:image:alt" content="Motion Lab - a motion and design library for people and AI">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Motion Lab / Asset library</title>
+  <link rel="stylesheet" href="./styles.css?v=bc5b758fb89ecf34">
+  <link rel="stylesheet" href="./typography.css?v=71fd60ede2fac159">
+  <link rel="stylesheet" href="./preview.css?v=a92fba2a6636bb32">
+  <link rel="stylesheet" href="./home.css?v=f4bbb8f99f3e07db">
+  <link rel="stylesheet" href="./library-redesign.css?v=ec22d40f0440cd34">
+  <script src="./performance.js?v=c085dfd810f08663" defer></script>
+  <script src="./preview.js?v=8bd8bd101d37abd2" defer></script>
+  <script src="./app.js?v=2f387562cc5694b2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#library-main" id="skip-link">라이브러리로 바로 가기</a>
+  <header class="app-header">
+    <a class="brand" href="./index.html" aria-label="Motion Lab"><span class="brand-mark" aria-hidden="true">↗</span>MOTION LAB<span class="brand-dot">.</span></a>
+    <div class="library-search" role="search">
+      <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.3"></circle><path d="m15.5 15.5 4.7 4.7"></path></svg><input id="search-input" type="search" maxlength="200" autocomplete="off" placeholder="모션, 구성요소, 용도 검색" aria-label="자료 검색"><kbd aria-hidden="true">/</kbd></label>
+      <div id="active-filters" class="active-filters" role="group" hidden></div>
+    </div>
+    <div class="header-actions">
+      <a id="repository-link" class="subtle-button repository-link" href="./repository.html">저장소 <span aria-hidden="true">↗</span></a>
+      <button id="library-performance" class="subtle-button performance-toggle" type="button" data-performance-toggle aria-pressed="true" aria-label="성능 모드 / 일반 모드" aria-describedby="library-performance-description" title="성능 모드 / 일반 모드">성능 모드</button>
+      <span id="library-performance-description" class="toolbar-description">실시간 효과를 사용할 수 있습니다. 누르면 일반 모드로 전환합니다.</span>
+      <button id="motion-toggle" class="subtle-button global-motion-toggle" type="button" aria-label="모든 모션 일시정지" aria-describedby="library-motion-description" title="모든 모션 일시정지" aria-pressed="true"><span id="motion-icon" data-motion-icon aria-hidden="true">Ⅱ</span><span id="motion-label" data-motion-label>모션 일시정지</span></button>
+      <span id="library-motion-description" class="toolbar-description">모션이 일시정지되었습니다. 누르면 재생할 수 있습니다.</span>
+      <details class="keyboard-help" data-keyboard-help>
+        <summary class="subtle-button keyboard-help-trigger" title="키보드 단축키" aria-label="키보드 단축키"><span class="keyboard-help-mark" aria-hidden="true">?</span><span data-shortcut-label="shortcuts">단축키</span></summary>
+        <div class="keyboard-help-panel">
+          <p><kbd>/</kbd><span data-shortcut-label="search">검색창으로 이동</span></p>
+          <p><span class="shortcut-key-group"><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></span><span data-shortcut-label="arrows">에셋 카드 사이 이동</span></p>
+          <p><kbd>Enter</kbd><span data-shortcut-label="enter">선택한 에셋 상세 열기</span></p>
+          <p><kbd>Tab</kbd><span data-shortcut-label="tab">링크와 버튼 이동</span></p>
+          <p><kbd>Esc</kbd><span data-shortcut-label="escape">열린 안내나 상세 닫기</span></p>
+        </div>
+      </details>
+      <button id="connect-button" class="subtle-button">AI 연결 ↗</button>
+      <button id="language-button" class="language-button" aria-label="Switch to English">KO<span>/ EN</span></button>
+    </div>
+  </header>
+  <div class="explorer-layout">
+    <aside class="facet-sidebar" id="facet-sidebar" aria-label="자료 필터">
+      <div class="facet-heading"><h2 id="filters-label">필터</h2><button id="reset-filters" class="text-button">초기화</button><button id="close-filters" class="mobile-close" aria-label="필터 닫기">×</button></div>
+      <div id="facets"></div>
+      <p id="facet-evidence" class="facet-evidence"></p>
+    </aside>
+    <main id="library-main" class="library-main" tabindex="-1">
+      <div class="library-heading"><div><p class="eyebrow" id="library-eyebrow">CODE / COLOR / MOTION</p><h1 id="library-title">모션 라이브러리</h1><p id="library-description" class="library-description">실제 에셋을 비교하고, 코드와 출처를 함께 가져오세요.</p></div><button id="export-button" class="outlined-button">JSON 내보내기 ↓</button></div>
+      <div class="library-toolbar"><div class="collection-tabs" role="tablist" aria-label="자료 모음"><button id="assets-tab" role="tab" aria-selected="true" data-view="motion">모션<span id="asset-count"></span></button><button id="design-tab" role="tab" aria-selected="false" data-view="design">디자인<span id="design-count"></span></button><button id="references-tab" role="tab" aria-selected="false" data-view="references">레퍼런스 검토<span id="reference-count"></span></button></div><button id="filter-toggle" class="outlined-button" aria-expanded="false" aria-controls="facet-sidebar">필터</button><label class="sort-control"><span id="sort-label">정렬</span><select id="sort-select"><option value="balanced">분야별 균형</option><option value="title">이름순</option><option value="source">출처순</option><option value="type">에셋 종류순</option></select></label><label class="page-size-control"><span id="page-size-label">표시 수</span><select id="page-size-select" aria-label="페이지당 표시 수"><option value="20">20</option><option value="50">50</option><option value="100">100</option></select></label></div>
+      <div id="quick-filters" class="quick-filters" role="group" aria-labelledby="quick-filters-label" hidden>
+        <h2 id="quick-filters-label">빠른 필터</h2><div class="quick-facet-options" id="quick-facet-options"></div>
+      </div>
+      <div class="results-bar"><p id="results-count" role="status" aria-live="polite">카탈로그를 불러오는 중…</p></div>
+      <div id="gallery" class="asset-gallery" aria-busy="true"></div>
+      <div id="empty-state" class="empty-state" hidden><h2 id="empty-title">맞는 자료가 없습니다.</h2><p id="empty-description">조건을 줄이거나 필터를 초기화해보세요.</p><button id="empty-reset" class="outlined-button">필터 초기화</button></div>
+      <nav id="pagination" class="pagination" aria-label="결과 페이지" hidden><p id="page-range"></p><div class="pagination-controls"><button id="previous-page" class="outlined-button">← 이전</button><label class="page-input-label"><span id="page-input-label">페이지</span><input id="page-input" type="number" min="1" value="1" inputmode="numeric" aria-label="페이지 번호"><span id="page-total"></span></label><button id="go-page" class="outlined-button">이동</button><button id="next-page" class="outlined-button">다음 →</button></div></nav>
+      <footer class="library-footer"><p id="keyboard-hint">방향키로 에셋 이동 · Enter 상세 · Tab 도구 이동</p><span id="catalog-updated"></span></footer>
+    </main>
+  </div>
+  <dialog id="detail-dialog" class="detail-drawer" aria-labelledby="detail-title"><div class="drawer-header"><span id="detail-header-label">에셋 상세</span><div><button id="detail-language" class="text-button">KO / EN</button><button id="detail-close" class="close-button" aria-label="상세 닫기">×</button></div></div><div id="detail-content"></div></dialog>
+  <dialog id="connect-dialog" class="connect-dialog" aria-labelledby="connect-title"><div class="drawer-header"><span id="connect-header-label">AI / MCP / CLI</span><button id="connect-close" class="close-button" aria-label="연결 안내 닫기">×</button></div><div id="connect-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

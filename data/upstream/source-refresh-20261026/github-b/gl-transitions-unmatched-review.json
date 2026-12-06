@@ -1,0 +1,1895 @@
+[
+  {
+    "current": "BookFlip.glsl",
+    "closestBaseline": [
+      {
+        "name": "BookFlip.glsl",
+        "ratio": 0.78585
+      },
+      {
+        "name": "static_wipe.glsl",
+        "ratio": 0.31441
+      },
+      {
+        "name": "TVStatic.glsl",
+        "ratio": 0.29398
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image turns like a book page from right to left, revealing the incoming one",
+      "+// Tags: page, flip, 3d",
+      "+",
+      "+// Avoids dividing by zero when the page is edge-on (progress = 0.5).",
+      "+float nonZero(float x) {",
+      "+  return abs(x) < 1e-4 ? (x < 0.0 ? -1e-4 : 1e-4) : x;",
+      "+}",
+      "-  float skewX = (p.x - progress)/(0.5 - progress) * 0.5;",
+      "+  float skewX = (p.x - progress)/nonZero(0.5 - progress) * 0.5;",
+      "-  float skewX = (p.x - 0.5)/(progress - 0.5) * 0.5 + 0.5;",
+      "+  float skewX = (p.x - 0.5)/nonZero(progress - 0.5) * 0.5 + 0.5;"
+    ]
+  },
+  {
+    "current": "Bounce.glsl",
+    "closestBaseline": [
+      {
+        "name": "Bounce.glsl",
+        "ratio": 0.93103
+      },
+      {
+        "name": "fadegrayscale.glsl",
+        "ratio": 0.38
+      },
+      {
+        "name": "fadecolor.glsl",
+        "ratio": 0.37008
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image drops out of the frame with a few bounces, revealing the incoming one",
+      "+// Tags: bounce, slide, vertical, shadow",
+      "+// @color Color of the shadow cast on the incoming image",
+      "+// @range(0.01, 0.5) Height of the shadow, relative to the image height",
+      "+// @range(1, 10, 1) Number of bounces before settling",
+      "+  vec4 to = getToColor(uv);",
+      "-      getToColor(uv),",
+      "-      shadow_colour,",
+      "+      to,",
+      "+      vec4(shadow_colour.rgb, 1.0), // shadow_colour.a is in the amount: the shadow darkens, it does not make the image transparent",
+      "-      ))",
+      "+      )) * to.a // cast on the incoming image, not on its transparent areas"
+    ]
+  },
+  {
+    "current": "ButterflyWaveScrawler.glsl",
+    "closestBaseline": [
+      {
+        "name": "ButterflyWaveScrawler.glsl",
+        "ratio": 0.94818
+      },
+      {
+        "name": "flyeye.glsl",
+        "ratio": 0.42967
+      },
+      {
+        "name": "StaticFade.glsl",
+        "ratio": 0.34601
+      }
+    ],
+    "changedLines": [
+      "+// Description: Wavy, color-separated ripples scramble the outgoing image into the incoming one",
+      "+// Tags: wave, distort, chromatic",
+      "+  vec4 fromCenter = getFromColor(p + progress*disp);",
+      "-    getFromColor(p + progress*disp).g,",
+      "+    fromCenter.g,",
+      "-    1.0);",
+      "+    fromCenter.a);"
+    ]
+  },
+  {
+    "current": "CircleIris.glsl",
+    "closestBaseline": [
+      {
+        "name": "circle.glsl",
+        "ratio": 0.95425
+      },
+      {
+        "name": "CircleCrop.glsl",
+        "ratio": 0.45283
+      },
+      {
+        "name": "Rectangle.glsl",
+        "ratio": 0.38679
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image closes into a circle over a background color, then the incoming one opens from it",
+      "+// Tags: circle, iris, shape",
+      "+// @param Center of the circle",
+      "-uniform vec3 backColor; // = vec3(0.1, 0.1, 0.1)",
+      "+// @color Background color",
+      "+uniform vec4 backColor; // = vec4(0.1, 0.1, 0.1, 1.0)",
+      "-    return vec4(backColor, 1.0);",
+      "+    return backColor;"
+    ]
+  },
+  {
+    "current": "ColorWrap.glsl",
+    "closestBaseline": [
+      {
+        "name": "fadegrayscale.glsl",
+        "ratio": 0.52632
+      },
+      {
+        "name": "Bounce.glsl",
+        "ratio": 0.44358
+      },
+      {
+        "name": "flyeye.glsl",
+        "ratio": 0.44037
+      }
+    ],
+    "changedLines": [
+      "-// Author: gre",
+      "+// Author: Yoni Maltsman @friendlyspinach",
+      "+// Description: Each color channel of the outgoing image is shifted and wraps around into psychedelic bands, while crossfading to the incoming image",
+      "+// Tags: color, glitch, psychedelic, fade",
+      "-uniform float intensity; // = 0.3; // if 0.0, the image directly turn grayscale, if 0.9, the grayscale transition phase is very important",
+      "- ",
+      "-vec3 grayscale (vec3 color) {",
+      "-  return vec3(0.2126*color.r + 0.7152*color.g + 0.0722*color.b);",
+      "+// @range(-2, 2) Shift of the red channel over the transition",
+      "+uniform float r_strength; // = 1.0",
+      "+// @range(-2, 2) Shift of the green channel over the transition",
+      "+uniform float g_strength; // = 1.0",
+      "+// @range(-2, 2) Shift of the blue channel over the transition",
+      "+uniform float b_strength; // = 1.0",
+      "+",
+      "+vec4 transition (vec2 uv) {",
+      "+  vec4 from = getFromColor(uv);",
+      "+  vec4 to = getToColor(uv);",
+      "+  vec3 c = from.rgb + vec3(r_strength, g_strength, b_strength)*progress;",
+      "+  // The wrap flips bright (or, with negative strengths, dark) channels at once: fade it in over the first frames",
+      "+  from.rgb = mix(from.rgb, mod(c, 1.0), smoothstep(0.0, 0.1, progress));",
+      "+  return mix(from, to, progress);",
+      "- ",
+      "-vec4 transition (vec2 uv) {",
+      "-  vec4 fc = getFromColor(uv);",
+      "-  vec4 tc = getToColor(uv);",
+      "-  return mix(",
+      "-    mix(vec4(grayscale(fc.rgb), 1.0), fc, smoothstep(1.0-intensity, 0.0, progress)),",
+      "-    mix(vec4(grayscale(tc.rgb), 1.0), tc, smoothstep(    intensity, 1.0, progress)),",
+      "-    progress);",
+      "-}"
+    ]
+  },
+  {
+    "current": "Cube.glsl",
+    "closestBaseline": [
+      {
+        "name": "cube.glsl",
+        "ratio": 0.99366
+      },
+      {
+        "name": "swap.glsl",
+        "ratio": 0.38013
+      },
+      {
+        "name": "doorway.glsl",
+        "ratio": 0.37143
+      }
+    ],
+    "changedLines": [
+      "+// Description: The two images are faces of a rotating 3D cube, with a floor reflection",
+      "+// Tags: 3d, cube, rotate, reflection",
+      "+// @range(0, 1) Amount of perspective",
+      "+// @range(0, 1) Strength of the reflection",
+      "-  vec4 c = vec4(0.0, 0.0, 0.0, 1.0);",
+      "+  vec4 c = vec4(0.0); // where no image is drawn: transparent"
+    ]
+  },
+  {
+    "current": "Doorway.glsl",
+    "closestBaseline": [
+      {
+        "name": "doorway.glsl",
+        "ratio": 0.99183
+      },
+      {
+        "name": "swap.glsl",
+        "ratio": 0.63171
+      },
+      {
+        "name": "LeftRight.glsl",
+        "ratio": 0.44727
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image opens like double doors as the incoming one comes forward, with a floor reflection",
+      "+// Tags: doors, 3d, reflection",
+      "+// @param Strength of the reflection",
+      "+// @param Amount of perspective",
+      "-const vec4 black = vec4(0.0, 0.0, 0.0, 1.0);",
+      "+const vec4 black = vec4(0.0); // where no image is drawn: transparent"
+    ]
+  },
+  {
+    "current": "DreamyZoom.glsl",
+    "closestBaseline": [
+      {
+        "name": "DreamyZoom.glsl",
+        "ratio": 0.98137
+      },
+      {
+        "name": "TVStatic.glsl",
+        "ratio": 0.34483
+      },
+      {
+        "name": "Rectangle.glsl",
+        "ratio": 0.30729
+      }
+    ],
+    "changedLines": [
+      "+// Description: Zooms and rotates into a bright flash, then out to the incoming image",
+      "+// Tags: zoom, rotate, flash",
+      "-  return c + (progress < 0.5 ? mix(0.0, 1.0, phase) : mix(1.0, 0.0, phase));",
+      "+  // The flash lights up the image, not the transparent areas around it.",
+      "+  return vec4(c.rgb + (progress < 0.5 ? mix(0.0, 1.0, phase) : mix(1.0, 0.0, phase)), c.a);"
+    ]
+  },
+  {
+    "current": "EdgeGlow.glsl",
+    "closestBaseline": [
+      {
+        "name": "EdgeTransition.glsl",
+        "ratio": 0.83152
+      },
+      {
+        "name": "StaticFade.glsl",
+        "ratio": 0.26934
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.24798
+      }
+    ],
+    "changedLines": [
+      "+// Description: Both images fade through black with their edges glowing",
+      "+// Tags: edges, fade",
+      "-vec4 detectEdgeColor(vec3[9] c) {",
+      "+vec3 detectEdgeColor(vec3[9] c) {",
+      "-\treturn vec4(clamp(edge_brightness * delta, 0.0, 1.0) * c[4], 1.0);",
+      "+\treturn clamp(edge_brightness * delta, 0.0, 1.0) * c[4];",
+      "+\tfloat alpha = 0.0;",
+      "+    if (i == 1 && j == 1) alpha = color.a;",
+      "-\treturn detectEdgeColor(c);",
+      "+\treturn vec4(detectEdgeColor(c), alpha);",
+      "+\tfloat alpha = 0.0;",
+      "+    if (i == 1 && j == 1) alpha = color.a;",
+      "-\treturn detectEdgeColor(c);",
+      "+\treturn vec4(detectEdgeColor(c), alpha);"
+    ]
+  },
+  {
+    "current": "FadeColor.glsl",
+    "closestBaseline": [
+      {
+        "name": "fadecolor.glsl",
+        "ratio": 0.91045
+      },
+      {
+        "name": "SimpleZoom.glsl",
+        "ratio": 0.55629
+      },
+      {
+        "name": "burn.glsl",
+        "ratio": 0.55357
+      }
+    ],
+    "changedLines": [
+      "-uniform vec3 color;// = vec3(0.0)",
+      "+// Description: A fade through a solid color, black by default",
+      "+// Tags: fade, color",
+      "+// @color Color to fade through",
+      "+uniform vec4 color; // = vec4(0.0, 0.0, 0.0, 1.0)",
+      "+// @range(0, 1) How long the color shows in the middle",
+      "-    mix(vec4(color, 1.0), getFromColor(uv), smoothstep(1.0-colorPhase, 0.0, progress)),",
+      "-    mix(vec4(color, 1.0), getToColor(uv), smoothstep(    colorPhase, 1.0, progress)),",
+      "+    mix(color, getFromColor(uv), smoothstep(1.0-colorPhase, 0.0, progress)),",
+      "+    mix(color, getToColor(uv), smoothstep(    colorPhase, 1.0, progress)),"
+    ]
+  },
+  {
+    "current": "FadeGrayscale.glsl",
+    "closestBaseline": [
+      {
+        "name": "fadegrayscale.glsl",
+        "ratio": 0.96667
+      },
+      {
+        "name": "fadecolor.glsl",
+        "ratio": 0.53608
+      },
+      {
+        "name": "SimpleZoom.glsl",
+        "ratio": 0.3981
+      }
+    ],
+    "changedLines": [
+      "+// Description: A crossfade through grayscale",
+      "+// Tags: fade, grayscale, color",
+      "+// @range(0, 1) How long the grayscale phase lasts",
+      "-    mix(vec4(grayscale(fc.rgb), 1.0), fc, smoothstep(1.0-intensity, 0.0, progress)),",
+      "-    mix(vec4(grayscale(tc.rgb), 1.0), tc, smoothstep(    intensity, 1.0, progress)),",
+      "+    mix(vec4(grayscale(fc.rgb), fc.a), fc, smoothstep(1.0-intensity, 0.0, progress)),",
+      "+    mix(vec4(grayscale(tc.rgb), tc.a), tc, smoothstep(    intensity, 1.0, progress)),"
+    ]
+  },
+  {
+    "current": "FilmBurn.glsl",
+    "closestBaseline": [
+      {
+        "name": "FilmBurn.glsl",
+        "ratio": 0.93892
+      },
+      {
+        "name": "swap.glsl",
+        "ratio": 0.19985
+      },
+      {
+        "name": "cube.glsl",
+        "ratio": 0.19527
+      }
+    ],
+    "changedLines": [
+      "+// Description: Glowing film-burn light leaks wash over the image and reveal the incoming one",
+      "+// Tags: burn, film, light-leak",
+      "+// @param Random seed",
+      "-vec4 texture(vec2 p) {",
+      "+vec4 blendedColor(vec2 p) {",
+      "-      blurred_image += texture(uv2);",
+      "+      blurred_image += blendedColor(uv2);"
+    ]
+  },
+  {
+    "current": "FlashFade.glsl",
+    "closestBaseline": [
+      {
+        "name": "burn.glsl",
+        "ratio": 0.96
+      },
+      {
+        "name": "fadecolor.glsl",
+        "ratio": 0.57377
+      },
+      {
+        "name": "Fold.glsl",
+        "ratio": 0.46552
+      }
+    ],
+    "changedLines": [
+      "+// Description: A crossfade that brightens toward a color in the middle",
+      "+// Tags: fade, color, flash",
+      "+// @color Color the images brighten toward",
+      "-    getFromColor(uv) + vec4(progress*color, 1.0),",
+      "-    getToColor(uv) + vec4((1.0-progress)*color, 1.0),",
+      "+    getFromColor(uv) + vec4(progress*color, 0.0),",
+      "+    getToColor(uv) + vec4((1.0-progress)*color, 0.0),"
+    ]
+  },
+  {
+    "current": "FlyEye.glsl",
+    "closestBaseline": [
+      {
+        "name": "flyeye.glsl",
+        "ratio": 0.89655
+      },
+      {
+        "name": "ButterflyWaveScrawler.glsl",
+        "ratio": 0.43478
+      },
+      {
+        "name": "static_wipe.glsl",
+        "ratio": 0.37662
+      }
+    ],
+    "changedLines": [
+      "+// Description: The image breaks into a fly's-eye grid of lenses with color separation",
+      "+// Tags: lens, distort, chromatic",
+      "+  vec4 fromCenter = getFromColor(p + progress*disp);",
+      "-    getFromColor(p + progress*disp).g,",
+      "+    fromCenter.g,",
+      "-    1.0);",
+      "+    fromCenter.a);"
+    ]
+  },
+  {
+    "current": "Fold.glsl",
+    "closestBaseline": [
+      {
+        "name": "Fold.glsl",
+        "ratio": 0.69919
+      },
+      {
+        "name": "fadecolor.glsl",
+        "ratio": 0.43411
+      },
+      {
+        "name": "burn.glsl",
+        "ratio": 0.42991
+      }
+    ],
+    "changedLines": [
+      "+// Description: The incoming image unfolds from the left while the outgoing one folds away to the right",
+      "+// Tags: fold, slide, horizontal",
+      "-  vec4 a = getFromColor((uv - vec2(progress, 0.0)) / vec2(1.0 - progress, 1.0));",
+      "-  vec4 b = getToColor(uv / vec2(progress, 1.0));",
+      "-  return mix(a, b, step(uv.x, progress));",
+      "+  // Only sample the visible side: the other one divides by zero at progress 0 and 1.",
+      "+  if (progress == 0.0 || uv.x > progress) return getFromColor((uv - vec2(progress, 0.0)) / vec2(1.0 - progress, 1.0));",
+      "+  return getToColor(uv / vec2(progress, 1.0));"
+    ]
+  },
+  {
+    "current": "GlitchDisplace.glsl",
+    "closestBaseline": [
+      {
+        "name": "GlitchDisplace.glsl",
+        "ratio": 0.98325
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.29621
+      },
+      {
+        "name": "luminance_melt.glsl",
+        "ratio": 0.25723
+      }
+    ],
+    "changedLines": [
+      "-",
+      "-#ifdef GL_ES",
+      "-precision highp float;",
+      "-#endif",
+      "+// Description: Blocks of the image are displaced in a glitch that flashes into the incoming image",
+      "+// Tags: glitch, displace",
+      "-  dColor2 = vec4(gray, 1.0);",
+      "-  dColor2 *= 2.0;",
+      "+  dColor2 = vec4(gray * 2.0, dColor2.a);"
+    ]
+  },
+  {
+    "current": "GlitchFlicker.glsl",
+    "closestBaseline": [
+      {
+        "name": "Drop_Zone_Flicker.glsl",
+        "ratio": 0.89145
+      },
+      {
+        "name": "StripDatamoshGlitch.glsl",
+        "ratio": 0.28391
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.17251
+      }
+    ],
+    "changedLines": [
+      "+// Description: A flickering glitch with RGB offset, ghosting and scanlines that flashes back to the outgoing image",
+      "+// Tags: glitch, flicker, chromatic, scanlines",
+      "+  vec4 center = getFromColor(safeUv(uv));",
+      "-    getFromColor(safeUv(uv)).g,",
+      "+    center.g,",
+      "-    1.0",
+      "+    center.a",
+      "+  vec4 center = getToColor(safeUv(uv));",
+      "-    getToColor(safeUv(uv)).g,",
+      "+    center.g,",
+      "-    1.0",
+      "+    center.a",
+      "-  return vec4(sat(color.r), sat(color.g), sat(color.b), 1.0);",
+      "+  return vec4(sat(color.r), sat(color.g), sat(color.b), color.a);"
+    ]
+  },
+  {
+    "current": "GlitchMemories.glsl",
+    "closestBaseline": [
+      {
+        "name": "GlitchMemories.glsl",
+        "ratio": 0.89275
+      },
+      {
+        "name": "SimpleFlip.glsl",
+        "ratio": 0.34944
+      },
+      {
+        "name": "BookFlip.glsl",
+        "ratio": 0.31702
+      }
+    ],
+    "changedLines": [
+      "+// Description: A crossfade with glitchy, color-shifted blocks",
+      "+// Tags: glitch, chromatic, blend",
+      "-  return vec4(mix(getFromColor(red), getToColor(red), progress).r,mix(getFromColor(green), getToColor(green), progress).g,mix(getFromColor(blue), getToColor(blue), progress).b,1.0);",
+      "+  vec4 center = mix(getFromColor(green), getToColor(green), progress);",
+      "+  return vec4(mix(getFromColor(red), getToColor(red), progress).r, center.g, mix(getFromColor(blue), getToColor(blue), progress).b, center.a);"
+    ]
+  },
+  {
+    "current": "GlowDissolve.glsl",
+    "closestBaseline": [
+      {
+        "name": "dissolve.glsl",
+        "ratio": 0.98501
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.31924
+      },
+      {
+        "name": "luminance_melt.glsl",
+        "ratio": 0.3114
+      }
+    ],
+    "changedLines": [
+      "-",
+      "-#ifdef GL_ES",
+      "-precision mediump float;",
+      "-#endif",
+      "+// Description: The incoming image spreads over the outgoing one with a hot, glowing edge",
+      "+// Tags: dissolve, burn, glow",
+      "+// @color Color of the spreading edge",
+      "+// @color Color of the hottest part of the edge",
+      "-    outColor = vec4(finalRGB * from.a, from.a);",
+      "+    outColor = vec4(finalRGB, from.a); // straight alpha, like the images"
+    ]
+  },
+  {
+    "current": "HsvFade.glsl",
+    "closestBaseline": [
+      {
+        "name": "HSVfade.glsl",
+        "ratio": 0.87561
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.28341
+      },
+      {
+        "name": "TopBottom.glsl",
+        "ratio": 0.2475
+      }
+    ],
+    "changedLines": [
+      "+// Description: A crossfade through the HSV color space that cycles through hues",
+      "+// Tags: fade, color, hue",
+      "-  vec3 a = rgb2hsv(getFromColor(uv).rgb);",
+      "-  vec3 b = rgb2hsv(getToColor(uv).rgb);",
+      "-  vec3 m = mix(a, b, progress);",
+      "-  return vec4(hsv2rgb(m), 1.0);",
+      "+  vec4 from = getFromColor(uv);",
+      "+  vec4 to = getToColor(uv);",
+      "+  vec3 m = mix(rgb2hsv(from.rgb), rgb2hsv(to.rgb), progress);",
+      "+  return vec4(hsv2rgb(m), mix(from.a, to.a, progress));"
+    ]
+  },
+  {
+    "current": "InvertedPageCurl.glsl",
+    "closestBaseline": [
+      {
+        "name": "tangentMotionBlur.glsl",
+        "ratio": 0.18533
+      },
+      {
+        "name": "powerKaleido.glsl",
+        "ratio": 0.16331
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.16052
+      }
+    ],
+    "changedLines": [
+      "-",
+      "-// License: MIT",
+      "-// Author: chenkai",
+      "-// ported from https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/671116/",
+      "-",
+      "-float rand (vec2 co) {",
+      "-  return fract(sin(dot(co.xy ,vec2(12.9898,78.233))) * 43758.5453);",
+      "-}",
+      "- ",
+      "-// motion blur for texture from",
+      "-vec4 motionBlurFrom(vec2 _st, vec2 speed) {",
+      "-    vec2 texCoord = _st.xy / vec2(1.0).xy;",
+      "-    vec3 color = vec3(0.0);",
+      "-    float total = 0.0;",
+      "-    float offset = rand(_st);",
+      "-    for (float t = 0.0; t <= 20.0; t++) {",
+      "-        float percent = (t + offset) / 20.0;",
+      "-        float weight = 4.0 * (percent - percent * percent);",
+      "-        vec2 newuv = texCoord + speed * percent;",
+      "-        newuv = fract(newuv);",
+      "-        color += getFromColor(newuv).rgb * weight;",
+      "-        total += weight;",
+      "-    }",
+      "-    return vec4(color / total, 1.0);",
+      "-}",
+      "-",
+      "-// motion blur for texture to",
+      "-vec4 motionBlurTo(vec2 _st, vec2 speed) {",
+      "-    vec2 texCoord = _st.xy / vec2(1.0).xy;",
+      "-    vec3 color = vec3(0.0);",
+      "-    float total = 0.0;",
+      "-    float offset = rand(_st);",
+      "-    for (float t = 0.0; t <= 20.0; t++) {",
+      "-        float percent = (t + offset) / 20.0;",
+      "-        float weight = 4.0 * (percent - percent * percent);",
+      "-        vec2 newuv = texCoord + speed * percent;",
+      "-        newuv = fract(newuv);",
+      "-        color += getToColor(newuv).rgb * weight;",
+      "-        total += weight;",
+      "-    }",
+      "-    return vec4(color / total, 1.0);",
+      "-}",
+      "-",
+      "-",
+      "-// bezier in gpu",
+      "-float A(float aA1, float aA2) {",
+      "-    return 1.0 - 3.0 * aA2 + 3.0 * aA1;",
+      "-}",
+      "-float B(float aA1, float aA2) {",
+      "-    return 3.0 * aA2 - 6.0 * aA1;",
+      "-}",
+      "-float C(float aA1) {",
+      "-    return 3.0 * aA1;",
+      "-}",
+      "-float GetSlope(float aT, float aA1, float aA2) {",
+      "-    return 3.0 * A(aA1, aA2)*aT*aT + 2.0 * B(aA1, aA2) * aT + C(aA1);",
+      "-}",
+      "-float CalcBezier(float aT, float aA1, float aA2) {",
+      "-    return ((A(aA1, aA2)*aT + B(aA1, aA2))*aT + C(aA1))*aT;",
+      "-}",
+      "-float GetTForX(float aX, float mX1, float mX2) {",
+      "-    // iteration to solve",
+      "-    float aGuessT = aX;",
+      "-    for (int i = 0; i < 4; ++i) {",
+      "-        float currentSlope = GetSlope(aGuessT, mX1, mX2);",
+      "-        if (currentSlope == 0.0) return aGuessT;",
+      "-        float currentX = CalcBezier(aGuessT, mX1, mX2) - aX;",
+      "-        aGuessT -= currentX / currentSlope;",
+      "-    }",
+      "-    return aGuessT;",
+      "-}",
+      "-float KeySpline(float aX, float mX1, float mY1, float mX2, float mY2) {",
+      "-    if (mX1 == mY1 && mX2 == mY2) return aX; // linear",
+      "-    return CalcBezier(GetTForX(aX, mX1, mX2), mY1, mY2); // x to t, t to y",
+      "-}",
+      "-",
+      "-// norm distribution",
+      "-float normpdf(float x) {",
+      "-    float d = x - .5;",
+      "-    return exp(-20.*d*d);",
+      "-}",
+      "-",
+      "-vec2 rotateUv(vec2 uv, float angle, vec2 anchor, float zDirection) {",
+      "-    uv = uv - anchor; // anchor to origin",
+      "-    float s = sin(angle);",
+      "-\tfloat c = cos(angle);",
+      "-\tmat2 m = mat2(c, -s, s, c);",
+      "-    uv = m * uv;",
+      "-    uv += anchor; // anchor back",
+      "-    return uv;",
+      "-}",
+      "-",
+      "-",
+      "-",
+      "-vec4 transition (vec2 uv) {",
+      "-    ",
+      "-    vec2 myst = uv;",
+      "-    float animationTime = progress; //getAnimationTime();",
+      "-    float easingTime = KeySpline(animationTime, .68,.01,.17,.98);",
+      "-    float blur = normpdf(easingTime);",
+      "-    float r = 0.;",
+      "-    float rotation = 180./180.*3.14159;",
+      "-    if (easingTime <= .5) {",
+      "-        r = rotation * easingTime;",
+      "-    } else {",
+      "-        r = -rotation + rotation * easingTime;",
+      "-    }",
+      "-",
+      "-    // rotation for current frame",
+      "-    vec2 mystCurrent = myst;",
+      "-    mystCurrent.y *= 1./ratio;",
+      "-    mystCurrent = rotateUv(mystCurrent, r, vec2(1., 0.), -1.);",
+      "-    mystCurrent.y *= ratio;",
+      "-    ",
+      "-    // frame timeInterval by fps=30",
+      "-    float timeInterval = 0.0167*2.0;",
+      "-    if (easingTime <= .5) {",
+      "-        r = rotation * (easingTime+timeInterval);",
+      "-    } else {",
+      "-        r = -rotation + rotation * (easingTime+timeInterval);",
+      "-    }",
+      "-    ",
+      "-    // rotation for next frame",
+      "-    vec2 mystNext = myst;",
+      "-    mystNext.y *= 1./ratio;",
+      "-    mystNext = rotateUv(mystNext, r, vec2(1., 0.), -1.);",
+      "-    mystNext.y *= ratio;",
+      "-    ",
+      "-    // get speed at tagent direction",
+      "-    vec2 speed  = (mystNext - mystCurrent) / timeInterval * blur * 0.5;",
+      "-    if (easingTime <= .5) {",
+      "-        return motionBlurFrom(mystCurrent, speed);",
+      "-    } else {",
+      "-        return motionBlurTo(mystCurrent, speed);",
+      "-    }",
+      "-}",
+      "-",
+      "+// Author: Hewlett-Packard",
+      "+// License: BSD 3 Clause",
+      "+// Description: The outgoing image curls away like a page, revealing the incoming one",
+      "+// Tags: page, curl, 3d",
+      "+// Adapted by Sergey Kosarevsky from:",
+      "+// http://rectalogic.github.io/webvfx/examples_2transition-shader-pagecurl_8html-example.html",
+      "+",
+      "+/*",
+      "+Copyright (c) 2010 Hewlett-Packard Development Company, L.P. All rights reserved.",
+      "+",
+      "+Redistribution and use in source and binary forms, with or without",
+      "+modification, are permitted provided that the following conditions are",
+      "+met:",
+      "+",
+      "+   * Redistributions of source code must retain the above copyright",
+      "+     notice, this list of conditions and the following disclaimer.",
+      "+   * Redistributions in binary form must reproduce the above",
+      "+     copyright notice, this list of conditions and the following disclaimer",
+      "+     in the documentation and/or other materials provided with the",
+      "+     distribution.",
+      "+   * Neither the name of Hewlett-Packard nor the names of its",
+      "+     contributors may be used to endorse or promote products derived from",
+      "+     this software without specific prior written permission.",
+      "+",
+      "+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS",
+      "+\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT",
+      "+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR",
+      "+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT",
+      "+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,",
+      "+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT",
+      "+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,",
+      "+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY",
+      "+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT",
+      "+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE",
+      "+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "+in vec2 texCoord;",
+      "+*/",
+      "+",
+      "+const float MIN_AMOUNT = -0.16;",
+      "+const float MAX_AMOUNT = 1.5;",
+      "+",
+      "+const float PI = 3.141592653589793;",
+      "+",
+      "+const float scale = 512.0;",
+      "+const float sharpness = 3.0;",
+      "+",
+      "+const float cylinderRadius = 1.0 / PI / 2.0;",
+      "+",
+      "+// These depend on the progress uniform and must be computed per-fragment.",
+      "+// Global initializers with uniforms are invalid in GLSL ES and fail on Mesa.",
+      "+float amount;",
+      "+float cylinderCenter;",
+      "+float cylinderAngle;",
+      "+",
+      "+vec3 hitPoint(float hitAngle, float yc, vec3 point, mat3 rrotation)",
+      "+{",
+      "+        float hitPoint = hitAngle / (2.0 * PI);",
+      "+        point.y = hitPoint;",
+      "+        return rrotation * point;",
+      "+}",
+      "+",
+      "+vec4 antiAlias(vec4 color1, vec4 color2, float distanc)",
+      "+{",
+      "+        distanc *= scale;",
+      "+        if (distanc < 0.0) return color2;",
+      "+        if (distanc > 2.0) return color1;",
+      "+        float dd = pow(1.0 - distanc / 2.0, sharpness);",
+      "+        return ((color2 - color1) * dd) + color1;",
+      "+}",
+      "+",
+      "+float distanceToEdge(vec3 point)",
+      "+{",
+      "+        float dx = abs(point.x > 0.5 ? 1.0 - point.x : point.x);",
+      "+        float dy = abs(point.y > 0.5 ? 1.0 - point.y : point.y);",
+      "+        if (point.x < 0.0) dx = -point.x;",
+      "+        if (point.x > 1.0) dx = point.x - 1.0;",
+      "+        if (point.y < 0.0) dy = -point.y;",
+      "+        if (point.y > 1.0) dy = point.y - 1.0;",
+      "+        if ((point.x < 0.0 || point.x > 1.0) && (point.y < 0.0 || point.y > 1.0)) return sqrt(dx * dx + dy * dy);",
+      "+        return min(dx, dy);",
+      "+}",
+      "+",
+      "+vec4 seeThrough(float yc, vec2 p, mat3 rotation, mat3 rrotation)",
+      "+{",
+      "+        float hitAngle = PI - (acos(clamp(yc / cylinderRadius, -1.0, 1.0)) - cylinderAngle);",
+      "+        vec3 point = hitPoint(hitAngle, yc, rotation * vec3(p, 1.0), rrotation);",
+      "+        if (yc <= 0.0 && (point.x < 0.0 || point.y < 0.0 || point.x > 1.0 || point.y > 1.0))",
+      "+        {",
+      "+            return getToColor(p);",
+      "+        }",
+      "+",
+      "+        if (yc > 0.0) return getFromColor(p);",
+      "+",
+      "+        vec4 color = getFromColor(point.xy);",
+      "+        vec4 tcolor = vec4(0.0);",
+      "+",
+      "+        return antiAlias(color, tcolor, distanceToEdge(point));",
+      "+}",
+      "+",
+      "+vec4 seeThroughWithShadow(float yc, vec2 p, vec3 point, mat3 rotation, mat3 rrotation)",
+      "+{",
+      "+        float shadow = distanceToEdge(point) * 30.0;",
+      "+        shadow = (1.0 - shadow) / 3.0;",
+      "+",
+      "+        if (shadow < 0.0) shadow = 0.0; else shadow *= amount;",
+      "+",
+      "+        vec4 shadowColor = seeThrough(yc, p, rotation, rrotation);",
+      "+        shadowColor.r -= shadow;",
+      "+        shadowColor.g -= shadow;",
+      "+        shadowColor.b -= shadow;",
+      "+",
+      "+        return shadowColor;",
+      "+}",
+      "+",
+      "+vec4 backside(float yc, vec3 point)",
+      "+{",
+      "+        vec4 color = getFromColor(point.xy);",
+      "+        float gray = (color.r + color.b + color.g) / 15.0;",
+      "+        gray += (8.0 / 10.0) * (pow(max(0.0, 1.0 - abs(yc / cylinderRadius)), 2.0 / 10.0) / 2.0 + (5.0 / 10.0));",
+      "+        color.rgb = vec3(gray);",
+      "+        return color;",
+      "+}",
+      "+",
+      "+vec4 behindSurface(vec2 p, float yc, vec3 point, mat3 rrotation)",
+      "+{",
+      "+        float safeAmount = amount >= 0.0 ? max(amount, 1e-4) : min(amount, -1e-4);",
+      "+        float shado = (1.0 - ((-cylinderRadius - yc) / safeAmount * 7.0)) / 6.0;",
+      "+        shado *= 1.0 - abs(point.x - 0.5);",
+      "+",
+      "+        yc = (-cylinderRadius - cylinderRadius - yc);",
+      "+",
+      "+        float hitAngle = (acos(clamp(yc / cylinderRadius, -1.0, 1.0)) + cylinderAngle) - PI;",
+      "+        point = hitPoint(hitAngle, yc, point, rrotation);",
+      "+",
+      "+        if (yc < 0.0 && point.x >= 0.0 && point.y >= 0.0 && point.x <= 1.0 && point.y <= 1.0 && (hitAngle < PI || amount > 0.5))",
+      "+        {",
+      "+                float dx = point.x - 0.5;",
+      "+                float dy = point.y - 0.5;",
+      "+                shado = 1.0 - (sqrt(dx * dx + dy * dy) / (71.0 / 100.0));",
+      "+                float nyc = -yc / cylinderRadius;",
+      "+                shado *= nyc * nyc * nyc;",
+      "+                shado *= 0.5;",
+      "+        }",
+      "+        else",
+      "+        {",
+      "+                shado = 0.0;",
+      "+        }",
+      "+        vec4 to = getToColor(p);",
+      "+        return vec4(to.rgb - shado, to.a);",
+      "+}",
+      "+",
+      "+vec4 transition(vec2 p) {",
+      "+  amount = progress * (MAX_AMOUNT - MIN_AMOUNT) + MIN_AMOUNT;",
+      "+  cylinderCenter = amount;",
+      "+  cylinderAngle = 2.0 * PI * amount;",
+      "+",
+      "+  const float angle = 100.0 * PI / 180.0;",
+      "+        float c = cos(-angle);",
+      "+        float s = sin(-angle);",
+      "+",
+      "+        mat3 rotation = mat3( c, s, 0,",
+      "+                                                                -s, c, 0,",
+      "+                                                                -0.801, 0.8900, 1",
+      "+                                                                );",
+      "+        c = cos(angle);",
+      "+        s = sin(angle);",
+      "+",
+      "+        mat3 rrotation = mat3(\tc, s, 0,",
+      "+                                                                        -s, c, 0,",
+      "+                                                                        0.98500, 0.985, 1",
+      "+                                                                );",
+      "+",
+      "+        vec3 point = rotation * vec3(p, 1.0);",
+      "+",
+      "+        float yc = point.y - cylinderCenter;",
+      "+",
+      "+        if (yc < -cylinderRadius)",
+      "+        {",
+      "+                // Behind surface",
+      "+                return behindSurface(p,yc, point, rrotation);",
+      "+        }",
+      "+",
+      "+        if (yc > cylinderRadius)",
+      "+        {",
+      "+                // Flat surface",
+      "+                return getFromColor(p);",
+      "+        }",
+      "+",
+      "+        float hitAngle = (acos(clamp(yc / cylinderRadius, -1.0, 1.0)) + cylinderAngle) - PI;",
+      "+",
+      "+        float hitAngleMod = mod(hitAngle, 2.0 * PI);",
+      "+        if ((hitAngleMod > PI && amount < 0.5) || (hitAngleMod > PI/2.0 && amount < 0.0))",
+      "+        {",
+      "+                return seeThrough(yc, p, rotation, rrotation);",
+      "+        }",
+      "+",
+      "+        point = hitPoint(hitAngle, yc, point, rrotation);",
+      "+",
+      "+        if (point.x < 0.0 || point.y < 0.0 || point.x > 1.0 || point.y > 1.0)",
+      "+        {",
+      "+                return seeThroughWithShadow(yc, p, point, rotation, rrotation);",
+      "+        }",
+      "+",
+      "+        vec4 color = backside(yc, point);",
+      "+",
+      "+        vec4 otherColor;",
+      "+        if (yc < 0.0)",
+      "+        {",
+      "+                float dx2 = point.x - 0.5;",
+      "+                float dy2 = point.y - 0.5;",
+      "+                float shado = 1.0 - (sqrt(dx2 * dx2 + dy2 * dy2) / 0.71);",
+      "+                float nyc2 = -yc / cylinderRadius;",
+      "+                shado *= nyc2 * nyc2 * nyc2;",
+      "+                shado *= 0.5;",
+      "+                otherColor = vec4(0.0, 0.0, 0.0, shado * getToColor(p).a); // a shadow on the incoming image",
+      "+        }",
+      "+        else",
+      "+        {",
+      "+                otherColor = getFromColor(p);",
+      "+        }",
+      "+",
+      "+        color = antiAlias(color, otherColor, cylinderRadius - abs(yc));",
+      "+",
+      "+        vec4 cl = seeThroughWithShadow(yc, p, point, rotation, rrotation);",
+      "+        float dist = distanceToEdge(point);",
+      "+",
+      "+        return antiAlias(color, cl, dist);",
+      "+}"
+    ]
+  },
+  {
+    "current": "LeftRight.glsl",
+    "closestBaseline": [
+      {
+        "name": "LeftRight.glsl",
+        "ratio": 0.98361
+      },
+      {
+        "name": "TopBottom.glsl",
+        "ratio": 0.96175
+      },
+      {
+        "name": "doorway.glsl",
+        "ratio": 0.45455
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image shrinks away to the left while the incoming one slides in from the right",
+      "+// Tags: slide, zoom, horizontal",
+      "-const vec4 black = vec4(0.0, 0.0, 0.0, 1.0);",
+      "+const vec4 black = vec4(0.0); // where no image is drawn: transparent"
+    ]
+  },
+  {
+    "current": "LissajousTiles.glsl",
+    "closestBaseline": [
+      {
+        "name": "RotateScaleVanish.glsl",
+        "ratio": 0.34841
+      },
+      {
+        "name": "static_wipe.glsl",
+        "ratio": 0.27984
+      },
+      {
+        "name": "Rectangle.glsl",
+        "ratio": 0.27556
+      }
+    ],
+    "changedLines": [
+      "-// Author: Mark Craig",
+      "-// mrmcsoftware on github and youtube ( http://www.youtube.com/MrMcSoftware )",
+      "+// Author: Boundless <info@boundless-beta.com>",
+      "+// Description: The image breaks into a grid of tiles that swirl along Lissajous curves, in a Scanimate style, and flip one by one to the incoming image before settling back",
+      "+// Tags: tiles, grid, motion, retro",
+      "+// <3",
+      "-// RotateScaleVanish Transition by Mark Craig (Copyright © 2022)",
+      "+// @param Speed of the tiles along their curves",
+      "+uniform float speed; // = 0.5;",
+      "+// @param Number of loops of the curve, horizontally and vertically",
+      "+uniform vec2 freq; // = vec2(2.,3.);",
+      "+// @param Extra vertical speed, which bends the curve",
+      "+uniform float offset; // = 2.;",
+      "+// @range(0, 2) Size of the curve, relative to the image",
+      "+uniform float zoom; // = 0.8;",
+      "+// @range(0, 10) Spread of the tile-by-tile switch to the incoming image",
+      "+uniform float fade; // = 3.;",
+      "-uniform bool FadeInSecond; // = true",
+      "-uniform bool ReverseEffect; // = false",
+      "-uniform bool ReverseRotation; // = false",
+      "+const vec2 grid = vec2(10.,10.); // grid size",
+      "+const float TAU = 6.283185307;",
+      "-#define M_PI 3.14159265358979323846",
+      "-#define _TWOPI 6.283185307179586476925286766559",
+      "-",
+      "-vec4 transition(vec2 uv)",
+      "-{",
+      "-vec2 iResolution = vec2(ratio, 1.0);",
+      "-float t = ReverseEffect ? 1.0 - progress : progress;",
+      "-float theta = ReverseRotation ? _TWOPI * t : -_TWOPI * t;",
+      "-float c1 = cos(theta);",
+      "-float s1 = sin(theta);",
+      "-float rad = max(0.00001, 1.0 - t);",
+      "-float xc1 = (uv.x - 0.5) * iResolution.x;",
+      "-float yc1 = (uv.y - 0.5) * iResolution.y;",
+      "-float xc2 = (xc1 * c1 - yc1 * s1) / rad;",
+      "-float yc2 = (xc1 * s1 + yc1 * c1) / rad;",
+      "-vec2 uv2 = vec2(xc2 + iResolution.x / 2.0, yc2 + iResolution.y / 2.0);",
+      "-vec4 col3;",
+      "-vec4 ColorTo = ReverseEffect ? getFromColor(uv) : getToColor(uv);",
+      "-if ((uv2.x >= 0.0) && (uv2.x <= iResolution.x) && (uv2.y >= 0.0) && (uv2.y <= iResolution.y))",
+      "-\t{",
+      "-\tuv2 /= iResolution;",
+      "-\tcol3 = ReverseEffect ? getToColor(uv2) : getFromColor(uv2);",
+      "-\t}",
+      "-else { col3 = FadeInSecond ? vec4(0.0, 0.0, 0.0, 1.0) : ColorTo; }",
+      "-return((1.0 - t) * col3 + t * ColorTo); // could have used mix",
+      "+vec4 transition (vec2 uv) {",
+      "+  // The tiles leave and come back with zero speed, so the image does not break apart in the first frame",
+      "+  float p = 1.-pow(1.-smoothstep(0.,1.,1.-abs(1.-2.*progress)),3.); // transition curve",
+      "+  // Find the last tile that covers this pixel (looping backwards, the first hit), then sample the images once",
+      "+  for (float jBig = grid.y-1.; jBig >= 0.; jBig--) {",
+      "+    for (float iBig = grid.x-1.; iBig >= 0.; iBig--) {",
+      "+      float i = iBig/grid.x;",
+      "+      float j = jBig/grid.y;",
+      "+      float k = i/grid.y+j; // order of the tile along the curve",
+      "+      vec2 uv0 = uv + vec2(i,j) - 0.5 + 0.5/grid + vec2(cos(k*TAU*freq.x+progress*6.*speed),sin(k*TAU*freq.y+progress*6.*(1.+offset)*speed))*zoom/2.;",
+      "+      uv0 = mix(uv, uv0, p);",
+      "+      if (uv0.x >= i && uv0.x < i+1./grid.x && uv0.y >= j && uv0.y < j+1./grid.y) { // mask for each (i,j) tile",
+      "+        float tileMix = clamp(progress*((1.+fade)*2.*progress)-fade+k*fade, 0., 1.);",
+      "+        return mix(getFromColor(uv0), getToColor(uv0), tileMix);",
+      "+      }",
+      "+    }",
+      "+  }",
+      "+  return vec4(0.); // between the tiles: transparent"
+    ]
+  },
+  {
+    "current": "LuminanceMelt.glsl",
+    "closestBaseline": [
+      {
+        "name": "luminance_melt.glsl",
+        "ratio": 0.9862
+      },
+      {
+        "name": "dissolve.glsl",
+        "ratio": 0.32234
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.2714
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image melts away in noisy vertical streaks, depending on its brightness",
+      "+// Tags: melt, noise, luma",
+      "-uniform bool direction; // = 1 ",
+      "+// @param Direction of the melt (false: up, true: down)",
+      "+uniform bool direction; // = true",
+      "+// @range(0, 1) Luminance threshold",
+      "+// @param Melt the parts above the threshold instead of below",
+      "-vec2 center = vec2(1.0, direction);",
+      "-",
+      "+  vec2 center = vec2(1.0, direction);"
+    ]
+  },
+  {
+    "current": "PerlinDissolve.glsl",
+    "closestBaseline": [
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.98507
+      },
+      {
+        "name": "undulatingBurnOut.glsl",
+        "ratio": 0.39077
+      },
+      {
+        "name": "StaticFade.glsl",
+        "ratio": 0.38283
+      }
+    ],
+    "changedLines": [
+      "+// Description: The incoming image appears through blobs of Perlin noise",
+      "+// Tags: noise, dissolve",
+      "-#ifdef GL_ES",
+      "-precision highp float;",
+      "-#endif",
+      "-",
+      "+// @param Scale of the noise; higher values make smaller blobs",
+      "+// @param Softness of the blob edges",
+      "+// @param Random seed"
+    ]
+  },
+  {
+    "current": "Pixelize.glsl",
+    "closestBaseline": [
+      {
+        "name": "pixelize.glsl",
+        "ratio": 0.82353
+      },
+      {
+        "name": "flyeye.glsl",
+        "ratio": 0.37555
+      },
+      {
+        "name": "Rectangle.glsl",
+        "ratio": 0.375
+      }
+    ],
+    "changedLines": [
+      "+// Description: Both images pixelate, crossfade, then sharpen again",
+      "+// Tags: pixelate, blend",
+      "+// @param Number of squares at the strongest pixelation",
+      "+// @param Number of pixelation steps; 0 for a continuous effect",
+      "-float d = min(progress, 1.0 - progress);",
+      "-float dist = steps>0 ? ceil(d * float(steps)) / float(steps) : d;",
+      "-vec2 squareSize = 2.0 * dist / vec2(squaresMin);",
+      "-",
+      "+  float d = min(progress, 1.0 - progress);",
+      "+  float dist = steps>0 ? ceil(d * float(steps)) / float(steps) : d;",
+      "+  vec2 squareSize = 2.0 * dist / vec2(squaresMin);"
+    ]
+  },
+  {
+    "current": "PowerKaleido.glsl",
+    "closestBaseline": [
+      {
+        "name": "powerKaleido.glsl",
+        "ratio": 0.85098
+      },
+      {
+        "name": "dissolve.glsl",
+        "ratio": 0.22526
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.22059
+      }
+    ],
+    "changedLines": [
+      "+// Description: The image folds into an animated kaleidoscope before revealing the incoming one",
+      "+// Tags: kaleidoscope, distort",
+      "-float dist = scale / 10.;",
+      "+  float dist = scale / 10.;"
+    ]
+  },
+  {
+    "current": "RectangleCover.glsl",
+    "closestBaseline": [
+      {
+        "name": "Rectangle.glsl",
+        "ratio": 0.91304
+      },
+      {
+        "name": "CircleCrop.glsl",
+        "ratio": 0.54709
+      },
+      {
+        "name": "Fold.glsl",
+        "ratio": 0.38235
+      }
+    ],
+    "changedLines": [
+      "+// Description: A rectangle grows from the center to cover the outgoing image, then shrinks to reveal the incoming one",
+      "+// Tags: box, shape, iris",
+      "+// @color Color of the rectangle",
+      "-float s = pow(2.0 * abs(progress - 0.5), 3.0);",
+      "-",
+      "+  float s = pow(2.0 * abs(progress - 0.5), 3.0);"
+    ]
+  },
+  {
+    "current": "RotateScaleVanish.glsl",
+    "closestBaseline": [
+      {
+        "name": "RotateScaleVanish.glsl",
+        "ratio": 0.98936
+      },
+      {
+        "name": "StaticFade.glsl",
+        "ratio": 0.28835
+      },
+      {
+        "name": "ButterflyWaveScrawler.glsl",
+        "ratio": 0.27985
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image spins and shrinks away over the incoming one",
+      "+// Tags: rotate, zoom, spin",
+      "+// @param Fade in the incoming image",
+      "+// @param Run the effect in reverse",
+      "+// @param Rotate the other way",
+      "-else { col3 = FadeInSecond ? vec4(0.0, 0.0, 0.0, 1.0) : ColorTo; }",
+      "+else { col3 = FadeInSecond ? vec4(0.0) : ColorTo; } // transparent around the shrinking image"
+    ]
+  },
+  {
+    "current": "SimpleFlip.glsl",
+    "closestBaseline": [
+      {
+        "name": "SimpleFlip.glsl",
+        "ratio": 0.96089
+      },
+      {
+        "name": "Fold.glsl",
+        "ratio": 0.51316
+      },
+      {
+        "name": "CircleCrop.glsl",
+        "ratio": 0.39766
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image flips around the vertical axis into the incoming one",
+      "+// Tags: flip, horizontal",
+      "-  return vec4(mix(a, b, step(0.5, progress)).rgb * step(abs(q.x - 0.5), abs(progress - 0.5)), 1.0);",
+      "+  // Transparent beside the flipping image",
+      "+  return mix(a, b, step(0.5, progress)) * step(abs(q.x - 0.5), abs(progress - 0.5));"
+    ]
+  },
+  {
+    "current": "SimpleZoom.glsl",
+    "closestBaseline": [
+      {
+        "name": "SimpleZoom.glsl",
+        "ratio": 0.53933
+      },
+      {
+        "name": "fadecolor.glsl",
+        "ratio": 0.53416
+      },
+      {
+        "name": "fadegrayscale.glsl",
+        "ratio": 0.5314
+      }
+    ],
+    "changedLines": [
+      "+// Description: Zooms into the outgoing image, then fades to the incoming one",
+      "+// Tags: zoom, fade",
+      "+// @range(0.2, 1) Part of the transition spent zooming",
+      "-float nQuick = clamp(zoom_quickness,0.2,1.0);",
+      "-",
+      "+  float nQuick = clamp(zoom_quickness,0.2,1.0);"
+    ]
+  },
+  {
+    "current": "SimpleZoomOut.glsl",
+    "closestBaseline": [
+      {
+        "name": "SimpleZoom.glsl",
+        "ratio": 0.68
+      },
+      {
+        "name": "SimpleZoomOut.glsl",
+        "ratio": 0.62162
+      },
+      {
+        "name": "ZoomRigthWipe.glsl",
+        "ratio": 0.4898
+      }
+    ],
+    "changedLines": [
+      "-// Author: 0gust1",
+      "+// Author: Tianshuo",
+      "+// Description: The incoming image zooms out into place while fading in",
+      "+// Tags: zoom, fade",
+      "+",
+      "+// @range(0.2, 1) Part of the transition spent zooming",
+      "-float nQuick = clamp(zoom_quickness,0.2,1.0);",
+      "-",
+      "+// @param Fade instead of cutting to the incoming image",
+      "+uniform bool fade; // = true",
+      "+  float nQuick = clamp(zoom_quickness,0.2,1.0);",
+      "-    getFromColor(zoom(uv, smoothstep(0.0, nQuick, progress))),",
+      "-    getToColor(uv),",
+      "-   smoothstep(nQuick-0.2, 1.0, progress)",
+      "+    getFromColor(uv),",
+      "+    getToColor(zoom(uv,1.-smoothstep(1.-nQuick, 1., progress))),",
+      "+   fade?smoothstep(1.0-nQuick, 1., progress):(progress<1.0-nQuick?0.0:1.0)"
+    ]
+  },
+  {
+    "current": "StaticFade.glsl",
+    "closestBaseline": [
+      {
+        "name": "StaticFade.glsl",
+        "ratio": 0.85122
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.38609
+      },
+      {
+        "name": "ButterflyWaveScrawler.glsl",
+        "ratio": 0.327
+      }
+    ],
+    "changedLines": [
+      "+// Description: Cuts to the incoming image halfway, hidden behind a burst of TV static",
+      "+// Tags: static, noise, retro",
+      "-vec4 staticNoise (vec2 st, float offset, float luminosity) {",
+      "+vec4 staticNoise (vec2 st, float offset, float luminosity, float alpha) {",
+      "-  return vec4(staticR, staticG, staticB, 1.0);",
+      "+  return vec4(staticR, staticG, staticB, alpha);",
+      "-  vec4 staticColor = staticNoise(uvStatic, progress, static_luminosity);",
+      "+  vec4 staticColor = staticNoise(uvStatic, progress, static_luminosity, transitionMix.a); // static where the image is"
+    ]
+  },
+  {
+    "current": "StaticWipe.glsl",
+    "closestBaseline": [
+      {
+        "name": "static_wipe.glsl",
+        "ratio": 0.98857
+      },
+      {
+        "name": "StaticFade.glsl",
+        "ratio": 0.3653
+      },
+      {
+        "name": "Bounce.glsl",
+        "ratio": 0.36257
+      }
+    ],
+    "changedLines": [
+      "+// Description: A wipe from top to bottom with a band of TV static at its edge",
+      "+// Tags: wipe, static, noise, vertical",
+      "+// @param Wipe from top to bottom; false wipes from bottom to top",
+      "+// @param Maximum height of the static band",
+      "-  vec4 noise = vec4(vec3(rnd(uv*(1.0+progress))), 1.0);",
+      "+  vec4 noise = vec4(vec3(rnd(uv*(1.0+progress))), transitionMix.a); // static where the image is"
+    ]
+  },
+  {
+    "current": "StereoViewer.glsl",
+    "closestBaseline": [
+      {
+        "name": "doorway.glsl",
+        "ratio": 0.18511
+      },
+      {
+        "name": "swap.glsl",
+        "ratio": 0.17375
+      },
+      {
+        "name": "cube.glsl",
+        "ratio": 0.16406
+      }
+    ],
+    "changedLines": [
+      "-// Author: gre",
+      "-// License: MIT",
+      "-uniform float reflection; // = 0.4",
+      "-uniform float perspective; // = 0.4",
+      "-uniform float depth; // = 3",
+      "-",
+      "-const vec4 black = vec4(0.0, 0.0, 0.0, 1.0);",
+      "-const vec2 boundMin = vec2(0.0, 0.0);",
+      "-const vec2 boundMax = vec2(1.0, 1.0);",
+      "-",
+      "-bool inBounds (vec2 p) {",
+      "-  return all(lessThan(boundMin, p)) && all(lessThan(p, boundMax));",
+      "-}",
+      "-",
+      "-vec2 project (vec2 p) {",
+      "-  return p * vec2(1.0, -1.2) + vec2(0.0, -0.02);",
+      "-}",
+      "-",
+      "-vec4 bgColor (vec2 p, vec2 pto) {",
+      "-  vec4 c = black;",
+      "-  pto = project(pto);",
+      "-  if (inBounds(pto)) {",
+      "-    c += mix(black, getToColor(pto), reflection * mix(1.0, 0.0, pto.y));",
+      "-  }",
+      "-  return c;",
+      "-}",
+      "-",
+      "-",
+      "-vec4 transition (vec2 p) {",
+      "-  vec2 pfr = vec2(-1.), pto = vec2(-1.);",
+      "-  float middleSlit = 2.0 * abs(p.x-0.5) - progress;",
+      "-  if (middleSlit > 0.0) {",
+      "-    pfr = p + (p.x > 0.5 ? -1.0 : 1.0) * vec2(0.5*progress, 0.0);",
+      "-    float d = 1.0/(1.0+perspective*progress*(1.0-middleSlit));",
+      "-    pfr.y -= d/2.;",
+      "-    pfr.y *= d;",
+      "-    pfr.y += d/2.;",
+      "-  }",
+      "-  float size = mix(1.0, depth, 1.-progress);",
+      "-  pto = (p + vec2(-0.5, -0.5)) * vec2(size, size) + vec2(0.5, 0.5);",
+      "-  if (inBounds(pfr)) {",
+      "-    return getFromColor(pfr);",
+      "-  }",
+      "-  else if (inBounds(pto)) {",
+      "-    return getToColor(pto);",
+      "-  }",
+      "-  else {",
+      "-    return bgColor(p, pto);",
+      "-  }",
+      "-}",
+      "+// Tunable parameters",
+      "+// How much to zoom (out) for the effect ~ 0.5 - 1.0",
+      "+// @range(0.5, 1) How much the images zoom out",
+      "+uniform float zoom; // = 0.88",
+      "+// Corner radius as a fraction of the image height",
+      "+uniform float corner_radius;  // = 0.22",
+      "+",
+      "+// Author: Ted Schundler",
+      "+// License: BSD 2 Clause",
+      "+// Description: Both images shrink into rounded cards that swap, like a stereo viewer toy",
+      "+// Tags: cards, zoom, retro",
+      "+// Free for use and modification by anyone with credit",
+      "+",
+      "+// Copyright (c) 2016, Theodore K Schundler",
+      "+// All rights reserved.",
+      "+",
+      "+// Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+      "+",
+      "+// 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.",
+      "+",
+      "+// 2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.",
+      "+",
+      "+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "+",
+      "+///////////////////////////////////////////////////////////////////////////////",
+      "+// Stereo Viewer Toy Transition                                              //",
+      "+//                                                                           //",
+      "+// Inspired by ViewMaster / Image3D image viewer devices.                    //",
+      "+// This effect is similar to what you see when you press the device's lever. //",
+      "+// There is a quick zoom in / out to make the transition 'valid' for GLSL.io //",
+      "+///////////////////////////////////////////////////////////////////////////////",
+      "+",
+      "+const vec4 black = vec4(0.0); // where no image is drawn: transparent",
+      "+const vec2 c00 = vec2(0.0, 0.0); // the four corner points",
+      "+const vec2 c01 = vec2(0.0, 1.0);",
+      "+const vec2 c11 = vec2(1.0, 1.0);",
+      "+const vec2 c10 = vec2(1.0, 0.0);",
+      "+",
+      "+// Check if a point is within a given corner",
+      "+bool in_corner(vec2 p, vec2 corner, vec2 radius) {",
+      "+  // determine the direction we want to be filled",
+      "+  vec2 axis = (c11 - corner) - corner;",
+      "+",
+      "+  // warp the point so we are always testing the bottom left point with the",
+      "+  // circle centered on the origin",
+      "+  p = p - (corner + axis * radius);",
+      "+  p *= axis / radius;",
+      "+  return (p.x > 0.0 && p.y > -1.0) || (p.y > 0.0 && p.x > -1.0) || dot(p, p) < 1.0;",
+      "+}",
+      "+",
+      "+// Check all four corners",
+      "+// return a float for v2 for anti-aliasing?",
+      "+bool test_rounded_mask(vec2 p, vec2 corner_size) {",
+      "+  return",
+      "+      in_corner(p, c00, corner_size) &&",
+      "+      in_corner(p, c01, corner_size) &&",
+      "+      in_corner(p, c10, corner_size) &&",
+      "+      in_corner(p, c11, corner_size);",
+      "+}",
+      "+",
+      "+// Screen blend mode - https://en.wikipedia.org/wiki/Blend_modes",
+      "+// This more closely approximates what you see than linear blending",
+      "+vec4 screen(vec4 a, vec4 b) {",
+      "+  return 1.0 - (1.0 - a) * (1.0 -b);",
+      "+}",
+      "+",
+      "+// Given RGBA, find a value that when screened with itself",
+      "+// will yield the original value.",
+      "+vec4 unscreen(vec4 c) {",
+      "+  return 1.0 - sqrt(1.0 - c);",
+      "+}",
+      "+",
+      "+// Grab a pixel, only if it isn't masked out by the rounded corners",
+      "+vec4 sample_with_corners_from(vec2 p, vec2 corner_size) {",
+      "+  p = (p - 0.5) / zoom + 0.5;",
+      "+  if (!test_rounded_mask(p, corner_size)) {",
+      "+    return black;",
+      "+  }",
+      "+  return unscreen(getFromColor(p));",
+      "+}",
+      "+",
+      "+vec4 sample_with_corners_to(vec2 p, vec2 corner_size) {",
+      "+  p = (p - 0.5) / zoom + 0.5;",
+      "+  if (!test_rounded_mask(p, corner_size)) {",
+      "+    return black;",
+      "+  }",
+      "+  return unscreen(getToColor(p));",
+      "+}",
+      "+",
+      "+// special sampling used when zooming - extra zoom parameter and don't unscreen",
+      "+vec4 simple_sample_with_corners_from(vec2 p, vec2 corner_size, float zoom_amt) {",
+      "+  p = (p - 0.5) / (1.0 - zoom_amt + zoom * zoom_amt) + 0.5;",
+      "+  if (!test_rounded_mask(p, corner_size)) {",
+      "+    return black;",
+      "+  }",
+      "+  return getFromColor(p);",
+      "+}",
+      "+",
+      "+vec4 simple_sample_with_corners_to(vec2 p, vec2 corner_size, float zoom_amt) {",
+      "+  p = (p - 0.5) / (1.0 - zoom_amt + zoom * zoom_amt) + 0.5;",
+      "+  if (!test_rounded_mask(p, corner_size)) {",
+      "+    return black;",
+      "+  }",
+      "+  return getToColor(p);",
+      "+}",
+      "+",
+      "+// Basic 2D affine transform matrix helpers",
+      "+// These really shouldn't be used in a fragment shader - I should work out the",
+      "+// the math for a translate & rotate function as a pair of dot products instead",
+      "+",
+      "+mat3 rotate2d(float angle, float ratio) {",
+      "+  float s = sin(angle);",
+      "+  float c = cos(angle);",
+      "+  return mat3(",
+      "+    c, s ,0.0,",
+      "+    -s, c, 0.0,",
+      "+    0.0, 0.0, 1.0);",
+      "+}",
+      "+",
+      "+mat3 translate2d(float x, float y) {",
+      "+  return mat3(",
+      "+    1.0, 0.0, 0,",
+      "+    0.0, 1.0, 0,",
+      "+    -x, -y, 1.0);",
+      "+}",
+      "+",
+      "+mat3 scale2d(float x, float y) {",
+      "+  return mat3(",
+      "+    x, 0.0, 0,",
+      "+    0.0, y, 0,",
+      "+    0, 0, 1.0);",
+      "+}",
+      "+",
+      "+// Split an image and rotate one up and one down along off screen pivot points",
+      "+vec4 get_cross_rotated(vec3 p3, float angle, vec2 corner_size, float ratio) {",
+      "+  angle = angle * angle; // easing",
+      "+  angle /= 2.4; // works out to be a good number of radians",
+      "+",
+      "+  mat3 center_and_scale = translate2d(-0.5, -0.5) * scale2d(1.0, ratio);",
+      "+  mat3 unscale_and_uncenter = scale2d(1.0, 1.0/ratio) * translate2d(0.5,0.5);",
+      "+  mat3 slide_left = translate2d(-2.0,0.0);",
+      "+  mat3 slide_right = translate2d(2.0,0.0);",
+      "+  mat3 rotate = rotate2d(angle, ratio);",
+      "+",
+      "+  mat3 op_a = center_and_scale * slide_right * rotate * slide_left * unscale_and_uncenter;",
+      "+  mat3 op_b = center_and_scale * slide_left * rotate * slide_right * unscale_and_uncenter;",
+      "+",
+      "+  vec4 a = sample_with_corners_from((op_a * p3).xy, corner_size);",
+      "+  vec4 b = sample_with_corners_from((op_b * p3).xy, corner_size);",
+      "+",
+      "+  return screen(a, b);",
+      "+}",
+      "+",
+      "+// Image stays put, but this time move two masks",
+      "+vec4 get_cross_masked(vec3 p3, float angle, vec2 corner_size, float ratio) {",
+      "+  angle = 1.0 - angle;",
+      "+  angle = angle * angle; // easing",
+      "+  angle /= 2.4;",
+      "+",
+      "+  vec4 img;",
+      "+",
+      "+  mat3 center_and_scale = translate2d(-0.5, -0.5) * scale2d(1.0, ratio);",
+      "+  mat3 unscale_and_uncenter = scale2d(1.0 / zoom, 1.0 / (zoom * ratio)) * translate2d(0.5,0.5);",
+      "+  mat3 slide_left = translate2d(-2.0,0.0);",
+      "+  mat3 slide_right = translate2d(2.0,0.0);",
+      "+  mat3 rotate = rotate2d(angle, ratio);",
+      "+",
+      "+  mat3 op_a = center_and_scale * slide_right * rotate * slide_left * unscale_and_uncenter;",
+      "+  mat3 op_b = center_and_scale * slide_left * rotate * slide_right * unscale_and_uncenter;",
+      "+",
+      "+  bool mask_a = test_rounded_mask((op_a * p3).xy, corner_size);",
+      "+  bool mask_b = test_rounded_mask((op_b * p3).xy, corner_size);",
+      "+",
+      "+  if (mask_a || mask_b) {",
+      "+    img = sample_with_corners_to(p3.xy, corner_size);",
+      "+    return screen(mask_a ? img : black, mask_b ? img : black);",
+      "+  } else {",
+      "+    return black;",
+      "+  }",
+      "+}",
+      "+",
+      "+vec4 transition(vec2 uv) {",
+      "+  float a;",
+      "+  vec2 p=uv.xy/vec2(1.0).xy;",
+      "+  vec3 p3 = vec3(p.xy, 1.0); // for 2D matrix transforms",
+      "+",
+      "+  // corner is warped to represent to size after mapping to 1.0, 1.0",
+      "+  vec2 corner_size = vec2(corner_radius / ratio, corner_radius);",
+      "+",
+      "+  if (progress <= 0.0) {",
+      "+    // 0.0: start with the base frame always",
+      "+    return getFromColor(p);",
+      "+  } else if (progress < 0.1) {",
+      "+    // 0.0-0.1: zoom out and add rounded corners",
+      "+    a = progress / 0.1;",
+      "+    return  simple_sample_with_corners_from(p, corner_size * a, a);",
+      "+  } else if (progress < 0.48) {",
+      "+    // 0.1-0.48: Split original image apart",
+      "+    a = (progress - 0.1)/0.38;",
+      "+    return get_cross_rotated(p3, a, corner_size, ratio);",
+      "+  } else if (progress < 0.9) {",
+      "+    // 0.48-0.52: black",
+      "+    // 0.52 - 0.9: unmask new image",
+      "+    return get_cross_masked(p3, (progress - 0.52)/0.38, corner_size, ratio);",
+      "+  } else if (progress < 1.0) {",
+      "+    // zoom out and add rounded corners",
+      "+    a = (1.0 - progress) / 0.1;",
+      "+    return simple_sample_with_corners_to(p, corner_size * a, a);",
+      "+  } else {",
+      "+    // 1.0 end with base frame",
+      "+    return getToColor(p);",
+      "+  }",
+      "+}"
+    ]
+  },
+  {
+    "current": "StripDatamoshGlitch.glsl",
+    "closestBaseline": [
+      {
+        "name": "StripDatamoshGlitch.glsl",
+        "ratio": 0.92303
+      },
+      {
+        "name": "Drop_Zone_Flicker.glsl",
+        "ratio": 0.30288
+      },
+      {
+        "name": "tangentMotionBlur.glsl",
+        "ratio": 0.16248
+      }
+    ],
+    "changedLines": [
+      "+// Description: A datamosh glitch: torn strips, chroma shifts and scan noise drag the outgoing image into the incoming one",
+      "+// Tags: glitch, datamosh, chromatic",
+      "+  vec4 center = getFromColor(uv);",
+      "-    getFromColor(uv).g,",
+      "+    center.g,",
+      "-    1.0",
+      "+    center.a",
+      "+  vec4 center = getToColor(uv);",
+      "-    getToColor(uv).g,",
+      "+    center.g,",
+      "-    1.0",
+      "+    center.a",
+      "-  return vec4(clamp(color.rgb, vec3(0.0), vec3(1.0)), 1.0);",
+      "+  return vec4(clamp(color.rgb, vec3(0.0), vec3(1.0)), color.a);"
+    ]
+  },
+  {
+    "current": "Swap.glsl",
+    "closestBaseline": [
+      {
+        "name": "swap.glsl",
+        "ratio": 0.99338
+      },
+      {
+        "name": "doorway.glsl",
+        "ratio": 0.63171
+      },
+      {
+        "name": "cube.glsl",
+        "ratio": 0.42117
+      }
+    ],
+    "changedLines": [
+      "+// Description: The two images swap places in 3D, with a floor reflection",
+      "+// Tags: 3d, swap, reflection",
+      "+// @param Strength of the reflection",
+      "+// @param Amount of perspective",
+      "-const vec4 black = vec4(0.0, 0.0, 0.0, 1.0);",
+      "+const vec4 black = vec4(0.0); // where no image is drawn: transparent"
+    ]
+  },
+  {
+    "current": "TangentMotionBlur.glsl",
+    "closestBaseline": [
+      {
+        "name": "tangentMotionBlur.glsl",
+        "ratio": 0.65521
+      },
+      {
+        "name": "PuzzleRight.glsl",
+        "ratio": 0.20606
+      },
+      {
+        "name": "dissolve.glsl",
+        "ratio": 0.18701
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image is flung away along a curve with motion blur",
+      "+// Tags: motion-blur, rotate, slide",
+      "+    // Premultiplied sums, so that transparent samples do not darken the blur",
+      "+    float alpha = 0.0;",
+      "-        color += getFromColor(newuv).rgb * weight;",
+      "+        vec4 c = getFromColor(newuv);",
+      "+        color += c.rgb * c.a * weight;",
+      "+        alpha += c.a * weight;",
+      "-    return vec4(color / total, 1.0);",
+      "+    return vec4(color / max(alpha, 1e-5), alpha / total);",
+      "+    float alpha = 0.0;",
+      "-        color += getToColor(newuv).rgb * weight;",
+      "+        vec4 c = getToColor(newuv);",
+      "+        color += c.rgb * c.a * weight;",
+      "+        alpha += c.a * weight;",
+      "-    return vec4(color / total, 1.0);",
+      "+    return vec4(color / max(alpha, 1e-5), alpha / total);"
+    ]
+  },
+  {
+    "current": "TopBottom.glsl",
+    "closestBaseline": [
+      {
+        "name": "TopBottom.glsl",
+        "ratio": 0.98361
+      },
+      {
+        "name": "LeftRight.glsl",
+        "ratio": 0.96175
+      },
+      {
+        "name": "doorway.glsl",
+        "ratio": 0.45455
+      }
+    ],
+    "changedLines": [
+      "+// Description: The outgoing image shrinks away upward while the incoming one slides in from the bottom",
+      "+// Tags: slide, zoom, vertical",
+      "-const vec4 black = vec4(0.0, 0.0, 0.0, 1.0);",
+      "+const vec4 black = vec4(0.0); // where no image is drawn: transparent"
+    ]
+  },
+  {
+    "current": "TvStatic.glsl",
+    "closestBaseline": [
+      {
+        "name": "TVStatic.glsl",
+        "ratio": 0.93863
+      },
+      {
+        "name": "DreamyZoom.glsl",
+        "ratio": 0.37076
+      },
+      {
+        "name": "circle.glsl",
+        "ratio": 0.36444
+      }
+    ],
+    "changedLines": [
+      "+// Description: Cuts to full-screen TV static, then to the incoming image",
+      "+// Tags: static, noise, retro",
+      "+// @param Part of the transition, at each end, that shows the images instead of static",
+      "-    return vec4(vec3(noise(p)), 1.0);",
+      "+    return vec4(vec3(noise(p)), max(getFromColor(p).a, getToColor(p).a)); // static where the images are"
+    ]
+  },
+  {
+    "current": "UndulatingBurnOut.glsl",
+    "closestBaseline": [
+      {
+        "name": "undulatingBurnOut.glsl",
+        "ratio": 0.96255
+      },
+      {
+        "name": "perlin.glsl",
+        "ratio": 0.32938
+      },
+      {
+        "name": "HSVfade.glsl",
+        "ratio": 0.27381
+      }
+    ],
+    "changedLines": [
+      "+// Description: A circle with a wavy edge burns out from the center to reveal the incoming image",
+      "+// Tags: circle, burn, wipe",
+      "+// @param Softness of the edge",
+      "+// @param Center of the circle",
+      "-uniform vec3 color; // = vec3(0.0)",
+      "+// @color Color of the burning edge",
+      "+uniform vec4 color; // = vec4(0.0, 0.0, 0.0, 1.0)",
+      "-  return x + deg_wave_pos;",
+      "+  // The soft edge reaches `smoothness` beyond the radius and the burn band 0.005 inside it:",
+      "+  // start the radius below both so nothing but the outgoing image shows at progress 0",
+      "+  // (unchanged from progress 0.1 on).",
+      "+  return x - max(smoothness, 0.01) * (1.0 - smoothstep(0.0, 0.1, x)) + deg_wave_pos;",
+      "-  return mix(mix(cfrom, cto, m), mix(cfrom, vec4(color, 1.0), 0.75), step(m, -2.0));",
+      "+  return mix(mix(cfrom, cto, m), mix(cfrom, color, 0.75), step(m, -2.0));"
+    ]
+  },
+  {
+    "current": "ZoomInCircles.glsl",
+    "closestBaseline": [
+      {
+        "name": "ZoomInCircles.glsl",
+        "ratio": 0.97021
+      },
+      {
+        "name": "circle.glsl",
+        "ratio": 0.28662
+      },
+      {
+        "name": "LeftRight.glsl",
+        "ratio": 0.28029
+      }
+    ],
+    "changedLines": [
+      "+// Description: Concentric rings of the outgoing image zoom at different speeds before revealing the incoming one",
+      "+// Tags: zoom, circle",
+      "-vec2 ratio2 = vec2(1.0, 1.0 / ratio);",
+      "-",
+      "+  vec2 ratio2 = vec2(1.0, 1.0 / ratio);"
+    ]
+  },
+  {
+    "current": "ZoomWipeLeft.glsl",
+    "closestBaseline": [
+      {
+        "name": "ZoomLeftWipe.glsl",
+        "ratio": 0.65574
+      },
+      {
+        "name": "ZoomRigthWipe.glsl",
+        "ratio": 0.64481
+      },
+      {
+        "name": "SimpleZoom.glsl",
+        "ratio": 0.44118
+      }
+    ],
+    "changedLines": [
+      "+// Description: Zooms into the outgoing image, then the incoming one wipes in from right to left",
+      "+// Tags: zoom, wipe, horizontal",
+      "+// @param Part of the first half spent zooming (capped at 0.5)",
+      "-float nQuick = clamp(zoom_quickness,0.0,0.5);",
+      "-",
+      "+  float nQuick = clamp(zoom_quickness,0.0,0.5);"
+    ]
+  },
+  {
+    "current": "ZoomWipeRight.glsl",
+    "closestBaseline": [
+      {
+        "name": "ZoomRigthWipe.glsl",
+        "ratio": 0.65574
+      },
+      {
+        "name": "ZoomLeftWipe.glsl",
+        "ratio": 0.64481
+      },
+      {
+        "name": "SimpleZoom.glsl",
+        "ratio": 0.44118
+      }
+    ],
+    "changedLines": [
+      "+// Description: Zooms into the outgoing image, then the incoming one wipes in from left to right",
+      "+// Tags: zoom, wipe, horizontal",
+      "+// @param Part of the first half spent zooming (capped at 0.5)",
+      "-float nQuick = clamp(zoom_quickness,0.0,0.5);",
+      "-",
+      "+  float nQuick = clamp(zoom_quickness,0.0,0.5);"
+    ]
+  }
+]

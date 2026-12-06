@@ -1,0 +1,174 @@
+{
+  "version": 20,
+  "verifiedAt": "2026-11-30T03:21:36Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "f467549f-088e-406c-b7cf-e302c9d658ab",
+    "sourceCommitBeforeDeployment": "ceeeea4449ace3c08ef30325ce9b249471c72712",
+    "databaseName": "motion-lab-679b04b4da94",
+    "databaseId": "c16f03ee-1189-4a8c-8bf8-8a0658c08b79",
+    "databaseBytes": 82464768,
+    "databaseQuickCheck": "ok (local SQLite before export)",
+    "databaseUpdateMode": "new-database-import-then-worker-switch",
+    "databaseSeedCatalogSha256": "679b04b4da944bf9d58e1c8a64d4bfa691f73c736eba00d52fd76c6a73cfa515",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1729,
+    "sqlSha256": "ea778168ed014f393dc1726fe4f48a238e98d5ae90ca1f5487499a285fd28f21",
+    "stageManifestSha256": "d407b90b1af136fb6ae33698f8c33602c181e00f99f52f06e9fe43c3b07c3b6b",
+    "productionDeploymentId": "ddf4c857-43f1-46da-a3b0-0fa856f117b2",
+    "deployedAt": "2026-11-30T03:16:44.314805Z",
+    "trafficPercentage": 100,
+    "sourceSnapshot": "Local working tree, including the pending reference and UI changes"
+  },
+  "previousDeployment": {
+    "workerVersionId": "ed66f910-12e8-46bc-9603-a745cd294497",
+    "productionDeploymentId": "f245ecd6-91cc-46b8-bb38-c8ffd030a72b",
+    "sourceCommitBeforeDeployment": "71f7f92de65c4afc7d47f5d75b92b9dcc38c6ee2",
+    "databaseName": "motion-lab-fc11ca11c869",
+    "databaseId": "758f6313-7065-4db2-9b8d-674464c66ddf",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261130-pre-reference-ui.json",
+    "fullRecordSha256": "8411dd2ff22883369fa048153fc514c36c7d42628c0f5f2795f66d6ccc3fc305"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md",
+    "getdesignLinkReferences": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&type=design-system&q=getdesign",
+    "getdesignLinkSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&asset_type=design-system&q=getdesign&limit=100",
+    "favicon": "https://motion-lab.jtech-co.workers.dev/favicon.ico",
+    "faviconVersioned": "https://motion-lab.jtech-co.workers.dev/dist/favicon.ico?v=3850bbceae1a1029"
+  },
+  "catalog": {
+    "total": 13940,
+    "motion": 4170,
+    "design": 8538,
+    "references": 1232,
+    "designSystems": 84,
+    "sourceProjects": 355,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 151899013,
+    "sha256": "679b04b4da944bf9d58e1c8a64d4bfa691f73c736eba00d52fd76c6a73cfa515",
+    "updatedAt": "2026-11-30",
+    "getdesignPublicLinkReferences": 26
+  },
+  "verification": {
+    "remoteD1": {
+      "records": 13940,
+      "refs": 1232,
+      "nonpublic": 0,
+      "indexed": 13940,
+      "aliases": 243
+    },
+    "addedReferenceIdsMatchedByLiveSearch": {
+      "Design Diversity": 100,
+      "source-refresh-20261130": 233,
+      "3dtextures-followup-20261130": 2
+    },
+    "repairedLinks": {
+      "ref-getdesign-mobbin": "https://mobbin.com/",
+      "ref-bounshy": "https://bounshy.framer.website/"
+    },
+    "originalAndAlias": {
+      "alias": "vivify-fadein",
+      "canonicalId": "animate-fadein",
+      "sameAsCanonicalVariant": true,
+      "getdesignSearchTotal": 26,
+      "expectedIdsAbsentFromSearch": [
+        "ref-getdesign-mobbin"
+      ],
+      "additionalSearchIds": [],
+      "mobbinSearch": {
+        "id": "ref-getdesign-mobbin",
+        "sourceUrl": "https://mobbin.com/",
+        "assetType": "reference"
+      }
+    },
+    "catalogTransfer": {
+      "rawBytes": "matched",
+      "sha256": "matched",
+      "etagAnd304": "passed"
+    },
+    "staticFilesCompared": 11,
+    "originProtections": {
+      "privatePathsReturned404": [
+        "/.env",
+        "/.git/config",
+        "/wrangler.jsonc",
+        "/backup.sql",
+        "/data/catalog.json",
+        "/__bulk/"
+      ],
+      "httpRootAndApiRedirect": true,
+      "staticHttpStatus": {
+        "/dist/index.html": 308,
+        "/dist/library.html": 308,
+        "/dist/repository.html": 308
+      },
+      "allowedOriginOnly": true,
+      "allowedApiHeadHasNoBody": true
+    },
+    "browser": {
+      "verifiedAt": "2026-11-30T03:17:09.599385+00:00",
+      "origin": "https://motion-lab.jtech-co.workers.dev",
+      "chromium": "158.0.8127.38",
+      "desktop": {
+        "featureCards": 4,
+        "homeQuery": "iris",
+        "runtimeMotionPreference": "pause confirmed",
+        "motionResults": 4170,
+        "maskResults": 1463,
+        "expandedEffectOptions": 16,
+        "designDiversityMatches": 100,
+        "newReferenceOpened": "ref-3dtextures-followup-20261130-wood-base-pine-001",
+        "keyboardHelp": "passed"
+      },
+      "mobile": [
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "filters": "passed"
+        },
+        {
+          "viewport": 320,
+          "scrollWidth": 320,
+          "filters": "passed"
+        }
+      ],
+      "reducedMotion": {
+        "home": "paused",
+        "library": "paused",
+        "cssDetailPreview": "paused"
+      },
+      "javascriptOrCspIssues": []
+    },
+    "tests": {
+      "worker": "25 passed",
+      "cloudflareStaging": "9 passed, 2 environment-dependent skips"
+    },
+    "securityReview": "Launch scope passed. Direct HTML routes upgrade HTTP to HTTPS. Account IAM, provider log retention, and backup policy were outside the verified scope."
+  },
+  "reviewEvidence": "data/source-refresh-report-20261130.json",
+  "publishedReferenceManifests": [
+    "data/design-diversity-reference-items.json",
+    "data/refresh-20261130-reference-items.json",
+    "data/3dtextures-followup-20261130-reference-items.json"
+  ],
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "temporaryBrowserProfileRemoved": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

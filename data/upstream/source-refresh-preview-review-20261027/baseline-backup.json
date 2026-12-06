@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-27T00:16:15.419042+00:00",
+  "status": "verified-and-archived",
+  "baselineCatalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+  "baselineSourceCommit": "996a0374",
+  "currentOperatingD1": {
+    "name": "motion-lab-d7d88b40bc46",
+    "id": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5"
+  },
+  "provenance": "Frozen read-only SQLite backup before any new catalog rebuild; maintained D1 export hash is exactly the previously imported/published SQL. No Cloudflare API was used and this is not a fresh remote database export.",
+  "snapshot": {
+    "snapshotAt": "2026-10-27T00:11:02.511190+00:00",
+    "source": "data/motionlab.sqlite",
+    "snapshot": ".review-evidence/source-refresh-preview-review-20261027/baseline-root/data/motionlab.sqlite",
+    "bytes": 101826560,
+    "sha256": "29dab92330843874b195a74650b64e9a96ecd9cf481d033b7d7dc368a1165082",
+    "items": 13418,
+    "sourceOpenedReadOnly": true,
+    "sqliteBackupApiUsed": true,
+    "originalSqliteModified": false
+  },
+  "sql": {
+    "sha256": "74e0cccc1bb93e46cd942c6332ce2d2a73fa16415b603c4fa0884ca678ca8d64",
+    "bytes": 121563777,
+    "matchesPublishedSqlExactly": true
+  },
+  "archive": {
+    "path": ".review-evidence/source-refresh-baseline-d7d88b40bc46-20261027.zip",
+    "bytes": 55295770,
+    "sha256": "199afe97b83fb38a01c90483acc52ab63eb4a5de5d64d886ad208d986e4b9a62",
+    "manifestSha256": "f260940d3765e7c36140c2bbd0ef2bf16350514f88ae7768f42ecea3934b1795",
+    "memberRule": "objects/<sha256 first 2>/<sha256>",
+    "fileIndexColumns": [
+      "originalPath",
+      "sha256",
+      "bytes"
+    ],
+    "files": [
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/baseline.sql",
+        "74e0cccc1bb93e46cd942c6332ce2d2a73fa16415b603c4fa0884ca678ca8d64",
+        121563777
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/baseline-snapshot-receipt.json",
+        "8d827ae8ea2fcf4a8b630d998b22785449f479f2acbdc23622e7862b800f3f9e",
+        419
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/baseline-export-receipt.json",
+        "2b7b1e60f24ab3cda5e153dcf1b4b25777f8392ad9aac089a1c3ca50a544ae5b",
+        660
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/baseline-restore-receipt.json",
+        "ff327ad8fa4bb7836ec3f7a3f31b9dc2576b07b121716970bfad899425c314c3",
+        1580
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/restore-baseline.py",
+        "85f02f4d390a603d82e2ebe90cf1a43142b0b621a9607bc855161c9fc79ad40e",
+        10323
+      ]
+    ],
+    "originalFileCount": 5,
+    "originalBytes": 121576759,
+    "uniqueObjects": 5,
+    "uniqueObjectBytes": 121576759,
+    "everyObjectReadBackAndSha256Verified": true,
+    "scope": {
+      "source": "Locally generated SQL exactly matching previously published D1 import",
+      "baselineCatalogSha256": "d7d88b40bc4649a652b5a6ac94f55ceb20eef4b21f457530bcf34c46c8790f86",
+      "currentD1DatabaseId": "8f8a12ac-708b-4b4d-a0d1-3fe4958ce3b5",
+      "newRemoteExportPerformed": false,
+      "sourceSqliteModified": false,
+      "restoreTestExecutedLocally": true
+    }
+  },
+  "verification": {
+    "counts": {
+      "items": 13418,
+      "item_search": 13418,
+      "metadata": 3,
+      "aliases": 243
+    },
+    "quickCheck": "ok",
+    "payloads": {
+      "orderedPackedPayloadDigest": "81ab292b9cf79f1fc2c365b6ff57b3d556ab08cd63b1f377a0de938a8e5defe5",
+      "decodedPayloads": 13418,
+      "canonicalNotices": 12569,
+      "retainedVariantNotices": 380,
+      "existingReferenceOnlyNoticeAbsencePreserved": 849
+    },
+    "fts": {
+      "postingInstances": 1373682,
+      "orderedPostingDigest": "b0d0928303ae5d4e2b63c284d90e7a557727ef13d45ffa8de9758682d9f49909"
+    },
+    "ftsSampleIds": [
+      "animate-bounce",
+      "animate-bouncein",
+      "animate-bounceindown",
+      "animate-bounceinup",
+      "animate-bounceout"
+    ],
+    "sourceSnapshotComparison": {
+      "allItemRowsAndPayloadBytesIdentical": true,
+      "allDecodedPayloadsAndFullNoticesPreserved": true,
+      "allMetadataAndAliasesIdentical": true,
+      "allNormalizedFacetsIdentical": true,
+      "allDiscoveryProjectionsIdentical": true,
+      "allFtsPostingInstancesIdentical": true
+    }
+  },
+  "importVerification": {
+    "statements": 27087,
+    "largestStatementBytes": 98318,
+    "bytes": 121563777
+  },
+  "restore": {
+    "helperOriginalPath": ".review-evidence/source-refresh-preview-review-20261027/restore-baseline.py",
+    "target": "A fresh empty local SQLite or D1 database using the D1 schema. The SQL contains CREATE statements and intentionally does not DROP an occupied database.",
+    "offlineHelperCommand": "python -B -X utf8 .review-evidence/source-refresh-preview-review-20261027/restore-baseline.py --sql .review-evidence/source-refresh-preview-review-20261027/baseline.sql --output .review-evidence/source-refresh-preview-review-20261027/recovered.sqlite --receipt .review-evidence/source-refresh-preview-review-20261027/recovered.receipt.json",
+    "sqlAndHelperRecoveredUsingManifestObjectPaths": true,
+    "inPlaceRollbackNeedsSeparateBeforeImageDelta": true
+  },
+  "limitations": [
+    "This recovers the exact D1 data/search schema and packed payloads, not the physical bytes of the normalized development SQLite.",
+    "The D1 schema stores normalized facet values as JSON and uses contentless FTS; recreating the development schema requires its normal facet table and contentful search rebuild or rebuilding the pinned project inputs.",
+    "Static assets, Worker version/binding and Cloudflare resource identity are separate from this SQL. No remote state was exported, mutated or restored by this verification.",
+    "Existing849 reference-only records without licenseText remain unchanged. All stored canonical and380 retained variant license notices present in the source are preserved byte-for-byte."
+  ],
+  "cleanup": {
+    "workingSqliteAndLooseSqlRemoved": false,
+    "allPrivateObjectsReadBackBeforeRemoval": true,
+    "workingRestoreSqliteAndLooseSqlRemoved": true,
+    "removedFiles": [
+      ".review-evidence/source-refresh-preview-review-20261027/baseline.sql",
+      ".review-evidence/source-refresh-preview-review-20261027/baseline-snapshot-receipt.json",
+      ".review-evidence/source-refresh-preview-review-20261027/baseline-export-receipt.json",
+      ".review-evidence/source-refresh-preview-review-20261027/baseline-restore-receipt.json",
+      ".review-evidence/source-refresh-preview-review-20261027/restore-baseline.py",
+      ".review-evidence/source-refresh-preview-review-20261027/baseline-restored.sqlite"
+    ],
+    "retainedFrozenBaselineSnapshotForDeltaVerification": true,
+    "retainedSnapshotToBeRemovedDuringFinalCleanup": true,
+    "retainedSnapshot": ".review-evidence/source-refresh-preview-review-20261027/baseline-root/data/motionlab.sqlite",
+    "retainedSnapshotSha256": "29dab92330843874b195a74650b64e9a96ecd9cf481d033b7d7dc368a1165082",
+    "cleanupUpdatedAt": "2026-10-27T00:16:53.783154+00:00"
+  },
+  "remoteApiUsed": false,
+  "originalSqliteChanged": false,
+  "previousArchivesModified": false
+}

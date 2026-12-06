@@ -1,0 +1,81 @@
+{
+  "version": 16,
+  "verifiedAt": "2026-11-21T08:51:05Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "57c3b050-093d-4eb1-bac9-ee223b99915e",
+    "sourceCommitBeforeDeployment": "bd3aabfc06dcfa30ab0c023ef8184c5cd61efa9a",
+    "databaseName": "motion-lab-e1b31642be3e",
+    "databaseId": "2c23c990-b83d-41a2-8147-2834f031ba91",
+    "databaseBytes": 80855040,
+    "databaseQuickCheck": "ok (local SQLite before export)",
+    "databaseUpdateMode": "new-versioned-database",
+    "databaseSeedCatalogSha256": "e1b31642be3ea481c810b938b62fbdaf1801d890358941a9cb6df11d90b7d876",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1717,
+    "sqlSha256": "8713961b38b2f1a06a794ae8f5ad99891378f71b3d6e4153e4da22d38485bded",
+    "stageManifestSha256": "42c4e29b0719258400c05fb3938c3062a1bf7e6e9ab9ac432fda43e1813d9d87"
+  },
+  "previousDeployment": {
+    "workerVersionId": "f93380e6-1beb-4452-bbfe-305d47318aa8",
+    "sourceCommitBeforeDeployment": "90707bdc21b677598820933e63633a41abdff235",
+    "databaseName": "motion-lab-9664c775f9ed",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261121-pre-getdesign-review.json",
+    "fullRecordSha256": "3048e4ed81518f3d447f3ec4f2c8542a30fd607c410aec046bee117f7b0c9aae"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md"
+  },
+  "catalog": {
+    "total": 13578,
+    "motion": 4170,
+    "design": 8538,
+    "references": 870,
+    "designSystems": 84,
+    "sourceProjects": 289,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 150495645,
+    "sha256": "e1b31642be3ea481c810b938b62fbdaf1801d890358941a9cb6df11d90b7d876",
+    "updatedAt": "2026-11-21"
+  },
+  "verification": {
+    "sourceEvidence": "data/upstream/expansion12-getdesign/classification-review.json",
+    "sourceComparison": "All 84 documents (2,466,141 bytes) and the full 1,066-byte MIT notice matched the fetched pinned GitHub archive, byte for byte.",
+    "classificationReview": {
+      "documents": 84,
+      "designSystems": 84,
+      "subjects": 39,
+      "gridDocuments": 82,
+      "motionGuidanceDocuments": 21,
+      "shapeDocuments": 84
+    },
+    "deployedSearch": "84 expected design-system IDs; component grid/shape/layer results were 82/84/0.",
+    "deployedItems": "All 84 API items matched the full original, MIT notice, tags and updated classification.",
+    "deployedDesignCollection": "HTTP 200; all 84 entries and their serving detail shards matched the local build.",
+    "deployedFullCatalogSha256": "e1b31642be3ea481c810b938b62fbdaf1801d890358941a9cb6df11d90b7d876",
+    "deployedLegacyAlias": "vivify-fadein resolved with its original code",
+    "publicPages": "Home, library, repository and their updated UI scripts returned HTTP 200 and matched the build.",
+    "tests": "84/84 in both languages in desktop-free library and repository DOM checks; whole catalog verification; 50 Python checks (1 skipped); 25 Worker checks; variant DOM checks.",
+    "securityReview": "Plain-text Markdown rendering, pinned source hash comparison, MIT scope, production security headers and private route rejection checked. Focused VSF scan of the edited runtime UI and importer found no medium or higher patterns."
+  },
+  "reviewEvidence": "data/upstream/expansion12-getdesign/classification-review.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

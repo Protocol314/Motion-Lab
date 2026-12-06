@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "summary": {
+    "newOriginals": 34,
+    "nativeSVG": 28,
+    "materialNodeGraphs": 4,
+    "estimatedCanonicalCards": 31,
+    "existingUpdated": 3,
+    "affectedConsolidationGroups": [],
+    "hyperframes": 2
+  },
+  "newIds": [
+    "refresh-20261026-lucide-bacon",
+    "refresh-20261026-lucide-brain-off",
+    "refresh-20261026-lucide-calendar-chevrons-left",
+    "refresh-20261026-lucide-circle-chevrons-left",
+    "refresh-20261026-lucide-circle-chevrons-right",
+    "refresh-20261026-lucide-circle-chevrons-up",
+    "refresh-20261026-lucide-circle-fading-play",
+    "refresh-20261026-lucide-cpu-ai",
+    "refresh-20261026-lucide-eighth-note",
+    "refresh-20261026-lucide-folder-user",
+    "refresh-20261026-lucide-folder-users",
+    "refresh-20261026-lucide-graph-hub",
+    "refresh-20261026-lucide-graph-star",
+    "refresh-20261026-lucide-guitar-electric",
+    "refresh-20261026-lucide-letter-spacing",
+    "refresh-20261026-lucide-mail-dot",
+    "refresh-20261026-lucide-message-circle-text",
+    "refresh-20261026-lucide-perfume-bottle",
+    "refresh-20261026-lucide-phone-log",
+    "refresh-20261026-lucide-screw",
+    "refresh-20261026-lucide-server-nas",
+    "refresh-20261026-lucide-shield-house",
+    "refresh-20261026-lucide-sixteenth-notes",
+    "refresh-20261026-lucide-tombstone",
+    "refresh-20261026-lucide-user-round-star",
+    "refresh-20261026-lucide-users-collaboration",
+    "refresh-20261026-lucide-users-round-collaboration",
+    "refresh-20261026-lucide-wifi-lock",
+    "refresh-20261026-materialmaker-crop",
+    "refresh-20261026-materialmaker-gaussian-blur-hq",
+    "refresh-20261026-materialmaker-set-alpha",
+    "refresh-20261026-materialmaker-trimsheet",
+    "refresh-20261026-hyperframes-echo-smear",
+    "refresh-20261026-hyperframes-filmed-screen"
+  ],
+  "variantGroupHints": [
+    {
+      "id": "refresh-20261026-lucide-circle-chevrons-left",
+      "ids": [
+        "refresh-20261026-lucide-circle-chevrons-left",
+        "refresh-20261026-lucide-circle-chevrons-right",
+        "refresh-20261026-lucide-circle-chevrons-up"
+      ],
+      "mode": "design",
+      "reason": "Exact global D4 reflection/rotation of the full SVG tree; same geometry, paint and order.",
+      "expectedCodeSha256": {
+        "refresh-20261026-lucide-circle-chevrons-left": "db8dd9330b0df019283a606f8df59d2e15c1a3c5966632149358578a68f7f718",
+        "refresh-20261026-lucide-circle-chevrons-right": "b6b947f6250a7bbac6b07f4b647e1964da07189d53f0ba21e1da2213cd5575da",
+        "refresh-20261026-lucide-circle-chevrons-up": "fccbdd665b68be1e814b7702f5c028dd9a25cd61a0fff174e2ac31995258fed8"
+      },
+      "expectedRecordSha256": {
+        "refresh-20261026-lucide-circle-chevrons-left": "16715f6714c9b570fc4cd2a1ce83af5036325e23cd50e511b96e0df96ebcfd4f",
+        "refresh-20261026-lucide-circle-chevrons-right": "1e8b28ea36d6913ac0f46c435ac897947efa4d96c163e9a1b00bd67454a43a01",
+        "refresh-20261026-lucide-circle-chevrons-up": "e06da608995d62243d7e9bd86c68798694e7ea57695a9032ced54caab5d1f729"
+      }
+    },
+    {
+      "id": "refresh-20261026-lucide-users-collaboration",
+      "ids": [
+        "refresh-20261026-lucide-users-collaboration",
+        "refresh-20261026-lucide-users-round-collaboration"
+      ],
+      "mode": "design",
+      "reason": "Same two-person circular-collaboration composition, participant positions and curved arrow layout; the alternate variant rounds shoulder contours and makes small connecting-arc adjustments.",
+      "expectedCodeSha256": {
+        "refresh-20261026-lucide-users-collaboration": "e46d3ed93ba510eadab48e750c657977b3b01afbf5aa1e2bc7a71078583ae20b",
+        "refresh-20261026-lucide-users-round-collaboration": "2b61ff949ae359aaa988752c034441ffb89ae6bd2ddbbd62a2a2d40981638ca2"
+      },
+      "expectedRecordSha256": {
+        "refresh-20261026-lucide-users-collaboration": "1c829bae2e22644728dbeb83d0031df42e679c638356670b46ae43ab273d9edd",
+        "refresh-20261026-lucide-users-round-collaboration": "2eb506cbf510324bde260cc860b24b2e8ffe8d268bd11093bc7c64da114f5cc0"
+      }
+    }
+  ],
+  "existingUpdates": [
+    {
+      "id": "design-lucide-brain-circuit",
+      "input": "data/phase2-design-items.json",
+      "beforeRecordSha256": "4662b0b96c9d1d2ae2c67a314404d59484ab26b477b5871a6637a9b7215d7d26",
+      "afterRecordSha256": "7dee6f63e6bc4121b3fbe9ca7c3618a9b23fdb378cf641cba6f0f113dee0d885",
+      "beforeSourceSha256": "a338cb589935721dc00da71ea7d7457ab7fbb85cff90a62cc3ac6b2ebc68cd82",
+      "afterSourceSha256": "134231b12f68aca2943d6a7a6aa891dd2e26d89b5658a2c78c7094fbe29797e9",
+      "originalPath": "data/upstream/expansion12-source-refresh/github-a/lucide/icons/brain-circuit.svg",
+      "reason": "Updated source-authored brain contour; old source bytes and stable identity retained."
+    },
+    {
+      "id": "design-lucide-brain-cog",
+      "input": "data/phase2-design-items.json",
+      "beforeRecordSha256": "fa18c01b22479857bbbf9c93dab71e15a1a84eef10cf60626541b76d87b264fb",
+      "afterRecordSha256": "c2f0064f92b2dbdfef2f5e024d4dab0010b819b7b98dcea7043731bcf37f763f",
+      "beforeSourceSha256": "ebf44141b7af7283616c5978e47b00849fe7a2d47e8fae82c4297a791fa27831",
+      "afterSourceSha256": "55a2ec36b9b12019d8e3696248adecda13d87aa667033382917e2776bae7ae1e",
+      "originalPath": "data/upstream/expansion12-source-refresh/github-a/lucide/icons/brain-cog.svg",
+      "reason": "Updated source-authored brain contour; old source bytes and stable identity retained."
+    },
+    {
+      "id": "discovery-motion-018-datamosh",
+      "input": "data/expansion12-discovery-items.json",
+      "manifest": "data/upstream/expansion12-discovery/accepted-manifest.json",
+      "beforeRecordSha256": "96d940db9645e3c157a1e9014882e4388564e4efa9fbbadae2f805b61afd1122",
+      "afterRecordSha256": "3a019f370dabd38ab06ced692a83a4370715b4c11d3084d415e89d6d16a9b73c",
+      "beforeSourceSha256": "e38dbb90623cc421136b5adfa68255cb3659072b5f7f2f52353d2f6378c9e6c6",
+      "afterSourceSha256": "53a2d1c9de065919ea1f4e87fc3d3a8677cbab38fce712ede86d973e572f2614",
+      "originalPath": "data/upstream/expansion12-source-refresh/github-a/vfx-js/packages/effects/src/datamosh.ts",
+      "reason": "Optional per-block random/error-threshold clean-frame healing; no new card and no original source execution.",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 676
+      }
+    }
+  ],
+  "excludedLucide": [
+    {
+      "path": "icons/avocado.svg",
+      "reason": "A same-subject static icon is already retained; conservatively avoid an additional author-style rendition.",
+      "existingId": "design-tabler-avocado"
+    },
+    {
+      "path": "icons/certificate.svg",
+      "reason": "A same-subject static icon is already retained; conservatively avoid an additional author-style rendition.",
+      "existingId": "design-tabler-certificate"
+    },
+    {
+      "path": "icons/line-height.svg",
+      "reason": "A same-subject static icon is already retained; conservatively avoid an additional author-style rendition.",
+      "existingId": "design-tabler-line-height"
+    }
+  ],
+  "offlineImporterValidated": true,
+  "allUnselectedInputRecordsUnchanged": true,
+  "originalSnapshotsPreserved": true,
+  "upstreamExecution": false,
+  "hyperframesRights": {
+    "projectLicense": "Apache-2.0",
+    "noticePath": "data/upstream/expansion12-source-refresh/github-a/hyperframes/LICENSE",
+    "filmedScreenPortLicense": "MIT",
+    "originalShaderRepository": "mrsarac/ff-tracking",
+    "originalShaderRevision": "579f5be9e10023164bc2fe7e5b955dea20ddd1c9",
+    "originalShaderNotice": "data/upstream/expansion12-source-refresh/github-a/hyperframes/third-party/ff-tracking/LICENSE",
+    "originalShaderNoticeSha256": "868ccb739a0779a1933dd85f4a24dbece770431be01d8709cc9e11b76976961a",
+    "thirdPartyNoticeIncludedInCompleteRecord": true,
+    "externalOriginalRuntimeExecuted": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "sourceId": "src-976489f84e82",
+  "requestUrl": "https://api.github.com/repos/lumberjacque/loadersz-core/compare/8185f8779c987363e29253eeac0e4162e07cfc51...5c6a8356e43604b25af8007c3786e167297d5117",
+  "ok": false,
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "GitHub API error 404: {\"message\":\"No common ancestor between 8185f8779c987363e29253eeac0e4162e07cfc51 and 5c6a8356e43604b25af8007c3786e167297d5117.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#compare-two-commits\",\"status\":\"404\"}"
+      }
+    ],
+    "structuredContent": {
+      "error": "GitHub API error 404: {\"message\":\"No common ancestor between 8185f8779c987363e29253eeac0e4162e07cfc51 and 5c6a8356e43604b25af8007c3786e167297d5117.\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#compare-two-commits\",\"status\":\"404\"}",
+      "error_code": "NOT_FOUND",
+      "error_data": {
+        "message": "No common ancestor between 8185f8779c987363e29253eeac0e4162e07cfc51 and 5c6a8356e43604b25af8007c3786e167297d5117.",
+        "documentation_url": "https://docs.github.com/rest/commits/commits#compare-two-commits",
+        "status": "404"
+      }
+    },
+    "isError": true
+  }
+}

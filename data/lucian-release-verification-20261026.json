@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-10-26",
+  "status": "deployed-and-live-verified",
+  "catalog": {
+    "catalogSha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+    "catalogBytes": 137512078,
+    "before": 13143,
+    "after": 12971,
+    "originalIdentitiesPreserved": 13177,
+    "unchangedOriginalObjects": 13170,
+    "changedRecords": [
+      "lucian-uxui-005-paper-plane-send",
+      "lucian-uxui-116-bezier",
+      "lucian-uxui-170-incident-timeline",
+      "lucian-uxui-177-history-undo-redo",
+      "lucian-uxui-186-device-pairing",
+      "lucian-uxui-191-event-replay",
+      "lucian-uxui-197-guided-spotlight"
+    ],
+    "lostOriginalIdentities": [],
+    "aliases": 206
+  },
+  "tests": {
+    "python": {
+      "passed": 256,
+      "skipped": 2,
+      "platformSkipReason": "Windows lacks file and directory symbolic-link creation privilege; separate reparse metadata and hard-link rejection tests passed.",
+      "initialSandboxFailures": "Temporary-directory and loopback restrictions; rerun under a writable workspace temp and with loopback access passed."
+    },
+    "worker": 24,
+    "referenceUIRecords": 856,
+    "variantUIFamilies": 116,
+    "selectableOriginalVariants": 317,
+    "performanceLifecycle": "passed; 100 fake deferred shader fixtures, no GPU rendering"
+  },
+  "runtimeSecurityScan": {
+    "files": 43,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "sourceDataExcludedFromExecutableScope": true,
+    "sourceDataScan": {
+      "files": 5923,
+      "criticalPatternMatches": 4,
+      "highPatternMatches": 498,
+      "interpretation": "Patterns in stored upstream source text; these programs are inert data and not executed by Motion Lab. Runtime scan is recorded separately."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "data/upstream/expansion12-lucian-uxui/refresh-20261026.json",
+      "sha256": "654f5585153a5ab5e022ca7f2c89ed7e50af51dc2ad4cbed0011e29e519b9aad"
+    },
+    {
+      "path": "data/catalog-deduplication-20261026.json",
+      "sha256": "e0a1cc6b8afd0d5ab44cf12d0db63205bc66d2432a1000b5eab65c57ee8c55d1"
+    },
+    {
+      "path": "data/image-deduplication-20261026.json",
+      "sha256": "05f75f2bd18d71f4e9c9875af97fbe4981a56cb6f2cf06bb473f74399d22a81a"
+    },
+    {
+      "path": "data/consolidation-policy.json",
+      "sha256": "77a8c9071e8d540a65e3be7c6636f7e417f07ef73193f8c6a98c66f99402b546"
+    },
+    {
+      "path": "data/verification-report.json",
+      "sha256": "115e37db95784766445fd1cf0282a6e1c7323938dc5246f2c109bbbadece53ec"
+    }
+  ],
+  "sourceExecution": false,
+  "maximumConcurrentMotionPlayback": 1,
+  "githubPushPerformed": false,
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "e261cac6-0b77-4f05-a7a1-46b52d6ff43b",
+    "wrangler": "4.151.1",
+    "databaseName": "motion-lab-c16e8474b7b8",
+    "databaseId": "099a6fe6-0bcb-44d2-b863-0d21500e7f0d",
+    "databaseBytes": 75313152,
+    "databaseQuickCheck": "ok",
+    "databaseRestoreExecuted": false,
+    "stagedAssetFiles": 1659,
+    "workerSha256": "200e1a0237d2535c5919045f7a026c108a9a0ec1bc6da588040038aaa8cbd8bc",
+    "sourceCommitBeforeDeployment": "4cfc9ae09118ea919518e1ee9578fd49972b51e8"
+  },
+  "liveVerification": {
+    "httpChecks": 31,
+    "fullCatalog": {
+      "bytes": 137512078,
+      "sha256": "c16e8474b7b836ff8821781dd4b2628e247daabe8b4586796967e2c2e47ac9b4",
+      "streamBufferBytes": 1048576
+    },
+    "browserEvidence": "data/upstream/lucian-review-20261026/browser-verification.json",
+    "maximumConcurrentAssetPreviews": 1,
+    "originalProgramsExecuted": false
+  },
+  "cleanup": {
+    "status": "complete",
+    "report": "data/lucian-maintenance-20261026.json"
+  }
+}

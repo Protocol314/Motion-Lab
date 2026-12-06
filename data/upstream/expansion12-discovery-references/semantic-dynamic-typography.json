@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "researchId": "MSR-20261011-073",
+  "checkedAt": "2026-10-11",
+  "sourceUrl": "https://github.com/zliucz/animate-your-word",
+  "primaryEvidenceUrls": [
+    "https://github.com/zliucz/animate-your-word",
+    "https://animate-your-word.github.io/demo/",
+    "https://arxiv.org/abs/2404.11614",
+    "https://github.com/zliucz/animate-your-word/tree/main/scripts"
+  ],
+  "documentAccess": {
+    "researchId": "MSR-20261011-073",
+    "url": "https://github.com/zliucz/animate-your-word",
+    "checkedAt": "2026-10-11",
+    "status": 200,
+    "finalUrl": "https://github.com/zliucz/animate-your-word",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 315091,
+    "title": "GitHub - zliucz/animate-your-word: [ICCV&#39;25 Best Paper Candidate] Official Implementations for Paper: Dynamic Typography: Bringing Text to Life via Video Diffusion Prior · GitHub",
+    "textCharacters": 7465,
+    "documentSha256": "4ab7645a96ede9fcf2da310ee410a802c9c63ea26d77468972b0d994a31cd472",
+    "sourceSignals": [
+      "Apache",
+      "Diffusion",
+      "LICENSE",
+      "SVG",
+      "Typography",
+      "license",
+      "motion"
+    ]
+  },
+  "licenseEvidence": {
+    "researchId": "MSR-20261011-073",
+    "repository": "zliucz/animate-your-word",
+    "canonicalFullName": "zliucz/animate-your-word",
+    "defaultBranch": "main",
+    "licenseSPDX": "Apache-2.0",
+    "licenseUrl": "https://github.com/zliucz/animate-your-word/blob/main/LICENSE",
+    "licenseBlobSha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "licenseFullCharacters": 11357
+  },
+  "independentlyWrittenFacts": [
+    "영상 생성 모델의 모션 사전지식으로 글자 형상과 프레임별 움직임을 함께 최적화하며 의미 표현과 읽기 쉬운 윤곽을 균형 있게 유지합니다.",
+    "Video diffusion priors jointly optimize letter shape and per-frame motion, balancing semantic behavior with readable vector contours.",
+    "기존 per-letter transform, 재배열, rigid-body 낙하와 달리 프롬프트 의미에 맞춘 비강체 글자 형상 최적화입니다. 기반 LiveSketch와는 글자 정체성/가독성 손실을 갖는 별도 문제로 구분합니다."
+  ],
+  "rightsBasis": "Motion Lab stores only independently written factual annotations, a source URL and independently authored CC0 diagram; no source HTML, screenshots, logos, media, fonts, model files, datasets or third-party implementation is redistributed. The diagram is not a substitute licensed copy of the referenced work. Actual repository code license confirmed: Apache-2.0; no code is copied under this reference record.",
+  "existingMechanismsCompared": [
+    "ref-typo",
+    "ref-typexperiments",
+    "ref-falling-text"
+  ],
+  "distinctCompositionKO": "기존 per-letter transform, 재배열, rigid-body 낙하와 달리 프롬프트 의미에 맞춘 비강체 글자 형상 최적화입니다. 기반 LiveSketch와는 글자 정체성/가독성 손실을 갖는 별도 문제로 구분합니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. No primary document content or source media retained."
+}

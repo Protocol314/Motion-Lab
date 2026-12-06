@@ -1,0 +1,3226 @@
+{
+  "version": 1,
+  "startedAt": "2026-11-03T14:12:10.440349+00:00",
+  "baseUrl": "https://motion-lab.jtech-co.workers.dev",
+  "userAgent": "Motion-Lab-Skill/1",
+  "maximumConcurrentRequests": 1,
+  "apiMinimumIntervalSeconds": 0.65,
+  "scope": "HTTP bytes, parsed objects and hashes only. No original source, SVG, HTML, image, audio, video or motion program is executed or rendered.",
+  "githubPushPerformed": false,
+  "checks": [
+    {
+      "name": "root redirects to main",
+      "passed": true,
+      "details": {
+        "status": 307,
+        "location": "/dist/index.html"
+      },
+      "elapsedSeconds": 2.388
+    },
+    {
+      "name": "D1 API stats match current local catalog",
+      "passed": true,
+      "details": {
+        "total": 13461,
+        "objectSha256": "b3beab5a7803760bd075c5b5c5f24ba297d7e25d4c8f13dea3862fc816189c0a",
+        "exactObjectEquality": true
+      },
+      "elapsedSeconds": 1.233
+    },
+    {
+      "name": "full item refresh-20261103-kansei-distance-fog",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-distance-fog",
+        "exactObjectEquality": true,
+        "objectSha256": "9447ec8d160039aca489bc13f76a80073409a81bce0758c6d31f7fc7db2b7f86",
+        "codeSha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e",
+        "licenseTextSha256": "d6a2e673586fb632dc872f5e34a64b661ba9955e12c7569248aea16f60395f93",
+        "previewSha256": "88ed3782f526482f610493a782daf471593126348b51b2c4bc4f575ee637efbd"
+      },
+      "elapsedSeconds": 3.102
+    },
+    {
+      "name": "search index refresh-20261103-kansei-distance-fog",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-distance-fog",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 3.977
+    },
+    {
+      "name": "full item refresh-20261103-kansei-screen-space-glass",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-screen-space-glass",
+        "exactObjectEquality": true,
+        "objectSha256": "96cc00607cfbe8ed861e0d4f49e14876123dd36b8685a0b2bc18db0ed67dad35",
+        "codeSha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918",
+        "licenseTextSha256": "d6a2e673586fb632dc872f5e34a64b661ba9955e12c7569248aea16f60395f93",
+        "previewSha256": "ae629ed55888c538d4b77bb7c0f6192909369dbf41da7ac8ef6b2929af303511"
+      },
+      "elapsedSeconds": 3.036
+    },
+    {
+      "name": "search index refresh-20261103-kansei-screen-space-glass",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-screen-space-glass",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.363
+    },
+    {
+      "name": "full item refresh-20261103-kansei-particle-sdf-flow",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-particle-sdf-flow",
+        "exactObjectEquality": true,
+        "objectSha256": "3d3c32622e0c282b192ed8999afdfbb3aaf429be7eaa4c3169c0b0a1aa7a663a",
+        "codeSha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640",
+        "licenseTextSha256": "d6a2e673586fb632dc872f5e34a64b661ba9955e12c7569248aea16f60395f93",
+        "previewSha256": "273ae4890f345a62be306633bb61fb6a9e81a101820162dc5693373ce1a97969"
+      },
+      "elapsedSeconds": 100.58
+    },
+    {
+      "name": "search index refresh-20261103-kansei-particle-sdf-flow",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-kansei-particle-sdf-flow",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 8.092
+    },
+    {
+      "name": "full item refresh-20261103-magicui-dither-field",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-magicui-dither-field",
+        "exactObjectEquality": true,
+        "objectSha256": "83b60fbcbd6730d0de3032a888a201b95e6bf63b1fd697d1cdc25f168c585f30",
+        "codeSha256": "e8d1becb5b116e676ee1b5a8aac91267848c0549ede7926a5a161e3c0c319d12",
+        "licenseTextSha256": "9126f5ac0dc918f4213d40e0b3c49f9e1a405702059f1f0dceb43a124262a585",
+        "previewSha256": "96af72b695df2ba0bedd252f3e99df77bd16e9bae0f35440de45734072aa24d3"
+      },
+      "elapsedSeconds": 1.266
+    },
+    {
+      "name": "search index refresh-20261103-magicui-dither-field",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-magicui-dither-field",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 3.601
+    },
+    {
+      "name": "full item refresh-20261103-lucide-hot-air-balloon",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-hot-air-balloon",
+        "exactObjectEquality": true,
+        "objectSha256": "246e04f5673f971ca3374adca07843ae5d74e8042b73f7554ccf2dfcff675208",
+        "codeSha256": "240cd7e9954e6fd39d80db3f662a21c026113bd211633b277c24ad6bcc0f1e75",
+        "licenseTextSha256": "ee35498e6684b30c9efaae009415884772f4450b3f6a3ae49103cd550a2c8ceb",
+        "previewSha256": "ea5a8ebc47d14cebe4e20ae325ebec5ce92d222f764a06acec0e973f0f948210"
+      },
+      "elapsedSeconds": 3.507
+    },
+    {
+      "name": "search index refresh-20261103-lucide-hot-air-balloon",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-hot-air-balloon",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 3.461
+    },
+    {
+      "name": "full item refresh-20261103-lucide-ball-wave",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-ball-wave",
+        "exactObjectEquality": true,
+        "objectSha256": "fd8e8aea08afc63c1e0a5a93dcdb565c51973a2881a84b5bd56acad4f7ea942d",
+        "codeSha256": "2ae0f7aaa7a271701e70c624537cd976b9bdf86974037b43ce305b29006f008c",
+        "licenseTextSha256": "ee35498e6684b30c9efaae009415884772f4450b3f6a3ae49103cd550a2c8ceb",
+        "previewSha256": "96ff8ee4fc56c6f8b4c8a717929118b50d17d431707fc88ab6ff03a84a14c6b3"
+      },
+      "elapsedSeconds": 8.265
+    },
+    {
+      "name": "search index refresh-20261103-lucide-ball-wave",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-ball-wave",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.698
+    },
+    {
+      "name": "full item refresh-20261103-lucide-boxes-linked",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-boxes-linked",
+        "exactObjectEquality": true,
+        "objectSha256": "9850eab514ab3e31c10458859fc75e4c561eee12cf16db9cabbe73c0c7e450d6",
+        "codeSha256": "3d0e0d7fa63ff49764772d9797d27a410d31f2bc5e7cbce723de49353fcbb20d",
+        "licenseTextSha256": "ee35498e6684b30c9efaae009415884772f4450b3f6a3ae49103cd550a2c8ceb",
+        "previewSha256": "08ad470d2f702406d1317cef136f9312570a179300a42535231debb55144e3de"
+      },
+      "elapsedSeconds": 1.127
+    },
+    {
+      "name": "search index refresh-20261103-lucide-boxes-linked",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-boxes-linked",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.797
+    },
+    {
+      "name": "full item refresh-20261103-lucide-chart-bell-curve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-chart-bell-curve",
+        "exactObjectEquality": true,
+        "objectSha256": "735a93ebf1b96306ec641c461b44a691dd868c8dea7b257d514ee012e6a6957e",
+        "codeSha256": "3183ddd790282308f520faf0f4079055b631911fdfb8e538ceac205fdc43f977",
+        "licenseTextSha256": "ee35498e6684b30c9efaae009415884772f4450b3f6a3ae49103cd550a2c8ceb",
+        "previewSha256": "35c9ed96e59d428b6d92282733bcaa6f5bed875e63d2b910efbda8e299fa0766"
+      },
+      "elapsedSeconds": 95.567
+    },
+    {
+      "name": "search index refresh-20261103-lucide-chart-bell-curve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-lucide-chart-bell-curve",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.304
+    },
+    {
+      "name": "full item refresh-20261103-tabler-beach-bag",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-tabler-beach-bag",
+        "exactObjectEquality": true,
+        "objectSha256": "af6593bcb5d8a55fc9075bcc3dfb0f9636202390a2704efd18c42436292bf99d",
+        "codeSha256": "39eaa4ef38f6a071d2b0149199f8e4094fa8eb235b4f283c605c1d1d33b2cbcd",
+        "licenseTextSha256": "673c26961804abba117ce7744e8304dc0a48486d0460312946b24fd0d6a8236f",
+        "previewSha256": "319f1b9a12e3b6e77777d32ec6f5f96e025d7034c070c2e25118b5483c821c38"
+      },
+      "elapsedSeconds": 1.185
+    },
+    {
+      "name": "search index refresh-20261103-tabler-beach-bag",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-tabler-beach-bag",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.356
+    },
+    {
+      "name": "full item refresh-20261103-tabler-book-clone",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-tabler-book-clone",
+        "exactObjectEquality": true,
+        "objectSha256": "f46884be30394e90a4fad7b21092e282e4513ff3b0f58fb50e22c9b84f77a613",
+        "codeSha256": "b30694e032ebb27e6abcf7c2f0d7907669286d91b57a8f4236f6d2e1a534fb70",
+        "licenseTextSha256": "673c26961804abba117ce7744e8304dc0a48486d0460312946b24fd0d6a8236f",
+        "previewSha256": "9834f768fa127959b6fb1e94b73d6d5dcb59584c3925ad8ce6c5dc2b63242eab"
+      },
+      "elapsedSeconds": 8.758
+    },
+    {
+      "name": "search index refresh-20261103-tabler-book-clone",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-tabler-book-clone",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.335
+    },
+    {
+      "name": "full item refresh-20261103-tabler-decagram",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-tabler-decagram",
+        "exactObjectEquality": true,
+        "objectSha256": "ea07b7795a1dcfd2875de52de81c90ba84f0f75984bb6c0c5163f5359de5dc47",
+        "codeSha256": "e908c6ab3f26946de79ff8e14f636fb822eafaf45f9e953a95c163cfba3f68bf",
+        "licenseTextSha256": "673c26961804abba117ce7744e8304dc0a48486d0460312946b24fd0d6a8236f",
+        "previewSha256": "e905937683e46e0965eafc7ee2fb1452e850ae275f5b70113c5bb0354ed685a1"
+      },
+      "elapsedSeconds": 1.148
+    },
+    {
+      "name": "search index refresh-20261103-tabler-decagram",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-tabler-decagram",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.415
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-accordion",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-accordion",
+        "exactObjectEquality": true,
+        "objectSha256": "5c0d752f158efef34948eb731b4648b2d4f0ddd9eb4e0e2d53b916c8ebe721e8",
+        "codeSha256": "664a7cc59feddbcdff2067b90a636eee83186ab9d84d8e7e5aec0ccfeaa9a29d",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "75e46afa011503b03737a0795c739837e46b8545e25083ecff1cf97df536f56c"
+      },
+      "elapsedSeconds": 3.195
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-accordion",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-accordion",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.66
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-ascii",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-ascii",
+        "exactObjectEquality": true,
+        "objectSha256": "f64080f3ee664caec5f1f3c1be0f49a5bd30822a833f5aea2ca8ed34f1cc32b4",
+        "codeSha256": "d27b371aec0372fe41494ab50fd662d404fbac58c4ea4a48234bf275fa945d5e",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "cb9caf6fc19e423e7ef09d0b41493f3e7042d673847d954e96cb8c6a86182489"
+      },
+      "elapsedSeconds": 3.956
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-ascii",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-ascii",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.358
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-bokehdissolve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-bokehdissolve",
+        "exactObjectEquality": true,
+        "objectSha256": "ad2d69aa6ec10e2a1b8295fda1279d0905a68aba7cae8e10bd34ac232c303726",
+        "codeSha256": "2c15de03fd44e180d6d0b175ff89c6571560a0a42692a0cf6ec63bbfda07763e",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "f99beba03e18f5791c596db32778dc79a5ca360df7a0e8a4c3a3bb180795ff87"
+      },
+      "elapsedSeconds": 97.812
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-bokehdissolve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-bokehdissolve",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.385
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-bloomdissolve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-bloomdissolve",
+        "exactObjectEquality": true,
+        "objectSha256": "1496fc7b32231a23c13e6ae5271d67dda88d647e1c25fe7382a8bba67a61830c",
+        "codeSha256": "fba070a90fd1cdbf840a0c9be3f09ee869d5fa13c729aa2608078f7a081fc941",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "3f8f02dc75ae94dba56d1f4dead03d10318a5a32093d14064a6bc745a2414c35"
+      },
+      "elapsedSeconds": 1.559
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-bloomdissolve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-bloomdissolve",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.159
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-brushwipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-brushwipe",
+        "exactObjectEquality": true,
+        "objectSha256": "99c645a2c89a5d30cd6b373a7d06994057e82a32f32172260af9e8cd065af0df",
+        "codeSha256": "1c4a5e21a71554c204f31393520a473c5b8be994d616ed5e130d8ce7100b22ec",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "868a3e52fe4e59e1c85abac0c73c2d4a4173a07caef8853d59eae99fc78b3b1d"
+      },
+      "elapsedSeconds": 1.384
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-brushwipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-brushwipe",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.365
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-cylinderroll",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-cylinderroll",
+        "exactObjectEquality": true,
+        "objectSha256": "b7e70ffaa0afb373284df7a8dcb75a032f4f47db4f4099fc3944a8c964bd8eab",
+        "codeSha256": "791a08239062f26575c02ec86d8d524a2b7aee8eece8bd878ab40bcbcf40e4f0",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "5b97c6f85cbc5e043e16c233cbab42e11f81f0c6aed883e193e18f0f8b5922b6"
+      },
+      "elapsedSeconds": 4.708
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-cylinderroll",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-cylinderroll",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.444
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-disintegrate",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-disintegrate",
+        "exactObjectEquality": true,
+        "objectSha256": "050760f1a71730b509f06fe47220db9b94ca9bcd835249ed612d81b2878e063f",
+        "codeSha256": "8b8f87de11cdff32a6b4fd16f88d04f2a2c3a4b33b4764ec7fb9daded6e7c08c",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "d8f6470ddff3ab33661bc2967868ed5619bc6ed1518172ddf774d8e6daf4556b"
+      },
+      "elapsedSeconds": 1.117
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-disintegrate",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-disintegrate",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.467
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-filmstrip",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-filmstrip",
+        "exactObjectEquality": true,
+        "objectSha256": "d3979107214fa1e169bdacb8bfa2c2a1b67bd0758a63c6cd2be5401a9e4a7c83",
+        "codeSha256": "962e5290644441c774caf9d7dbaf43c830d60bb94f18d42ca9516f671e61d75f",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "eeabc9b06e444fd742e15786a72c0377bdb4a1d8e78ff1030ff96a34769eafee"
+      },
+      "elapsedSeconds": 102.297
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-filmstrip",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-filmstrip",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.448
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-flamewipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-flamewipe",
+        "exactObjectEquality": true,
+        "objectSha256": "98fb32a064db003fc005c0047db01ef738193316b984ad6d551c5be94c115136",
+        "codeSha256": "2da6d0993361430679b9e57301b4486c7783141f28df4411b092a8f8daff6092",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "122ebdfdd5e27d43f9ef28fe76b085e9e98dfe89eff354159a0b75d4394b4318"
+      },
+      "elapsedSeconds": 1.852
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-flamewipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-flamewipe",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.386
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-gooeywipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-gooeywipe",
+        "exactObjectEquality": true,
+        "objectSha256": "5f751b26be6326aeb9b26af572b09114cb3d5bd1c9fa28d0c7cc91180e3d77e5",
+        "codeSha256": "238e7279c1aa1a5865a9946d9ed4671eca9c9d49c1d522904baaaa7a93daa9b3",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "2c83961f62559d486193a44146c63f49c514e463c3239c4b8c6f96ea0a91d675"
+      },
+      "elapsedSeconds": 2.561
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-gooeywipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-gooeywipe",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.4
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-halftone",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-halftone",
+        "exactObjectEquality": true,
+        "objectSha256": "9d5889354b9176c275d7e6e680af24195d8b552e7f0c85fe7968baa88846f6e2",
+        "codeSha256": "e829979de3686fa761fc9cec9fbd17fb7aa1dead14df5f3de26d2a599b240d1f",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "d7418ddcccc29e9315769e22d8ddf4ac0e749c4937787b86a6244befc2045ede"
+      },
+      "elapsedSeconds": 2.72
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-halftone",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-halftone",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.381
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-inkbleed",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-inkbleed",
+        "exactObjectEquality": true,
+        "objectSha256": "dd0b0c103cf941adbfdf3fab9160fb6a98cc53bfb678b1654d8f5d1016d2b475",
+        "codeSha256": "d60021b4da66c3ccb99c65c4d5009ce1e6a2f5936a8de1d7a3220922cbc734dd",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "be39dcd1f23b27742f14e1e45c435b77bd128bcf956c69b2420be7e3c8250f5c"
+      },
+      "elapsedSeconds": 1.313
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-inkbleed",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-inkbleed",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.3
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-lensflare",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-lensflare",
+        "exactObjectEquality": true,
+        "objectSha256": "096e237135147c2f6e0e478a9d5468c5118bc41452a5282bfad5a156e9b7743b",
+        "codeSha256": "0ad2f6eaa55e8d3a625e8b40e9aa4a595e2a9fa38c739f1133486f5a48fd4699",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "24394b7c35dc5d2cecda9e38f4f03d57155acd8d06eb42294fa6298ce9d30243"
+      },
+      "elapsedSeconds": 3.23
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-lensflare",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-lensflare",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.281
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-lightrays",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-lightrays",
+        "exactObjectEquality": true,
+        "objectSha256": "ba0797a2c90b11229c004acb5fef38a4c0fbbd339de17028d2b9c149b6021388",
+        "codeSha256": "a1291a1b41c74e0379c9b9a7ffdff46d880134253e0ec106338a9179b6361190",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "63bd1bde4437ebfb2a2d4aacb5bea49b2c72b67d954b21881bd9e5aa5e9afbd2"
+      },
+      "elapsedSeconds": 1.134
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-lightrays",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-lightrays",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.94
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-lightstreaks",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-lightstreaks",
+        "exactObjectEquality": true,
+        "objectSha256": "dd53e6bc31042014442dc610e27da48fd90a10cf3bd9f6ec5ba83cec6cc8efcb",
+        "codeSha256": "fb6f36ed1e014d51a03be245876d9422a611ef9fcca5881c8c58c8b45121a692",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "db3ee795ece25e966b37c6dd463c337a05349245b2746387bf7f6c04d45abb09"
+      },
+      "elapsedSeconds": 1.839
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-lightstreaks",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-lightstreaks",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 3.33
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-papertear",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-papertear",
+        "exactObjectEquality": true,
+        "objectSha256": "522ddbb636e3f7d7111f06fb7d1506ffa9603235642c0e3e2239216e0f10fd17",
+        "codeSha256": "b2226446485a71b5c3aff6c40d06da692cbb7bc54881a2febb9e97614fe0fb64",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "27297075d5421b89aa422d8e19d55f8eea47576999b17a36afc88a6accf1a270"
+      },
+      "elapsedSeconds": 0.645
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-papertear",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-papertear",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.598
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-photodevelop",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-photodevelop",
+        "exactObjectEquality": true,
+        "objectSha256": "662c85dcf430d581cd44c5d6aa93d1d324e6f6549934c5b8e9405c97f228b71f",
+        "codeSha256": "14b2bf3fc6173ccde34d804d4e5fff0e67f881df1da6c3b14d2ea2af50876af3",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "9efed0850651cdc20a07a39d927faf0deb758690cfb53cec81e236e1a95275bd"
+      },
+      "elapsedSeconds": 4.6
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-photodevelop",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-photodevelop",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.819
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-pixelstretch",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-pixelstretch",
+        "exactObjectEquality": true,
+        "objectSha256": "98041c27ad4046e702baea760df79a847a0419abba6c115fd9ba4780dffc7646",
+        "codeSha256": "f864f83e4b356926a9a914fa5506e9cd1377f88b6dc3ee7cf0db28e29a9f4c75",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "8050f92e0d7bd08bb2224f52db1193136499e698cb8841bfa4e8a607b43ea209"
+      },
+      "elapsedSeconds": 0.755
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-pixelstretch",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-pixelstretch",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.791
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-puzzle",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-puzzle",
+        "exactObjectEquality": true,
+        "objectSha256": "46c02a014b9569f58c91c0ddefcc7143b30375f50f24ec4f61a4ada994a7bea1",
+        "codeSha256": "7a9a29bc9c1e076fe0e7275391568b75777f01d98ce85a2e362f637f287e62c5",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "7d1602a5184abfdc9bd7b4399c7910d6d8ae94511e28d01e20d5d561d800b662"
+      },
+      "elapsedSeconds": 5.211
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-puzzle",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-puzzle",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.795
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-smokedissolve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-smokedissolve",
+        "exactObjectEquality": true,
+        "objectSha256": "6e3644d5df404b042504cca5d842195ca538d1a997eddaeb49c84103852a6744",
+        "codeSha256": "6120453162d094519224e966c8e8936220e576bcc147828e88e5e0368562c452",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "b792bb1f3b0a8bfff95399e9ba11748865faa819f907c8bf67c0a0fb9c957b75"
+      },
+      "elapsedSeconds": 1.383
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-smokedissolve",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-smokedissolve",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.883
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-splatterwipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-splatterwipe",
+        "exactObjectEquality": true,
+        "objectSha256": "92116bb2eed02e4381a6ab7e9a73fbd5394a05a0c9596e92fac3b63b19736145",
+        "codeSha256": "f7f06c20cd26e974fa5a1b939ab7ff670d2c2c1377d065318120e4e38bf72ae7",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "1110d62cd8d1b174516f2b18814a9bffc4294c3c8724f8244b3be9cb205d9056"
+      },
+      "elapsedSeconds": 1.833
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-splatterwipe",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-splatterwipe",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.806
+    },
+    {
+      "name": "full item refresh-20261103-gl-transitions-tvturnoff",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-tvturnoff",
+        "exactObjectEquality": true,
+        "objectSha256": "25559d69f1a4402db457406e6a67defa5a650b20675169fcb21e045908220d25",
+        "codeSha256": "fd9e432ab98935a1e6f8648e78eafe162b32ae71d007ef392d943b9064a1a9c4",
+        "licenseTextSha256": "dcb028e403cfd638b4e386a0c08e0318997a6f5e82d50649c979a03b69796774",
+        "previewSha256": "93c0894c331c8769c51c850f68b1c666b1faa570d9326b790a551188ce5dc919"
+      },
+      "elapsedSeconds": 1.586
+    },
+    {
+      "name": "search index refresh-20261103-gl-transitions-tvturnoff",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-gl-transitions-tvturnoff",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.388
+    },
+    {
+      "name": "full item refresh-20261103-rikiya-20261027",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261027",
+        "exactObjectEquality": true,
+        "objectSha256": "26c7447614646f5cea32003f5e08cd0ee8ef3c6883a5efc3e9754bb67dd92fc0",
+        "codeSha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95",
+        "licenseTextSha256": "f517cea4c1746c2d7831c9d42f77318567b35e765f8da48c32c458bb13d692e1",
+        "previewSha256": "966a46b2e4cacd31260982043ffb528ce63ecb3987d96ab9316f0e028efa967f"
+      },
+      "elapsedSeconds": 9.188
+    },
+    {
+      "name": "search index refresh-20261103-rikiya-20261027",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261027",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.764
+    },
+    {
+      "name": "full item refresh-20261103-rikiya-20261103",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261103",
+        "exactObjectEquality": true,
+        "objectSha256": "28bd82563d94f9c7be1c658a66e17658d6bd01613257d2daf7f2865335165de9",
+        "codeSha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550",
+        "licenseTextSha256": "f517cea4c1746c2d7831c9d42f77318567b35e765f8da48c32c458bb13d692e1",
+        "previewSha256": "cefc1aa7495bcf70e464c00803e1b73ae5290f8e11bfd53f5f5cef88163c71d8"
+      },
+      "elapsedSeconds": 6.334
+    },
+    {
+      "name": "search index refresh-20261103-rikiya-20261103",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-rikiya-20261103",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 2
+      },
+      "elapsedSeconds": 0.823
+    },
+    {
+      "name": "full item refresh-20261103-motion-fx-chrome-type",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-chrome-type",
+        "exactObjectEquality": true,
+        "objectSha256": "a5b19ffddc9c0ae060261c2511beb3afe3e23ee9214642f802fe44aa14a130c3",
+        "codeSha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20",
+        "licenseTextSha256": "538c33c69dea7a655ea3db84b998360811c18100b0596e1b1c280edab05a6922",
+        "previewSha256": "2a4c31c97a642854915b44ce515e220e792fdec701dff48272d4314af0ecfb9f"
+      },
+      "elapsedSeconds": 9.002
+    },
+    {
+      "name": "search index refresh-20261103-motion-fx-chrome-type",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-chrome-type",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.721
+    },
+    {
+      "name": "full item refresh-20261103-motion-fx-mural",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-mural",
+        "exactObjectEquality": true,
+        "objectSha256": "fb8dfef146be46cea58f8be1b575605f208bad0f8252348961a3e55d48dcd55c",
+        "codeSha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd",
+        "licenseTextSha256": "538c33c69dea7a655ea3db84b998360811c18100b0596e1b1c280edab05a6922",
+        "previewSha256": "75e105cfac0ed7117bd5a6a5aad991045e5fdfd00d29d40478abdd23624f4403"
+      },
+      "elapsedSeconds": 6.027
+    },
+    {
+      "name": "search index refresh-20261103-motion-fx-mural",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-motion-fx-mural",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.731
+    },
+    {
+      "name": "full item refresh-20261103-framefields-swarm3d-pipeline",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-framefields-swarm3d-pipeline",
+        "exactObjectEquality": true,
+        "objectSha256": "801c61846425265f62e9ba2507dc201a1ee9bab6931e45d11892d00a3d9e8af8",
+        "codeSha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396",
+        "licenseTextSha256": "f7a3d7d7c271b9d6e2e9c18eac55bd89e8bedadc9ceeb7ece781366214c93369",
+        "previewSha256": "548196e1fb9c9c65641fe465eef5f1218ed674ebb42e856d2185dfe315350601"
+      },
+      "elapsedSeconds": 5.838
+    },
+    {
+      "name": "search index refresh-20261103-framefields-swarm3d-pipeline",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-framefields-swarm3d-pipeline",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 2.25
+    },
+    {
+      "name": "full item refresh-20261103-spektral-fragment",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-spektral-fragment",
+        "exactObjectEquality": true,
+        "objectSha256": "22d9da08dd4a07bca2a0301cb554994853b2f211c247610879bbbae8c5378772",
+        "codeSha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0",
+        "licenseTextSha256": "dd395a152fc3b9ea1d24a17966d576a9151142b058c3db364ae21eb0d20af3f4",
+        "previewSha256": "f6c59ab149a76ff326f8fe137108b83b48f9c747376ab83feaf8a1893cfb8c67"
+      },
+      "elapsedSeconds": 1.993
+    },
+    {
+      "name": "search index refresh-20261103-spektral-fragment",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-spektral-fragment",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.662
+    },
+    {
+      "name": "full item refresh-20261103-pixelfx-egg-hatch",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-pixelfx-egg-hatch",
+        "exactObjectEquality": true,
+        "objectSha256": "49b570648bf29a9c7eee8cb43f698f345747d3a9662fd11ced820a485a685b4c",
+        "codeSha256": "d01d5f88fa7ae46ce06b8ca9afb94b90e1b70b30417411b1a001cd97b1015e79",
+        "licenseTextSha256": "4b506832b13eb0e02ebbdf5f28f71e5d014246ea08c7c1c204e6b2d628db49f9",
+        "previewSha256": "8c91cc81cd230b38e6b5fa3e6885c7ac011c82820e356fc940f4d5d7909c780a"
+      },
+      "elapsedSeconds": 3.712
+    },
+    {
+      "name": "search index refresh-20261103-pixelfx-egg-hatch",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-pixelfx-egg-hatch",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.776
+    },
+    {
+      "name": "full item refresh-20261103-pixelfx-chain-lightning",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-pixelfx-chain-lightning",
+        "exactObjectEquality": true,
+        "objectSha256": "c68d9dbf924dcb8f8800e9432322b1b3df03d83ea199c29a8ba01ef025d19400",
+        "codeSha256": "da2b9b377af6339ac2020dee990f4fb8e1b128ac6af05456bea85655bd6c4879",
+        "licenseTextSha256": "4b506832b13eb0e02ebbdf5f28f71e5d014246ea08c7c1c204e6b2d628db49f9",
+        "previewSha256": "01de9885a3718c8498b552c5fe6be7552919579dd9c909fcff0320ef57521b9d"
+      },
+      "elapsedSeconds": 4.137
+    },
+    {
+      "name": "search index refresh-20261103-pixelfx-chain-lightning",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-pixelfx-chain-lightning",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.818
+    },
+    {
+      "name": "full item refresh-20261103-pixelfx-health-bar-hit",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-pixelfx-health-bar-hit",
+        "exactObjectEquality": true,
+        "objectSha256": "0ea0a272f7d69def359a296b29d9476ea1288858ea6e490498051ceb99ece640",
+        "codeSha256": "518b98f7ec96d180b275378463c6bd99bc135ec834a30afcb69f1f6e18b0d50f",
+        "licenseTextSha256": "4b506832b13eb0e02ebbdf5f28f71e5d014246ea08c7c1c204e6b2d628db49f9",
+        "previewSha256": "b292f5d0fb2d933af470d69207ced0fb3b410311b758045eb4dddb138f562722"
+      },
+      "elapsedSeconds": 1.599
+    },
+    {
+      "name": "search index refresh-20261103-pixelfx-health-bar-hit",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-pixelfx-health-bar-hit",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.647
+    },
+    {
+      "name": "full item refresh-20261103-shaders-jpeg-block-compute",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-shaders-jpeg-block-compute",
+        "exactObjectEquality": true,
+        "objectSha256": "91223313d7c4641fbbde8bb574fb0b9a5b14bcf282e7e18651317b889f4624b7",
+        "codeSha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729",
+        "licenseTextSha256": "17b1908eef0064b8a239ea5edec088fc21db94dfd3389323bbf95e25fc90b6fb",
+        "previewSha256": "e665b5628c59af34a19a6638a24b19442f933c4dd83fb75710698d4bcc429456"
+      },
+      "elapsedSeconds": 2.048
+    },
+    {
+      "name": "search index refresh-20261103-shaders-jpeg-block-compute",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261103-shaders-jpeg-block-compute",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.72
+    },
+    {
+      "name": "full item design-lucide-dollar-sign",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-dollar-sign",
+        "exactObjectEquality": true,
+        "objectSha256": "fb97415417af192e1fec53fd03dcdace9057779c42c31f657e752be1a99c5982",
+        "codeSha256": "fda92b92b232ad7291a44e745beab90b433bb06a77fd612c44f04c5f60f99392",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "44e02164db2a62325452c865a578ef8995be7c0135ccff768faaa8074145b733"
+      },
+      "elapsedSeconds": 1.75
+    },
+    {
+      "name": "search index design-lucide-dollar-sign",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-dollar-sign",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 2
+      },
+      "elapsedSeconds": 0.762
+    },
+    {
+      "name": "full item design-lucide-georgian-lari",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-georgian-lari",
+        "exactObjectEquality": true,
+        "objectSha256": "c30339fc4174b6b57734caf18119e7d3d72bf759eea8bc2619af6549e7210ad0",
+        "codeSha256": "0356443f2abc5a7f9c7546fb91d2d8374beccdd5aa9709691ba2eccb7306f5f4",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "3c2a8281dc711daf0d21358b979899ef17b820b723e09c7b0c7091a0bbb9918e"
+      },
+      "elapsedSeconds": 0.89
+    },
+    {
+      "name": "search index design-lucide-georgian-lari",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-georgian-lari",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.741
+    },
+    {
+      "name": "full item design-lucide-indian-rupee",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-indian-rupee",
+        "exactObjectEquality": true,
+        "objectSha256": "ac01bd4112e70d3137532689dc2232887bc50dc7cba89b126f01fd6ad0248ce0",
+        "codeSha256": "b993ca749eff01a0bacf51af2523424d7b7d23b95517ad2d30c80f9bcda39b5a",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "b971e7516bfeebeac9be0eb7aa263ffb5af9f74d1ddf5f3d786aebae2ad34a40"
+      },
+      "elapsedSeconds": 1.753
+    },
+    {
+      "name": "search index design-lucide-indian-rupee",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-indian-rupee",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 3
+      },
+      "elapsedSeconds": 1.225
+    },
+    {
+      "name": "full item design-lucide-japanese-yen",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-japanese-yen",
+        "exactObjectEquality": true,
+        "objectSha256": "13686b743ce8a931c70c678a6d789a3674611dc9b2024c0a33e3aa386f771399",
+        "codeSha256": "03081bb6bc773d819f906925942bdda6b46231b712f47f8bf4f5fd8f076a4b91",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "1867e722c25f1740949857ab8a9c2631053c9de3fde6ebb6dcb8838dec955495"
+      },
+      "elapsedSeconds": 0.862
+    },
+    {
+      "name": "search index design-lucide-japanese-yen",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-japanese-yen",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 3
+      },
+      "elapsedSeconds": 1.63
+    },
+    {
+      "name": "full item design-lucide-nepali-rupee",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-nepali-rupee",
+        "exactObjectEquality": true,
+        "objectSha256": "19e41ded0c0a47dbe085864b219db74f4c5dfa13a8119a0d8041c9c927f6f47b",
+        "codeSha256": "f4b3e86cdac586dee36265fa20bd5ecb5b1396c7140f9247906d266a971f4ab3",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "e1230e8593a978484a8ecb1d06bf7f73e8780816bf11716124574d2927169991"
+      },
+      "elapsedSeconds": 2.383
+    },
+    {
+      "name": "search index design-lucide-nepali-rupee",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-nepali-rupee",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.826
+    },
+    {
+      "name": "full item design-lucide-philippine-peso",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-philippine-peso",
+        "exactObjectEquality": true,
+        "objectSha256": "678600267ecf7de57879d473a04902bae4d6374bd88005dffef66f01cb402b90",
+        "codeSha256": "16c0af4f6778b0b1d8d84262d3da6d5da37b806a3d6b4e0e94e231fae095f303",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "b7165ff81d36feb884aed520131e88f59c6c645c9a5dd1544c542d6267a9afed"
+      },
+      "elapsedSeconds": 1.835
+    },
+    {
+      "name": "search index design-lucide-philippine-peso",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-philippine-peso",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 1.213
+    },
+    {
+      "name": "full item design-lucide-pound-sterling",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-pound-sterling",
+        "exactObjectEquality": true,
+        "objectSha256": "bdd49076f0be23020027086622489f2239d1182d4d7518522c1a5264b2c460a7",
+        "codeSha256": "f099b52a6f1986106c1b228e58f136ce50f067eda82ad2bded3faee5d7439c43",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "f7f188b50470f76e94f2a398185d37f84517c2f9f9dfc3fb26ae5770304b40a1"
+      },
+      "elapsedSeconds": 1.733
+    },
+    {
+      "name": "search index design-lucide-pound-sterling",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-pound-sterling",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 3
+      },
+      "elapsedSeconds": 0.861
+    },
+    {
+      "name": "full item design-lucide-russian-ruble",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-russian-ruble",
+        "exactObjectEquality": true,
+        "objectSha256": "cd3b5862d27370dd7f7d3863d48b6d3f6391b43edd934645efbf055069d4a330",
+        "codeSha256": "5384f6651cc031b7b692fb782184b2f26d0b65f4d2f45a3fe192e72de8681ca7",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "38f04f480d73b48cf461b70f4f340e40c86a3c029f2d39e34c3361d7596212d6"
+      },
+      "elapsedSeconds": 1.685
+    },
+    {
+      "name": "search index design-lucide-russian-ruble",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-russian-ruble",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.846
+    },
+    {
+      "name": "full item design-lucide-saudi-riyal",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-saudi-riyal",
+        "exactObjectEquality": true,
+        "objectSha256": "0f4ee8d2aa4bd2ec4d1172cab1bc1849b2fd8e183911f22ffac22a56b518f3b5",
+        "codeSha256": "a4888ce3bed423e36e4447d44d1d6ca89ee8ee35fa475eac5113fd99c9a72884",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "02e7c43565e08ce0cb39d700f33ddeca00b5081e307442d4a10619772c1f34e2"
+      },
+      "elapsedSeconds": 1.406
+    },
+    {
+      "name": "search index design-lucide-saudi-riyal",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-saudi-riyal",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.841
+    },
+    {
+      "name": "full item design-lucide-swiss-franc",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-swiss-franc",
+        "exactObjectEquality": true,
+        "objectSha256": "4e6e612b33596f74790c7a5011689217a67ca89f937f96826af4a36bc741c35b",
+        "codeSha256": "6f7e3ffb76077c752ce917b15dcbb8430c1f1618a5679d2c3b41bda61c4f4143",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "4fc35a6b22487bc2ed03f304fc7226f63368a7e749d651f65ffb176b1d65c9d2"
+      },
+      "elapsedSeconds": 1.352
+    },
+    {
+      "name": "search index design-lucide-swiss-franc",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-swiss-franc",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 3
+      },
+      "elapsedSeconds": 1.796
+    },
+    {
+      "name": "full item design-lucide-turkish-lira",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-turkish-lira",
+        "exactObjectEquality": true,
+        "objectSha256": "ea70c2badec0c83f324b031168129e8c8bc39e68a085ac4a5656700301779421",
+        "codeSha256": "9a3df04c83ded4288ee792d2be8cd5f279b352e133cca7f1f2036474783d156a",
+        "licenseTextSha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+        "previewSha256": "0cf6ee657ec64d8b9b272a0d8ea4702fae0f8ebbd48c1c8c7767391038432472"
+      },
+      "elapsedSeconds": 1.681
+    },
+    {
+      "name": "search index design-lucide-turkish-lira",
+      "passed": true,
+      "details": {
+        "id": "design-lucide-turkish-lira",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 3
+      },
+      "elapsedSeconds": 0.774
+    },
+    {
+      "name": "full item refresh-20261026-framefields-focus-zoom",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-framefields-focus-zoom",
+        "exactObjectEquality": true,
+        "objectSha256": "8f6d170fc560b7af6ea2217c43bedbcf2ef03bcb88bbb7325b3648e66dd389af",
+        "codeSha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74",
+        "licenseTextSha256": "f7a3d7d7c271b9d6e2e9c18eac55bd89e8bedadc9ceeb7ece781366214c93369",
+        "previewSha256": "d89e71a05d46e531dd565a62a4ffa181acdfb8205278144122fd705b41b4c13b"
+      },
+      "elapsedSeconds": 4.717
+    },
+    {
+      "name": "search index refresh-20261026-framefields-focus-zoom",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-framefields-focus-zoom",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.741
+    },
+    {
+      "name": "full item refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+        "exactObjectEquality": true,
+        "objectSha256": "426e77a0e442447f9fcb6e33fa09afce66fc691ec6ff80c1bb8390952132d364",
+        "codeSha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97",
+        "licenseTextSha256": "538c33c69dea7a655ea3db84b998360811c18100b0596e1b1c280edab05a6922",
+        "previewSha256": "5dfff2ee831be655a4b34ee6f4f9a1f58b84b2ccc69ea8fc62d38665a3474bf0"
+      },
+      "elapsedSeconds": 3.997
+    },
+    {
+      "name": "search index refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "passed": true,
+      "details": {
+        "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+        "found": true,
+        "exactIndexProjection": true,
+        "searchTotal": 1
+      },
+      "elapsedSeconds": 0.685
+    },
+    {
+      "name": "existing variant alias remains exact",
+      "passed": true,
+      "details": {
+        "alias": "animate-bounceinleft",
+        "canonicalId": "animate-bounceindown",
+        "exactObjectEquality": true,
+        "objectSha256": "30f3b894047dd56518246bf7c5e03f3ee090ed8f3831ee30800e15bef8879f27"
+      },
+      "elapsedSeconds": 1.083
+    },
+    {
+      "name": "static index.html",
+      "passed": true,
+      "details": {
+        "path": "index.html",
+        "bytes": 11929,
+        "sha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/html",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 1.151
+    },
+    {
+      "name": "static library.html",
+      "passed": true,
+      "details": {
+        "path": "library.html",
+        "bytes": 7904,
+        "sha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/html",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.931
+    },
+    {
+      "name": "static home.js",
+      "passed": true,
+      "details": {
+        "path": "home.js",
+        "bytes": 30860,
+        "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 1.89
+    },
+    {
+      "name": "static home.css",
+      "passed": true,
+      "details": {
+        "path": "home.css",
+        "bytes": 11605,
+        "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/css",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.754
+    },
+    {
+      "name": "static app.js",
+      "passed": true,
+      "details": {
+        "path": "app.js",
+        "bytes": 95482,
+        "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 3.042
+    },
+    {
+      "name": "static preview.js",
+      "passed": true,
+      "details": {
+        "path": "preview.js",
+        "bytes": 57082,
+        "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 1.407
+    },
+    {
+      "name": "static performance.js",
+      "passed": true,
+      "details": {
+        "path": "performance.js",
+        "bytes": 2224,
+        "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/javascript",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.274
+    },
+    {
+      "name": "static llms.txt",
+      "passed": true,
+      "details": {
+        "path": "llms.txt",
+        "bytes": 4595,
+        "sha256": "e0e631bd8574706948b2579a97ffa4bad54698bd15728128ef2685bf78e5644d",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/plain",
+          "cache-control": "public, max-age=0, must-revalidate"
+        },
+        "successfulControl": {
+          "path": "/dist/llms.txt",
+          "transport": "Windows curl 8.22.0 / Schannel",
+          "userAgent": "Motion-Lab-Skill/1",
+          "certificateVerificationEnabled": true,
+          "environmentProxySettingsPreserved": true,
+          "queryVariationUsed": false,
+          "attempt": 1,
+          "status": 200,
+          "bytes": 4595,
+          "sha256": "e0e631bd8574706948b2579a97ffa4bad54698bd15728128ef2685bf78e5644d",
+          "elapsedSeconds": 0.886,
+          "cfRay": "a54c12aa0c1c2aab-LAX",
+          "cfCacheStatus": "HIT",
+          "responseDate": "Tue, 03 Nov 2026 14:29:44 GMT",
+          "captureMethod": "Observed same-turn tool output; no second download during report finalization"
+        },
+        "originalDiagnosticPreserved": true
+      },
+      "elapsedSeconds": 0.886,
+      "priorVerificationResults": [
+        {
+          "name": "static llms.txt",
+          "passed": false,
+          "failure": "Network verification could not complete",
+          "classification": "transient-network-unresolved",
+          "details": {
+            "path": "/dist/llms.txt",
+            "errorType": "ReadTimeout"
+          },
+          "elapsedSeconds": 94.485
+        },
+        {
+          "name": "static llms.txt",
+          "passed": false,
+          "failure": "Network verification could not complete",
+          "classification": "transient-network-unresolved",
+          "details": {
+            "path": "/dist/llms.txt",
+            "errorType": "ReadTimeout"
+          },
+          "elapsedSeconds": 94.085
+        }
+      ]
+    },
+    {
+      "name": "main page composition data matches API",
+      "passed": true,
+      "details": {
+        "exactBytes": true,
+        "sameStatsAsAPI": true,
+        "sha256": "bdcb719b24c129eb4880eba8053a38c45d8f7a83be0cfc87731ab42168420c24",
+        "total": 13461
+      },
+      "elapsedSeconds": 1.265
+    },
+    {
+      "name": "library browse index and aliases match current catalogue",
+      "passed": true,
+      "details": {
+        "sha256": "c2786b1fa4c2a42ec923f043242baeb6f96be7dd82066ab9362fd35d3d1e4c9d",
+        "bytes": 18755136,
+        "all56IdentitiesPresent": true,
+        "allAliasMappingsPreserved": true,
+        "total": 13461
+      },
+      "elapsedSeconds": 3.19
+    },
+    {
+      "name": "static detail shard catalog-details/335ae8bb2be25342cd33bc0a6f8ffb070993964a343360826d586033c4722177.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/335ae8bb2be25342cd33bc0a6f8ffb070993964a343360826d586033c4722177.json",
+        "sha256": "335ae8bb2be25342cd33bc0a6f8ffb070993964a343360826d586033c4722177",
+        "sampleIds": [
+          "refresh-20261103-kansei-distance-fog"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.357
+    },
+    {
+      "name": "static detail shard catalog-details/d0870ddd7dc6746811c85238526e1ba3876204d2c140624b20bc2c01fe27cd84.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/d0870ddd7dc6746811c85238526e1ba3876204d2c140624b20bc2c01fe27cd84.json",
+        "sha256": "d0870ddd7dc6746811c85238526e1ba3876204d2c140624b20bc2c01fe27cd84",
+        "sampleIds": [
+          "refresh-20261103-magicui-dither-field",
+          "refresh-20261103-lucide-hot-air-balloon",
+          "refresh-20261103-tabler-beach-bag",
+          "refresh-20261103-gl-transitions-accordion",
+          "refresh-20261103-rikiya-20261027"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.409
+    },
+    {
+      "name": "static detail shard catalog-details/d124c842727b49dc078da15f4d8eb86f8021ee8475c7e7fc34f505bef4e2d796.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/d124c842727b49dc078da15f4d8eb86f8021ee8475c7e7fc34f505bef4e2d796.json",
+        "sha256": "d124c842727b49dc078da15f4d8eb86f8021ee8475c7e7fc34f505bef4e2d796",
+        "sampleIds": [
+          "refresh-20261103-motion-fx-chrome-type",
+          "refresh-20261103-framefields-swarm3d-pipeline",
+          "refresh-20261103-spektral-fragment",
+          "refresh-20261103-pixelfx-egg-hatch",
+          "refresh-20261103-shaders-jpeg-block-compute"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.306
+    },
+    {
+      "name": "static detail shard catalog-details/51d2d68ef83f1fda6eca3ecaa66c8a6acb06fb75694e21f5230122622a155e0e.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/51d2d68ef83f1fda6eca3ecaa66c8a6acb06fb75694e21f5230122622a155e0e.json",
+        "sha256": "51d2d68ef83f1fda6eca3ecaa66c8a6acb06fb75694e21f5230122622a155e0e",
+        "sampleIds": [
+          "design-lucide-dollar-sign"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.253
+    },
+    {
+      "name": "static detail shard catalog-details/13570d6f30dff65ef7b99e5d011642d6db878a74b8c909c75b956f69a2ce44ad.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/13570d6f30dff65ef7b99e5d011642d6db878a74b8c909c75b956f69a2ce44ad.json",
+        "sha256": "13570d6f30dff65ef7b99e5d011642d6db878a74b8c909c75b956f69a2ce44ad",
+        "sampleIds": [
+          "refresh-20261026-framefields-focus-zoom"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.456
+    },
+    {
+      "name": "static detail shard catalog-details/91ccf4711b8c030ad7f0b7dc0314cf19ae4ed7164a444c39099db273eae6a7b5.json",
+      "passed": true,
+      "details": {
+        "path": "catalog-details/91ccf4711b8c030ad7f0b7dc0314cf19ae4ed7164a444c39099db273eae6a7b5.json",
+        "sha256": "91ccf4711b8c030ad7f0b7dc0314cf19ae4ed7164a444c39099db273eae6a7b5",
+        "sampleIds": [
+          "refresh-20261026-motion-fx-lab-clear-drink-sequence"
+        ],
+        "fullSourceAndPreviewExact": true,
+        "originalOrConceptExecuted": false
+      },
+      "elapsedSeconds": 0.803
+    },
+    {
+      "name": "lightweight AI SKILL ZIP matches sources",
+      "passed": true,
+      "details": {
+        "sha256": "808f68e4c99825231c072dbb639f4714b57662af687d92f074902936e22b5992",
+        "bytes": 9040,
+        "entries": [
+          "motion-lab/SKILL.md",
+          "motion-lab/scripts/retrieve.py",
+          "motion-lab/LICENSE"
+        ],
+        "fullDatabaseBundled": false,
+        "codeExecuted": false
+      },
+      "elapsedSeconds": 0.371
+    },
+    {
+      "name": "site OG image exact bytes",
+      "passed": true,
+      "details": {
+        "path": "assets/og-site.png",
+        "bytes": 1461436,
+        "sha256": "b90f594889ac1bc3d9e01340ce1014d454813ebbaad63dea43bd2e2fed27a056",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "image/png",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.871
+    },
+    {
+      "name": "private path blocked /data/catalog.json",
+      "passed": true,
+      "details": {
+        "path": "/data/catalog.json",
+        "status": 404
+      },
+      "elapsedSeconds": 0.196
+    },
+    {
+      "name": "private path blocked /catalog.sql",
+      "passed": true,
+      "details": {
+        "path": "/catalog.sql",
+        "status": 404
+      },
+      "elapsedSeconds": 0.18
+    },
+    {
+      "name": "private path blocked /cloudflare/generated/bulk.json",
+      "passed": true,
+      "details": {
+        "path": "/cloudflare/generated/bulk.json",
+        "status": 404
+      },
+      "elapsedSeconds": 0.174
+    },
+    {
+      "name": "private path blocked /.git/config",
+      "passed": true,
+      "details": {
+        "path": "/.git/config",
+        "status": 404
+      },
+      "elapsedSeconds": 0.182
+    },
+    {
+      "name": "private path blocked /__bulk/invalid.bin",
+      "passed": true,
+      "details": {
+        "path": "/__bulk/invalid.bin",
+        "status": 404
+      },
+      "elapsedSeconds": 0.173
+    },
+    {
+      "name": "complete catalogue streamed once and SHA256 verified",
+      "passed": true,
+      "details": {
+        "bytes": 146629215,
+        "sha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+        "singleDownload": true,
+        "responseRetainedInMemory": false,
+        "exactBytes": true
+      },
+      "elapsedSeconds": 21.963
+    },
+    {
+      "name": "obsolete navigation.js correctly absent",
+      "passed": true,
+      "details": {
+        "expectedStatus": 404,
+        "observedStatus": 404,
+        "activeHtmlReferencePresent": false,
+        "localFilePresent": false,
+        "previousObservedResponseReused": true,
+        "noAdditionalHttpRequest": true
+      },
+      "elapsedSeconds": 0
+    },
+    {
+      "name": "static styles.css",
+      "passed": true,
+      "details": {
+        "path": "styles.css",
+        "bytes": 21106,
+        "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/css",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.934
+    },
+    {
+      "name": "static preview.css",
+      "passed": true,
+      "details": {
+        "path": "preview.css",
+        "bytes": 4764,
+        "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+        "exactBytes": true,
+        "securityHeaders": {
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "strict-transport-security": "max-age=31536000",
+          "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests",
+          "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          "content-type": "text/css",
+          "cache-control": "public, max-age=0, must-revalidate"
+        }
+      },
+      "elapsedSeconds": 0.37
+    }
+  ],
+  "complete": true,
+  "httpRequests": 150,
+  "requestAttempts": [
+    {
+      "path": "/",
+      "attempt": 1,
+      "status": 307,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsedSeconds": 2.388
+    },
+    {
+      "path": "/api/stats",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2476,
+      "sha256": "276969d1bf5a976264ff1ee2ac5ddcdb62e760cb58e9415c5a6102ccaf51bd2a",
+      "elapsedSeconds": 1.233
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-distance-fog",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12113,
+      "sha256": "1660078da5af7148e100998d60ba54fdd7d31be1d25b5644bc53d5a60adbdc77",
+      "elapsedSeconds": 3.101
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-kansei-distance-fog&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 692,
+      "sha256": "4ee7a223ac0f6c5dcf90786d3f83a3647913a1cb214d97a5404be2df3dddaf46",
+      "elapsedSeconds": 3.977
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-screen-space-glass",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16930,
+      "sha256": "fb5962fe715f788776a6a46b3f14a913351a83ec832eb885df992a1458a98865",
+      "elapsedSeconds": 3.035
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-kansei-screen-space-glass&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 712,
+      "sha256": "44353b6fef2089b6968a9baa3b5844917b94000b186f042c7cea6598898ab10e",
+      "elapsedSeconds": 1.363
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-particle-sdf-flow",
+      "attempt": 1,
+      "networkError": "TimeoutError"
+    },
+    {
+      "path": "/api/items/refresh-20261103-kansei-particle-sdf-flow",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 31583,
+      "sha256": "8c33b6d0c20da713639e3c48e6464eb6e6c966b53572fcb4b2987ca67ae69cb3",
+      "elapsedSeconds": 2.944
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-kansei-particle-sdf-flow&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 757,
+      "sha256": "2807b44592d9ca04de96b1396e3562afa2b37f5d903c22ccee335fb1852d6008",
+      "elapsedSeconds": 8.092
+    },
+    {
+      "path": "/api/items/refresh-20261103-magicui-dither-field",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 46513,
+      "sha256": "b7989a9fd784e5ba9702a639a132f20d9e902aabf8a7e46a52a3389e649a526a",
+      "elapsedSeconds": 1.265
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-magicui-dither-field&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 741,
+      "sha256": "e7f52c8edafeebb4a33e6f68a061b7456cc473c333c036cfc2795cd27e585df6",
+      "elapsedSeconds": 3.6
+    },
+    {
+      "path": "/api/items/refresh-20261103-lucide-hot-air-balloon",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6225,
+      "sha256": "1809d6ba1547f5581a979feb21b85f96d85a10b865f69ad16a959c47dd910237",
+      "elapsedSeconds": 3.506
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-lucide-hot-air-balloon&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 641,
+      "sha256": "b40b104352acee2cc353ef424712f9c511118f20db5e4e821803381d88dd5c8e",
+      "elapsedSeconds": 3.461
+    },
+    {
+      "path": "/api/items/refresh-20261103-lucide-ball-wave",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6244,
+      "sha256": "08073331400345c97855480e825fdd28707eaa96427f58c45c643c70ae1f012f",
+      "elapsedSeconds": 8.265
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-lucide-ball-wave&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 633,
+      "sha256": "ce5273d690194601d3b6b24d84a91eed08594524701f451360dcabbaf5632c59",
+      "elapsedSeconds": 1.698
+    },
+    {
+      "path": "/api/items/refresh-20261103-lucide-boxes-linked",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 6689,
+      "sha256": "a0b59e9dc39cad490c76b1ac44be35f300a034a47640969d81f015621970ca27",
+      "elapsedSeconds": 1.127
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-lucide-boxes-linked&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 617,
+      "sha256": "7d45a5b092e2d5eb5c2146ddea569ca5c003cce469266fc713d11f5846897b33",
+      "elapsedSeconds": 2.797
+    },
+    {
+      "path": "/api/items/refresh-20261103-lucide-chart-bell-curve",
+      "attempt": 1,
+      "networkError": "TimeoutError"
+    },
+    {
+      "path": "/api/items/refresh-20261103-lucide-chart-bell-curve",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 6092,
+      "sha256": "da00f9f69547283d46891f2904108a9f4387cbf10b50a6f6de76798dcf5361f2",
+      "elapsedSeconds": 2.018
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-lucide-chart-bell-curve&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 619,
+      "sha256": "1a1692830a53afe4f06d56ac7df6c715184a898ae25f03eb565f863e9f4afc7b",
+      "elapsedSeconds": 1.304
+    },
+    {
+      "path": "/api/items/refresh-20261103-tabler-beach-bag",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4296,
+      "sha256": "988e382b12e7fd8229d7814e27d20efc4e6933a2da5550809a97e7e2e3462374",
+      "elapsedSeconds": 1.184
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-tabler-beach-bag&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 615,
+      "sha256": "438c8f5610e21f7bdf64abd518c6676738285941d9b263c937f5d11b537dc105",
+      "elapsedSeconds": 1.356
+    },
+    {
+      "path": "/api/items/refresh-20261103-tabler-book-clone",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4281,
+      "sha256": "09407ac469d58de71c5b7a9d6d3aafadeead09fd1695423627ce4bf4916aee6d",
+      "elapsedSeconds": 8.758
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-tabler-book-clone&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 622,
+      "sha256": "c93994e7453e49533fa36cf5807c045dbd42953051a231a1ec86a07ec2c2f213",
+      "elapsedSeconds": 1.335
+    },
+    {
+      "path": "/api/items/refresh-20261103-tabler-decagram",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4161,
+      "sha256": "27810ee4c3c52ab90cddefa2c2d049ec9c8e9c69a02ad5f7df1f8d3526d6b4bd",
+      "elapsedSeconds": 1.148
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-tabler-decagram&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 621,
+      "sha256": "e45f3b8e6c728c02ea1ab32334614e0ef5a6711221acd8c29b17ff9a39cb373e",
+      "elapsedSeconds": 1.414
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-accordion",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13447,
+      "sha256": "face82109ebba99c591ef6205b0df8c605a95c1efaa6640015273e270b3780d1",
+      "elapsedSeconds": 3.194
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-accordion&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 694,
+      "sha256": "2be63c2196a63465d5ed8404ce8857dd6dcbbfcd2c485c75842cfd7dc084e02d",
+      "elapsedSeconds": 2.66
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-ascii",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 20724,
+      "sha256": "d122b9b989ff5e1c28731d9c7f056218cb0d58e4c331283d7ab738a6818cf882",
+      "elapsedSeconds": 3.955
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-ascii&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 697,
+      "sha256": "13f59259551717d5e8f2fbcc921ecc4986bba1aca69209a885179202dedeb125",
+      "elapsedSeconds": 1.358
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-bokehdissolve",
+      "attempt": 1,
+      "networkError": "TimeoutError"
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-bokehdissolve",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 13813,
+      "sha256": "19717ed7ee9de87ad14e0562d3119aaf76462798e9ca06663d926a5113a4c980",
+      "elapsedSeconds": 3.432
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-bokehdissolve&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 706,
+      "sha256": "c191e9753c83d4e7b92f6b111304949b61a69880ec6e07688f93a92deea5838b",
+      "elapsedSeconds": 2.385
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-bloomdissolve",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13896,
+      "sha256": "e468031d42bead4096fc8b9faaf2383b74f350e08a3c4ced3900cab36068472a",
+      "elapsedSeconds": 1.559
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-bloomdissolve&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 714,
+      "sha256": "8a50fa59f2ebb812045cc89316db56ae5c8c6917fb411f88e985cd1d4dc4520f",
+      "elapsedSeconds": 1.159
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-brushwipe",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13709,
+      "sha256": "3aaf5054b0a95197648d2760cf9127b868146790f4fb3a9de2f78ab2e420000a",
+      "elapsedSeconds": 1.384
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-brushwipe&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 709,
+      "sha256": "a83e0dfe985eeb8bd1acd9279b73215982f2a0b73cf1899cb1e8acb8f3f33aa6",
+      "elapsedSeconds": 1.365
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-cylinderroll",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13515,
+      "sha256": "31b8788e0c164c04604ca2e75ae39cbb06e61fae70803f7ecbcfb16a3ef660bb",
+      "elapsedSeconds": 4.708
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-cylinderroll&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 710,
+      "sha256": "0c26064e2b72d9c29c4d39ecb2fc3eebf43fa17c6b1c7d3871d4f7150018f8d3",
+      "elapsedSeconds": 2.444
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-disintegrate",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16495,
+      "sha256": "e2ad22d9389e615941a9795513f3ea40df70e722816e67e6f1b4e064695596cd",
+      "elapsedSeconds": 1.116
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-disintegrate&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 713,
+      "sha256": "d7aac7d6d55ab76dad03c86be7ac7e3f90dc1501a26eaf0248e401a3f18914b3",
+      "elapsedSeconds": 1.467
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-filmstrip",
+      "attempt": 1,
+      "networkError": "TimeoutError"
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-filmstrip",
+      "attempt": 2,
+      "status": 200,
+      "bytes": 15040,
+      "sha256": "1ff013b622bc226127c45495b8f2d29bcc406e5d45391e15e5661d6528b897d5",
+      "elapsedSeconds": 4.133
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-filmstrip&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 717,
+      "sha256": "e8c3a9dae57360c143f5dc5e9db7ef0603095a4128023bc958ad3ddb45b65df3",
+      "elapsedSeconds": 1.448
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-flamewipe",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16814,
+      "sha256": "dee26c3dd5a7909420e65f0def95302230883fb1ee818ac885ea965b31ee185f",
+      "elapsedSeconds": 1.852
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-flamewipe&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 711,
+      "sha256": "d61c4bb205c3e7ad2dce47e1c8b415676c0fca8153d8002cefa667988a051466",
+      "elapsedSeconds": 1.386
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-gooeywipe",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13542,
+      "sha256": "d5308c743874c4f67bc08e1e0c4c10da1f3d400080139a5caa012c08c4c205f4",
+      "elapsedSeconds": 2.56
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-gooeywipe&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 698,
+      "sha256": "d0d52021ac7b7aca47e99cb9ca638bc6d23a26dadcee0276052cfb4a4e5befe2",
+      "elapsedSeconds": 1.399
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-halftone",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16505,
+      "sha256": "1b526f85f7915c04b225b0e680dcebba7508de18cd4d0ce110468113dff14e60",
+      "elapsedSeconds": 2.719
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-halftone&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 708,
+      "sha256": "e58a2df624421a98f07714318436f09f1f5e5047620f48630b18585b294af69a",
+      "elapsedSeconds": 1.381
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-inkbleed",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 13234,
+      "sha256": "965e94132b8c470822d6913c6d5969fc008ed4ad929d87e7c5234eea11f34279",
+      "elapsedSeconds": 1.312
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-inkbleed&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 700,
+      "sha256": "2485f31bcca06c698c3c0dd2a0e00b4492e3ae6761b95bb32d2bdc23ac4e8922",
+      "elapsedSeconds": 2.3
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-lensflare",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 14712,
+      "sha256": "17397f37bc6051049f4d423ec84e4ef3fe99621a6c1f02fc3676a5ffbd2e8857",
+      "elapsedSeconds": 3.23
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-lensflare&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 713,
+      "sha256": "2f65d29d28d686c512a36ca223377bf57a2db93f98673440ab56c81b8b4ed8e9",
+      "elapsedSeconds": 1.281
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-lightrays",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 15281,
+      "sha256": "8c45e89ec925e3b162d1c2c7a60cecc2206945a0a6c83993387a3f00fa397c6e",
+      "elapsedSeconds": 1.133
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-lightrays&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 716,
+      "sha256": "1ac047d8b9b0cae80ee78f8c28e1580d4e30d67a1c0b5c9a16bdaef15754d4f7",
+      "elapsedSeconds": 2.94
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-lightstreaks",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 14756,
+      "sha256": "34076051e30e5169cd4dce9eb38e6e08adeb6dc90b351ea547525b15eb3d6d59",
+      "elapsedSeconds": 1.838
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-lightstreaks&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 728,
+      "sha256": "91dd3e2bde07a3e9fc0bebd186dc4acf3d587f9416bc195d7a7c15946c45ebc7",
+      "elapsedSeconds": 3.33
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-papertear",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12575,
+      "sha256": "b394fdb4c3758667400309add18f7e9163e50bcc65b0b7dc9b2fef29b257c5a2",
+      "elapsedSeconds": 0.645
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-papertear&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 708,
+      "sha256": "079d215b1c13702e280e53fca44e7f6389097238c99cc2b21a815412c7c23c62",
+      "elapsedSeconds": 2.594
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-photodevelop",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11762,
+      "sha256": "6ab6f7dd15ca91486e2d92d46236673da45841602b0a286212069596dbe117b9",
+      "elapsedSeconds": 4.6
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-photodevelop&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 710,
+      "sha256": "2242337bc7e8cc8679281d8026a6237179d2827824127dc5aa7d1262a6471e9d",
+      "elapsedSeconds": 1.819
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-pixelstretch",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 12854,
+      "sha256": "638d4ed5613a0788fcc05e4971f7f555d42fc2720faee44ed4659161603c4da9",
+      "elapsedSeconds": 0.754
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-pixelstretch&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 702,
+      "sha256": "21bab7471584e3a57a56407505b13567b83bd78c3217af14ccccf26057463411",
+      "elapsedSeconds": 0.79
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-puzzle",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 14886,
+      "sha256": "7db52191027b7412dfca3e16e4b8b94814787344e15f3bf70425f914d07abd85",
+      "elapsedSeconds": 5.21
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-puzzle&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 710,
+      "sha256": "b4347586e9be67181a5721302b653298d2156113bc7e8c860121224d53fa0e5e",
+      "elapsedSeconds": 0.795
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-smokedissolve",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 14520,
+      "sha256": "058a5d829944f2b5724348bd0126d84fd60595aa2a3b96aa8fe3828a29dc0e29",
+      "elapsedSeconds": 1.383
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-smokedissolve&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 712,
+      "sha256": "e0e7b3cddf6b22064727ca753a5d1bbb0772de1617fac406d8cb9e38694fb1c4",
+      "elapsedSeconds": 1.883
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-splatterwipe",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16626,
+      "sha256": "9ac83b3a6a024ab6fec6d2cca03267987ac8ea283b9fa981de1327842d78935f",
+      "elapsedSeconds": 1.832
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-splatterwipe&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 719,
+      "sha256": "42f9f7e8ccbcdacc8ee16a5b8c282416d9a5fb5cdfacbf87c1b758be14ed9c4e",
+      "elapsedSeconds": 1.806
+    },
+    {
+      "path": "/api/items/refresh-20261103-gl-transitions-tvturnoff",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11101,
+      "sha256": "97f881339ecef3cbb2f6f2b9b77dbb28ada2d52cc9ff1c8a66931474b4275c73",
+      "elapsedSeconds": 1.585
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-gl-transitions-tvturnoff&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 713,
+      "sha256": "d2e223a1431547dd67e3a638c47e3050039a1f36bfe39808c914721603b85bd7",
+      "elapsedSeconds": 2.388
+    },
+    {
+      "path": "/api/items/refresh-20261103-rikiya-20261027",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 42448,
+      "sha256": "518d038ceb2f851b95156463fc6e3b74bfe8f9d7bad8b14629473f87a41f436b",
+      "elapsedSeconds": 9.186
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-rikiya-20261027&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 731,
+      "sha256": "c369ceae056a9534ac7688f31c661e1565374b39c90ac4e41b494519a93dd7dd",
+      "elapsedSeconds": 0.764
+    },
+    {
+      "path": "/api/items/refresh-20261103-rikiya-20261103",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 51719,
+      "sha256": "91bb30de4735adc64d1b3a3888d1780864e2a5b755c1e2e46469b3c6101a2cf0",
+      "elapsedSeconds": 6.333
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-rikiya-20261103&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1417,
+      "sha256": "5d0e119c7b9a3dc0798faad3904eefcc562e35655d0dd1eaad69045cf105ecea",
+      "elapsedSeconds": 0.823
+    },
+    {
+      "path": "/api/items/refresh-20261103-motion-fx-chrome-type",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 50967,
+      "sha256": "616f845a2374bca21f51ab341d514b55542f8fef2351a0b8c8e70c38f0fc3d6d",
+      "elapsedSeconds": 9.001
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-motion-fx-chrome-type&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 713,
+      "sha256": "55ddd32ae36031c272a4764ff0558b23300b960ecc046f32157f9a47977bab5e",
+      "elapsedSeconds": 0.721
+    },
+    {
+      "path": "/api/items/refresh-20261103-motion-fx-mural",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 65706,
+      "sha256": "0ae618e98cc7fb7284b886e7fb95d200796f7d9f13e576ec7d387183a4af1f23",
+      "elapsedSeconds": 6.025
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-motion-fx-mural&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 714,
+      "sha256": "e0256ae193661784f3fb324b0a1efc2dfcb11ba6bd9117408aa1f04d265c93a6",
+      "elapsedSeconds": 0.731
+    },
+    {
+      "path": "/api/items/refresh-20261103-framefields-swarm3d-pipeline",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 57833,
+      "sha256": "94bfb8ea2f79491a690d1a92acf573fb4d3ea51eca6cf66d6783f46c9ce3ddc3",
+      "elapsedSeconds": 5.837
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-framefields-swarm3d-pipeline&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 790,
+      "sha256": "ce111d3518b83cc65196457f86c437e5ab805a2c4087ad0cb2ed696d8b88b1f6",
+      "elapsedSeconds": 2.25
+    },
+    {
+      "path": "/api/items/refresh-20261103-spektral-fragment",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 18278,
+      "sha256": "20b9a22a8fb776d84465c97298b97bc281d8a486000cfc6449c059e79d15a302",
+      "elapsedSeconds": 1.992
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-spektral-fragment&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 707,
+      "sha256": "004d439b08fb926d1c405c0824fbc93b12f571f694539815cac9768395287469",
+      "elapsedSeconds": 1.662
+    },
+    {
+      "path": "/api/items/refresh-20261103-pixelfx-egg-hatch",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 27227,
+      "sha256": "8015aa2eba4d6034e78ae0ac87a5ba14f4a16c263f038cd654aada0c6e467008",
+      "elapsedSeconds": 3.711
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-pixelfx-egg-hatch&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 718,
+      "sha256": "d25b15f7e83612c3db09c184851cf32dab32ebfde4c81ebfbd620492d34068ab",
+      "elapsedSeconds": 0.776
+    },
+    {
+      "path": "/api/items/refresh-20261103-pixelfx-chain-lightning",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 20519,
+      "sha256": "be0becde3f07ec3a7e76e9354a61e4d431a11ce7bb0eaf076c8b0cb828613718",
+      "elapsedSeconds": 4.136
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-pixelfx-chain-lightning&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 749,
+      "sha256": "09c638e540c27e69a711b273bd3df5db44c99bcb876aa27504cb67501452a25d",
+      "elapsedSeconds": 0.818
+    },
+    {
+      "path": "/api/items/refresh-20261103-pixelfx-health-bar-hit",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 16470,
+      "sha256": "85eb30ef826142aad4e598bf827c1e3772211d9944a02eb7a2ab5c5c6a7a6477",
+      "elapsedSeconds": 1.598
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-pixelfx-health-bar-hit&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 738,
+      "sha256": "1213932175b67f5b1cc6139bd47d32bce75e6a94127c99d8b5e16fb0d818e1cb",
+      "elapsedSeconds": 1.647
+    },
+    {
+      "path": "/api/items/refresh-20261103-shaders-jpeg-block-compute",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 22017,
+      "sha256": "6c6c20719668d661a528cb20f9c6cd5554b2eaeec85b303b972fbd929b652d7c",
+      "elapsedSeconds": 2.047
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261103-shaders-jpeg-block-compute&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 774,
+      "sha256": "1e9e40f66e2aedc7ec263e65ef5e0a69a1d1c74b6de538ef35aca0b8ae64a3f8",
+      "elapsedSeconds": 0.72
+    },
+    {
+      "path": "/api/items/design-lucide-dollar-sign",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7252,
+      "sha256": "055c41af10d20f1b92d0e7f47fdb7153721b61dcce7c02761758503de4994cee",
+      "elapsedSeconds": 1.749
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-dollar-sign&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1162,
+      "sha256": "5c0140a1fb60fb13eb05a0a353546e8e8f29064a16aee5e7078fee89e97398de",
+      "elapsedSeconds": 0.762
+    },
+    {
+      "path": "/api/items/design-lucide-georgian-lari",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7308,
+      "sha256": "4447fed0dd04e7ecf679a33527a5f0188c09fad3708a0a8e5251e04a1229ef50",
+      "elapsedSeconds": 0.89
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-georgian-lari&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 600,
+      "sha256": "20f6e4279d9ceac09f5af029ae4941107f055a25d38c72db3970ac82172be46d",
+      "elapsedSeconds": 0.741
+    },
+    {
+      "path": "/api/items/design-lucide-indian-rupee",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7282,
+      "sha256": "1a02739f5a1f0fbcc2f0ec7f727a705200065607fbfb76f32a147718c9c0cd61",
+      "elapsedSeconds": 1.752
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-indian-rupee&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1745,
+      "sha256": "1f1c5cff96520427e7e0b0467582d3c189c09568d91731f3f1ca9207ef382238",
+      "elapsedSeconds": 1.225
+    },
+    {
+      "path": "/api/items/design-lucide-japanese-yen",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7289,
+      "sha256": "6fce6d18e34bbf968d6664812fc96b9896064d54e2ff46c8484ab61badf39a3a",
+      "elapsedSeconds": 0.861
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-japanese-yen&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1745,
+      "sha256": "bcd059ad2134e84d057172c6fc80d29adc7984b8ee9aec65897049ede686c7a1",
+      "elapsedSeconds": 1.63
+    },
+    {
+      "path": "/api/items/design-lucide-nepali-rupee",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7310,
+      "sha256": "f0f6d7bb21db676881e4a8e5ddc9f31ca2e968c1f92a7c9489124ef84d5bcc12",
+      "elapsedSeconds": 2.383
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-nepali-rupee&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 597,
+      "sha256": "acd0d064907e5a18e13743dfb2b023109fbecc2f578d23ea1521dc672725bd87",
+      "elapsedSeconds": 0.826
+    },
+    {
+      "path": "/api/items/design-lucide-philippine-peso",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7317,
+      "sha256": "495b6156dd84d6ec8d01817fda72b6dc0d24114f6b4db51ddd99ac2e9fc460aa",
+      "elapsedSeconds": 1.835
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-philippine-peso&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 606,
+      "sha256": "ba4c33c48799f85ebbdded215e2b9de3b259f5185cfb0662641c420ad073a8e4",
+      "elapsedSeconds": 1.213
+    },
+    {
+      "path": "/api/items/design-lucide-pound-sterling",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7291,
+      "sha256": "3a46fea26d0e4e97d25a3621b903669610cf9993f85f59ae093325442ced6724",
+      "elapsedSeconds": 1.733
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-pound-sterling&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1763,
+      "sha256": "114f494e0af9f44055459f364f9237cbe2cc1d46210c52622a619ca118c2a724",
+      "elapsedSeconds": 0.861
+    },
+    {
+      "path": "/api/items/design-lucide-russian-ruble",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7269,
+      "sha256": "556c8c5b8880823858cb7dee2c95c80eef22867b6a1feb99ed8805a2da0eb3fd",
+      "elapsedSeconds": 1.685
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-russian-ruble&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 600,
+      "sha256": "be851a4a15b04f5564d7d57d683d6d599ce550ef0d0a30c9f3ddce7ebdbc5f84",
+      "elapsedSeconds": 0.846
+    },
+    {
+      "path": "/api/items/design-lucide-saudi-riyal",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7344,
+      "sha256": "0ebcf105a4f50464080c22af63efda5e41f1e4c2753923529d23f0e23238eda5",
+      "elapsedSeconds": 1.405
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-saudi-riyal&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 594,
+      "sha256": "5b34b086a8325d52d75fc456cc981f615742e759ef7f310c1e52dbd410d8d571",
+      "elapsedSeconds": 0.841
+    },
+    {
+      "path": "/api/items/design-lucide-swiss-franc",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7263,
+      "sha256": "aa722a600cd3995845352b92ee653a6f4d21e02115743fb7c012e58e3bbd8945",
+      "elapsedSeconds": 1.352
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-swiss-franc&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1736,
+      "sha256": "d26ea5df9bb1b34708ee415f975109cb030fc9c67a1b186b56ea1724de6f697d",
+      "elapsedSeconds": 1.796
+    },
+    {
+      "path": "/api/items/design-lucide-turkish-lira",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7313,
+      "sha256": "fe3d5427edd416556a646d05661d8d906a1d2832281f9186b110439bde5e071e",
+      "elapsedSeconds": 1.68
+    },
+    {
+      "path": "/api/search-index?q=design-lucide-turkish-lira&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1745,
+      "sha256": "e2c64caf5d19fdcf67c24887b966ec466051409655cf91c80c264342e2e79226",
+      "elapsedSeconds": 0.774
+    },
+    {
+      "path": "/api/items/refresh-20261026-framefields-focus-zoom",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 30543,
+      "sha256": "b8b3a1919cffb0d76a0168b08a670f1ab8bf47d067dd441d3a1c2874d3862f02",
+      "elapsedSeconds": 4.716
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-framefields-focus-zoom&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 712,
+      "sha256": "4a4ff8907faa432b2428166621d9f75fa2596f711ecad738e67a54d79d9cb8ed",
+      "elapsedSeconds": 0.741
+    },
+    {
+      "path": "/api/items/refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 46237,
+      "sha256": "ba04a5b2b6df3382b5339a41488f985bfa422b050e8353565ed1016debb4cff8",
+      "elapsedSeconds": 3.995
+    },
+    {
+      "path": "/api/search-index?q=refresh-20261026-motion-fx-lab-clear-drink-sequence&limit=100",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 709,
+      "sha256": "f2a1e3956f951ae610cc812970ed65e6cac1dc0de86a5e56675afc9c8f38e703",
+      "elapsedSeconds": 0.685
+    },
+    {
+      "path": "/api/items/animate-bounceinleft",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 5308,
+      "sha256": "b9384818dd338584cc683375d531fcc51548be15518f7bfa4a21808df7d446ca",
+      "elapsedSeconds": 1.083
+    },
+    {
+      "path": "/dist/index.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11929,
+      "sha256": "bc3f9e33804a45eaff1a6168e9c9a14dad3d396ea08a99bdc8b51877a1f42663",
+      "elapsedSeconds": 1.15
+    },
+    {
+      "path": "/dist/library.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 7904,
+      "sha256": "9085901afc8af6e6a57b7f218bc3c46e029fbe81748475fd60383b7f1a6da66e",
+      "elapsedSeconds": 0.931
+    },
+    {
+      "path": "/dist/home.js",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 30860,
+      "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+      "elapsedSeconds": 1.889
+    },
+    {
+      "path": "/dist/home.css",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 11605,
+      "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+      "elapsedSeconds": 0.753
+    },
+    {
+      "path": "/dist/app.js",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 95482,
+      "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+      "elapsedSeconds": 3.041
+    },
+    {
+      "path": "/dist/preview.js",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 57082,
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "elapsedSeconds": 1.406
+    },
+    {
+      "path": "/dist/performance.js",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2224,
+      "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+      "elapsedSeconds": 0.273
+    },
+    {
+      "path": "/dist/navigation.js",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsedSeconds": 0.27
+    },
+    {
+      "path": "/dist/llms.txt",
+      "attempt": 1,
+      "networkError": "ReadTimeout"
+    },
+    {
+      "path": "/dist/llms.txt",
+      "attempt": 2,
+      "networkError": "ReadTimeout"
+    },
+    {
+      "path": "/dist/catalog-stats.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 2524,
+      "sha256": "bdcb719b24c129eb4880eba8053a38c45d8f7a83be0cfc87731ab42168420c24",
+      "elapsedSeconds": 1.264
+    },
+    {
+      "path": "/dist/catalog-browse.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 18755136,
+      "sha256": "c2786b1fa4c2a42ec923f043242baeb6f96be7dd82066ab9362fd35d3d1e4c9d",
+      "elapsedSeconds": 2.986
+    },
+    {
+      "path": "/dist/catalog-details/335ae8bb2be25342cd33bc0a6f8ffb070993964a343360826d586033c4722177.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 523446,
+      "sha256": "335ae8bb2be25342cd33bc0a6f8ffb070993964a343360826d586033c4722177",
+      "elapsedSeconds": 0.353
+    },
+    {
+      "path": "/dist/catalog-details/d0870ddd7dc6746811c85238526e1ba3876204d2c140624b20bc2c01fe27cd84.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 495326,
+      "sha256": "d0870ddd7dc6746811c85238526e1ba3876204d2c140624b20bc2c01fe27cd84",
+      "elapsedSeconds": 0.405
+    },
+    {
+      "path": "/dist/catalog-details/d124c842727b49dc078da15f4d8eb86f8021ee8475c7e7fc34f505bef4e2d796.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 330769,
+      "sha256": "d124c842727b49dc078da15f4d8eb86f8021ee8475c7e7fc34f505bef4e2d796",
+      "elapsedSeconds": 0.304
+    },
+    {
+      "path": "/dist/catalog-details/51d2d68ef83f1fda6eca3ecaa66c8a6acb06fb75694e21f5230122622a155e0e.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 424026,
+      "sha256": "51d2d68ef83f1fda6eca3ecaa66c8a6acb06fb75694e21f5230122622a155e0e",
+      "elapsedSeconds": 0.25
+    },
+    {
+      "path": "/dist/catalog-details/13570d6f30dff65ef7b99e5d011642d6db878a74b8c909c75b956f69a2ce44ad.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 513232,
+      "sha256": "13570d6f30dff65ef7b99e5d011642d6db878a74b8c909c75b956f69a2ce44ad",
+      "elapsedSeconds": 0.451
+    },
+    {
+      "path": "/dist/catalog-details/91ccf4711b8c030ad7f0b7dc0314cf19ae4ed7164a444c39099db273eae6a7b5.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 512681,
+      "sha256": "91ccf4711b8c030ad7f0b7dc0314cf19ae4ed7164a444c39099db273eae6a7b5",
+      "elapsedSeconds": 0.798
+    },
+    {
+      "path": "/dist/motion-lab-skill.zip",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 9040,
+      "sha256": "808f68e4c99825231c072dbb639f4714b57662af687d92f074902936e22b5992",
+      "elapsedSeconds": 0.369
+    },
+    {
+      "path": "/dist/assets/og-site.png",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 1461436,
+      "sha256": "b90f594889ac1bc3d9e01340ce1014d454813ebbaad63dea43bd2e2fed27a056",
+      "elapsedSeconds": 0.869
+    },
+    {
+      "path": "/data/catalog.json",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.196
+    },
+    {
+      "path": "/catalog.sql",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.18
+    },
+    {
+      "path": "/cloudflare/generated/bulk.json",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.174
+    },
+    {
+      "path": "/.git/config",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.182
+    },
+    {
+      "path": "/__bulk/invalid.bin",
+      "attempt": 1,
+      "status": 404,
+      "bytes": 21,
+      "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+      "elapsedSeconds": 0.173
+    },
+    {
+      "path": "/dist/catalog.json",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 146629215,
+      "sha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+      "elapsedSeconds": 21.636
+    },
+    {
+      "path": "/dist/styles.css",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 21106,
+      "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+      "elapsedSeconds": 0.933
+    },
+    {
+      "path": "/dist/preview.css",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4764,
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "elapsedSeconds": 0.369
+    },
+    {
+      "path": "/dist/llms.txt",
+      "attempt": 1,
+      "networkError": "ReadTimeout"
+    },
+    {
+      "path": "/dist/llms.txt",
+      "attempt": 2,
+      "networkError": "ReadTimeout"
+    },
+    {
+      "path": "/dist/llms.txt",
+      "transport": "Windows curl 8.22.0 / Schannel",
+      "userAgent": "Motion-Lab-Skill/1",
+      "certificateVerificationEnabled": true,
+      "environmentProxySettingsPreserved": true,
+      "queryVariationUsed": false,
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4595,
+      "sha256": "e0e631bd8574706948b2579a97ffa4bad54698bd15728128ef2685bf78e5644d",
+      "elapsedSeconds": 0.886,
+      "cfRay": "a54c12aa0c1c2aab-LAX",
+      "cfCacheStatus": "HIT",
+      "responseDate": "Tue, 03 Nov 2026 14:29:44 GMT",
+      "captureMethod": "Observed same-turn tool output; no second download during report finalization"
+    }
+  ],
+  "catalogSha256": "c255ca7604cf8d61756d2d29212ffb6706eec4fc582102c98050ff047bdf67ca",
+  "newItems": 43,
+  "updatedItems": 13,
+  "aliasProbe": "animate-bounceinleft",
+  "resumptions": [
+    {
+      "at": "2026-11-03T14:20:58.852852+00:00",
+      "reason": "Continue only incomplete checks using the already installed requests.Session connection pool; no dependency installation, TLS changes or proxy bypass.",
+      "previousCompletedChecksPreserved": 51,
+      "interruptedInflightRequestMaximum": 1
+    },
+    {
+      "at": "2026-11-03T14:26:44.812284+00:00",
+      "reason": "Continue only incomplete checks using the already installed requests.Session connection pool; no dependency installation, TLS changes or proxy bypass.",
+      "previousCompletedChecksPreserved": 140,
+      "interruptedInflightRequestMaximum": 0
+    }
+  ],
+  "transport": {
+    "library": "requests.Session",
+    "poolConnections": 1,
+    "poolMaximumSize": 1,
+    "connectTimeoutSeconds": 20,
+    "readTimeoutSeconds": 45,
+    "certificateVerificationEnabled": true,
+    "environmentProxySettingsPreserved": true
+  },
+  "finishedAt": "2026-11-03T14:31:20.144961+00:00",
+  "allPassed": true,
+  "passed": 142,
+  "failed": 0,
+  "sourceProgramsExecuted": false,
+  "motionScenesStarted": 0,
+  "fullCatalogueDownloads": 1,
+  "activeHtmlAssetReferences": [
+    {
+      "page": "index.html",
+      "htmlReference": "./styles.css?v=f9996a0f35043c92",
+      "asset": "styles.css",
+      "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./preview.css?v=a92fba2a6636bb32",
+      "asset": "preview.css",
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./home.css?v=4c5e21c95b415054",
+      "asset": "home.css",
+      "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./performance.js?v=41feff66fc5412a8",
+      "asset": "performance.js",
+      "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./preview.js?v=720e50da914eeb16",
+      "asset": "preview.js",
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./app.js?v=77d38207d463a796",
+      "asset": "app.js",
+      "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "index.html",
+      "htmlReference": "./home.js?v=9c3e34febeb78371",
+      "asset": "home.js",
+      "sha256": "9c3e34febeb783715a14dd8032f04ca91fb8690cbb846bdc066587b9a36a5bf2",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./styles.css?v=f9996a0f35043c92",
+      "asset": "styles.css",
+      "sha256": "f9996a0f35043c9226343dd1257c0583311a8e86b6160e1189c68e99f88af31f",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./preview.css?v=a92fba2a6636bb32",
+      "asset": "preview.css",
+      "sha256": "a92fba2a6636bb32b890e17205a4692918ac129153cb2863e24e3f43bde1eb99",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./home.css?v=4c5e21c95b415054",
+      "asset": "home.css",
+      "sha256": "4c5e21c95b415054e6bdadb5c71a80ca13e9ee8279ebce7b0649feb76eacece5",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./performance.js?v=41feff66fc5412a8",
+      "asset": "performance.js",
+      "sha256": "41feff66fc5412a8f775367178c85cba22a9a58269d2c5969a7af7553fe3477e",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./preview.js?v=720e50da914eeb16",
+      "asset": "preview.js",
+      "sha256": "720e50da914eeb1671fea4aa07f7e2fdfdf2c5157d765489c63eba3b2617893c",
+      "presentInStagingManifest": true
+    },
+    {
+      "page": "library.html",
+      "htmlReference": "./app.js?v=77d38207d463a796",
+      "asset": "app.js",
+      "sha256": "77d38207d463a7968a74333572ab1aee80d97621ba06490273795957515648a3",
+      "presentInStagingManifest": true
+    }
+  ],
+  "probeConfigurationCorrections": [
+    {
+      "at": "2026-11-03T14:26:44.820730+00:00",
+      "originalProbeResult": {
+        "name": "static navigation.js",
+        "passed": false,
+        "failure": "Unexpected HTTP status",
+        "classification": "unexpected-http-status",
+        "details": {
+          "path": "/dist/navigation.js",
+          "expectedStatus": 200,
+          "actualStatus": 404,
+          "bodySha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "temporaryFailurePossible": false
+        },
+        "elapsedSeconds": 0.27
+      },
+      "reason": "The verifier's hardcoded historical file list included navigation.js. Current HTML has no reference, dist has no file, and the staging manifest omits it. The observed 404 is expected and is not a product deployment failure.",
+      "localFilePresent": false,
+      "activeHtmlReferencePresent": false,
+      "originalDiagnosticPreserved": true
+    }
+  ],
+  "transientNetworkObservations": {
+    "path": "/dist/llms.txt",
+    "priorReadTimeoutAttempts": 4,
+    "cause": "Undetermined transient network/edge response delay; not established as a Python-only issue or permanent deployment defect.",
+    "failedStage": "Response-header wait inferred from ReadTimeout in installed requests.adapters.HTTPAdapter.send; streamed body timeouts are wrapped as ConnectionError by Response.iter_content. No wire trace was captured.",
+    "laterSuccessfulControl": {
+      "path": "/dist/llms.txt",
+      "transport": "Windows curl 8.22.0 / Schannel",
+      "userAgent": "Motion-Lab-Skill/1",
+      "certificateVerificationEnabled": true,
+      "environmentProxySettingsPreserved": true,
+      "queryVariationUsed": false,
+      "attempt": 1,
+      "status": 200,
+      "bytes": 4595,
+      "sha256": "e0e631bd8574706948b2579a97ffa4bad54698bd15728128ef2685bf78e5644d",
+      "elapsedSeconds": 0.886,
+      "cfRay": "a54c12aa0c1c2aab-LAX",
+      "cfCacheStatus": "HIT",
+      "responseDate": "Tue, 03 Nov 2026 14:29:44 GMT",
+      "captureMethod": "Observed same-turn tool output; no second download during report finalization"
+    },
+    "deploymentOwnerBrowserRecheck": "The deployment owner reported that the same browser tab subsequently showed the complete 4595-byte text after its initial navigation timeout.",
+    "sourceOrDeploymentChangedForResolution": false,
+    "noTlsRelaxationOrProxyBypass": true,
+    "fullCatalogueDownloadedAgain": false
+  }
+}

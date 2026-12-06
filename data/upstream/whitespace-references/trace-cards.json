@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/trace-cards",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "pointer movement"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/trace-cards",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/trace-cards",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 19247,
+    "documentSha256": "f57712c8ee17a7a301524c81438373a4f1b670c8b819f63b7a408f39dbbf29ac",
+    "title": "Trace Cards — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "카드가 포인터를 향해 기울어지며 이전 위치를 닮은 빛나는 복제 윤곽을 뒤에 남기는 깊이 표현입니다.",
+    "summaryEN": "Pointer-facing card tilt is paired with luminous lagging copies that expose a spatial trace behind the active card.",
+    "input": "pointer movement",
+    "effects": [
+      "rotate",
+      "slide",
+      "fade"
+    ],
+    "components": [
+      "layer",
+      "shape"
+    ],
+    "useCases": [
+      "feedback",
+      "attention",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "ml-cssanimation-blurtrailin",
+      "title": "CSS Animation · blurTrailIn",
+      "descriptionCompared": "원본 CSS 클래스와 키프레임을 분리한 개별 효과입니다. 원본 예제의 텍스트 요소를 독립 div로 표시하며 키프레임·타이밍·반복 횟수는 유지합니다. 한 번 실행되는 효과는 다시 재생할 수 있습니다.",
+      "sourceUrl": "https://github.com/yesiamrocks/cssanimation/blob/3d71c839b1728fb4e0f1e394e60f1eb0d4f16e3d/dist/cssanimation.css#L7897"
+    }
+  ],
+  "distinctCompositionKO": "기존 텍스트 blurTrailIn의 입장 키프레임과 달리 포인터 기울기와 카드 복제 잔상의 상대 지연을 다룹니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

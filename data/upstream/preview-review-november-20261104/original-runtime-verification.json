@@ -1,0 +1,728 @@
+{
+  "version": 1,
+  "completedAt": "2026-11-04",
+  "reviewer": "root-coordinator",
+  "maximumConcurrentMotionScenes": 1,
+  "combinedNativeOrAdapterVerificationCount": 44,
+  "nativeStaticSvgGeometryRenderCount": 18,
+  "boundedOriginalOrAdapterExecutionCount": 26,
+  "originalRuntimeNotVerifiedCount": 12,
+  "statusCounts": {
+    "original-runtime-not-verified-host-dependent": 10,
+    "bounded-extracted-original-glsl-mechanism-verified": 1,
+    "native-static-svg-geometry-render-verified": 18,
+    "bounded-original-glsl-transition-verified": 22,
+    "original-runtime-not-verified-compile-budget": 1,
+    "original-runtime-not-attempted-resource-budget": 1,
+    "bounded-original-pixelfx-effect-verified": 3
+  },
+  "records": [
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-kansei-screen-space-glass",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-kansei-particle-sdf-flow",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-magicui-dither-field",
+      "status": "bounded-extracted-original-glsl-mechanism-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Extracted original default horizon field and dither GLSL passes, not the full React component. No media, pointer interaction, responsive/theme observers, other four patterns or React lifecycle was run.",
+      "outputResolution": [
+        160,
+        100
+      ],
+      "fieldResolution": [
+        96,
+        60
+      ],
+      "framesObserved": 15,
+      "sessionMaximumFps": 8,
+      "adapterMaximumFps": 15,
+      "adapterReceipt": "data/upstream/preview-review-november-20261104/magicui-shader-adapter-receipt.json",
+      "capturedOriginalScreenshotSha256": "99535e9966b439eac3da4ea720e6b91b2a3736bad3fd96d9936254c98b32ba02"
+    },
+    {
+      "id": "refresh-20261103-lucide-hot-air-balloon",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-lucide-ball-wave",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-lucide-boxes-linked",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-lucide-chart-bell-curve",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-tabler-beach-bag",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-tabler-book-clone",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-tabler-decagram",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-accordion",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "2900968b061e54fbf19ded2a81d9bca8892ebafd4fde7f37d85e45e6a8c27b64"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-ascii",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "39b6d6bee0e82769f83ea7e089468803da76fbfe31b82a735c5c5dcd84da006f"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-bokehdissolve",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "602d3fba07f2d7edc819c410c360f5d70789429a3be9aea99e1ac9275b9f1636"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-bloomdissolve",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "7b357ec68e73ae35906034103427b07b07b7641d01194a2716fdd99151827d68"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-brushwipe",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "ac7497f769318bbecf4105ec1101c727cbfc2d92bc14f6aaf38beb8314605221"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-cylinderroll",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "be13ad5cb2d469688e2227675f99866ddcef6ec21f92eac5e084dcbd5b7ef024"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-disintegrate",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "84d192bfd9bd09e12fd971f63fa9ee03001b79c9d42b1806d016f7d3a606b17c"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-filmstrip",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "6f7a768cd13078ec352592e2725a3dfa32c7d0ee8695a182926a29ff91f53169"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-flamewipe",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "7d38dbe167cb76567b0fc95ac6702ad8824cd881ebcd0b396e1c6aedafcdfa05"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-gooeywipe",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "ef705c1848b1a8c8bf43e269d7b57f19f28cccfb183f7b11d86ff7aec6eaacbd"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-halftone",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "8d40f4d1cc92fb808d4a65f00ffdfe275d60591e14c0457db418bf6cb9db0f2d"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-inkbleed",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "b00ef05959f3e08a3a2397f4e69bfb49917bf5f89df6739339c4f5976ab45ccb"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lensflare",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "39d18edeba1a59774b20610a33b54087dafa289f341771a3a2472879f6d8956e"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lightrays",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "4dadcba1f54c7ff6eab3740c39be065449a347fa98da120f5e420c244f63c684"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lightstreaks",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "28a5de53f60bcbdb4f799e49a20f44fee070f9c92179d28a3a001c003f394691"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-papertear",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "ce42200a9fe0d05ec830ca7e40e9619c408ea640b1f62c3a749fcca259a06ddb"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-photodevelop",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "e62fc36b5725736f7df7a51df8a203657f17fc2e4c9b1258e02645c3d4a7b8ad"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-pixelstretch",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "e917a3362c72f245eb167b36cc0a5aec78ff709cb1413e4f1f1488b1614e6ce5"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-puzzle",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "92be7c96c01448967639c192e2b2d296ba1ce410b58019f064c8dfb1dc20b424"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-smokedissolve",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "60773f65d0ff50483f8f6ff71eedc7ef4d3856d4e12119cb9e6ec71c0c8a522d"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-splatterwipe",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "e1e49df031efb8b341a871dd18252484e8ce360b4090d144f9c2220d08905c6e"
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-tvturnoff",
+      "status": "bounded-original-glsl-transition-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Unchanged original transition GLSL with declared uniform defaults and two authored A/B test textures, not arbitrary real media or every parameter setting.",
+      "outputResolution": [
+        192,
+        120
+      ],
+      "maximumFps": 8,
+      "runMsMaximum": 1800,
+      "framesMaximum": 20,
+      "capturedOriginalScreenshotSha256": "b140f147523758d4d5c65887ec184121a383fd3d15ee3252ea82538c0198c1ba"
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "status": "original-runtime-not-verified-compile-budget",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "compileAttempted": true,
+      "scope": "Moth compile attempt at 32x56 stalled roughly 12 seconds; root closed the temporary tab and did not retry. No completed original playback."
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261103",
+      "status": "original-runtime-not-attempted-resource-budget",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "compileAttempted": false,
+      "scope": "Scarab original was not attempted after the Moth compile delay. Full source and local independent illustration were reviewed separately."
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-motion-fx-mural",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-framefields-swarm3d-pipeline",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-spektral-fragment",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261103-pixelfx-egg-hatch",
+      "status": "bounded-original-pixelfx-effect-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Pinned original createFx update/draw functions in a local Canvas2D sandbox. The separate act wrapper, actor acting and hit-stop orchestration were not executed.",
+      "framesObserved": 25,
+      "maximumFps": 8,
+      "maximumConcurrentMotionScenes": 1,
+      "capturedOriginalScreenshotSha256": "87fc80954623fe43dff2c106189c0dd36aac5b2d0579b7650c09c1fa1b15b620"
+    },
+    {
+      "id": "refresh-20261103-pixelfx-chain-lightning",
+      "status": "bounded-original-pixelfx-effect-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Pinned original createFx update/draw functions in a local Canvas2D sandbox. The separate act wrapper, actor acting and hit-stop orchestration were not executed.",
+      "framesObserved": 15,
+      "maximumFps": 8,
+      "maximumConcurrentMotionScenes": 1,
+      "capturedOriginalScreenshotSha256": "48786f1896b9abad0d21deaddc2aa6ef2d64441b7bda76aad9dbdb859a9e99c4"
+    },
+    {
+      "id": "refresh-20261103-pixelfx-health-bar-hit",
+      "status": "bounded-original-pixelfx-effect-verified",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": true,
+      "boundedSourceOrAdapterExecutionVerified": true,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Pinned original createFx update/draw functions in a local Canvas2D sandbox. The separate act wrapper, actor acting and hit-stop orchestration were not executed.",
+      "framesObserved": 16,
+      "maximumFps": 8,
+      "maximumConcurrentMotionScenes": 1,
+      "capturedOriginalScreenshotSha256": "fa236745f0fda255d19a7b6a44061149b6b7f8d7091bad2a0c2a9c17a33bb79e"
+    },
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "design-lucide-dollar-sign",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-georgian-lari",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-indian-rupee",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-japanese-yen",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-nepali-rupee",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-philippine-peso",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-pound-sterling",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-russian-ruble",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-saudi-riyal",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-swiss-franc",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "design-lucide-turkish-lira",
+      "status": "native-static-svg-geometry-render-verified",
+      "nativeSvgRendered": true,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": true,
+      "scope": "Original static SVG geometry rendered with the production sanitizer; no motion or program runtime is claimed."
+    },
+    {
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "status": "original-runtime-not-verified-host-dependent",
+      "nativeSvgRendered": false,
+      "originalMotionPlaybackVerified": false,
+      "boundedSourceOrAdapterExecutionVerified": false,
+      "combinedNativeOrAdapterVerification": false,
+      "scope": "Complete preserved source text, metadata, classification and local independent illustration were inspected. The original host/dependencies were not executed, so exact original appearance, timing, interaction and numerical GPU output remain unverified."
+    }
+  ]
+}

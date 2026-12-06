@@ -1,0 +1,210 @@
+[
+  {
+    "researchId": "WHITESPACE-20261019-JUNGLE",
+    "sourceSpec": {
+      "id": "whitespace-jungle-cursor-canopy",
+      "title": "Jungle Cursor Canopy - Procedural Foliage Wake and Fly-past",
+      "sourceName": "Jungle Cursor Canopy / kaolti (Whitespace Experiments)",
+      "sourceUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1-L1453",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/LICENSE",
+      "originalPath": "data/upstream/expansion12-whitespace/index.html",
+      "noticePath": "data/upstream/expansion12-whitespace/LICENSE",
+      "revision": "833ba8b791346c75d7c334a56c3b60d32c2926e9",
+      "startLine": 1,
+      "endLine": 1453,
+      "language": "html",
+      "verifiedAt": "2026-10-19",
+      "classification": {
+        "domain": "motion",
+        "assetType": "interaction",
+        "effects": [
+          "spring",
+          "wave",
+          "mask",
+          "slide",
+          "rotate",
+          "stagger",
+          "fade"
+        ],
+        "components": [
+          "shape",
+          "particles",
+          "layer",
+          "text",
+          "mask",
+          "color"
+        ],
+        "useCases": [
+          "intro",
+          "outro",
+          "scene-change",
+          "feedback",
+          "ambient"
+        ],
+        "techniques": [
+          "glsl",
+          "transform",
+          "texture-sampling",
+          "procedural-noise",
+          "transition"
+        ]
+      },
+      "summaryKO": "포인터를 따라 잎이 스프링과 감쇠로 벌어지고, 누르는 힘에 따라 반응 깊이가 달라지는 절차적 정글 장면입니다. 다섯 종의 잎 텍스처 생성, 뿌리 고정 바람 변형, 중앙 나선형 진입과 버튼 호버·퇴장 시퀀스, 모트의 고리 소용돌이를 하나의 공유 상태 장면으로 보존합니다. 부분 함수·잎 종류·설정값은 별도 에셋으로 세지 않습니다. 원본 HTML 전체를 코드 자료로 보관하며 자동 실행하지 않습니다.",
+      "summaryEN": "A procedural jungle scene whose foliage parts through a pressure-sensitive, damped spring wake. Preserves the complete original HTML with five leaf variants, root-weighted wind, spiral clearing and hover/fly-past sequencing, and seeded mote vortices as one coupled scene. Partial functions, species and settings are not counted as separate assets. Stored as source text only; original code is never executed by Motion Lab.",
+      "previewCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#071018\"/><text x=\"14\" y=\"19\" fill=\"#8aadb4\" font-family=\"monospace\" font-size=\"9\">POINTER WAKE / LIFT / FLY-PAST</text><g transform=\"translate(261.40 106.00) rotate(30.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#97c5a0\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(261.06 129.85) rotate(52.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(242.12 153.29) rotate(75.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(195.72 159.36) rotate(97.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#97c5a0\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(155.00 168.32) rotate(120.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(107.85 167.79) rotate(142.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(79.76 146.84) rotate(165.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#97c5a0\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(48.94 129.85) rotate(187.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(31.80 106.00) rotate(210.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(56.70 83.90) rotate(232.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#97c5a0\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(73.82 61.93) rotate(255.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(107.85 44.21) rotate(277.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(155.00 48.24) rotate(300.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#97c5a0\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(198.93 48.42) rotate(322.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(242.12 58.71) rotate(345.00)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#679985\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><g transform=\"translate(253.30 83.90) rotate(367.50)\"><path d=\"M-18 8 Q-25 -17 0 -27 Q24 -16 16 11 Q0 25 -18 8 Z\" fill=\"#97c5a0\"/><path d=\"M-4 18 L0 -20 M-2 7 L-15 -4 M-1 0 L13 -10\" fill=\"none\" stroke=\"#d9f9f4\" stroke-width=\"1\" opacity=\".6\"/></g><ellipse cx=\"155\" cy=\"106\" rx=\"54\" ry=\"39\" fill=\"#071018\" stroke=\"#37616b\" stroke-dasharray=\"3 5\"/><circle cx=\"155\" cy=\"106\" r=\"18\" fill=\"none\" stroke=\"#69e5f2\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"106\" r=\"4\" fill=\"#d9f9f4\"/><path d=\"M179.50 110.97 L200.08 112.75\" stroke=\"#69e5f2\" stroke-width=\"1.5\"/><circle cx=\"200.08\" cy=\"112.75\" r=\"2\" fill=\"#69e5f2\"/><path d=\"M159.25 130.64 L162.82 139.51\" stroke=\"#69e5f2\" stroke-width=\"1.5\"/><circle cx=\"162.82\" cy=\"139.51\" r=\"2\" fill=\"#69e5f2\"/><path d=\"M134.97 120.96 L118.15 126.35\" stroke=\"#69e5f2\" stroke-width=\"1.5\"/><circle cx=\"118.15\" cy=\"126.35\" r=\"2\" fill=\"#69e5f2\"/><path d=\"M132.58 94.94 L113.75 90.95\" stroke=\"#69e5f2\" stroke-width=\"1.5\"/><circle cx=\"113.75\" cy=\"90.95\" r=\"2\" fill=\"#69e5f2\"/><path d=\"M154.69 81.00 L154.43 72.00\" stroke=\"#69e5f2\" stroke-width=\"1.5\"/><circle cx=\"154.43\" cy=\"72.00\" r=\"2\" fill=\"#69e5f2\"/><path d=\"M175.87 92.23 L193.40 87.28\" stroke=\"#69e5f2\" stroke-width=\"1.5\"/><circle cx=\"193.40\" cy=\"87.28\" r=\"2\" fill=\"#69e5f2\"/><circle cx=\"169.00\" cy=\"106.00\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"139.52\" cy=\"114.51\" r=\"1.5\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"157.45\" cy=\"89.26\" r=\"2.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"176.30\" cy=\"122.67\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"113.64\" cy=\"101.61\" r=\"1.5\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"166.81\" cy=\"101.49\" r=\"2.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"149.55\" cy=\"118.17\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"142.09\" cy=\"91.09\" r=\"1.5\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"187.88\" cy=\"113.20\" r=\"2.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"116.18\" cy=\"115.62\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"160.93\" cy=\"98.39\" r=\"1.5\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"161.29\" cy=\"118.02\" r=\"2.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"130.77\" cy=\"97.58\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"189.18\" cy=\"101.49\" r=\"1.5\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"130.85\" cy=\"126.62\" r=\"2.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"153.20\" cy=\"97.67\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"171.06\" cy=\"114.12\" r=\"1.5\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"127.02\" cy=\"106.70\" r=\"2.0\" fill=\"#d9f9f4\" opacity=\".6\"/><circle cx=\"179.81\" cy=\"91.19\" r=\"1.0\" fill=\"#d9f9f4\" opacity=\".6\"/><path d=\"M229 111 C250 88 294 88 295 114 C296 137 264 147 252 130 C242 116 261 104 274 114 M284 116 L295 114 L292 102 M273 74 L290 46 M278 51 L290 46 L291 59\" fill=\"none\" stroke=\"#69e5f2\" stroke-width=\"2\"/><text x=\"155\" y=\"188\" text-anchor=\"middle\" fill=\"#d9f9f4\" font-family=\"monospace\" font-size=\"9\">INDEPENDENT CONCEPT / ONE COUPLED SCENE</text></svg>",
+      "previewLanguage": "svg",
+      "dependencies": [
+        "Three.js 0.170.0 (external package; not bundled)",
+        "GSAP 3.13.0 (external package; not bundled)",
+        "Vite 7.3.6 build host; see https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/package.json",
+        "Leaf color/normal input maps are not copied; upstream provenance: https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/THIRD_PARTY_NOTICES.md",
+        "WebGL, Canvas 2D and pointer events; original scene, camera, materials and state remain coupled inside the complete page.",
+        "Original script uses localStorage key understory-params-v16; preserved as source text, never read or written by Motion Lab."
+      ],
+      "limitations": [
+        "Original source is preserved as text and is never executed by Motion Lab.",
+        "The complete original HTML still requires external Three.js/GSAP packages, a compatible build host and referenced leaf texture maps for use outside Motion Lab.",
+        "External packages, photographic texture assets, fonts, recordings and built site bundles are not redistributed.",
+        "The single CC0 SVG is an independently authored mechanism illustration, not the original WebGL rendering or a screenshot.",
+        "Leaf generation, wind, pointer springs, transition states and mote motion share host state; they are analyzed as components of one scene, not separate runnable assets."
+      ],
+      "additionalNotice": "\n\nScope: the MIT license covers this stored original HTML source. External packages and input media retain their own licenses and are not redistributed here. The pinned THIRD_PARTY_NOTICES.md documents upstream texture provenance. The separate Motion Lab concept illustration is CC0-1.0.",
+      "signals": [
+        "official-site:experiments.thisiswhitespace.com",
+        "complete-source-page:1-1453",
+        "original-source-execution:disabled",
+        "one-coupled-scene-per-record",
+        "species-variants-not-counted",
+        "partial-functions-not-counted",
+        "mechanism:procedural-leaf-silhouette-veins-bump",
+        "mechanism:root-weighted-spatial-gust",
+        "mechanism:pressure-sensitive-damped-spring-wake",
+        "mechanism:spiral-clearing-hover-lift-flypast",
+        "mechanism:seeded-air-mote-vortex",
+        "photographic-textures:not-bundled"
+      ],
+      "tags": [
+        "whitespace",
+        "jungle-cursor-canopy",
+        "reviewed-original",
+        "procedural-leaf",
+        "foliage",
+        "pointer-pressure",
+        "spring-wake",
+        "spatial-wind",
+        "spiral-clearing",
+        "hover-lift",
+        "fly-past",
+        "mote-vortex"
+      ]
+    },
+    "review": {
+      "verifiedAt": "2026-10-19",
+      "reviewDecision": "one-complete-coupled-scene",
+      "revision": "833ba8b791346c75d7c334a56c3b60d32c2926e9",
+      "originalSha256": "3d01764f608b82c72dd069e075d738c7a5f2c4007dfd8fc84bad9c4610a2ae6d",
+      "mechanisms": [
+        {
+          "name": "Procedural Fenestrated Leaf Texture Generator",
+          "sourceUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L498-L607",
+          "sourceRange": {
+            "startLine": 498,
+            "endLine": 607
+          },
+          "summaryKO": "몬스테라의 갈라짐과 구멍, 알로카시아의 밑부분 패임, 좁은 잎과 줄무늬 잎을 픽셀 단위 실루엣·잎맥·색·범프 맵으로 생성합니다. 다섯 종은 같은 생성기의 변형으로 묶으며 별도 에셋으로 세지 않습니다. 사진 텍스처나 완성된 정글 장면은 포함하지 않습니다.",
+          "summaryEN": "Generates five leaf variants with pixel silhouettes, fenestrations, veins, color and bump maps. Species remain variants of one generator, not five assets. Requires the original helpers and Three.js texture host; no photographic texture or complete scene is included.",
+          "dependencies": [
+            "Three.js 0.170.0 (external package, not bundled)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L475-L497 (renderer, clamp, smoothstep and hash2 helpers)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L618-L619 (kind/seed invocation; five species are variants)",
+            "Browser Canvas 2D and renderer.capabilities.getMaxAnisotropy; THREE.CanvasTexture and SRGBColorSpace"
+          ],
+          "separateAsset": false
+        },
+        {
+          "name": "Root-weighted Leaf Gust and Flutter Shader Hook",
+          "sourceUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L647-L675",
+          "sourceRange": {
+            "startLine": 647,
+            "endLine": 675
+          },
+          "summaryKO": "잎의 뿌리를 고정한 채 UV 높이에 따라 바람 변형을 키우고, 공간 위치별 돌풍과 미세한 가장자리 떨림을 겹칩니다. Three.js 재질 컴파일 훅의 정점 변형 부분만 보존하며 시간 갱신·재질·장면은 원본 호스트에 의존합니다.",
+          "summaryEN": "Weights vertex displacement toward leaf tips while combining spatial gusts, flutter and edge noise. This is the vertex section of a Three.js material compile hook, not a complete shader or standalone effect. The original material and time-update host are required.",
+          "dependencies": [
+            "Three.js 0.170.0 (external package, not bundled)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L623-L646 (material, params, species index and photoSurface globals)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L676-L688 (remaining callback and closure in original host; photo fragment not stored here)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1316-L1320 (companion rigid leaf wind)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1351-L1358 (shader uniform time updates)"
+          ],
+          "separateAsset": false
+        },
+        {
+          "name": "Pressure-sensitive Spring Foliage Wake",
+          "sourceUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1264-L1314",
+          "sourceRange": {
+            "startLine": 1264,
+            "endLine": 1314
+          },
+          "summaryKO": "포인터 좌표와 누르는 힘을 부드럽게 보간하고 카메라에 투영된 잎 주변에 반발장을 만듭니다. 누르는 정도가 반경·깊이·힘을 바꾸며 선형·회전 스프링과 감쇠가 잎을 복귀시킵니다. 프레임 루프의 계산 발췌로 접촉 계산과 최종 변환 적용은 원본 호스트가 필요합니다.",
+          "summaryEN": "Smooths pointer position and pressure, evaluates a screen-space repulsion field, then integrates translational and angular springs with damping. Pressure changes wake radius, strength and depth. This frame-loop excerpt depends on the original contact solver, leaf state and final transform application.",
+          "dependencies": [
+            "Three.js 0.170.0 (external package, not bundled)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L742-L763 (leaf displacement, velocities, probe and flex state)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1087-L1117 (pointer input, raycaster, camera and pointer plane)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1209-L1244 (applyLeafContacts broad-phase contact solver)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1246-L1263 (animate frame dt, elapsed and landing state)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1339-L1348 (apply integrated displacement and lean to leaf transforms)"
+          ],
+          "separateAsset": false
+        },
+        {
+          "name": "Spiral Clearing, Hover Lift and Fly-past Sequence",
+          "sourceUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1126-L1205",
+          "sourceRange": {
+            "startLine": 1126,
+            "endLine": 1205
+          },
+          "summaryKO": "한 장면의 도입·버튼 호버·클릭·되돌리기를 연결하는 타임라인 제어부입니다. 중앙이 열리는 나선형 진입 진행값, 잎의 순차 들림과 퇴장 상태, 모트 소용돌이 상태, 두 텍스트 상태 전환 및 재설정을 묶습니다. 실제 위치·회전 계산은 원본 프레임 호스트에 있으므로 개별 상태를 별도 효과로 세지 않습니다.",
+          "summaryEN": "Coordinates intro progress, staggered leaf lift/exit, mote vortex state, two content states and replay through one coupled sequence. The spiral-clearing and fly-past transforms live in the original frame host; this stored section contains easing and state/timeline functions, not a complete scene.",
+          "dependencies": [
+            "Three.js 0.170.0 (external package, not bundled)",
+            "GSAP 3.13.0 (external package, not bundled)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L282-L295 (DOM references and reduced-motion state)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L742-L763 (leaf animation and physics state)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L815-L859 (mote buffers and animation state)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1114-L1125 (clock, content and sequence state)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1254-L1262 (intro content activation)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1321-L1348 (spiral clearing, lift and fly-past transforms)"
+          ],
+          "separateAsset": false
+        },
+        {
+          "name": "Seeded Air Mote Drift with Vortex and Lift",
+          "sourceUrl": "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1360-L1395",
+          "sourceRange": {
+            "startLine": 1360,
+            "endLine": 1395
+          },
+          "summaryKO": "시드별 위상차로 미세하게 떠다니는 입자를 갱신하고, 소용돌이 상태에서는 목표 고리로 끌어당기는 방사 보정과 접선 속도를 결합합니다. 상태가 풀리면 각 입자가 초기 위치로 천천히 돌아가며 전체 입자층은 들림·퇴장·포인터 기울기를 따릅니다. 점 버퍼와 재질 생성은 원본 호스트 의존성입니다.",
+          "summaryEN": "Updates seeded air-mote drift, switches to radial ring correction plus tangential vortex velocity, and relaxes particles toward home positions when released. The particle layer follows lift, exit and pointer tilt state. This frame-body excerpt requires the original point buffers, material and clock host.",
+          "dependencies": [
+            "Three.js 0.170.0 (external package, not bundled)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L815-L859 (seeded positions, point material, dust and moteMotion)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1142-L1144 (GSAP tweenMotes state driver)",
+            "https://github.com/kaolti/jungle-cursor-canopy/blob/833ba8b791346c75d7c334a56c3b60d32c2926e9/index.html#L1246-L1273 (frame dt, elapsed and windTime)",
+            "Host globals: dustGeo, activeDustCount, dustSeeds, dustHomePositions, params, moteMotion, dust, easedCameraPointer, dt, elapsed, windTime"
+          ],
+          "separateAsset": false
+        }
+      ],
+      "countingPolicy": "Store one complete original page. Do not count partial functions, leaf species, frame states, quality settings or camera interpolation utilities as additional assets.",
+      "mediaPolicy": "No external image, font, audio, video, package dependency or built page bundle is copied. Original HTML is not executed.",
+      "excludedAsSeparateAssets": [
+        "Eased pointer camera orbit is a host utility.",
+        "Shared intro, hover, exit and replay states remain one scene."
+      ]
+    }
+  }
+]

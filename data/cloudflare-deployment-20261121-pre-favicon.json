@@ -1,0 +1,89 @@
+{
+  "version": 18,
+  "verifiedAt": "2026-11-21T09:47:52Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "833017b8-bb55-41e8-b7ce-68b636b880a4",
+    "sourceCommitBeforeDeployment": "4bfed7c0ed31db3d1baba0afe0b349a522a98ad4",
+    "databaseName": "motion-lab-fc11ca11c869",
+    "databaseId": "758f6313-7065-4db2-9b8d-674464c66ddf",
+    "databaseBytes": 80932864,
+    "databaseQuickCheck": "ok (local SQLite before export)",
+    "databaseUpdateMode": "existing-database-unchanged-site-only",
+    "databaseSeedCatalogSha256": "fc11ca11c869427f88b2864c4df04510139b896cea38835bd087797d830d0b0e",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1718,
+    "sqlSha256": "b62ff6543a87b5a91b08c28d02b7cac046c91b9e35115a209a06abb5deb17be2",
+    "stageManifestSha256": "598ae9ef010138d6602775a771034c756d9b17273da2235254d294308615d48e"
+  },
+  "previousDeployment": {
+    "workerVersionId": "961a33e7-2397-4c44-8ad6-4eeafd3c67a9",
+    "sourceCommitBeforeDeployment": "9e5b63a700a29095b41b92f2eea513341b2f8171",
+    "databaseName": "motion-lab-fc11ca11c869",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261121-pre-repository-ui.json",
+    "fullRecordSha256": "4a4c6c1a749a8c85a9ab03e04f0f58e9fa62b7b7db9968bb4e611e1004a4b3b6"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md",
+    "getdesignLinkReferences": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&type=design-system&q=getdesign",
+    "getdesignLinkSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&asset_type=design-system&q=getdesign&limit=100"
+  },
+  "catalog": {
+    "total": 13605,
+    "motion": 4170,
+    "design": 8538,
+    "references": 897,
+    "designSystems": 84,
+    "sourceProjects": 290,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 150563903,
+    "sha256": "fc11ca11c869427f88b2864c4df04510139b896cea38835bd087797d830d0b0e",
+    "updatedAt": "2026-11-21",
+    "getdesignPublicLinkReferences": 27
+  },
+  "verification": {
+    "repositoryAssets": {
+      "repository.css": "693169ca2777d987",
+      "repository-highlight.js": "5a07316a98d77b94",
+      "repository.js": "5ad2e0b77f5a7cae"
+    },
+    "deployedScope": "Four repository assets; reused the existing D1. Catalog and seed SQL digests matched the prior release.",
+    "deployedRoutes": "Production repository redirect, English HTML and each versioned CSS/JS asset matched the local build. Home, library, public stats, link-reference search and a legacy alias responded correctly.",
+    "deployedCatalog": "HTTP HEAD ETag and byte length matched the unchanged catalog.",
+    "browser": {
+      "browser": "Chromium in an isolated headless session, with desktop and mobile viewport emulation",
+      "widths": [
+        1280,
+        390,
+        320
+      ],
+      "navigation": "English interface with legacy lang=ko URL, real mouse and touch search, item opens, and code scrolling confined to the viewer.",
+      "highlighting": "CSS and Markdown syntax spans were detected; displayed text matched the API source exactly.",
+      "clipboard": "Copy buttons worked at all widths. The exact writeText input matched the API, and the native clipboard matched Windows LF-to-CRLF text encoding without other changes.",
+      "observation": "The browser's automatic /favicon.ico request returned 404. Repository assets, API calls, and runtime/CSP checks passed."
+    },
+    "tests": "Repository DOM regression and 25 Worker checks passed. Previous local headless desktop and mobile regression succeeded.",
+    "securityReview": "Four focused VSF module scans produced zero medium or higher pattern findings. Deployed repository security headers and private-path rejection verified."
+  },
+  "reviewEvidence": "data/upstream/expansion12-getdesign/public-links-review.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "temporaryBrowserProfileRemoved": true,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

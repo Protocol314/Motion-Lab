@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-21",
+  "status": "complete-local-integration",
+  "sources": {
+    "icons": {
+      "url": "https://lucianlabs.dev/icons/",
+      "version": "2.0.13",
+      "sourceLock": "data/upstream/expansion12-lucian-icons/source-lock.json"
+    },
+    "uxui": {
+      "url": "https://lucianlabs.dev/uxui-prompt/",
+      "revision": "7e339faa1cc5e87496cb7ce556a5b22aadbe76f8",
+      "sourceLock": "data/upstream/expansion12-lucian-updates/source-lock.json"
+    }
+  },
+  "before": {
+    "canonicalEntries": 12211,
+    "catalogSha256": "1ecffae1040acc6ade0af2e11d5ff72252c344b5b84ae008a6f5e37d6d7cfb71"
+  },
+  "candidates": {
+    "icons": 211,
+    "newUxui": 200,
+    "existingUxuiRetained": 196,
+    "existingUxuiExclusionsUnchanged": 4
+  },
+  "accepted": {
+    "icons": 211,
+    "newUxui": 199,
+    "totalAdded": 410
+  },
+  "excluded": [
+    {
+      "source": "Lucian UX/UI Prompt",
+      "number": 393,
+      "reason": "Platform-aware download component includes a Windows-like mark whose third-party redistribution rights are uncertain. Consistent with the earlier provider-logo exclusion.",
+      "sourceReceipt": [
+        {
+          "path": "data/upstream/expansion12-lucian-updates/src/elements/393-platform-download.html",
+          "upstreamPath": "src/elements/393-platform-download.html",
+          "url": "https://raw.githubusercontent.com/Seokwoooo/lucian-uxui-prompt/7e339faa1cc5e87496cb7ce556a5b22aadbe76f8/src/elements/393-platform-download.html",
+          "bytes": 11275,
+          "sha256": "8883c329a89e5b6cf45da6a923ca5478d0e5061115db6be8053c489010e0bdd6",
+          "gitBlobSha1": "dd83bef834d62cfcd12f9ff64eff2154589b2ab4",
+          "number": 393,
+          "retained": false,
+          "decision": "excluded-artwork-rights-uncertain",
+          "reason": "IC[1] embeds a recognizable four-pane perspective Windows-style mark. The repository MIT notice does not separately establish third-party operating-system artwork rights. Excluded consistently with earlier component 066."
+        }
+      ]
+    }
+  ],
+  "classification": {
+    "newUxuiDomains": {
+      "motion": 163,
+      "design": 36
+    },
+    "newUxuiTypes": {
+      "interaction": 122,
+      "typography": 25,
+      "background": 13,
+      "animation": 24,
+      "transition": 15
+    },
+    "iconsDomain": "motion",
+    "iconsAssetType": "interaction"
+  },
+  "duplicateScreen": {
+    "candidateCount": 200,
+    "baselineOriginals": 12245,
+    "baselineJsHtmlPrograms": 283,
+    "method": "Whole-source SHA256 across all originals; literal five-token JS shingles after uNNN namespace normalization and common scaffolding removal. Dice >=0.45 or smaller-set containment >=0.75 produce candidates, not equivalence. No execution. Cross-language visual equivalence is not proved.",
+    "commonShinglesRemoved": 229,
+    "exactSourceDuplicates": [],
+    "candidatePairs": [],
+    "iconComparison": {
+      "sourceSha256Duplicates": 0,
+      "exactSvgDuplicatesAgainstBaseline": 0,
+      "baselineSvgBodies": 5613,
+      "baselineGeometrySignatures": 5191,
+      "sharedGeometryReview": "A plain plus glyph also occurs in a product-card component. The icon adds a separate quarter-turn/scale effect; that shared primitive does not duplicate the complete component."
+    },
+    "limitation": "Structural and state-flow review is not proof of global uniqueness or pixel/frame equivalence."
+  },
+  "previews": {
+    "icons": {
+      "mode": "source-adaptation",
+      "license": "MIT",
+      "representativeMotion": 208,
+      "staticWithExplicitLimitations": 3,
+      "staticIds": [
+        "lucian-icons-hashtag",
+        "lucian-icons-laptop",
+        "lucian-icons-signal"
+      ],
+      "statefulIconsWithTwoPoses": 52,
+      "fullOriginalModulesPreserved": true,
+      "runtimeExecuted": false
+    },
+    "newUxui": {
+      "mode": "illustration",
+      "license": "CC0-1.0",
+      "distinctDiagrams": 199,
+      "originalHtmlJavascriptExecuted": false
+    }
+  },
+  "rights": {
+    "oneWholeComponentOrIconPerEntry": true,
+    "themesStatesFramesNotSeparateAssets": true,
+    "fullOriginalNoticesRetained": true,
+    "derivedSvgNotRelabeledCc0": true,
+    "externalSkillAndInstallScriptsOmitted": true,
+    "reservedBrandArtworkOmitted": true
+  },
+  "reviewEvidence": [
+    "data/upstream/expansion12-lucian-updates/review-201-300-report.json",
+    "data/upstream/expansion12-lucian-updates/review-301-400-report.json",
+    "data/lucian-icons-import-report.json"
+  ],
+  "manifests": {
+    "data/upstream/expansion12-lucian-updates/accepted-manifest.json": "5605d533262b48c1981c4a80eabb59e703eee53eb922af672cf465f0af5aaae7",
+    "data/upstream/expansion12-lucian-icons/accepted-manifest.json": "00f5ec266ae77b2f54e0c253c492dda4b77f0dd982e1708828357c1d495af4df"
+  },
+  "rebuild": [
+    "python -B scripts/import_discovery.py --collection lucian-updates",
+    "python -B scripts/import_discovery.py --collection lucian-icons",
+    "python -B scripts/build.py"
+  ],
+  "verification": {
+    "sourceAndPreviewRegressionTests": 45,
+    "classificationExpansionReadmeSkillTests": 40,
+    "gitPushPerformed": false,
+    "cloudflareDeploymentPerformed": true,
+    "existingCanonicalRecordsUnchanged": 12211,
+    "expectedNewIdsExactlyMatchCatalog": true,
+    "allAddedOriginalsAndNoticesPresent": true,
+    "fullCatalogVerification": "pass",
+    "canonicalCount": 12621,
+    "storedCount": 12287,
+    "originalIdentities": 12655,
+    "aliasesRetained": 34,
+    "homepageAndReadmeGraphs": "pass",
+    "browserLibrarySearch": "211 icon records",
+    "browserAnimatedIcon": "pass: trash closed/open poses and representative motion",
+    "browserStaticIcon": "pass: signal, explicit limitations, no inactive playback controls",
+    "browserUxui": "pass: 201 branching workflow with separate CC0 concept diagram",
+    "browserPreviewRights": "MIT adaptation has full copyright notice and no CC0 relabeling",
+    "browserPageSizes": [
+      20,
+      50,
+      100
+    ],
+    "browserNextPage": "pass: 101-200 / 211",
+    "browserConsoleErrors": 0,
+    "localApiSearchAndSelectedFullRecords": "pass",
+    "standaloneSkillLocalSelectedShard": "pass",
+    "defaultMotionPaused": "pass",
+    "originalSourceJavascriptExecuted": false,
+    "gitCommitPerformed": true,
+    "sourceCommit": "63cffc68cd7fb5a62fc8ba03a6f34ab1835470f1",
+    "cloudflareWorkerVersion": "b0507cb8-a0e5-458f-9878-dcb999093499",
+    "cloudflareSite": "https://motion-lab.jtech-co.workers.dev/"
+  },
+  "after": {
+    "canonicalEntries": 12621,
+    "storedAssets": 12287,
+    "references": 334,
+    "sources": 272,
+    "domains": {
+      "design": 8344,
+      "motion": 3943
+    },
+    "catalogBytes": 125489761,
+    "catalogSha256": "88293a8f07511860a70e3082080a81805d598173fa3ada01fbff3e0dac8f2442"
+  },
+  "completedAt": "2026-10-21T04:10:00+00:00",
+  "cleanup": {
+    "supersededReviewBatchManifests": [
+      {
+        "path": "data/upstream/expansion12-lucian-updates/review-201-300.json",
+        "bytes": 507866,
+        "sha256": "38e9a56b686e78fa283fcf3f63c03de27eecf0436b47223f3eaa505aa3f398cf",
+        "replacement": "data/upstream/expansion12-lucian-updates/accepted-manifest.json"
+      },
+      {
+        "path": "data/upstream/expansion12-lucian-updates/review-301-400.json",
+        "bytes": 623367,
+        "sha256": "568387f0219e0b82aa4bf5e2c4961dc83d8e9afad916f5b9d6bf658b4e0e454b",
+        "replacement": "data/upstream/expansion12-lucian-updates/accepted-manifest.json"
+      }
+    ],
+    "preserved": "accepted manifests, original accepted source bytes, notices, rights/source locks and item-level review reports"
+  }
+}

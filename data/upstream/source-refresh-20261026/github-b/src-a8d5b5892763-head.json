@@ -1,0 +1,95 @@
+{
+  "index": 30,
+  "sourceId": "src-a8d5b5892763",
+  "url": "https://github.com/karanchandekar/webgl-shader-gallery",
+  "baselinePins": [],
+  "kinds": {
+    "reference": 1
+  },
+  "requestUrl": "https://api.github.com/repos/karanchandekar/webgl-shader-gallery/commits?per_page=1",
+  "response": [
+    {
+      "sha": "03db3e6dd40f2d65e9106427fe37139c0b4e406a",
+      "node_id": "C_kwDORxqF0toAKDAzZGIzZTZkZDQwZjJkNjVlOTEwNjQyN2ZlMzcxMzljMGI0ZTQwNmE",
+      "commit": {
+        "author": {
+          "name": "Karan Chandekar",
+          "email": "karanchandekar431@gmail.com",
+          "date": "2026-04-10T10:54:22Z"
+        },
+        "committer": {
+          "name": "Karan Chandekar",
+          "email": "karanchandekar431@gmail.com",
+          "date": "2026-04-10T10:54:22Z"
+        },
+        "message": "perf: fix Noise Landscape shader lag and stuttering\n\nThe ray-marched terrain shader was doing far more per-pixel work than\nany other artwork in the gallery, spiking GPU load and stalling the\nmain thread whenever the Noise Landscape section became active. Trim\nthe march loop, use a cheaper fBm variant for normal estimation, add\nan early sky-out, and render this one shader at 0.6x internal\nresolution (CSS still fills the viewport) so it runs as smoothly as\nthe rest.\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>",
+        "tree": {
+          "sha": "6b3cc208d9521079e7a812c7d7cb8e489386a81a",
+          "url": "https://api.github.com/repos/KaranChandekar/webgl-shader-gallery/git/trees/6b3cc208d9521079e7a812c7d7cb8e489386a81a"
+        },
+        "url": "https://api.github.com/repos/KaranChandekar/webgl-shader-gallery/git/commits/03db3e6dd40f2d65e9106427fe37139c0b4e406a",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/KaranChandekar/webgl-shader-gallery/commits/03db3e6dd40f2d65e9106427fe37139c0b4e406a",
+      "html_url": "https://github.com/KaranChandekar/webgl-shader-gallery/commit/03db3e6dd40f2d65e9106427fe37139c0b4e406a",
+      "comments_url": "https://api.github.com/repos/KaranChandekar/webgl-shader-gallery/commits/03db3e6dd40f2d65e9106427fe37139c0b4e406a/comments",
+      "author": {
+        "login": "KaranChandekar",
+        "id": 93200960,
+        "node_id": "U_kgDOBY4iQA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/93200960?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/KaranChandekar",
+        "html_url": "https://github.com/KaranChandekar",
+        "followers_url": "https://api.github.com/users/KaranChandekar/followers",
+        "following_url": "https://api.github.com/users/KaranChandekar/following{/other_user}",
+        "gists_url": "https://api.github.com/users/KaranChandekar/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/KaranChandekar/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/KaranChandekar/subscriptions",
+        "organizations_url": "https://api.github.com/users/KaranChandekar/orgs",
+        "repos_url": "https://api.github.com/users/KaranChandekar/repos",
+        "events_url": "https://api.github.com/users/KaranChandekar/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/KaranChandekar/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "KaranChandekar",
+        "id": 93200960,
+        "node_id": "U_kgDOBY4iQA",
+        "avatar_url": "https://avatars.githubusercontent.com/u/93200960?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/KaranChandekar",
+        "html_url": "https://github.com/KaranChandekar",
+        "followers_url": "https://api.github.com/users/KaranChandekar/followers",
+        "following_url": "https://api.github.com/users/KaranChandekar/following{/other_user}",
+        "gists_url": "https://api.github.com/users/KaranChandekar/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/KaranChandekar/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/KaranChandekar/subscriptions",
+        "organizations_url": "https://api.github.com/users/KaranChandekar/orgs",
+        "repos_url": "https://api.github.com/users/KaranChandekar/repos",
+        "events_url": "https://api.github.com/users/KaranChandekar/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/KaranChandekar/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "76669551d618651a102f314fbdf598882486d97c",
+          "url": "https://api.github.com/repos/KaranChandekar/webgl-shader-gallery/commits/76669551d618651a102f314fbdf598882486d97c",
+          "html_url": "https://github.com/KaranChandekar/webgl-shader-gallery/commit/76669551d618651a102f314fbdf598882486d97c"
+        }
+      ]
+    }
+  ],
+  "ok": "03db3e6dd40f2d65e9106427fe37139c0b4e406a"
+}

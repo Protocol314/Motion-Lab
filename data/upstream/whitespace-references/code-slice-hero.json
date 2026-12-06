@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/code-slice-hero",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "scene progression"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/code-slice-hero",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/code-slice-hero",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 18555,
+    "documentSha256": "dedd863a6d679eff2469a273497638efa6b021f77574bb3363aadcd62670616e",
+    "title": "Code Slice Hero — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "마케팅 히어로 표면이 여러 타일로 갈라져 이동하면서 그 아래 동작 중인 터미널 영역을 드러냅니다.",
+    "summaryEN": "A marketing hero breaks into separated tiles to expose a running terminal layer underneath.",
+    "input": "scene progression",
+    "effects": [
+      "stagger",
+      "rotate",
+      "mask"
+    ],
+    "components": [
+      "grid",
+      "layer",
+      "text"
+    ],
+    "useCases": [
+      "intro",
+      "scene-change",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "gl-transitions-windowslice",
+      "title": "windowslice",
+      "descriptionCompared": "GL Transitions의 원본 GLSL 전환 함수입니다. 두 텍스처(from/to)를 progress 값으로 전환합니다. Motion Lab 미리보기는 로컬에서 만든 테스트 이미지 A/B에 원본 셰이더를 적용합니다. 원작품의 이미지나 영상은 포함하지 않으며, 다른 프로젝트에서는 WebGL 호스트의 함수·uniform 연결이 필요합니다.",
+      "sourceUrl": "https://github.com/gl-transitions/gl-transitions/blob/902218a1b63773ac0d0d9f491951da3392365bfe/transitions/windowslice.glsl"
+    }
+  ],
+  "distinctCompositionKO": "기존 Windowslice의 평행 슬라이스 교체와 달리 마케팅 표면의 격자 파편과 하부 터미널 레이어 관계를 기록합니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

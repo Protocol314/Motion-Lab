@@ -1,0 +1,1562 @@
+{
+  "id": "src-ca926d69b85d",
+  "repo": "rodzill4/material-maker",
+  "base": "174f15edece663bf10f78588840873fa2fd17bc7",
+  "head": "7d6daae3c74c09720afe4138ce09699ab3591ce1",
+  "requestUrl": "https://api.github.com/repos/rodzill4/material-maker/compare/174f15edece663bf10f78588840873fa2fd17bc7...7d6daae3c74c09720afe4138ce09699ab3591ce1?per_page=1",
+  "status": "ahead",
+  "aheadBy": 110,
+  "behindBy": 0,
+  "totalCommits": 110,
+  "returnedFileCount": 193,
+  "filesMayBeTruncated": false,
+  "files": [
+    {
+      "filename": ".github/workflows/dev-desktop-builds.yml",
+      "status": "modified",
+      "sha": "2391c0c53418471d3dc2982367e8d176ac9aca54",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "status": "modified",
+      "sha": "7bbb7a73dca14ab77d78b862dc95ed68c00dabf5",
+      "additions": 83,
+      "deletions": 0,
+      "changes": 83
+    },
+    {
+      "filename": "addons/flexible_layout/arrow.svg",
+      "status": "modified",
+      "sha": "5a16fa6d13b6553c282bd4a6967417fb3d8fdbf2",
+      "additions": 1,
+      "deletions": 46,
+      "changes": 47
+    },
+    {
+      "filename": "addons/flexible_layout/arrow.svg.import",
+      "status": "modified",
+      "sha": "2625b50e8aa73afb17fa3955c3eba741f66bca6d",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "addons/flexible_layout/tab.svg",
+      "status": "modified",
+      "sha": "deee36c175f60c4225ab872069d45837c7b15a81",
+      "additions": 1,
+      "deletions": 66,
+      "changes": 67
+    },
+    {
+      "filename": "addons/flexible_layout/tab.svg.import",
+      "status": "modified",
+      "sha": "85b64c9f8249569e8caed77f4f387a8156ec61d7",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/engine/loader.gd",
+      "status": "modified",
+      "sha": "42e64c6369e991e812e4ae1e1b09134219e6549d",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "addons/material_maker/engine/nodes/gen_autoexport.gd",
+      "status": "added",
+      "sha": "dae886a53c57c2b004b5c5e7d29a03c4f7a69452",
+      "additions": 50,
+      "deletions": 0,
+      "changes": 50
+    },
+    {
+      "filename": "addons/material_maker/engine/nodes/gen_autoexport.gd.uid",
+      "status": "added",
+      "sha": "1f67c8b66b8182d5c22dbe99d2efd391e7e08587",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "addons/material_maker/engine/nodes/gen_buffer.gd",
+      "status": "modified",
+      "sha": "c4cf0d717be30010a734a70c00fadf3e644c370f",
+      "additions": 5,
+      "deletions": 1,
+      "changes": 6
+    },
+    {
+      "filename": "addons/material_maker/engine/nodes/gen_comment.gd",
+      "status": "modified",
+      "sha": "9a112f1a50807cbc694b6b78b8d419dcf29709d9",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/engine/nodes/gen_image.gd",
+      "status": "modified",
+      "sha": "b901e36fb21535c4943996c46fca3ca35a2a3c1a",
+      "additions": 6,
+      "deletions": 1,
+      "changes": 7
+    },
+    {
+      "filename": "addons/material_maker/import_plugin/ptex_import.gd",
+      "status": "modified",
+      "sha": "8ada797ad2ac86c8d98301a980a88c5dac84ef89",
+      "additions": 11,
+      "deletions": 12,
+      "changes": 23
+    },
+    {
+      "filename": "addons/material_maker/import_plugin/ptex_spatial_material.gd",
+      "status": "modified",
+      "sha": "514c80501c05acb93dd1a72594fd8f9f3912788c",
+      "additions": 3,
+      "deletions": 5,
+      "changes": 8
+    },
+    {
+      "filename": "addons/material_maker/nodes/crop.mmg",
+      "status": "added",
+      "sha": "185e4e3368c6ac4b644be70027a128c23dcdced2",
+      "additions": 208,
+      "deletions": 0,
+      "changes": 208
+    },
+    {
+      "filename": "addons/material_maker/nodes/gaussian_blur_hq.mmg",
+      "status": "added",
+      "sha": "f82b1ca6e384b6fe5486242d2bdde136a3570f2c",
+      "additions": 396,
+      "deletions": 0,
+      "changes": 396
+    },
+    {
+      "filename": "addons/material_maker/nodes/gaussian_blur_x_hq.mmg",
+      "status": "added",
+      "sha": "e3be72cf0c3ac2cdef53ed430a9026b05a875690",
+      "additions": 96,
+      "deletions": 0,
+      "changes": 96
+    },
+    {
+      "filename": "addons/material_maker/nodes/gaussian_blur_y_hq.mmg",
+      "status": "added",
+      "sha": "fd679ed9ab5e8970bc6467c833e09eb326a3eaf7",
+      "additions": 97,
+      "deletions": 0,
+      "changes": 97
+    },
+    {
+      "filename": "addons/material_maker/nodes/height_to_angle.mmg",
+      "status": "modified",
+      "sha": "95b86312727d3f5a44c67191ff43429cb00d8799",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/height_to_offset.mmg",
+      "status": "modified",
+      "sha": "fd08423766dc86e5af3beba139ac1cf31884148b",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/kaleidoscope2.mmg",
+      "status": "modified",
+      "sha": "7176e2f2932a7f5773540430c5a69b8b244017c7",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "addons/material_maker/nodes/mirror.mmg",
+      "status": "modified",
+      "sha": "46c3643616f4f063f6ed8b9d634619957913fc1c",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "addons/material_maker/nodes/morphology3.mmg",
+      "status": "modified",
+      "sha": "634eb772256f1b09559221371291d6185ccbb931",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "addons/material_maker/nodes/rgba_to_fill.mmg",
+      "status": "modified",
+      "sha": "02196b17a2513f7bbedff9ebbd14bc6eaf57b7bd",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdcirclerepeat.mmg",
+      "status": "modified",
+      "sha": "cd5587b9790f4550dd5c43bc1b39aed4003ade60",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_angle.mmg",
+      "status": "modified",
+      "sha": "b2bd8f5c942c8300bfc21683464ad44597fbf226",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_circle_repeat.mmg",
+      "status": "modified",
+      "sha": "f31d51cf561f6917e894679f73ec18987a801859",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_extrusion2.mmg",
+      "status": "modified",
+      "sha": "2b1f75319ee883b81b28d275bce6758cc831c4d3",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_morph.mmg",
+      "status": "modified",
+      "sha": "4422c93306922499bcf355cc9f09d7488a1315cd",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_plane.mmg",
+      "status": "modified",
+      "sha": "b170df3400218d855ea00b55974da9ab417e65e6",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_pyramid.mmg",
+      "status": "modified",
+      "sha": "689806e3ed6c1feab8bc246d947d04d7a0a01b96",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_revolution2.mmg",
+      "status": "modified",
+      "sha": "5389837afd75880119cb9110ab4db77e55c1e222",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_rounded.mmg",
+      "status": "modified",
+      "sha": "3575e8f6053a35cfb0c709cd5ae2818a87265aff",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_scale.mmg",
+      "status": "modified",
+      "sha": "86a017b40ae447d28ca509eb225ed43324fea2be",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdf3d_sphere.mmg",
+      "status": "modified",
+      "sha": "0ceced74d6344bfe1735c9d8b090f7beae692e81",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdmorph.mmg",
+      "status": "modified",
+      "sha": "60636090e5c201636217fee54445e0fd39665c9e",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdrotate.mmg",
+      "status": "modified",
+      "sha": "da7763b65a8409ce9eee63af6c76ff2cee4a57a8",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdroundedshape.mmg",
+      "status": "modified",
+      "sha": "dba4886109296dd5ab3ad95c78f020315464e566",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdscale.mmg",
+      "status": "modified",
+      "sha": "8bb992cee1055cc4896466484420c8e3f1a4e407",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/sdstar5.mmg",
+      "status": "modified",
+      "sha": "a4ae2407b8d151d92285d69dd7750fbe96cb8065",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "addons/material_maker/nodes/set_alpha.mmg",
+      "status": "added",
+      "sha": "abe60ab9e8a2d7f70569d55e933ea3777df728a1",
+      "additions": 44,
+      "deletions": 0,
+      "changes": 44
+    },
+    {
+      "filename": "addons/material_maker/nodes/shape.mmg",
+      "status": "modified",
+      "sha": "6319b4e74a6ae9442aeb49277c81116b114fb126",
+      "additions": 4,
+      "deletions": 4,
+      "changes": 8
+    },
+    {
+      "filename": "addons/material_maker/nodes/shear.mmg",
+      "status": "modified",
+      "sha": "821c814665970d11b937898d8cce284ce01b3a6e",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "addons/material_maker/nodes/splatter.mmg",
+      "status": "modified",
+      "sha": "a0437648e8451f147f6595acfb57cd869d051c38",
+      "additions": 10,
+      "deletions": 3,
+      "changes": 13
+    },
+    {
+      "filename": "addons/material_maker/nodes/tiler.mmg",
+      "status": "modified",
+      "sha": "9a5d41c8a994b4850a9d66f66885a2ae793c3dc9",
+      "additions": 11,
+      "deletions": 3,
+      "changes": 14
+    },
+    {
+      "filename": "addons/material_maker/nodes/trimsheet.mmg",
+      "status": "added",
+      "sha": "2d104ef07e4938647f6290dd19c43435250d6e98",
+      "additions": 91,
+      "deletions": 0,
+      "changes": 91
+    },
+    {
+      "filename": "addons/material_maker/nodes/warp.mmg",
+      "status": "modified",
+      "sha": "2f2a9e0a9a6b561ff19e1d4205bb2aa4e15b2fea",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "export_presets.cfg",
+      "status": "modified",
+      "sha": "686352a3a5b4796dd16e44cb6550d9d09fb10041",
+      "additions": 10,
+      "deletions": 10,
+      "changes": 20
+    },
+    {
+      "filename": "material_maker/console.gd",
+      "status": "modified",
+      "sha": "f4c1abc33bec071c88988bcd0626dd51ef8a7a01",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/darken.gd",
+      "status": "modified",
+      "sha": "4ca3d50f62b3e37677f9ce54beae633ab68989d8",
+      "additions": 10,
+      "deletions": 3,
+      "changes": 13
+    },
+    {
+      "filename": "material_maker/doc/conf.py",
+      "status": "modified",
+      "sha": "0ed1c6b8e873626ba5853a29d36369ff7932215e",
+      "additions": 4,
+      "deletions": 1,
+      "changes": 5
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_operators_circle_repeat.png",
+      "status": "modified",
+      "sha": "f0fc701a39cd19ab8139dfe2ae1e0dc6c5bf7d47",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_operators_extrusion.png",
+      "status": "modified",
+      "sha": "7492983f54e4fc87ac1c7e86667ca21bc387b736",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_operators_morph.png",
+      "status": "modified",
+      "sha": "4261db0b9c00d52e730732b01e2edf015d17b97c",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_operators_revolution.png",
+      "status": "modified",
+      "sha": "41f81ba66b724b6809fa6c9e0a9bb5e9eb3d68fc",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_operators_rounded.png",
+      "status": "modified",
+      "sha": "cc9259f34769d8ad722c9e890fc2303c3dc3146f",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_shapes_angle.png",
+      "status": "modified",
+      "sha": "60fd79b159681fe11fe771a00c25635cb6bbe3d8",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_shapes_plane.png",
+      "status": "modified",
+      "sha": "b33b0e296bb7ea41b7befd5ec9ed2f90c8d11eec",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_shapes_sphere.png",
+      "status": "modified",
+      "sha": "239da1702f38c2ce7acef5318a3fec3bc85e3e28",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_3d_sdf_transforms_scale.png",
+      "status": "modified",
+      "sha": "2a2753db1b28620c218fa1090e78dd39be728365",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_filter_blur_hq.png",
+      "status": "added",
+      "sha": "3b4480ec6f011b5003a4738a5a45a04754d75ac9",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_filter_fill_from_rgba.png",
+      "status": "added",
+      "sha": "92841e397f65862007e4ee6c0fa60d9eb67f16dd",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_filter_fill_to_rgba.png",
+      "status": "added",
+      "sha": "889a506f2add4c4ad498499ce1d6c5f32a898352",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_filter_set_alpha.png",
+      "status": "added",
+      "sha": "ff3a1847e8d2b0b58b8a5e1a2398c03f892bd0d2",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_miscellaneous_auto_export.png",
+      "status": "added",
+      "sha": "61928e456deb59eb58e9bfa3bfa2b0cad1c4529d",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_image.png",
+      "status": "modified",
+      "sha": "cc43b78419f9e4e342d020be05a20dfa1a608e28",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_sdf_operators_sdcircle_repeat.png",
+      "status": "modified",
+      "sha": "765b85b8693779c08e39b933d87c7864b3bda87f",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_sdf_operators_sdmorph.png",
+      "status": "modified",
+      "sha": "a4fb1a8eb6f6f99f11e6f341b76f8bc046fdadf0",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_sdf_operators_sdroundedshape.png",
+      "status": "modified",
+      "sha": "bb400692ccfc41c44cc94c7dcb69830276b7167b",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_sdf_transforms_rotate.png",
+      "status": "modified",
+      "sha": "98e5b9b910dac129934d6002f6baceba62950d59",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_sdf_transforms_scale.png",
+      "status": "modified",
+      "sha": "20e403d7922223c423facb262a8e3c6c6f46cd30",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_simple_shape.png",
+      "status": "modified",
+      "sha": "07e219c3824602e46ec01543f410e3652da5017b",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_crop.png",
+      "status": "added",
+      "sha": "c91f95471dd5a5a29a08fb014894649918ca2a58",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_kaleidoscope.png",
+      "status": "modified",
+      "sha": "7d0df9d03dbba08bc5b3caa54c0b5d413d0afbd3",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_mirror.png",
+      "status": "modified",
+      "sha": "882a1bce00f4549ce8d543c712ba81e4ea5c8e6c",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_morphology.png",
+      "status": "modified",
+      "sha": "981ce69208dc4b16af81fe36cb1513aabaf99fc1",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_shear.png",
+      "status": "modified",
+      "sha": "6875f1271dcdd114750ebbcb2e059932532c86c6",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_splatter.png",
+      "status": "modified",
+      "sha": "a173424b91ffd523eac6f3877bb32b41b14518b3",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_tiler.png",
+      "status": "modified",
+      "sha": "bc8ed178581794da0d85dcf02c25225e71437e1e",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_tiler_advanced_height_to_angle.png",
+      "status": "modified",
+      "sha": "c3b4dcf8fdfc294b5b657303c84e3869b9e876dd",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_tiler_advanced_height_to_offset.png",
+      "status": "modified",
+      "sha": "cbb73063f9cc277e28397876c90ddd578163109b",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_trimsheet.png",
+      "status": "added",
+      "sha": "5135319806211548293196ee49f5f0cda32e746a",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/images/node_transform_warp.png",
+      "status": "modified",
+      "sha": "c9728a5f0d0b461771f6dc0c59049e53ca2c417e",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0
+    },
+    {
+      "filename": "material_maker/doc/node_filter_blur_hq.rst",
+      "status": "added",
+      "sha": "dc7443978b6590fb4e98b6acdfeca6a78e05894e",
+      "additions": 46,
+      "deletions": 0,
+      "changes": 46
+    },
+    {
+      "filename": "material_maker/doc/node_filter_fill_from_rgba.rst",
+      "status": "added",
+      "sha": "c043707a6633a6b1f32debfec287032f0f535b78",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26
+    },
+    {
+      "filename": "material_maker/doc/node_filter_fill_to_rgba.rst",
+      "status": "added",
+      "sha": "6607a8f6a7106d2709d9f13644d005fa8dc52559",
+      "additions": 27,
+      "deletions": 0,
+      "changes": 27
+    },
+    {
+      "filename": "material_maker/doc/node_filter_set_alpha.rst",
+      "status": "added",
+      "sha": "fa80278c0fe3af95e435ea2f0fa77f510a9f975d",
+      "additions": 24,
+      "deletions": 0,
+      "changes": 24
+    },
+    {
+      "filename": "material_maker/doc/node_miscellaneous_autoexport.rst",
+      "status": "added",
+      "sha": "59637ec1b34e248ea72bd10b451dd389884eccb2",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26
+    },
+    {
+      "filename": "material_maker/doc/node_miscellaneous_export.rst",
+      "status": "modified",
+      "sha": "13c652263ae4bb30ceb3851285606edb2776af79",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/doc/node_simple_image.rst",
+      "status": "modified",
+      "sha": "cc4345f510cc4d8ff6820e8437279ec3f2dd7aac",
+      "additions": 5,
+      "deletions": 1,
+      "changes": 6
+    },
+    {
+      "filename": "material_maker/doc/node_transform_crop.rst",
+      "status": "added",
+      "sha": "1cde7159b96545fd03d60cd30994c55ac4a552de",
+      "additions": 40,
+      "deletions": 0,
+      "changes": 40
+    },
+    {
+      "filename": "material_maker/doc/node_transform_splatter.rst",
+      "status": "modified",
+      "sha": "9f51fa66bac8f449a024a6c0ea7fe76153f397f1",
+      "additions": 4,
+      "deletions": 1,
+      "changes": 5
+    },
+    {
+      "filename": "material_maker/doc/node_transform_tiler.rst",
+      "status": "modified",
+      "sha": "3bfef6f425e191b3320f6f2c218f6c3c1bd5f927",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/doc/node_transform_trimsheet.rst",
+      "status": "added",
+      "sha": "90ba21fb4e6e2702bbe0fc76f122963aa64954ae",
+      "additions": 33,
+      "deletions": 0,
+      "changes": 33
+    },
+    {
+      "filename": "material_maker/doc/nodes_filter.rst",
+      "status": "modified",
+      "sha": "921b45ade46bdab40d92aae927516422e1ebb5c1",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/doc/nodes_miscellaneous.rst",
+      "status": "modified",
+      "sha": "a4452340afe77b7f0cf0533fccecd99f969716c0",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/doc/nodes_transform.rst",
+      "status": "modified",
+      "sha": "b79aa5801345862e38b3caabaab4417e9078dcc1",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/doc/user_interface_main_menu.rst",
+      "status": "modified",
+      "sha": "6285cfc5448a6011772f51a0015ea94a2e960a7c",
+      "additions": 5,
+      "deletions": 1,
+      "changes": 6
+    },
+    {
+      "filename": "material_maker/doc/user_interface_shortcuts.rst",
+      "status": "modified",
+      "sha": "2b31045dda8d1a9317b31cc2dca4ee426b8ec4e8",
+      "additions": 19,
+      "deletions": 3,
+      "changes": 22
+    },
+    {
+      "filename": "material_maker/globals.gd",
+      "status": "modified",
+      "sha": "be003b12295f051adc02c79f21a0a06ecf7fedea",
+      "additions": 10,
+      "deletions": 1,
+      "changes": 11
+    },
+    {
+      "filename": "material_maker/globals_menu_manager.gd",
+      "status": "modified",
+      "sha": "af5f2f335b13f98d56ad37783aecf5169d5a6eac",
+      "additions": 0,
+      "deletions": 2,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/icons/godot_logo.svg.import",
+      "status": "modified",
+      "sha": "100f29cac92ec48ca31904249c12c1a34fc48cae",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/icons/grab.svg.import",
+      "status": "modified",
+      "sha": "cddbc7ec0a8d80a4aa494dc8b7f88e51d09019cc",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/icons/left_arrow.tres",
+      "status": "added",
+      "sha": "39e9680de4286e6009404c987be934eb1a0df039",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/icons/pixel_sample.svg",
+      "status": "added",
+      "sha": "5bd5ff1ee62bbc776ef091b30eb8c929a98292ca",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/icons/pixel_sample.svg.import",
+      "status": "added",
+      "sha": "d1664b5ad0a48eb9ce438bbcaa7303498aeae83d",
+      "additions": 43,
+      "deletions": 0,
+      "changes": 43
+    },
+    {
+      "filename": "material_maker/icons/right_arrow.tres",
+      "status": "added",
+      "sha": "fdc121cab8a0a30ba70b69ea98f3d04547ad4b46",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/library/aliases.json",
+      "status": "modified",
+      "sha": "6c9e83a9babd8db2a9042bbd4e82d79309a560ea",
+      "additions": 5,
+      "deletions": 3,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/library/base.json",
+      "status": "modified",
+      "sha": "1569ed08cb8d91712b1e75ece3eb6d4a9dd3f4ed",
+      "additions": 84,
+      "deletions": 1,
+      "changes": 85
+    },
+    {
+      "filename": "material_maker/main_window.gd",
+      "status": "modified",
+      "sha": "406d12a4f3549be4902d5c31dad2753680b50249",
+      "additions": 63,
+      "deletions": 50,
+      "changes": 113
+    },
+    {
+      "filename": "material_maker/main_window.tscn",
+      "status": "modified",
+      "sha": "ebdc7762544d7e38c1b17a24fdfd834a21034825",
+      "additions": 28,
+      "deletions": 11,
+      "changes": 39
+    },
+    {
+      "filename": "material_maker/nodes/base.gd",
+      "status": "modified",
+      "sha": "ec8a8711705aa46257ddcee3ebc06354fd2a0e52",
+      "additions": 11,
+      "deletions": 2,
+      "changes": 13
+    },
+    {
+      "filename": "material_maker/nodes/comment/comment.gd",
+      "status": "modified",
+      "sha": "24d6807575169d95690ee7937897c2526a176d13",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/nodes/generic/generic.gd",
+      "status": "modified",
+      "sha": "f5d06343eb955415b58d5fd7f225d385bcf62b24",
+      "additions": 8,
+      "deletions": 4,
+      "changes": 12
+    },
+    {
+      "filename": "material_maker/nodes/image/image.gd",
+      "status": "added",
+      "sha": "e6795f0480df194019df1a78ca650bcac448276d",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/nodes/image/image.gd.uid",
+      "status": "added",
+      "sha": "c28d8f55bf3751ba320538fc2c79f5fc586bfcb5",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/nodes/image/image.tscn",
+      "status": "added",
+      "sha": "72f5ade66f0e3d2de1440c910df12660a88b2031",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6
+    },
+    {
+      "filename": "material_maker/nodes/portal/portal.gd",
+      "status": "modified",
+      "sha": "59ba9e23b6ad1e4d7b31a040da23902371bcd1fe",
+      "additions": 9,
+      "deletions": 1,
+      "changes": 10
+    },
+    {
+      "filename": "material_maker/nodes/reroute/reroute.gd",
+      "status": "modified",
+      "sha": "4c752c7ea04847c85ced0ef52e328408c51cf0bd",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/nodes/switch/switch.gd",
+      "status": "modified",
+      "sha": "8aacfaf32d2ea72d62951fe3401edd78225b14f1",
+      "additions": 24,
+      "deletions": 3,
+      "changes": 27
+    },
+    {
+      "filename": "material_maker/panels/graph_edit/graph_align_menu.gd",
+      "status": "modified",
+      "sha": "74b373adc4e941e79ffe967dcb5744983c4f9cc5",
+      "additions": 6,
+      "deletions": 6,
+      "changes": 12
+    },
+    {
+      "filename": "material_maker/panels/graph_edit/graph_edit.gd",
+      "status": "modified",
+      "sha": "f47e33fa8ca637188e0d2609b19116ade60d9af4",
+      "additions": 73,
+      "deletions": 10,
+      "changes": 83
+    },
+    {
+      "filename": "material_maker/panels/graph_edit/graph_edit.tscn",
+      "status": "modified",
+      "sha": "59333b148744faa2d998c91867844fab0a0f48e4",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/panels/library/library.gd",
+      "status": "modified",
+      "sha": "3ecf3f1efa35b067165523d6373bf23383508039",
+      "additions": 1,
+      "deletions": 3,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/panels/preview_3d/preview_3d.gd",
+      "status": "modified",
+      "sha": "ab855ef86e66127b53b0733813f0f70012dfe171",
+      "additions": 1,
+      "deletions": 3,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/panels/preview_3d/preview_mesh.gd",
+      "status": "modified",
+      "sha": "6516e2e86b4b463728474e07c20a2511754c0577",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/panels/preview_3d/preview_mesh_generated.gd",
+      "status": "modified",
+      "sha": "77e578de5ef9815d32f2ec2ce7f247839cc6eea6",
+      "additions": 23,
+      "deletions": 10,
+      "changes": 33
+    },
+    {
+      "filename": "material_maker/panels/preview_3d/preview_objects.tscn",
+      "status": "modified",
+      "sha": "312dc7813c7dd71112211e3a50de34685ba6969f",
+      "additions": 14,
+      "deletions": 1,
+      "changes": 15
+    },
+    {
+      "filename": "material_maker/panels/reference/reference_panel.gd",
+      "status": "modified",
+      "sha": "eade101bbea800d127276ebcfec738c688a012a8",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11
+    },
+    {
+      "filename": "material_maker/panels/reference/reference_panel.tscn",
+      "status": "modified",
+      "sha": "4877a5f5695b3cd374a4a19072c5f35d420e5d83",
+      "additions": 26,
+      "deletions": 2,
+      "changes": 28
+    },
+    {
+      "filename": "material_maker/projects_panel.tscn",
+      "status": "modified",
+      "sha": "84beac16a593809d7d0c717c2e4d72ce566db8cb",
+      "additions": 66,
+      "deletions": 56,
+      "changes": 122
+    },
+    {
+      "filename": "material_maker/theme/classic_base.tres",
+      "status": "modified",
+      "sha": "edbf134c3b5fba2ce11befd0738092a73fa6395a",
+      "additions": 34,
+      "deletions": 1,
+      "changes": 35
+    },
+    {
+      "filename": "material_maker/theme/default dark.tres",
+      "status": "modified",
+      "sha": "9a354002300785a14ab30683c76c820c3e33e3b3",
+      "additions": 122,
+      "deletions": 3,
+      "changes": 125
+    },
+    {
+      "filename": "material_maker/theme/default light.tres",
+      "status": "modified",
+      "sha": "1c922e30ed770be1bf96db436d820eddd542d0f8",
+      "additions": 46,
+      "deletions": 4,
+      "changes": 50
+    },
+    {
+      "filename": "material_maker/theme/default.tres",
+      "status": "modified",
+      "sha": "67966383ed25a51204c92d096fa8ec489519f5c0",
+      "additions": 102,
+      "deletions": 31,
+      "changes": 133
+    },
+    {
+      "filename": "material_maker/theme/default_theme_icons.svg",
+      "status": "modified",
+      "sha": "d7ec1d960ac2be4a4dc60942c729b61d72b67c28",
+      "additions": 189,
+      "deletions": 28,
+      "changes": 217
+    },
+    {
+      "filename": "material_maker/theme/enhanced_theme_system/color_swap.gd",
+      "status": "modified",
+      "sha": "4d8c3ca5fb7965160bb1703f0d5df2553bcff3f9",
+      "additions": 6,
+      "deletions": 4,
+      "changes": 10
+    },
+    {
+      "filename": "material_maker/theme/utils/theme_utils.gd",
+      "status": "added",
+      "sha": "b487a919cb6cf220c73d774da37de0aa4e6a62ef",
+      "additions": 174,
+      "deletions": 0,
+      "changes": 174
+    },
+    {
+      "filename": "material_maker/theme/utils/theme_utils.gd.uid",
+      "status": "added",
+      "sha": "8f5d700d40d5dfdf45bf69fcfd6144b1ea6a11a0",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/tools/share/preview_scene.tscn",
+      "status": "modified",
+      "sha": "902dbbdcf230cbcd46a77254b48e9fad8bcc8a99",
+      "additions": 10,
+      "deletions": 1,
+      "changes": 11
+    },
+    {
+      "filename": "material_maker/tools/share/share_button.gd",
+      "status": "modified",
+      "sha": "d95ca44de92ac58603914b329615c0ba34f2d1b2",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6
+    },
+    {
+      "filename": "material_maker/tools/share/share_button.tscn",
+      "status": "modified",
+      "sha": "15b2afa0bdab92018d4a1fa281c8bb575aa95eb0",
+      "additions": 47,
+      "deletions": 5,
+      "changes": 52
+    },
+    {
+      "filename": "material_maker/widgets/color_picker_button/color_picker_button.gd",
+      "status": "modified",
+      "sha": "e33cd786e0441081e698f5eb6a52fdd23eee0f8b",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/widgets/curve_edit/curve_edit.tscn",
+      "status": "modified",
+      "sha": "cbad2e9e837f50b028d0176287b67d45b0969bab",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "material_maker/widgets/file_picker_button/file_picker_button.gd",
+      "status": "modified",
+      "sha": "8194903d73778176d4138d844c46e2c12f43e5c2",
+      "additions": 0,
+      "deletions": 1,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/widgets/float_edit/float_edit.gd",
+      "status": "modified",
+      "sha": "649faf89bd94535b1b66f7dfcce151aa4ee0f125",
+      "additions": 68,
+      "deletions": 23,
+      "changes": 91
+    },
+    {
+      "filename": "material_maker/widgets/float_edit/float_edit.tscn",
+      "status": "modified",
+      "sha": "19b02e6ea5cbbec95f934d7216a5e50ec11e0bf1",
+      "additions": 9,
+      "deletions": 5,
+      "changes": 14
+    },
+    {
+      "filename": "material_maker/widgets/gradient_editor/gradient_edit.tscn",
+      "status": "modified",
+      "sha": "f2ea35a06878d1e85a4e71823b7a671ddb126d7e",
+      "additions": 10,
+      "deletions": 8,
+      "changes": 18
+    },
+    {
+      "filename": "material_maker/widgets/image_picker_button/image_picker_button.gd",
+      "status": "modified",
+      "sha": "6e3940334cc7f888d49a53d012aada0e8f95083b",
+      "additions": 18,
+      "deletions": 26,
+      "changes": 44
+    },
+    {
+      "filename": "material_maker/widgets/image_picker_button/image_picker_button.tscn",
+      "status": "modified",
+      "sha": "af4e8c13ffe92a4b022b8c102bad909d47e5f569",
+      "additions": 7,
+      "deletions": 7,
+      "changes": 14
+    },
+    {
+      "filename": "material_maker/widgets/pixels_edit/pixels_dialog.tscn",
+      "status": "modified",
+      "sha": "6d6a521a30620ae9db7436115b306dd234f94300",
+      "additions": 12,
+      "deletions": 10,
+      "changes": 22
+    },
+    {
+      "filename": "material_maker/widgets/pixels_edit/pixels_editor.gd",
+      "status": "modified",
+      "sha": "f9e9869a7eeb9d82ae7260d9357317925281e2e5",
+      "additions": 67,
+      "deletions": 17,
+      "changes": 84
+    },
+    {
+      "filename": "material_maker/widgets/pixels_edit/pixels_editor.tscn",
+      "status": "modified",
+      "sha": "77938ff2dcf38ad3acd72abb455f975ef13b619c",
+      "additions": 29,
+      "deletions": 15,
+      "changes": 44
+    },
+    {
+      "filename": "material_maker/widgets/render_counter/render_counter.gd",
+      "status": "modified",
+      "sha": "ec0b8537485e48c6de34c1160035d0a52aa5725a",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "material_maker/widgets/text_line_edit/text_line_edit.tscn",
+      "status": "modified",
+      "sha": "e2ab7bee9626c26da8e81782b18269ad2f2553a6",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4
+    },
+    {
+      "filename": "material_maker/windows/about/about.gd",
+      "status": "modified",
+      "sha": "ce871db70cf6ba22ae9266034895d4a46dd7aa8b",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/bluesky.svg",
+      "status": "modified",
+      "sha": "0680d00b0a51681c366a019e8b3603539ee901b4",
+      "additions": 1,
+      "deletions": 37,
+      "changes": 38
+    },
+    {
+      "filename": "material_maker/windows/about/bluesky.svg.import",
+      "status": "modified",
+      "sha": "4d7adb115adb7ddac41f00ce7e6d8c6267ebf62c",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/discord.svg",
+      "status": "modified",
+      "sha": "362143416b73cd67861e7f7107cc83f9127d385f",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/discord.svg.import",
+      "status": "modified",
+      "sha": "7fac6d9bbb31f12d78e613769501752b51dcf33e",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/epic_megagrant.svg",
+      "status": "modified",
+      "sha": "d98c509980bc84937e2365ba668adef6b9646b7e",
+      "additions": 1,
+      "deletions": 5457,
+      "changes": 5458
+    },
+    {
+      "filename": "material_maker/windows/about/epic_megagrant.svg.import",
+      "status": "modified",
+      "sha": "9854c972bd5478107b06460a0cd14a0a9d50c495",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/facebook.svg",
+      "status": "modified",
+      "sha": "97a9829cb3eaa149ac9b77e2ddea31e69504f4f0",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/facebook.svg.import",
+      "status": "modified",
+      "sha": "17fc5638a3a578b88b573d23ea1c5fafab031a2f",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/github.svg.import",
+      "status": "modified",
+      "sha": "ae6c2581d7b0fa6754e7cc8610a7bbd8a3faae85",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/itchio.svg",
+      "status": "modified",
+      "sha": "9c3cacf3dd5333e348657916601434a013e83068",
+      "additions": 1,
+      "deletions": 11,
+      "changes": 12
+    },
+    {
+      "filename": "material_maker/windows/about/itchio.svg.import",
+      "status": "modified",
+      "sha": "10e2453cb758f6e5c6caedeac1cecc4d282edc6f",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/mastodon.svg.import",
+      "status": "modified",
+      "sha": "64dce457c6ea62bb4f00ec34814fdeaeae38d8fa",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/patreon.svg",
+      "status": "modified",
+      "sha": "2155b34cfa814f4feefa0309ed6ee209f62fde95",
+      "additions": 1,
+      "deletions": 8,
+      "changes": 9
+    },
+    {
+      "filename": "material_maker/windows/about/patreon.svg.import",
+      "status": "modified",
+      "sha": "2609edfdfc1a31d11128ca65c38535334dbcd1b2",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/x.svg.import",
+      "status": "modified",
+      "sha": "47e7991b856060e5a3c80a5b1a892c5423262b66",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/about/youtube.svg",
+      "status": "modified",
+      "sha": "ee03e893dea3d6f092f539f694538a8794483a5c",
+      "additions": 1,
+      "deletions": 25,
+      "changes": 26
+    },
+    {
+      "filename": "material_maker/windows/about/youtube.svg.import",
+      "status": "modified",
+      "sha": "aa7d423d1138d75d284a102cfdb57a1987315527",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "material_maker/windows/add_node_popup/add_node_popup.gd",
+      "status": "modified",
+      "sha": "e989868ea084a70fa037c75ef99484814d8d42d6",
+      "additions": 121,
+      "deletions": 4,
+      "changes": 125
+    },
+    {
+      "filename": "material_maker/windows/add_node_popup/quick_button.gd",
+      "status": "modified",
+      "sha": "b7ede170a419f0be990814386d5b372c25409edd",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10
+    },
+    {
+      "filename": "material_maker/windows/environment_editor/camera_controller.gd",
+      "status": "modified",
+      "sha": "ae12ea641b31b2877bf8cb1a22bd94d8d5262c83",
+      "additions": 7,
+      "deletions": 2,
+      "changes": 9
+    },
+    {
+      "filename": "material_maker/windows/export_animation/export_animation.gd",
+      "status": "modified",
+      "sha": "c922d65938c99abf2eb0e53f344eb4f71dc35e74",
+      "additions": 0,
+      "deletions": 1,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/windows/export_animation/export_animation.tscn",
+      "status": "modified",
+      "sha": "4eda5c32559fc7adc63a4043a08ac01d9d2705d3",
+      "additions": 5,
+      "deletions": 3,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/windows/file_dialog/file_dialog.gd",
+      "status": "modified",
+      "sha": "ba0fe7d075a2fbcda9fce19b085931c1d1ee9469",
+      "additions": 5,
+      "deletions": 0,
+      "changes": 5
+    },
+    {
+      "filename": "material_maker/windows/material_editor/export_editor.gd",
+      "status": "modified",
+      "sha": "8d9dde415acb9f2a964a342b12d8ab949c16b06f",
+      "additions": 1,
+      "deletions": 7,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/windows/node_editor/node_editor.gd",
+      "status": "modified",
+      "sha": "f950428e1bfb34122e564b5e0a21c80dfb4b4b26",
+      "additions": 1,
+      "deletions": 7,
+      "changes": 8
+    },
+    {
+      "filename": "material_maker/windows/preferences/color_option.gd",
+      "status": "added",
+      "sha": "f472d455f0e5a911fbe47a5912adb0caae9d5768",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17
+    },
+    {
+      "filename": "material_maker/windows/preferences/color_option.gd.uid",
+      "status": "added",
+      "sha": "9b5aad67276933da72c92ba8a442570e33988131",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/windows/preferences/color_option.tscn",
+      "status": "added",
+      "sha": "63b3607630e10e6d6dd5b33e7034b2fc2b943646",
+      "additions": 9,
+      "deletions": 0,
+      "changes": 9
+    },
+    {
+      "filename": "material_maker/windows/preferences/enum_checklist.gd",
+      "status": "added",
+      "sha": "ebeef0f4df8517e9b5acf4b4d4c3d578085e0a6c",
+      "additions": 59,
+      "deletions": 0,
+      "changes": 59
+    },
+    {
+      "filename": "material_maker/windows/preferences/enum_checklist.gd.uid",
+      "status": "added",
+      "sha": "8dbfe3f1f4623ef43356ed9e3f05ab394fd41917",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "material_maker/windows/preferences/preferences.tscn",
+      "status": "modified",
+      "sha": "7c381d3cc9789fb42ec721c9321eb57272d440c6",
+      "additions": 99,
+      "deletions": 21,
+      "changes": 120
+    },
+    {
+      "filename": "material_maker/windows/progress_window/progress_window.gd",
+      "status": "modified",
+      "sha": "f39f7108ecb6e1aaf28ef8e26d7458feb87c64c4",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1
+    },
+    {
+      "filename": "parse_args.gd",
+      "status": "modified",
+      "sha": "47e572036336510e0f58eab61e70f012cf26fd9b",
+      "additions": 3,
+      "deletions": 4,
+      "changes": 7
+    },
+    {
+      "filename": "project.godot",
+      "status": "modified",
+      "sha": "9b602ebfd4c7c0143cfd5b509db1d5a0d3e715bb",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6
+    },
+    {
+      "filename": "scripts/fixup.gd",
+      "status": "modified",
+      "sha": "3c871ab91f9926a9a7912a75abba4d4e1673953d",
+      "additions": 2,
+      "deletions": 4,
+      "changes": 6
+    },
+    {
+      "filename": "splash_screen/arrow.svg.import",
+      "status": "modified",
+      "sha": "eff63b68c9e4da771dbad0c818ae01b5d978093d",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    },
+    {
+      "filename": "splash_screen/splash_title.svg.import",
+      "status": "modified",
+      "sha": "fb9488374d1c1587c10d82405bd71e47b81d0fbc",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2
+    }
+  ],
+  "privateRawPath": ".cache/source-refresh-20261026/github-a/raw-full/src-ca926d69b85d-compare.json",
+  "scope": "Source patches are private review evidence; only paths/blob hashes and API facts are redistributed."
+}
+

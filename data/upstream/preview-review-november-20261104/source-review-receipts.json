@@ -1,0 +1,1405 @@
+{
+  "version": 1,
+  "completedAt": "2026-11-04",
+  "sourceExecutionByAuthoringLanes": 0,
+  "coverageCount": 56,
+  "records": [
+    {
+      "id": "refresh-20261103-kansei-distance-fog",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "6c54aade2f727a4f44b7c0f603e5115e813eafbe30ca0839cdb2a621ce08134e",
+      "verdictBeforePatch": "fix",
+      "sourceLinesRead": 75,
+      "lineEvidence": [
+        {
+          "startLine": 31,
+          "endLine": 34,
+          "finding": "Directional zenith/horizon/ground color"
+        },
+        {
+          "startLine": 41,
+          "endLine": 54,
+          "finding": "Depth>=1 passthrough and inverse-view-projection world reconstruction; camera/point distance"
+        },
+        {
+          "startLine": 56,
+          "endLine": 74,
+          "finding": "Forward dome cap, maxOpacity-scaled smoothstep mix, original alpha retained"
+        }
+      ],
+      "nativeFeature": null,
+      "technologyBoundary": "WGSL compute through Rust/wgpu; depth-dependent color mixing, not blur or a time-driven animation."
+    },
+    {
+      "id": "refresh-20261103-kansei-screen-space-glass",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "d6690c1b52902ba512c3b972d9579617acd3bdfc68de4dca8f30544ec1e4b918",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 139,
+      "lineEvidence": [
+        {
+          "startLine": 61,
+          "endLine": 94,
+          "finding": "Sphere-proxy entry/exit refraction, depth/viewport gate, optional eight frosted taps"
+        },
+        {
+          "startLine": 105,
+          "endLine": 130,
+          "finding": "Glass-material gate, per-channel IOR and Schlick Fresnel"
+        },
+        {
+          "startLine": 131,
+          "endLine": 138,
+          "finding": "Path-length tint absorption, optional sky reflection and source alpha"
+        }
+      ],
+      "nativeFeature": null,
+      "technologyBoundary": "WGSL compute through Rust/wgpu and GBuffer textures; screen-space sphere proxy and low-pass sky SH, not exact scene ray tracing."
+    },
+    {
+      "id": "refresh-20261103-kansei-particle-sdf-flow",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "b0082436e9efc75a101fd41708037f26ee6b82e9e8ddb699c6b11739c5e51640",
+      "verdictBeforePatch": "fix",
+      "sourceLinesRead": 430,
+      "lineEvidence": [
+        {
+          "startLine": 164,
+          "endLine": 180,
+          "finding": "Exactly two curl-noise octaves"
+        },
+        {
+          "startLine": 185,
+          "endLine": 243,
+          "finding": "Sphere/box/pyramid SDF and central-difference normal"
+        },
+        {
+          "startLine": 294,
+          "endLine": 350,
+          "finding": "Flow drag, gravity, pointer push, SDF repulsion, bounce, floor and bounds"
+        },
+        {
+          "startLine": 354,
+          "endLine": 386,
+          "finding": "Lifetime size ramps, velocity-facing quaternion, clearance-limited stretch and emission packing"
+        },
+        {
+          "startLine": 395,
+          "endLine": 429,
+          "finding": "Budgeted respawn, per-workgroup instance compaction and event counters"
+        }
+      ],
+      "nativeFeature": null,
+      "technologyBoundary": "WGSL compute simulation through Rust/wgpu; actual particle transform/instance output depends on the unexecuted host."
+    },
+    {
+      "id": "refresh-20261103-magicui-dither-field",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "e8d1becb5b116e676ee1b5a8aac91267848c0549ede7926a5a161e3c0c319d12",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 804,
+      "lineEvidence": [
+        {
+          "startLine": 14,
+          "endLine": 61,
+          "finding": "Five optional procedural fields, kept in one asset"
+        },
+        {
+          "startLine": 179,
+          "endLine": 188,
+          "finding": "Optional media luminance with cover fit"
+        },
+        {
+          "startLine": 204,
+          "endLine": 237,
+          "finding": "8x8 threshold; weighted mip bloom; pointer glow after intensity; premultiplied output"
+        },
+        {
+          "startLine": 300,
+          "endLine": 399,
+          "finding": "WebGL2 two-pass render, field mipmap generation, configurable dot grid"
+        },
+        {
+          "startLine": 476,
+          "endLine": 546,
+          "finding": "React wrapper, lazy WebGL2 context and CSS fallback"
+        },
+        {
+          "startLine": 580,
+          "endLine": 647,
+          "finding": "Whole device-pixel dots, visibility/reduced-motion gate, capped fps and eased pointer"
+        },
+        {
+          "startLine": 744,
+          "endLine": 772,
+          "finding": "Observer/media/GL cleanup"
+        }
+      ],
+      "nativeFeature": null,
+      "technologyBoundary": "React TypeScript with embedded GLSL ES 3.00, WebGL2 two-pass background; no WebGPU claim."
+    },
+    {
+      "id": "refresh-20261103-lucide-hot-air-balloon",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "240cd7e9954e6fd39d80db3f662a21c026113bd211633b277c24ad6bcc0f1e75",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "Lobed envelope and inner longitudinal contour narrow to the basket at y18..22.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-lucide-ball-wave",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "2ae0f7aaa7a271701e70c624537cd976b9bdf86974037b43ce305b29006f008c",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "Circle centered (12,9), radius6; rotated elliptical seam and separate waterline around y19..21.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-lucide-boxes-linked",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "3d0e0d7fa63ff49764772d9797d27a410d31f2bc5e7cbce723de49353fcbb20d",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 19,
+      "lineEvidence": [],
+      "nativeFeature": "Two rounded isometric box outlines and orthogonal connector segments, all static.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-lucide-chart-bell-curve",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "3183ddd790282308f520faf0f4079055b631911fdfb8e538ceac205fdc43f977",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 14,
+      "lineEvidence": [],
+      "nativeFeature": "L-shaped axes and one cubic central bell with symmetric shoulders.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-tabler-beach-bag",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "39eaa4ef38f6a071d2b0149199f8e4094fa8eb235b4f283c605c1d1d33b2cbcd",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 22,
+      "lineEvidence": [],
+      "nativeFeature": "Tapered tote outline, broad handle, horizontal seam rules at y12 and y16.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-tabler-book-clone",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "b30694e032ebb27e6abcf7c2f0d7907669286d91b57a8f4236f6d2e1a534fb70",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 23,
+      "lineEvidence": [],
+      "nativeFeature": "Two offset closed-book outlines with separate rounded spine/page-edge contours and a title rule.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-tabler-decagram",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "e908c6ab3f26946de79ff8e14f636fb822eafaf45f9e953a95c163cfba3f68bf",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 19,
+      "lineEvidence": [],
+      "nativeFeature": "One continuous outline has ten outward tips alternating with ten inward notches.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-accordion",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "664a7cc59feddbcdff2067b90a636eee83186ab9d84d8e7e5aec0ccfeaa9a29d",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "panelLight",
+        "pleated",
+        "transition"
+      ],
+      "keySourceLines": [
+        31,
+        59,
+        62,
+        84
+      ],
+      "timingAndGeometry": "e=mix(p,p*p*(3-2*p),0.8); widths 1-e and e; fold angle is bounded by cos in [0,1]."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-ascii",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "d27b371aec0372fe41494ab50fd662d404fbac58c4ea4a48234bf275fa945d5e",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "hash12",
+        "segment",
+        "glyph",
+        "density",
+        "cellColor",
+        "transition"
+      ],
+      "keySourceLines": [
+        35,
+        83,
+        86,
+        123
+      ],
+      "timingAndGeometry": "Cell appearance spans roughly p=.05..35; switches p=.4..6; resolves p=.65..95."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-bokehdissolve",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "2c15de03fd44e180d6d0b175ff89c6571560a0a42692a0cf6ec63bbfda07763e",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "mirror",
+        "hash12",
+        "highlight",
+        "transition"
+      ],
+      "keySourceLines": [
+        39,
+        122
+      ],
+      "timingAndGeometry": "Defocus peaks p=.5; image blend smoothstep(.35,.65,p)."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-bloomdissolve",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "fba070a90fd1cdbf840a0c9be3f09ee869d5fa13c729aa2608078f7a081fc941",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash12",
+        "mirror",
+        "image",
+        "glow",
+        "transition"
+      ],
+      "keySourceLines": [
+        51,
+        109
+      ],
+      "timingAndGeometry": "amount=4*p*(1-p), blend .44..56, flood=amount^8; base blur mix .7*flood."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-brushwipe",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "1c4a5e21a71554c204f31393520a473c5b8be994d616ed5e130d8ce7100b22ec",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash",
+        "vnoise",
+        "bristles",
+        "stroke",
+        "transition"
+      ],
+      "keySourceLines": [
+        42,
+        98
+      ],
+      "timingAndGeometry": "Per-stroke duration min(1,1.8/(n+.8)); staggered start; k parity reverses sweep."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-cylinderroll",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "791a08239062f26575c02ec86d8d524a2b7aee8eece8bd878ab40bcbcf40e4f0",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash",
+        "fold",
+        "strip",
+        "angleAt",
+        "transition"
+      ],
+      "keySourceLines": [
+        36,
+        101
+      ],
+      "timingAndGeometry": "24 blur samples; bend and split grow near middle; default upward roll, incoming from below."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-disintegrate",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "8b8f87de11cdff32a6b4fd16f88d04f2a2c3a4b33b4764ec7fb9daded6e7c08c",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "hash12",
+        "noise",
+        "gust",
+        "release",
+        "transition"
+      ],
+      "keySourceLines": [
+        48,
+        110
+      ],
+      "timingAndGeometry": "LIFE=.45; 35 fixed candidates, maximum travel 60 cells; grain opacity decays after age .15."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-filmstrip",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "962e5290644441c774caf9d7dbaf43c830d60bb94f18d42ca9516f671e61d75f",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "dither",
+        "film",
+        "transition"
+      ],
+      "keySourceLines": [
+        32,
+        103
+      ],
+      "timingAndGeometry": "Slip runs .15..85 with quintic ease; shrink env .0..3/.7..1; default frames=2, samples16."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-flamewipe",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "2da6d0993361430679b9e57301b4486c7783141f28df4411b092a8f8daff6092",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash12",
+        "noise",
+        "fbm",
+        "mirror",
+        "fire",
+        "climbing",
+        "transition"
+      ],
+      "keySourceLines": [
+        68,
+        152
+      ],
+      "timingAndGeometry": "burn rises .0..12 and falls .88..1; progression is directional, flame turbulence is screen-upward."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-gooeywipe",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "238e7279c1aa1a5865a9946d9ed4671eca9c9d49c1d522904baaaa7a93daa9b3",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "hash",
+        "fold",
+        "blob",
+        "transition"
+      ],
+      "keySourceLines": [
+        26,
+        95
+      ],
+      "timingAndGeometry": "Random t0 .02..45; quick .12 pop, gradual swell, gloss settles .45..85."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-halftone",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "e829979de3686fa761fc9cec9fbd17fb7aa1dead14df5f3de26d2a599b240d1f",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "dotRadius",
+        "transition"
+      ],
+      "keySourceLines": [
+        13,
+        47
+      ],
+      "timingAndGeometry": "Darker gets larger; grid default45deg; dots form .0..3, change left-to-right .3..7, merge .7..1."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-inkbleed",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "d60021b4da66c3ccb99c65c4d5009ce1e6a2f5936a8de1d7a3220922cbc734dd",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash",
+        "vnoise",
+        "fbm",
+        "fold",
+        "transition"
+      ],
+      "keySourceLines": [
+        47,
+        94
+      ],
+      "timingAndGeometry": "Default4 drops; start=.2*i/n; nonlinear radius grows; double domain warp drives curling fronts."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lensflare",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "0ad2f6eaa55e8d3a625e8b40e9aa4a595e2a9fa38c739f1133486f5a48fd4699",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "mirror",
+        "premultiplied",
+        "frame",
+        "highlight",
+        "transition"
+      ],
+      "keySourceLines": [
+        40,
+        124
+      ],
+      "timingAndGeometry": "env=4*p*(1-p); narrow peak=env^24; incoming reveal spreads radially from light around p=.5."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lightrays",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "a1291a1b41c74e0379c9b9a7ffdff46d880134253e0ec106338a9179b6361190",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash12",
+        "shaftNoise",
+        "mirror",
+        "glow",
+        "light",
+        "transition"
+      ],
+      "keySourceLines": [
+        45,
+        104
+      ],
+      "timingAndGeometry": "20 taps; center drift*(p-.5); switch .46..54; image base remains sharp."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-lightstreaks",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "fb6f36ed1e014d51a03be245876d9422a611ef9fcca5881c8c58c8b45121a692",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "hash12",
+        "mirror",
+        "frame",
+        "glow",
+        "light",
+        "lightWeight",
+        "transition"
+      ],
+      "keySourceLines": [
+        59,
+        115
+      ],
+      "timingAndGeometry": "6 base taps,11 paired streak taps; blend .44..56; default horizontal, faster cubic tail."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-papertear",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "b2226446485a71b5c3aff6c40d06da692cbb7bc54881a2febb9e97614fe0fb64",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "tri",
+        "meander",
+        "tear",
+        "fibers",
+        "unfold",
+        "torn",
+        "transition"
+      ],
+      "keySourceLines": [
+        21,
+        74
+      ],
+      "timingAndGeometry": "away proportional p^2; lean=tilt*p*(2-p); paper fibers grow .0..15; right-offset shadow."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-photodevelop",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "14b2bf3fc6173ccde34d804d4e5fff0e67f881df1da6c3b14d2ea2af50876af3",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "saturation",
+        "transition"
+      ],
+      "keySourceLines": [
+        18,
+        57
+      ],
+      "timingAndGeometry": "split=.1+.6*wash=.31 default; incoming normalized time then d=1-(1-x)^1.5."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-pixelstretch",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "f864f83e4b356926a9a914fa5506e9cd1377f88b6dc3ee7cf0db28e29a9f4c75",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash",
+        "smax",
+        "at",
+        "transition"
+      ],
+      "keySourceLines": [
+        35,
+        71
+      ],
+      "timingAndGeometry": "Default sweep +x; row540/clump60 jitter; tail length stretch*4*a*(1-a), longest at center."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-puzzle",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "7a9a29bc9c1e076fe0e7275391568b75777f01d98ce85a2e362f637f287e62c5",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash",
+        "boxDist",
+        "pieceDist",
+        "transition"
+      ],
+      "keySourceLines": [
+        25,
+        122
+      ],
+      "timingAndGeometry": "9 neighboring cells,4 edges; diagonal delay<=.6; local age .4; rotation only in 2D."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-smokedissolve",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "6120453162d094519224e966c8e8936220e576bcc147828e88e5e0368562c452",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "hash12",
+        "vnoise",
+        "fbm",
+        "transition"
+      ],
+      "keySourceLines": [
+        45,
+        100
+      ],
+      "timingAndGeometry": "Smoke arrives until .45 and leaves from .55; images switch .48..52 under dense smoke."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-splatterwipe",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "f7f06c20cd26e974fa5a1b939ab7ff670d2c2c1377d065318120e4e38bf72ae7",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "hash12",
+        "turnNoise",
+        "smax",
+        "splat",
+        "transition"
+      ],
+      "keySourceLines": [
+        51,
+        152
+      ],
+      "timingAndGeometry": "Random t0=.01+.6*hash; pop .08; late grow x^3; up to5 droplets and2 drips per cell."
+    },
+    {
+      "id": "refresh-20261103-gl-transitions-tvturnoff",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "fd9e432ab98935a1e6f8648e78eafe162b32ae71d007ef392d943b9064a1a9c4",
+      "verdictBeforePatch": "source-concept-aligned",
+      "functionsReviewed": [
+        "getColor",
+        "screen",
+        "transition"
+      ],
+      "keySourceLines": [
+        16,
+        45
+      ],
+      "timingAndGeometry": "Off half uses t=2*p; on half uses t=2-2*p; line collapse t=.0..4, dot shrink t=.3..65."
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "8bbfbd5c13958b7c7057a1e8b30ee560793a201acd444e7610172dfb52bc0c95",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "lin",
+        "rotation",
+        "harmonic",
+        "smin",
+        "sdEllipsoid",
+        "sdCapsule",
+        "superformula",
+        "wingOutline",
+        "veins",
+        "wingSDF",
+        "antenna",
+        "sceneSDF",
+        "normalAt",
+        "fallbackRD",
+        "rdSample",
+        "pulse",
+        "irid",
+        "shadeWing",
+        "shadeBody",
+        "setup",
+        "catmull",
+        "render",
+        "shoulder",
+        "srgb",
+        "hash22",
+        "main"
+      ],
+      "keySourceLines": [
+        118,
+        574
+      ],
+      "timingAndGeometry": "8s loop; marking envelope .0625..25 on and .75..1 off; 150 ray steps, AA clamped1..2."
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261103",
+      "lane": "b",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "c1a05626c0cb159ee64be9d3fb8f091d8d8eb5da0663fd4ec67cfe3ec8b42550",
+      "verdictBeforePatch": "fix-proposed",
+      "functionsReviewed": [
+        "sq",
+        "gaussian",
+        "rotation",
+        "rotX3",
+        "rotY3",
+        "rotZ3",
+        "harmonic",
+        "bodyScale",
+        "isMaterial",
+        "envelope",
+        "easeBack",
+        "bump",
+        "heartbeat",
+        "pulse",
+        "smoothUnion",
+        "capsule",
+        "ellipsoid",
+        "mandelbox",
+        "elytron",
+        "headGeometry",
+        "legGeometry",
+        "sceneMapping",
+        "normalAt",
+        "ambientOcclusion",
+        "environment",
+        "shadeChitin",
+        "shadeMembrane",
+        "shadeFractal",
+        "shadeEye",
+        "shade",
+        "hash22",
+        "tonemapACES",
+        "setElytron",
+        "updateElytra",
+        "updateFractal",
+        "updateBodyPose",
+        "updateAnimation",
+        "buildCamera",
+        "raymarch",
+        "main"
+      ],
+      "keySourceLines": [
+        179,
+        891
+      ],
+      "timingAndGeometry": "8s loop; shells open .17..41, core grows .26..5/retracts .62..8, shell closes .68..86;150 steps,6..12 folds."
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20",
+      "verdictBeforePatch": "preview-and-metadata-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/chrome-type.js",
+          "sha256": "36370dc0bd5871298fd11f3c0273e287b33957ba388ee51c97a0868d41c44b20",
+          "bytes": 33501,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/motion-fx/chrome-type.js",
+          "ranges": [
+            [
+              24,
+              87
+            ],
+            [
+              89,
+              241
+            ],
+            [
+              331,
+              474
+            ],
+            [
+              498,
+              567
+            ],
+            [
+              608,
+              756
+            ],
+            [
+              772,
+              894
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-motion-fx-mural",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd",
+      "verdictBeforePatch": "preview-and-classification-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/mural.js",
+          "sha256": "5c718e0c9cba9237a8031b9c958a54ff2b5589da70bf0b5bb768f6fbafa6c6cd",
+          "bytes": 45351,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/motion-fx/mural.js",
+          "ranges": [
+            [
+              63,
+              255
+            ],
+            [
+              326,
+              599
+            ],
+            [
+              661,
+              748
+            ],
+            [
+              750,
+              937
+            ],
+            [
+              939,
+              996
+            ],
+            [
+              998,
+              1260
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-framefields-swarm3d-pipeline",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396",
+      "verdictBeforePatch": "preview-and-classification-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/swarm3d-pipeline.ts",
+          "sha256": "7e484fff9991c1344526629f2ff2dcab16ed15922105a302153f84bdf6c3f396",
+          "bytes": 32000,
+          "readInFullAsText": true
+        },
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/swarm3d.ts",
+          "sha256": "c12ac56d6b44765e5f2991b6ef30b294fce3138215de55fce73e45730fb5ee8b",
+          "bytes": 6425,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/framefields/swarm3d-pipeline.ts",
+          "ranges": [
+            [
+              17,
+              267
+            ],
+            [
+              269,
+              468
+            ],
+            [
+              470,
+              568
+            ],
+            [
+              570,
+              1073
+            ]
+          ]
+        },
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/framefields/swarm3d.ts",
+          "ranges": [
+            [
+              1,
+              221
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-spektral-fragment",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0",
+      "verdictBeforePatch": "preview-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/fragment.wgsl",
+          "sha256": "dc8c211247bbea37f9e6e18803daac87b7026af5eab81be2083723dfb13e69e0",
+          "bytes": 9017,
+          "readInFullAsText": true
+        },
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/geometry.wgsl",
+          "sha256": "a173246768506c4975de824e6c60585bcd8a05d20e6ec2c9914f8becf0649cec",
+          "bytes": 4426,
+          "readInFullAsText": true
+        },
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/light-paths.wgsl",
+          "sha256": "c62c1d66b3539091135222a8427c119314fa66a0b643e6ff36c9f9bd8cde5e7d",
+          "bytes": 1701,
+          "readInFullAsText": true
+        },
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/spektral/caustic.wgsl",
+          "sha256": "fc080daaede5d4c86de0e619d646cdba34a0c40400aa0c11e50500be66854a98",
+          "bytes": 735,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/spektral/fragment.wgsl",
+          "ranges": [
+            [
+              1,
+              186
+            ]
+          ]
+        },
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/spektral/geometry.wgsl",
+          "ranges": [
+            [
+              1,
+              97
+            ]
+          ]
+        },
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/spektral/light-paths.wgsl",
+          "ranges": [
+            [
+              1,
+              37
+            ]
+          ]
+        },
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/spektral/caustic.wgsl",
+          "ranges": [
+            [
+              1,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-pixelfx-egg-hatch",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "d01d5f88fa7ae46ce06b8ca9afb94b90e1b70b30417411b1a001cd97b1015e79",
+      "verdictBeforePatch": "preview-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/spawn/egg-hatch.js",
+          "sha256": "d01d5f88fa7ae46ce06b8ca9afb94b90e1b70b30417411b1a001cd97b1015e79",
+          "bytes": 15875,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/spawn/egg-hatch.js",
+          "ranges": [
+            [
+              1,
+              302
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-pixelfx-chain-lightning",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "da2b9b377af6339ac2020dee990f4fb8e1b128ac6af05456bea85655bd6c4879",
+      "verdictBeforePatch": "preview-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/lightning/chain-lightning.js",
+          "sha256": "da2b9b377af6339ac2020dee990f4fb8e1b128ac6af05456bea85655bd6c4879",
+          "bytes": 9704,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/lightning/chain-lightning.js",
+          "ranges": [
+            [
+              1,
+              193
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-pixelfx-health-bar-hit",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "518b98f7ec96d180b275378463c6bd99bc135ec834a30afcb69f1f6e18b0d50f",
+      "verdictBeforePatch": "preview-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/ui/health-bar-hit.js",
+          "sha256": "518b98f7ec96d180b275378463c6bd99bc135ec834a30afcb69f1f6e18b0d50f",
+          "bytes": 5356,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/ui/health-bar-hit.js",
+          "ranges": [
+            [
+              1,
+              96
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261103-shaders-jpeg-block-compute",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729",
+      "verdictBeforePatch": "preview-and-classification-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/discovery/shaders/CompressionArtifacts/index.ts",
+          "sha256": "71e2245ffc2e7e47290cb3c4d5315051057d15efe2867dc411ec916b27e7f729",
+          "bytes": 8715,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/discovery/shaders/CompressionArtifacts/index.ts",
+          "ranges": [
+            [
+              1,
+              162
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-lucide-dollar-sign",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "fda92b92b232ad7291a44e745beab90b433bb06a77fd612c44f04c5f60f99392",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 14,
+      "lineEvidence": [],
+      "nativeFeature": "One vertical rule and an S-shaped currency contour.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-georgian-lari",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "0356443f2abc5a7f9c7546fb91d2d8374beccdd5aa9709691ba2eccb7306f5f4",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 16,
+      "lineEvidence": [],
+      "nativeFeature": "Two upper vertical strokes, rounded bowl and bottom rule.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-indian-rupee",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "b993ca749eff01a0bacf51af2523424d7b7d23b95517ad2d30c80f9bcda39b5a",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "Two upper horizontal bars, curved bowl and descending diagonal leg.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-japanese-yen",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "03081bb6bc773d819f906925942bdda6b46231b712f47f8bf4f5fd8f076a4b91",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 16,
+      "lineEvidence": [],
+      "nativeFeature": "Forked Y stem and two horizontal crossbars at y13 and y17.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-nepali-rupee",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "f4b3e86cdac586dee36265fa20bd5ecb5b1396c7140f9247906d266a971f4ab3",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "Upper bar, curved main bowl, diagonal descending leg and additional right-side curl.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-philippine-peso",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "16c0af4f6778b0b1d8d84262d3da6d5da37b806a3d6b4e0e94e231fae095f303",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "P-shaped outline crossed by two horizontal rules at y8 and y12.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-pound-sterling",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "f099b52a6f1986106c1b228e58f136ce50f067eda82ad2bded3faee5d7439c43",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 14,
+      "lineEvidence": [],
+      "nativeFeature": "Curved upper stem, central crossbar and curled lower baseline.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-russian-ruble",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "5384f6651cc031b7b692fb782184b2f26d0b65f4d2f45a3fe192e72de8681ca7",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 14,
+      "lineEvidence": [],
+      "nativeFeature": "P-shaped bowl/stem and a separate short lower horizontal crossbar.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-saudi-riyal",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "a4888ce3bed423e36e4447d44d1d6ca89ee8ee35fa475eac5113fd99c9a72884",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 16,
+      "lineEvidence": [],
+      "nativeFeature": "Source-authored angular paired stems and sloped crossbars; no substitution with a generic Latin glyph.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-swiss-franc",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "6f7e3ffb76077c752ce917b15dcbb8430c1f1618a5679d2c3b41bda61c4f4143",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "F-shaped upper form with a separate lower horizontal crossbar.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "design-lucide-turkish-lira",
+      "lane": "a",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "9a3df04c83ded4288ee792d2be8cd5f279b352e133cca7f1f2036474783d156a",
+      "verdictBeforePatch": "pass",
+      "sourceLinesRead": 15,
+      "lineEvidence": [],
+      "nativeFeature": "Upright stem, curved lower return and two rising diagonal crossbars.",
+      "technologyBoundary": "Static SVG shape/icon design. No animation, interaction or JavaScript runtime is claimed."
+    },
+    {
+      "id": "refresh-20261026-framefields-focus-zoom",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74",
+      "verdictBeforePatch": "preview-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/focus-zoom.ts",
+          "sha256": "8786b465109fa7ad7aaee9cccd37d170c1b4f7f4f1b18266cad760adb3218b74",
+          "bytes": 8150,
+          "readInFullAsText": true
+        },
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/framefields/focus-zoom-plan.ts",
+          "sha256": "f43cd57d134a0b78b7b492c074996681b4d0fcaae88d8c8ded26eb32a0a4d920",
+          "bytes": 7865,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/framefields/focus-zoom.ts",
+          "ranges": [
+            [
+              1,
+              270
+            ]
+          ]
+        },
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/framefields/focus-zoom-plan.ts",
+          "ranges": [
+            [
+              1,
+              258
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "lane": "c",
+      "fullPreservedOriginalRead": true,
+      "originalFileSha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97",
+      "verdictBeforePatch": "preview-and-classification-correction",
+      "preservedFilesRead": [
+        {
+          "path": "data/upstream/expansion12-refresh-november/github-b/motion-fx/stable-material-studies-clear.js",
+          "sha256": "a30fa9abb17f558593e1140ded0cd6c2265c845c70d299a81c6d4e715bcc2e97",
+          "bytes": 27551,
+          "readInFullAsText": true
+        }
+      ],
+      "lineEvidence": [
+        {
+          "file": "data/upstream/expansion12-refresh-november/github-b/motion-fx/stable-material-studies-clear.js",
+          "ranges": [
+            [
+              1,
+              610
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "logicalInputDigests": [
+    {
+      "logicalInput": "lane-a/design-lucide-dollar-sign.json",
+      "sha256": "3f85e9c7dd67b0b25dd7e5dadbce98de2dd3bfedc6b170c34b35020fb0988e9d",
+      "bytes": 2411
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-georgian-lari.json",
+      "sha256": "1f6bcb1d3d66b25227e5b77efeca842dd5b7903bf06f22578932c222ca6329b1",
+      "bytes": 2423
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-indian-rupee.json",
+      "sha256": "b23b34f9ec131ee4900018bff27c69d8f7d828bcb61cc1eb824af1f2a2160a24",
+      "bytes": 2430
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-japanese-yen.json",
+      "sha256": "92fd4d81cb2ffa6d98aa6d96e512d649fb72dbcab2941ddc9d14eac2e6979ad0",
+      "bytes": 2421
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-nepali-rupee.json",
+      "sha256": "d9d764f65dad6cad9cd2c0a9a4b12a353381a97159f76127cb425b8edfce4b13",
+      "bytes": 2447
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-philippine-peso.json",
+      "sha256": "a37a3a4267333145cd69d4af3204769986ebf0e6ee423aee154f57fed3596d8e",
+      "bytes": 2435
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-pound-sterling.json",
+      "sha256": "6a232fcf6d25cbe4f1421a9b30af7dbb4a75bb907d110a643547beb4ffc0cb96",
+      "bytes": 2431
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-russian-ruble.json",
+      "sha256": "137ff1235355a540af95d3c9a5192e7fcfde76ef9f2b47c3d5b4413c0e6c9deb",
+      "bytes": 2432
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-saudi-riyal.json",
+      "sha256": "62640160c6737d5d3c19243a718e9483ba065e6c73849acdec7480c11612c2ed",
+      "bytes": 2462
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-swiss-franc.json",
+      "sha256": "2844531cb0e3666e232b65ea0bb55b576eebadd009c5fb23972f92af68abbbcf",
+      "bytes": 2422
+    },
+    {
+      "logicalInput": "lane-a/design-lucide-turkish-lira.json",
+      "sha256": "c9d5e7f1c93d0f8e1e374c7c50ddf35ed1a02a34d53238c1b84c04864b89e2b5",
+      "bytes": 2431
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-kansei-distance-fog.json",
+      "sha256": "04aa0596eeea4fb7f2eb9ab0157c41ca63927c7cc78e5d57842a8e373541a082",
+      "bytes": 4454
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-kansei-particle-sdf-flow.json",
+      "sha256": "bba784a5e1633680df142e9fc91e5be62d8484af3907e7578d9ac4deb6601588",
+      "bytes": 5389
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-kansei-screen-space-glass.json",
+      "sha256": "cca6c38c4eab1f3c9f2de474d4931ede388939fa11c3081b5bdd350b80836b07",
+      "bytes": 3885
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-lucide-ball-wave.json",
+      "sha256": "5e5fbd0a745b6caea4a2d2de5ad0fe665e9d9145e917bdc7b54c4e0e70fcb903",
+      "bytes": 2459
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-lucide-boxes-linked.json",
+      "sha256": "fb19738679b7980924c5b0a0f21e4aa09440675335a9c91f7e656816ee5c6ce6",
+      "bytes": 2454
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-lucide-chart-bell-curve.json",
+      "sha256": "99a924180f9ee9fef90987a16890b27002bdd63099868d053a0391061b8b60c3",
+      "bytes": 2451
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-lucide-hot-air-balloon.json",
+      "sha256": "7e5bccca532641dbcf184cb769e3f566dddd15c6b2fdfa94807fd29731b27680",
+      "bytes": 2460
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-magicui-dither-field.json",
+      "sha256": "0db0d174659d13c61d09f2f204d9c22515d07c5c18a7d3773cb40fb23d160d25",
+      "bytes": 4466
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-tabler-beach-bag.json",
+      "sha256": "429daa1fd7000d5b82d297b2c66ad56ed0fc7b336c820893b2ffd958c245b54d",
+      "bytes": 2458
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-tabler-book-clone.json",
+      "sha256": "127b9fded3a8235b5c106a605d4ea91ef9fd60700cf788c4d74806aeaa8dc3bb",
+      "bytes": 2484
+    },
+    {
+      "logicalInput": "lane-a/refresh-20261103-tabler-decagram.json",
+      "sha256": "3fb3d32c4b8d499a737c3354f47d405180d6a6b423bd4483dcaa6d6f66f1aa6f",
+      "bytes": 2462
+    },
+    {
+      "logicalInput": "lane-b/source-audit.json",
+      "sha256": "fb51ce533ea1b5c65bdf39bc0046250cf8025916db65ca8ef752664cb7f15e62",
+      "bytes": 35298
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261026-framefields-focus-zoom.json",
+      "sha256": "c8189e14706eb9c27f62e112a7b41db8097cdd573b391cf707fd2317074d9296",
+      "bytes": 5186
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261026-motion-fx-lab-clear-drink-sequence.json",
+      "sha256": "655d3e7256ebf9ae58a8abfe2bf5bb8dfab93729516b2e37607ce3cb952bab21",
+      "bytes": 6117
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-framefields-swarm3d-pipeline.json",
+      "sha256": "7762aec8d64197e84e07fb1f0b0b23497fc3ba7a16e0948e545f0ffe194e806e",
+      "bytes": 6804
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-motion-fx-chrome-type.json",
+      "sha256": "d662d94a2f0b2b9d227afc9c80c7d232c6d20a59257522380d11c2fdb0ffc280",
+      "bytes": 5667
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-motion-fx-mural.json",
+      "sha256": "6cb05a7bf126e27fe7404dc52e3d17f6f177adbc618a24021e97909c4d0cf2c0",
+      "bytes": 7937
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-pixelfx-chain-lightning.json",
+      "sha256": "4eaeecc61ba74e9cc4be595f7c62f2d29b399f62ff3b1467948eaee7a6b2d130",
+      "bytes": 6064
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-pixelfx-egg-hatch.json",
+      "sha256": "3fa96e9024907b16949a875d3358b902d46ddaff9de6903afbc05e0b92a4ac32",
+      "bytes": 8491
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-pixelfx-health-bar-hit.json",
+      "sha256": "b9782a5d60648a7fd99908aa4b4880ee0cbac0cfe83fd79ffacf1dd1deb9293b",
+      "bytes": 6498
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-shaders-jpeg-block-compute.json",
+      "sha256": "b3885135059b172e26d65875e9c6baa2a26d48ae87c06290797b5bf23f9e1f1b",
+      "bytes": 10074
+    },
+    {
+      "logicalInput": "lane-c/refresh-20261103-spektral-fragment.json",
+      "sha256": "fc60851d5681281490d2da86a8d93771eac793f441d6916ca7e5c8b976c0620c",
+      "bytes": 8348
+    }
+  ]
+}

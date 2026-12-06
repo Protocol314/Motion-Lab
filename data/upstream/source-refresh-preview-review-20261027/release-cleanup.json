@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "completedAt": "2026-10-27T01:04:26.719861+00:00",
+  "stageRemoved": true,
+  "allOwnedPathsAndHashesVerifiedBeforeRemoval": true,
+  "stagingManifestSha256": "8b38d4dfea81a63f22636a944436ec9cdeba9461b60fda595d130acd3323564b",
+  "stagingCounts": {
+    "sourceFiles": 1662,
+    "assetFiles": 1704,
+    "items": 13418,
+    "aliases": 243,
+    "bulkRoutes": 5,
+    "bulkParts": 44
+  },
+  "stagedFileBytesReclaimed": 1065166997,
+  "baselineWorkingSnapshotBytesReclaimed": 101826560,
+  "baselineWorkingSnapshotRemovedAfterSuccessfulRelease": true,
+  "baselineFullRestoreBackup": ".review-evidence/source-refresh-baseline-d7d88b40bc46-20261027.zip",
+  "guardedForwardRollbackPreservedIn": ".review-evidence/source-refresh-preview-review-20261027.zip",
+  "activeQaHelperAndScreenshotsArchivedAndRemoved": true,
+  "archive": {
+    "path": ".review-evidence/source-refresh-preview-release-20261027.zip",
+    "bytes": 296325,
+    "sha256": "e02f6de87358f493c3e2e319edaeb61b143c196e98f011d75b64e2b26fedf578",
+    "manifestSha256": "40be503dd3c85547d9e847bdca9252c6ae97d5dc5cb6318c76ec0378b4cdf77c",
+    "memberRule": "objects/<sha256 first 2>/<sha256>",
+    "fileIndexColumns": [
+      "originalPath",
+      "sha256",
+      "bytes"
+    ],
+    "files": [
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/live-check.py",
+        "dbf4e617eb588deef4a58181e5a8251d7901aa49df11ac6d58ceec00b01f4384",
+        17256
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/live-windmill.png",
+        "77afc51d08d6d3d7710186264311de96b8771a7effad516748a361a557380d04",
+        42817
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/live-windmill-final.png",
+        "f14525122123d92dc4f1387a8575e96161a9f2e055a0abe64a130074a2e03ce9",
+        43941
+      ],
+      [
+        ".review-evidence/source-refresh-preview-review-20261027/live-main-final.png",
+        "7d9e95f72a55dc67483e69f6b6da93428c2343063d0c0cb48bd17966e5a01b41",
+        208095
+      ],
+      [
+        "_cloudflare/manifest.json",
+        "8b38d4dfea81a63f22636a944436ec9cdeba9461b60fda595d130acd3323564b",
+        321261
+      ]
+    ],
+    "originalFileCount": 5,
+    "originalBytes": 633370,
+    "uniqueObjects": 5,
+    "uniqueObjectBytes": 633370,
+    "everyObjectReadBackAndSha256Verified": true,
+    "scope": {
+      "finalPreviewCorrectionRelease": true,
+      "privateScreenshotsAndVerifier": true,
+      "stageManifestRetained": true
+    }
+  },
+  "catalogAndRebuildInputsPreserved": true,
+  "scope": "Only this release owned staging, verified one-shot helper/screenshots, archived delta working copies and the exact old SQLite working snapshot. All accepted originals/full notices, current dist/SQLite, reusable exporter/tests, Worker generated imports, node_modules and historical archives stay.",
+  "regenerationCommand": "python -B -X utf8 scripts/build_cloudflare.py",
+  "githubPushed": false
+}

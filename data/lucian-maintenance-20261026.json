@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-10-26",
+  "status": "complete",
+  "scope": "Finished source/deduplication scratch files only; release scratch and deployment staging remain needed until live verification.",
+  "removedFiles": 1726,
+  "removedLooseBytes": 1053391889,
+  "privateArchive": {
+    "path": ".review-evidence/lucian-dedup-review-20261026.zip",
+    "bytes": 4948647,
+    "sha256": "085fd5e5a5f9cb521927382ed39e5e770b9e81fac0554702fd9ddf9e7f620b21",
+    "manifestSha256": "9e10f26e410b3789f6fc5b70765f94d26e07c7480fad862d73c28a4bec16f37b",
+    "originalFileCount": 45,
+    "originalBytes": 33271355,
+    "uniqueObjects": 44,
+    "uniqueObjectBytes": 33271173,
+    "everyObjectReadBackAndSha256Verified": true,
+    "memberRule": "objects/<sha256 first 2>/<sha256>",
+    "fileIndexColumns": [
+      "originalPath",
+      "sha256",
+      "bytes"
+    ],
+    "scope": {
+      "reviewedAt": "2026-10-26",
+      "motionExecution": false,
+      "durableReports": [
+        "data/catalog-deduplication-20261026.json",
+        "data/image-deduplication-20261026.json",
+        "data/upstream/expansion12-lucian-uxui/refresh-20261026.json"
+      ]
+    }
+  },
+  "preserved": [
+    "All original source snapshots and notices",
+    "All 1274 active image files",
+    "Rebuild/import/validation scripts and tests",
+    "README, operational documentation and SKILL",
+    "Prior private evidence archives and four existing UI screenshots"
+  ],
+  "productionOrphanFilesConfirmed": 0,
+  "protectedSourceAuditSha256": "867080ff132a3d5a8e7cf7ab2dca6fe4ec655f4c5bfd0effcd7b61edb772424b",
+  "githubPushPerformed": false,
+  "deploymentStagingCleaned": true,
+  "completedAt": "2026-10-26T08:14:19.995666+00:00",
+  "finalCleanup": {
+    "removedReleaseFiles": 20,
+    "removedReleaseLooseBytes": 3105567,
+    "stageFiles": 1661,
+    "stageBytes": 1017014967,
+    "stageManifest": "data/upstream/lucian-review-20261026/deployment-stage-manifest.json",
+    "stageEveryFileHashVerifiedBeforeRemoval": true,
+    "privateReleaseArchive": {
+      "path": ".review-evidence/lucian-release-20261026.zip",
+      "bytes": 1203617,
+      "sha256": "bb93ff568d2a072e6620e9b13557ab0a74a2f1f05647aab88ca3995a8b4c7769",
+      "manifestSha256": "fc0ac1326617aa810c734fa31b88013bdeed0525129fc60aade3d317317373f0",
+      "originalFileCount": 20,
+      "originalBytes": 3105567,
+      "uniqueObjects": 20,
+      "uniqueObjectBytes": 3105567,
+      "everyObjectReadBackAndSha256Verified": true,
+      "memberRule": "objects/<sha256 first 2>/<sha256>",
+      "fileIndexColumns": [
+        "originalPath",
+        "sha256",
+        "bytes"
+      ],
+      "scope": {
+        "releaseVerified": true,
+        "sourceCodeExecuted": false,
+        "deploymentStagingRegenerable": true
+      }
+    },
+    "packageInventoryFiles": 32108,
+    "privateArchivesExcludedFromPackages": true,
+    "catalogUnchangedAfterCleanup": true,
+    "buildInputsAndRequiredGeneratedWorkerManifestsPreserved": true,
+    "stagingRecreation": "python -B scripts/build_cloudflare.py"
+  },
+  "estimatedNetBytesReclaimed": 1047239625
+}

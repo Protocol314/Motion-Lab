@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "catalogVerification": "data/verification-report.json",
+  "targetedPythonTests": {
+    "discoveryImport": 13,
+    "sourceReview": 15,
+    "passed": 28
+  },
+  "workerChecks": 24,
+  "trustedFrontendChecks": [
+    "reference-ui-check",
+    "variant-ui-check",
+    "preview-performance-check"
+  ],
+  "originalSourceExecutedByTheseChecks": false,
+  "nativeRuntimeOperator": "Root only",
+  "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "stagedSql": {
+    "path": "catalog.sql",
+    "bytes": 122356207,
+    "sha256": "c19898c8ce02e8a54e7502cc4b377efcb1a6f65d97d8de9105a8e3782cd8d00d",
+    "items": 13461,
+    "searchRows": 13461,
+    "metadata": 3,
+    "aliases": 243,
+    "statements": 27173,
+    "largestStatementBytes": 98318
+  },
+  "siteNavigationFix": {
+    "changedFiles": [
+      "dist/index.html",
+      "dist/library.html"
+    ],
+    "behavior": "Both brand links use explicit ./index.html; deployed directory /dist/ returned404.",
+    "browseExportTests": {
+      "run": 7,
+      "passed": 6,
+      "skipped": 1,
+      "failed": 0
+    }
+  }
+}

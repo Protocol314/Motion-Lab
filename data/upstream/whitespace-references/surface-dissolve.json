@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/surface-dissolve",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "scroll progress"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/surface-dissolve",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/surface-dissolve",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 17964,
+    "documentSha256": "441123ca3eb830827e92406699006473c78e84c06ec5bee30c1dc583cbc89804",
+    "title": "Surface Dissolve — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "스크롤 진행에 맞춰 페이지 표면이 종이처럼 말리고 입자성 연무로 해체되는 장면 전환입니다.",
+    "summaryEN": "Scroll progression coordinates a curling page surface with a drifting dissolve that removes the outgoing layer.",
+    "input": "scroll progress",
+    "effects": [
+      "wave",
+      "mask",
+      "fade"
+    ],
+    "components": [
+      "layer",
+      "shape",
+      "particles"
+    ],
+    "useCases": [
+      "scene-change",
+      "outro",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "gl-transitions-dissolve",
+      "title": "dissolve",
+      "descriptionCompared": "GL Transitions의 원본 GLSL 전환 함수입니다. 두 텍스처(from/to)를 progress 값으로 전환합니다. Motion Lab 미리보기는 로컬에서 만든 테스트 이미지 A/B에 원본 셰이더를 적용합니다. 원작품의 이미지나 영상은 포함하지 않으며, 다른 프로젝트에서는 WebGL 호스트의 함수·uniform 연결이 필요합니다.",
+      "sourceUrl": "https://github.com/gl-transitions/gl-transitions/blob/902218a1b63773ac0d0d9f491951da3392365bfe/transitions/dissolve.glsl"
+    }
+  ],
+  "distinctCompositionKO": "기존 두 텍스처 혼합 dissolve와 달리 페이지 표면의 말림과 연무성 분해를 연속 동작으로 연결합니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

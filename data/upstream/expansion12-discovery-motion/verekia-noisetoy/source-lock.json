@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "researchId": "MSR-20261011-035",
+  "repo": "verekia/noisetoy",
+  "revision": "2b57e80789b52270a7e9957e7be69cdf2d86567b",
+  "verifiedAt": "2026-10-11",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/verekia/noisetoy/blob/2b57e80789b52270a7e9957e7be69cdf2d86567b/LICENSE",
+  "selected": [
+    {
+      "id": "discovery-motion-035-gabor",
+      "upstreamPath": "library/src/noises/gabor.glsl.ts",
+      "storedPath": "data/upstream/expansion12-discovery-motion/verekia-noisetoy/library/src/noises/gabor.glsl.ts",
+      "sha256": "5178c1fddb652380c0bf3d4bbc982f50be0b42ab9440c84be00077de70c17acc",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 71
+      },
+      "storedSourceSha256": "5178c1fddb652380c0bf3d4bbc982f50be0b42ab9440c84be00077de70c17acc",
+      "sourceUrl": "https://github.com/verekia/noisetoy/blob/2b57e80789b52270a7e9957e7be69cdf2d86567b/library/src/noises/gabor.glsl.ts"
+    },
+    {
+      "id": "discovery-motion-035-vortex",
+      "upstreamPath": "library/src/noises/vortex.glsl.ts",
+      "storedPath": "data/upstream/expansion12-discovery-motion/verekia-noisetoy/library/src/noises/vortex.glsl.ts",
+      "sha256": "1146af057711957c056cd1c708a4278f833d3b171b54764375b245074c3ee285",
+      "sourceRange": {
+        "startLine": 1,
+        "endLine": 64
+      },
+      "storedSourceSha256": "1146af057711957c056cd1c708a4278f833d3b171b54764375b245074c3ee285",
+      "sourceUrl": "https://github.com/verekia/noisetoy/blob/2b57e80789b52270a7e9957e7be69cdf2d86567b/library/src/noises/vortex.glsl.ts"
+    }
+  ],
+  "supportingFiles": [
+    {
+      "upstreamPath": "library/src/noises/common.glsl.ts",
+      "storedPath": "data/upstream/expansion12-discovery-motion/verekia-noisetoy/library/src/noises/common.glsl.ts",
+      "sha256": "6101e24f24ad9b4ee02d2a7cbe2803e79006334481cce93cbaacbc7670532b90",
+      "role": "supporting-code-not-an-asset"
+    },
+    {
+      "upstreamPath": "library/src/noises/normalization.ts",
+      "storedPath": "data/upstream/expansion12-discovery-motion/verekia-noisetoy/library/src/noises/normalization.ts",
+      "sha256": "454dc52c933cc7e98e8bf3f289198b5a67b963e1d0730f385993612d49e3d1cc",
+      "role": "supporting-code-not-an-asset"
+    }
+  ],
+  "selectionPolicy": "One independent mechanism family; no frame, seed, backend or color variants; no original code execution or media redistribution."
+}

@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-11-03T17:45:38.390971+00:00",
+  "mode": "offline-readonly-source-and-two-memory-databases",
+  "remoteRequests": 0,
+  "sourceProgramsExecuted": 0,
+  "databaseFileWrites": 0,
+  "sqlTransaction": "explicit BEGIN / COMMIT",
+  "passed": true,
+  "catalogSha256": "1d59eb767ac767286eb870cf2fd167cf0a9f571c10d5fec059d9fceb25c53173",
+  "manifestSha256": "4dce10db4f0c81e31e7366934e6e498a7b4eb2398fd05bce16e2df4b712c6d87",
+  "sourceDatabaseSha256": "860933849311fd2f57f53ff4b0956f359ce5f73a887007cf0685cd4a0640bbd5",
+  "sql": {
+    "bytes": 122356207,
+    "sha256": "c19898c8ce02e8a54e7502cc4b377efcb1a6f65d97d8de9105a8e3782cd8d00d",
+    "statements": 27173,
+    "largestStatementBytes": 98318
+  },
+  "sqliteQuickCheck": [
+    [
+      "ok"
+    ]
+  ],
+  "itemsExactComparison": {
+    "rowsCompared": 13461,
+    "fieldMismatches": {},
+    "mismatchExamples": [],
+    "exact": true
+  },
+  "searchRowIdsExact": true,
+  "expectedProjection": {
+    "items": {
+      "rows": 13461,
+      "sha256": "edff890fd2436a8cc653d1d6a64658a6a55d5397cd72b013870563831d45f15c"
+    },
+    "metadata": {
+      "rows": 3,
+      "sha256": "6834bc8900de97f71cfd50ee6f821db74358611d5f9f7585c24d4783ea6ed768"
+    },
+    "aliases": {
+      "rows": 243,
+      "sha256": "765e3a1a2c7fb7e0832a49b8a1dcd7aee42287d3ec8281ae18b8997cf754d2e3"
+    },
+    "ftsPostings": {
+      "rows": 1384525,
+      "sha256": "b77542913c5212082f36b5340c67fd4ac513609da23bb1088cbcb3dd7e179b3b"
+    }
+  },
+  "restoredProjection": {
+    "items": {
+      "rows": 13461,
+      "sha256": "edff890fd2436a8cc653d1d6a64658a6a55d5397cd72b013870563831d45f15c"
+    },
+    "metadata": {
+      "rows": 3,
+      "sha256": "6834bc8900de97f71cfd50ee6f821db74358611d5f9f7585c24d4783ea6ed768"
+    },
+    "aliases": {
+      "rows": 243,
+      "sha256": "765e3a1a2c7fb7e0832a49b8a1dcd7aee42287d3ec8281ae18b8997cf754d2e3"
+    },
+    "ftsPostings": {
+      "rows": 1384525,
+      "sha256": "b77542913c5212082f36b5340c67fd4ac513609da23bb1088cbcb3dd7e179b3b"
+    }
+  },
+  "allProjectionDigestsExact": true,
+  "counts": {
+    "items": 13461,
+    "item_search": 13461,
+    "aliases": 243,
+    "metadata": 3
+  },
+  "elapsedSeconds": 21.619
+}

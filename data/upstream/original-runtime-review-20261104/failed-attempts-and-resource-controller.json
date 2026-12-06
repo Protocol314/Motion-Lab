@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "status": "diagnostic-only",
+  "attempts": [
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "privateReceipt": "runtime-receipts.json",
+      "successfulSourceExecution": false,
+      "timeout": false,
+      "error": "Error: Audit input unavailable: fullscreen.vert (404)",
+      "elapsedMs": 77.85000000149012,
+      "workerElapsedMs": null,
+      "stopReason": null,
+      "requestedProfile": null,
+      "telemetry": null,
+      "countedAsPass": false
+    },
+    {
+      "id": "refresh-20261103-rikiya-20261027",
+      "privateReceipt": "phase-two-receipts.json",
+      "successfulSourceExecution": false,
+      "timeout": false,
+      "error": "Error: Parallel compilation exceeded 3500 ms; no retry",
+      "elapsedMs": 4525.035000000149,
+      "workerElapsedMs": null,
+      "stopReason": null,
+      "requestedProfile": null,
+      "telemetry": null,
+      "countedAsPass": false
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "phase-two-receipts.json",
+      "successfulSourceExecution": false,
+      "timeout": true,
+      "error": "",
+      "elapsedMs": 6004.695000000298,
+      "workerElapsedMs": null,
+      "stopReason": null,
+      "requestedProfile": null,
+      "telemetry": null,
+      "countedAsPass": false
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "phase-five-receipts.json",
+      "successfulSourceExecution": false,
+      "timeout": true,
+      "error": "",
+      "elapsedMs": 92805.21499999613,
+      "workerElapsedMs": 92341.47499999404,
+      "stopReason": "time-budget",
+      "requestedProfile": {
+        "timeBudgetMs": 18000,
+        "loadGuardForLongCompile": true
+      },
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 18000,
+        "pollingIntervalMs": 400,
+        "samples": 2,
+        "maxCpuPercent": 32.54,
+        "minimumAvailableMemoryMB": 34293,
+        "lastCpuPercent": 32.54,
+        "lastAvailableMemoryMB": 34293,
+        "consecutiveHighCpu": 0,
+        "stopReason": "time-budget"
+      },
+      "countedAsPass": false
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-khr-v1-receipts.json",
+      "successfulSourceExecution": false,
+      "error": "Error: Error: Nonblocking Chrome compile exceeded 3000ms; abort without fallback; lastStage=compile:poll",
+      "elapsedMs": 3497.3799999952316,
+      "workerElapsedMs": 3067.4499999955297,
+      "stopReason": "source-error",
+      "requestedProfile": {
+        "timeBudgetMs": 6000,
+        "loadGuardForLongCompile": true
+      },
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 6000,
+        "pollingIntervalMs": 400,
+        "samples": 9,
+        "maxCpuPercent": 41.01,
+        "minimumAvailableMemoryMB": 30439,
+        "lastCpuPercent": 30.47,
+        "lastAvailableMemoryMB": 30439,
+        "consecutiveHighCpu": 0,
+        "stopReason": "source-error"
+      },
+      "countedAsPass": false
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-khr-v2-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 430.16499999910593,
+      "workerElapsedMs": 0,
+      "stopReason": "preflight-cpu-load",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 2,
+        "maxCpuPercent": 52.08,
+        "minimumAvailableMemoryMB": 29715,
+        "lastCpuPercent": 52.08,
+        "lastAvailableMemoryMB": 29842,
+        "consecutiveHighCpu": 1,
+        "stopReason": "preflight-cpu-load"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "id": "refresh-20261103-motion-fx-chrome-type",
+        "elapsedMs": 638,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-khr-v2-attempt3-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 425.6300000026822,
+      "workerElapsedMs": 0,
+      "stopReason": "preflight-cpu-load",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 2,
+        "maxCpuPercent": 72.22,
+        "minimumAvailableMemoryMB": 28234,
+        "lastCpuPercent": 72.22,
+        "lastAvailableMemoryMB": 28234,
+        "consecutiveHighCpu": 1,
+        "stopReason": "preflight-cpu-load"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 553,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-center-v3-attempt1-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 415.95499999821186,
+      "workerElapsedMs": 0,
+      "stopReason": "preflight-cpu-load",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 2,
+        "maxCpuPercent": 59.62,
+        "minimumAvailableMemoryMB": 28038,
+        "lastCpuPercent": 59.62,
+        "lastAvailableMemoryMB": 28038,
+        "consecutiveHighCpu": 1,
+        "stopReason": "preflight-cpu-load"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 533,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-center-v3-attempt2-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 424.070000000298,
+      "workerElapsedMs": 0,
+      "stopReason": "preflight-cpu-load",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 2,
+        "maxCpuPercent": 58.89,
+        "minimumAvailableMemoryMB": 28474,
+        "lastCpuPercent": 58.89,
+        "lastAvailableMemoryMB": 28474,
+        "consecutiveHighCpu": 1,
+        "stopReason": "preflight-cpu-load"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 543,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-center-v3-attempt3-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 5280.230000004172,
+      "workerElapsedMs": 4279.72500000149,
+      "stopReason": "cpu-load-budget",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 11,
+        "maxCpuPercent": 62.18,
+        "minimumAvailableMemoryMB": 29968,
+        "lastCpuPercent": 51.36,
+        "lastAvailableMemoryMB": 30018,
+        "consecutiveHighCpu": 3,
+        "stopReason": "cpu-load-budget"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 5827,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "privateReceipt": "clear-async-v1-attempt1-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 1626.2550000026822,
+      "workerElapsedMs": 1211.1750000044703,
+      "stopReason": "cpu-load-budget",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 5,
+        "maxCpuPercent": 69.23,
+        "minimumAvailableMemoryMB": 29973,
+        "lastCpuPercent": 69.23,
+        "lastAvailableMemoryMB": 29981,
+        "consecutiveHighCpu": 3,
+        "stopReason": "cpu-load-budget"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 1747,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261026-motion-fx-lab-clear-drink-sequence",
+      "privateReceipt": "clear-async-v1-attempt2-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 445.8449999988079,
+      "workerElapsedMs": 0,
+      "stopReason": "preflight-cpu-load",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 2,
+        "maxCpuPercent": 52.55,
+        "minimumAvailableMemoryMB": 29311,
+        "lastCpuPercent": 52.55,
+        "lastAvailableMemoryMB": 29311,
+        "consecutiveHighCpu": 1,
+        "stopReason": "preflight-cpu-load"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 881,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      }
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-khr-v2-attempt2-external-watchdog.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "countedAsPass": false,
+      "stopReason": "independent-external-tab-close",
+      "externalWatchdog": {
+        "id": "refresh-20261103-motion-fx-chrome-type",
+        "elapsedMs": 9024,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": true,
+        "tabClosedByWatchdog": true,
+        "closeError": null
+      },
+      "limit": "External closure is termination evidence, not a completed source render."
+    },
+    {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "privateReceipt": "chrome-khr-v4-attempt1-receipts.json",
+      "successfulSourceExecution": false,
+      "frames": 0,
+      "elapsedMs": 3062.6050000041723,
+      "workerElapsedMs": 2644.060000002384,
+      "stopReason": "telemetry-unavailable",
+      "telemetry": {
+        "enabled": true,
+        "timeBudgetMs": 8000,
+        "pollingIntervalMs": 400,
+        "samples": 5,
+        "maxCpuPercent": 34.22,
+        "minimumAvailableMemoryMB": 30221,
+        "lastCpuPercent": 31.34,
+        "lastAvailableMemoryMB": 30221,
+        "consecutiveHighCpu": 0,
+        "stopReason": "telemetry-unavailable"
+      },
+      "countedAsPass": false,
+      "externalWatchdog": {
+        "elapsedMs": 3380,
+        "externalDeadlineMs": 9000,
+        "externalDeadlineFired": false,
+        "tabClosedByWatchdog": false,
+        "closeError": null
+      },
+      "cause": "Telemetry-unavailable stop; root cause remains unconfirmed. No timeout or successful source output is claimed."
+    }
+  ],
+  "controller": {
+    "outsidePageCloseProbe": {
+      "outsidePage": true,
+      "closed": true,
+      "scheduledMs": 1000,
+      "elapsedMs": 1011
+    },
+    "latestCompletedChromeAbort": {
+      "id": "refresh-20261103-motion-fx-chrome-type",
+      "elapsedMs": 3684,
+      "externalDeadlineMs": 9000,
+      "externalDeadlineFired": false,
+      "tabClosedByWatchdog": false,
+      "closeError": null
+    },
+    "latestChromeAbortCpuPercent": 41.01,
+    "limits": [
+      "A1second close probe observed1011ms; this is evidence of that probe, not a universal GPU-driver cancellation guarantee.",
+      "The earlier18second in-page Chrome budget returned only after92.805seconds. That failed attempt is retained diagnostically and is not a passed timing profile.",
+      "The3second KHR poll attempt returned an error safely; outside-page elapsed3684ms, CPU maximum41.01percent, deadline not fired.",
+      "A later Chrome KHR attempt was externally closed at 9024 ms; this is not a successful render or a universal driver cancellation guarantee.",
+      "Chrome and Clear subsequently completed their declared reduced-quality source profiles; all earlier failed/aborted runs remain diagnostic-only."
+    ],
+    "latestChromeCenterV3Abort": {
+      "sourceReceipt": "chrome-center-v3-attempt3-receipts.json",
+      "parentElapsedMs": 5280.230000004172,
+      "workerElapsedMs": 4279.72500000149,
+      "externalElapsedMs": 5827,
+      "frames": 0,
+      "stopReason": "cpu-load-budget",
+      "maxCpuPercent": 62.18,
+      "consecutiveHighCpu": 3,
+      "lastCpuPercent": 51.36,
+      "countedAsPass": false
+    },
+    "clearSucceededUnderGuard": {
+      "frames": 6,
+      "elapsedMs": 2869.244999997318,
+      "maxCpuPercent": 37.89,
+      "minimumAvailableMemoryMB": 29518,
+      "outsidePageElapsedMsIncludingUiPreparation": 6947
+    },
+    "controllerCadenceCorrection": {
+      "version": 1,
+      "appliedTo": "Private reviewer only",
+      "sourceBaselineSha256": "7c6d02dc548355e26bfe227daf1dd24090512ced7cb89a04856f025ca701b2e8",
+      "resultSha256": "965870574460d18fd9b87e2f551f440395667f8bb22363a639356ce6fe47f431",
+      "serverUnchanged": true,
+      "reason": "Prevent catch-up polls; retain actual unavailable-telemetry exception. Prior failure cause remains unconfirmed.",
+      "limitsUnchanged": {
+        "cpuPercent": 45,
+        "consecutiveHighSamples": 3,
+        "minimumMemoryMB": 2048,
+        "fetchAbortMs": 1000,
+        "parentMs": 8000,
+        "externalMs": 9000
+      },
+      "receipt": {
+        "path": ".review-evidence/remaining-runtime-20261104/ui/controller-cadence-applied.json",
+        "sha256": "477a3b5f6f3af4d055bac2c5f8a554ff18646723253c0e235408fa0c8a549c3b",
+        "bytes": 576
+      },
+      "sampleCadence": "Wait at least 400 ms after each completed sample; preserve unavailable-telemetry exceptions.",
+      "causalityLimit": "This is a separate safety improvement. It is not proof that the earlier unavailable-telemetry failure was fixed; that root cause remains unconfirmed."
+    },
+    "finalRuntimeStop": {
+      "receipt": {
+        "path": ".review-evidence/remaining-runtime-20261104/runtime-stop-receipt.json",
+        "sha256": "56cb8f50c73cb6f42205e76fc55cb670d94a13fe11591cac46c4cfb36f7a10b3",
+        "bytes": 528
+      },
+      "stoppedAt": "2026-11-03T18:20:39.664626+00:00",
+      "nativeReviewTabClosed": true,
+      "nativeWorkersCompletedOrTerminated": true,
+      "activeOriginalMotionScenes": 0,
+      "loopbackServerStopped": true,
+      "diagnosticLimit": "Server output included two client ConnectionAbortedError messages during prior budget responses; they are not individually timestamp-correlated to a specific failed sample. The failed v4 telemetry root cause remains unconfirmed."
+    },
+    "finalSuccessfulChromeProfile": {
+      "state": "verified-core-mechanism-quality-capped",
+      "frames": 6,
+      "parentElapsedMs": 2182.5250000059605,
+      "workerElapsedMs": 1762.4350000023842,
+      "externalElapsedMsIncludingUiPreparation": 2515,
+      "maximumCpuPercent": 40.29,
+      "minimumAvailableMemoryMB": 29921,
+      "timeoutOrGuardThresholdExceeded": false,
+      "outsideDeadlineFired": false
+    }
+  },
+  "updatedAt": "2026-11-03T18:21:27.281868+00:00",
+  "preExecutionApprovalGate": {
+    "automaticApprovalRejections": 1,
+    "originalSourceStartedOnRejectedAttempt": false,
+    "evidence": {
+      "path": ".review-evidence/remaining-runtime-20261104/chrome-v4-resource-precheck.json",
+      "sha256": "08776bbeeca0b7c075a3fc18ea71089af25420adc895756b15e4b2e43d20172b",
+      "bytes": 1162
+    },
+    "rejectionConditionReportedByRoot": "An initial resource sample reached 45.23 percent CPU; that source-start attempt was blocked.",
+    "initialSampleMaximumCpuPercent": 45.23,
+    "laterStrictPrechecks": [
+      {
+        "receipt": {
+          "path": ".review-evidence/remaining-runtime-20261104/chrome-v4-strict-precheck-attempt1.json",
+          "sha256": "97fdb8c68ba3bdc2ec857b700fdce6f10ae12d5ad4b0e99419c0087ac93c7203",
+          "bytes": 2721
+        },
+        "passed": true,
+        "samples": 12,
+        "maximumCpuPercent": 37.09,
+        "minimumAvailableMemoryMB": 30238,
+        "originalSourceStartedByPrecheck": false
+      },
+      {
+        "receipt": {
+          "path": ".review-evidence/remaining-runtime-20261104/chrome-v4-strict-precheck-attempt2.json",
+          "sha256": "2785c9f0f8e4b4b672f64994143ab44f4e275d35011d5e64c2302f6f8c11b813",
+          "bytes": 2598
+        },
+        "passed": true,
+        "samples": 12,
+        "maximumCpuPercent": 36.14,
+        "minimumAvailableMemoryMB": 29918,
+        "originalSourceStartedByPrecheck": false
+      }
+    ],
+    "subsequentExecution": "The later run started only after all resource conditions passed; no safety threshold was relaxed."
+  }
+}

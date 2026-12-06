@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "reviews": [
+    {
+      "id": "ref-obsidianui-active-sessions",
+      "sourceSha256": "d665c507a7348f88a6f37ada9a3fb4a6a18ffdd5a10a582b7b3bd0cff8472f3c",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "stagger"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "status",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "기기별 로그인 세션을 목록으로 표시하고, 로그아웃한 행을 차례로 접어 목록의 변화를 보여줍니다.",
+        "summaryEN": "Lists signed-in devices and folds their rows away in sequence when those sessions are signed out.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/active-sessions"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/active-sessions"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-art-gallery",
+      "sourceSha256": "dcbf0a9a305381f1b2187146ca0910396e9bb0cfaf079dd8cec0d04fb8ec3d66",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "image",
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "드래그로 탐색하는 WebGL 이미지 갤러리입니다. 이미지 격자가 끝없이 반복되고 화면 가장자리에서 배럴 왜곡이 나타납니다.",
+        "summaryEN": "An infinite, draggable WebGL image grid with barrel distortion toward the edges.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/art-gallery"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/art-gallery"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-discover-button",
+      "sourceSha256": "04b2a990a6b259731f74b0d199a9cb2c48e5c89d54f87deca46e7e1f6e81ebd8",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "scale"
+      ],
+      "components": [
+        "shape",
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "attention",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터를 올리면 원형 화살표 배경이 레이블 방향으로 넓어지는 CTA 버튼입니다.",
+        "summaryEN": "A call-to-action whose circular arrow background expands across the label on hover.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/discover-button"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/discover-button"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-draggable-marquee",
+      "sourceSha256": "4f1267ef09ca05edd42aeb685e4b1934a83a7a7bba84d0e368c86f7baa01ba19",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "animation",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image"
+      ],
+      "useCases": [
+        "ambient",
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "이미지 띠가 끊김 없이 반복되며, 드래그를 놓은 뒤 관성으로 움직입니다. 방향키로도 탐색할 수 있습니다.",
+        "summaryEN": "A seamless image loop with drag momentum and arrow-key navigation.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/draggable-marquee"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/draggable-marquee"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-flip-text",
+      "sourceSha256": "c3d4680c5f8b5125d114a038fe8e79ab2240ba77a53e46c29ef03edc60f330eb",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "flip",
+        "rotate",
+        "text",
+        "stagger"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "attention",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터를 올리면 각 글자가 차례로 회전하며 뒤집히는 타이포그래피 효과입니다.",
+        "summaryEN": "A hover-driven typographic effect that flips individual letters in sequence.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/flip-text"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/flip-text"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-hover-img",
+      "sourceSha256": "8878fc3bb88477238c3cc3b05cb859e54500f45a3af630d21b1659f7765ab69f",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "feedback",
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "프로젝트 제목에 포인터를 올리면 해당 이미지의 썸네일이 나타나 커서를 따라갑니다.",
+        "summaryEN": "A project list that reveals a pointer-following thumbnail for the hovered title.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/hover-img"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/hover-img"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-parallax-slider",
+      "sourceSha256": "37b70225cd88c1f945303578908292133b74fcbc5fb81615cb36bc0f1f0fc791",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "mask"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "드래그·휠·방향키로 탐색하는 가로 이미지 슬라이더입니다. 이동하는 동안 프레임과 내부 이미지가 서로 다른 속도로 움직입니다.",
+        "summaryEN": "An inertial horizontal slider with drag, wheel, and keyboard controls. Images drift independently inside their frames.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/parallax-slider"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/parallax-slider"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-split-showcase",
+      "sourceSha256": "8efb2708cd83fb1177e00a99ad14ea31469a87652293a417e3d5038234db79ce",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "spring",
+        "slide"
+      ],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "useCases": [
+        "feedback",
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "점선으로 나눈 두 카드 중 하나에 포인터를 올리면 카드가 스프링 모션으로 바깥쪽으로 이동하고 모서리 곡률이 바뀝니다.",
+        "summaryEN": "A pair of partner cards separated by a dotted divider, with outward spring motion and changing corner radii on hover.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/split-showcase"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/split-showcase"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-status-bars",
+      "sourceSha256": "d54f71ab58447f1e23e7d29a8de1ca20e9ddf73cab2e2f7133385aab1d593894",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "shape",
+        "color",
+        "text"
+      ],
+      "useCases": [
+        "status",
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "일자별 서비스 상태를 막대 색으로 표시합니다. 포인터, 터치, 키보드로 세부 상태를 확인할 수 있고 가동률은 숫자 모션으로 표시됩니다.",
+        "summaryEN": "A daily uptime timeline with color-coded bars, input-accessible details, and an animated uptime percentage.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/status-bars"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/status-bars"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-text-stream",
+      "sourceSha256": "7fce50f609816c1f7520cfa9efaec3eba5dd2657271c9f9b72c1bc7a7a60b943",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "slide",
+        "text"
+      ],
+      "components": [
+        "text",
+        "mask"
+      ],
+      "useCases": [
+        "ambient",
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "세로로 반복되는 텍스트의 방향과 속도가 페이지 스크롤 방향과 속도에 따라 바뀝니다.",
+        "summaryEN": "A vertical text loop whose speed and direction respond to page scrolling.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/text-stream"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/text-stream"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-v-prism",
+      "sourceSha256": "e02c963f9a0aecfde3366e28767993c8c333980122ab46594c48c9fa6edd86e3",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "useCases": [
+        "ambient",
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "드래그로 광선 방향을 바꾸면 유리 프리즘을 통과한 빛이 색 스펙트럼으로 펼쳐지는 Three.js 데모입니다.",
+        "summaryEN": "An interactive Three.js glass prism that disperses a beam into a spectrum as visitors drag to aim it.",
+        "signals": [
+          "published-section:component",
+          "official-preview:https://www.obsidianui.dev/docs/v-prism"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/v-prism"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-analytics-dashboard",
+      "sourceSha256": "467167801cdbdb3fc2dbe72a182e6ca24274a17dcf6f9761c225ad4f5016a28b",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "grid",
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "커밋 차트, 지표 카드, 저장소 검색, PR 상태 필터와 상세 패널을 포함하는 개발 분석 대시보드입니다.",
+        "summaryEN": "An engineering analytics dashboard with metric cards, a commit chart, repository search, and a filterable pull-request queue with detail panels.",
+        "signals": [
+          "published-section:block",
+          "official-preview:https://www.obsidianui.dev/docs/analytics-dashboard"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/analytics-dashboard"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    },
+    {
+      "id": "ref-obsidianui-dashboard-shell",
+      "sourceSha256": "d4df162393a367517b60c86cb2eabb09395badc479d7d5b2db5d4a4094493cd8",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "너비 조절이 가능한 사이드바, 움직이는 탭 표시, 필터 도구 모음과 모바일 메뉴를 갖춘 대시보드 레이아웃입니다.",
+        "summaryEN": "A dashboard layout with a resizable sidebar, sliding tab indicator, filter toolbar, and responsive navigation drawer.",
+        "signals": [
+          "published-section:block",
+          "official-preview:https://www.obsidianui.dev/docs/dashboard-shell"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/obsidianui/reference-manifest.json",
+            "sha256": "6b339fd3c9028f7eaaa11d7a960f9ed283c3201c1510626a8007a67abb38f313",
+            "sourceUrl": "https://www.obsidianui.dev/docs/dashboard-shell"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the official documentation for the interactive demo."
+        ]
+      }
+    }
+  ]
+}

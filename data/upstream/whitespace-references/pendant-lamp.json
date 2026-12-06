@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "checkedAt": "2026-10-19",
+  "sourceUrl": "https://experiments.thisiswhitespace.com/pendant-lamp",
+  "source": {
+    "status": "author-reported-metadata-with-technical-inspection",
+    "visualExecutionVerified": false,
+    "inputNotActivated": "pointer drag and release"
+  },
+  "documentAccess": {
+    "url": "https://experiments.thisiswhitespace.com/pendant-lamp",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/pendant-lamp",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 17745,
+    "documentSha256": "8dfab67c06ce2e59e86b4cb7e01bb9052536c94f769c7039c825a680ebb4cb2f",
+    "title": "Pendant Lamp — Zsolt Kacso"
+  },
+  "indexAccess": {
+    "url": "https://experiments.thisiswhitespace.com/",
+    "status": 200,
+    "finalUrl": "https://experiments.thisiswhitespace.com/",
+    "contentType": "text/html; charset=utf-8",
+    "bytesRead": 129122,
+    "documentSha256": "0f22ef8bf24d360bf1a4c51df96bb3ad9d7fb5b83eeab23914db6af7b8b61e06",
+    "title": "Zsolt Kacso — Interactive interfaces for startups"
+  },
+  "independentlyWrittenFacts": {
+    "summaryKO": "어두운 랜딩 화면 위 매달린 조명을 잡아 던지면 진자처럼 흔들리고 조명 영역이 함께 이동하는 물리 인터랙션입니다.",
+    "summaryEN": "Dragging and releasing a hanging lamp produces a pendulum response with a moving pool of light over a dark landing page.",
+    "input": "pointer drag and release",
+    "effects": [
+      "rotate",
+      "spring"
+    ],
+    "components": [
+      "shape",
+      "layer",
+      "color"
+    ],
+    "useCases": [
+      "ambient",
+      "feedback",
+      "reference"
+    ]
+  },
+  "licenseEvidence": {
+    "status": "no-public-redistribution-license-found",
+    "licenseScope": "reference metadata only; illustration CC0 separate",
+    "observations": [
+      "No licence or source repository link appeared in the publicly delivered experiment HTML.",
+      "Author-provided portfolio description is available; public access alone does not permit source or image redistribution."
+    ]
+  },
+  "rightsBasis": "No public redistribution licence was found for this experiment. Motion Lab retains only its own factual account and an independently authored CC0 mechanism diagram; no source HTML, implementation bundle, screenshot, poster, video, font or model is redistributed.",
+  "existingMechanismsCompared": [
+    {
+      "id": "design-phosphor-lamp-pendant",
+      "title": "Lamp Pendant",
+      "descriptionCompared": "Static shape design asset from Phosphor Icons. Complete source-authored SVG, unmodified.",
+      "sourceUrl": "https://github.com/phosphor-icons/core/blob/2b75f3ad12b420c9504ef05df8d2564a28f8500e/assets/regular/lamp-pendant.svg"
+    }
+  ],
+  "distinctCompositionKO": "기존 Lamp Pendant 아이콘과 달리 잡기·던지기 입력과 조명 투사 범위의 동기화를 다룹니다.",
+  "retainedContent": "Own factual account and own CC0 concept diagram only. The fetched documents were read and hashed, then discarded; no original HTML or media is retained."
+}

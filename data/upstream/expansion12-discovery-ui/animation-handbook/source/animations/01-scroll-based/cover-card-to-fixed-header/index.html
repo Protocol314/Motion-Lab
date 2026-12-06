@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cover Card to Fixed Header — Animation Handbook</title>
+  <meta name="description" content="A tall cover shrinks into a slim header as you scroll. Best for articles.">
+  <link rel="canonical" href="https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/cover-card-to-fixed-header/">
+  <link rel="icon" type="image/png" sizes="96x96" href="../../../favicon.png">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Animation Handbook">
+  <meta property="og:title" content="Cover Card to Fixed Header — Animation Handbook">
+  <meta property="og:description" content="A tall cover shrinks into a slim header as you scroll. Best for articles.">
+  <meta property="og:url" content="https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/cover-card-to-fixed-header/">
+  <meta property="og:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cover Card to Fixed Header — Animation Handbook">
+  <meta name="twitter:description" content="A tall cover shrinks into a slim header as you scroll. Best for articles.">
+  <meta name="twitter:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Cover Card to Fixed Header", "name": "Cover Card to Fixed Header", "description": "A tall cover shrinks into a slim header as you scroll. Best for articles.", "url": "https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/cover-card-to-fixed-header/", "inLanguage": "en", "articleSection": "Scroll-Based", "isPartOf": {"@type": "WebSite", "name": "Animation Handbook", "url": "https://matinmonshizadeh.github.io/animation-handbook/"}, "author": {"@type": "Person", "name": "matinmonshizadeh"}, "keywords": "web animation, CSS animation, Scroll-Based, Cover Card to Fixed Header"}</script>
+  <style>
+    :root{--ui-accent:#6ea8ff;--ui-text:#f4f4f2;--ui-muted:#8a8a92;--cover-min:56px}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    .stage{
+      position:relative;overflow-y:auto;scrollbar-width:none;container-type:size;background:#0b0b0d;
+      /* Scroll anchoring stays off: a cover that changed its real height would fight the scroll (see the README) */
+      overflow-anchor:none;
+    }
+    .stage::-webkit-scrollbar{display:none}
+    .scene{position:relative}
+
+    .cover{position:sticky;top:0;z-index:10;height:85cqh;overflow:hidden;background:#050e08;will-change:transform}
+    .cover-bg{position:absolute;inset:0;transform-origin:top;background:linear-gradient(150deg,#050e08,#0c2820,#060a10);will-change:opacity,filter}
+    .cover-inner{position:relative;z-index:1;display:flex;flex-direction:column;height:100%;padding:0 24px 20px}
+    .cover-spacer{flex:1}
+    .cover-meta{font-size:11px;color:#5fa577;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+    /* scaled rather than re-sized: font-size re-shapes the text every frame */
+    .cover-title{font-size:26px;font-weight:700;color:#d1f7d6;line-height:1.2;letter-spacing:-.5px;margin-bottom:8px;
+                 transform-origin:left top;will-change:transform}
+    /* the collapsed header's hairline, faded in — cheaper than writing box-shadow per frame */
+    .cover-rule{position:absolute;left:0;right:0;bottom:0;height:1px;background:#3fb950;opacity:0;pointer-events:none}
+    .cover-sub{font-size:14px;color:#5fa577;line-height:1.5;margin-bottom:14px}
+    .cover-author{display:flex;align-items:center;gap:8px}
+    .avatar{width:24px;height:24px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#3fb950,#56d364)}
+    .author-name{font-size:11px;color:#5fa577}
+    .header-chip{position:absolute;top:14px;right:16px;display:flex;align-items:center;gap:6px;opacity:0}
+    .avatar-sm{width:16px;height:16px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#3fb950,#56d364)}
+    .chip-name{font-size:11px;color:#d1f7d6}
+
+    .article-body{padding:28px 24px;max-width:600px;will-change:transform}
+    .article-body h3{font-size:12px;color:var(--ui-accent);letter-spacing:1px;text-transform:uppercase;margin:28px 0 10px}
+    .article-body p{font-size:14px;color:var(--ui-muted);line-height:1.75;margin-bottom:14px}
+    .article-body blockquote{border-left:2px solid var(--ui-accent);padding:8px 16px;margin:18px 0;font-size:15px;color:var(--ui-text)}
+    /* fills the space the slim cover leaves after the article */
+    .end-cue{position:absolute;left:0;right:0;bottom:0;margin:0;display:flex;align-items:center;justify-content:center;
+             font-size:13px;color:#8a8a92;letter-spacing:.1em;text-align:center;padding:0 24px}
+
+    @media(max-width:600px){:root{--cover-min:64px}}
+    @media(prefers-reduced-motion:reduce){.cover,.cover-title,.cover-bg,.header-chip,.article-body{will-change:auto}}
+  </style>
+  <link rel="stylesheet" href="../../../assets/css/demo-page.css?v=7">
+  <script src="../../../assets/js/demo-page.js?v=7" defer></script>
+</head>
+<body class="hb" data-hb-kind="scroll" data-hb-autoplay>
+<nav class="hb-bar" aria-label="Animation Handbook">
+  <a class="hb-home" href="../../../"><svg class="hb-mark" viewBox="0 0 32 32" aria-hidden="true"><g class="g"><circle cx="11.16" cy="20.84" r="6.1"/><circle cx="15.12" cy="16.88" r="6.1"/><circle cx="18.51" cy="13.49" r="6.1"/></g><circle class="b" cx="21.2" cy="10.8" r="6.6"/></svg><span>Animation Handbook</span></a>
+  <span class="hb-pager"><a href="../reverse-scrolling-columns/" rel="prev" aria-label="Previous: Reverse-Scrolling Columns"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span><span class="hb-dir">Previous: </span>Reverse-Scrolling Columns</span></a><a href="../fly-in-fly-out-contact-list/" rel="next" aria-label="Next: Fly-in Fly-out Contact List"><span><span class="hb-dir">Next: </span>Fly-in Fly-out Contact List</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></span>
+</nav>
+<main class="hb-page">
+  <header class="hb-head">
+    <p class="hb-cat">01.04 · Scroll-Based</p>
+    <h1>Cover Card to Fixed Header</h1>
+    <p class="hb-lede">A tall cover shrinks into a slim header as you scroll. Best for articles.</p>
+  </header>
+
+  <section class="hb-step hb-watch" aria-labelledby="hb-watch-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">1</span>
+      <div><h2 id="hb-watch-title">Scroll it</h2><p>Scroll inside the box, or press Play and it scrolls for you.</p></div>
+    </div>
+    <div class="stage" id="stage" tabindex="0" role="region" aria-label="An article with a tall cover">
+      <div class="scene" id="scene">
+
+        <div class="cover" id="cover">
+          <div class="cover-bg" id="cover-bg"></div>
+          <div class="cover-inner">
+            <div class="cover-spacer"></div>
+            <div class="cover-meta" id="cover-meta">Article · 8 min read</div>
+            <p class="cover-title" id="cover-title">The Architecture<br>of Scroll Motion</p>
+            <p class="cover-sub" id="cover-sub">Why a tall cover can fold into a slim bar as you read</p>
+            <div class="cover-author" id="cover-author">
+              <div class="avatar"></div>
+              <span class="author-name">Matin M. · May 2026</span>
+            </div>
+          </div>
+          <div class="cover-rule" id="cover-rule" aria-hidden="true"></div>
+          <div class="header-chip" id="header-chip" aria-hidden="true">
+            <div class="avatar-sm"></div>
+            <span class="chip-name">Matin M.</span>
+          </div>
+        </div>
+
+        <article class="article-body">
+          <h3>One number drives it all</h3>
+          <p>As you scroll, one number moves from 0 to 1. The cover's height, the size of the title, the fading background and the small author badge all follow that number, so every moment in between looks planned.</p>
+          <blockquote>A header should get out of the way without disappearing.</blockquote>
+          <h3>Everything moves together</h3>
+          <p>The title shrinks toward the top-left corner while the subtitle and the date fade out first, so the slim bar never looks crowded.</p>
+          <p>The author's name fades into the corner of the bar in the second half of the fold, when there is room for it.</p>
+          <h3>Room to read</h3>
+          <p>Once the cover has folded away, only a slim bar stays at the top, with the title and the author, and the rest of the box goes to the text.</p>
+          <p>Scroll back up and the cover opens again, step by step, in exactly the reverse order.</p>
+        </article>
+
+        <p class="end-cue">The end · scroll back up and the cover opens again</p>
+
+      </div>
+    </div>
+    <div class="hb-player">
+      <button class="hb-play" type="button" id="btn-scroll" data-hb-autoscroll><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>Play</button>
+      <button class="hb-play" type="button" id="btn-top" data-hb-top><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to top</button>
+    </div>
+  </section>
+
+  <section class="hb-step hb-try" aria-labelledby="hb-try-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">2</span>
+      <div><h2 id="hb-try-title">Try it</h2><p>Change a setting, then scroll again or press Play.</p></div>
+    </div>
+    <div class="hb-settings">
+      <div class="hb-setting">
+        <p class="hb-setting-name" id="range-lbl">Shrink distance</p>
+        <div class="seg" id="range-seg" role="group" aria-labelledby="range-lbl">
+          <button type="button" data-range="200" aria-pressed="false">Short</button>
+          <button type="button" data-range="320" class="on" aria-pressed="true">Medium</button>
+          <button type="button" data-range="440" aria-pressed="false">Long</button>
+        </div>
+        <p class="hb-hint">How far you scroll before the cover is fully small.</p>
+      </div>
+      <div class="hb-setting">
+        <label class="hb-switch-row"><span>Snaps at halfway</span><input class="hb-switch" type="checkbox" role="switch" id="snap-tog" autocomplete="off"></label>
+        <p class="hb-hint">Jumps from tall to slim instead of shrinking smoothly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-step hb-prompt-step" aria-labelledby="hb-prompt-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">3</span>
+      <div><h2 id="hb-prompt-title">Copy the prompt</h2><p>Paste it into an AI assistant such as ChatGPT, Claude or Cursor to build this in your own project.</p></div>
+    </div>
+    <div class="hb-card">
+      <p class="hb-prompt">Add a collapsing cover to [your article or page header]. Start with a tall cover pinned to the top that holds the title, a subtitle, the date and the author. As the visitor scrolls, shrink it into a slim header: the title scales down into the corner, the subtitle and date fade out first, and a small author badge fades in near the end. Unless the settings make it snap, tie every change to one number that runs from 0 to 1 with the scroll, so every moment in between looks planned and scrolling back reverses it. Turn off scroll anchoring on the scrolling area. If the visitor has reduced motion turned on, switch between the tall and slim cover halfway, without animating. Match the settings listed below.</p>
+      <div class="hb-chips-box" hidden>
+        <p class="hb-chips-title">Your settings</p>
+        <ul class="hb-chips"></ul>
+      </div>
+      <div class="hb-copy-row">
+        <button class="hb-copy" type="button"><svg class="hb-ic hb-i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="hb-ic hb-i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="hb-copy-label" aria-live="polite">Copy prompt</span></button>
+        <p class="hb-hint">Replace the words in brackets with your own element. Your settings are added at the end.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-about" aria-labelledby="hb-what-title">
+    <div class="hb-what">
+      <h2 id="hb-what-title">What it is</h2>
+      <div class="hb-what-text"><p>The full explanation is in <a href="README.md">README.md</a>.</p></div>
+    </div>
+    <div class="hb-fit">
+      <h2>Good for</h2>
+      <ul class="hb-tags hb-good"><li>Articles</li><li>Blog posts</li><li>Product pages</li></ul>
+      <h3>Avoid on</h3>
+      <ul class="hb-tags hb-avoid"><li>Short pages</li><li>App screens</li></ul>
+    </div>
+  </section>
+
+  <section class="hb-related" aria-labelledby="hb-related-title" hidden>
+    <h2 id="hb-related-title">Similar animations</h2>
+    <div class="hb-rel-list"></div>
+  </section>
+</main>
+<footer class="hb-foot"><span>Animation Handbook</span><a href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener noreferrer">Source on GitHub</a><a href="#top">Back to top ↑</a></footer>
+<script>
+  const $ = id => document.getElementById(id);
+  const cover = $('cover'), coverBg = $('cover-bg'), coverMeta = $('cover-meta');
+  const coverTitle = $('cover-title'), coverSub = $('cover-sub'), coverAuthor = $('cover-author');
+  const headerChip = $('header-chip'), coverRule = $('cover-rule'), stage = $('stage');
+  const scene = $('scene'), snapTog = $('snap-tog');
+  const article = document.querySelector('.article-body'), endCue = document.querySelector('.end-cue');
+  const coverInner = document.querySelector('.cover-inner'), spacer = document.querySelector('.cover-spacer'); let CONTENT = 0;
+  const motionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  // The full cover is 85% of the box and the slim one comes from a CSS variable that the phone rule
+  // overrides — so both are re-read in measure(), not frozen at startup, or a rotation across the
+  // 600px breakpoint would leave the collapsed header at the desktop size.
+  let FULL = 0, MIN = 56;
+
+  // A wheel notch is ~100px — nearly a third of RANGE — and easeOutCubic turns that
+  // first notch into 68% of the collapse. Scroll therefore sets a *target* and the
+  // rendered progress eases toward it, so the header glides instead of snapping.
+  const EASE = 0.16, BLUR_STEP = 0.5, FRAME = 1000 / 60; // EASE: the share of the distance covered in 1/60 s
+
+  let RANGE = 320, raf = null, target = 0, current = 0, last = 0; // last: time of the previous frame, 0 after a restart
+
+  function lerp(a, b, t)    { return a + (b - a) * t; }
+  function clamp(v, lo, hi) { return Math.min(Math.max(v, lo), hi); }
+  function ease(t)          { return 1 - Math.pow(1 - t, 3); } // easeOutCubic
+
+  // Every write is guarded on its value actually changing, and quantized first, so a
+  // frame that changes nothing costs nothing — and the blur can reuse its raster.
+  const G = {};
+  const set = (k, v, fn) => { if (G[k] !== v) { G[k] = v; fn(v); } };
+  const q = (v, step) => Math.round(v / step) * step;
+
+  // Layout reads live here, not in the scroll handler. The scene is as tall as the full cover plus the
+  // article, and at least a box plus the longest shrink: the box always scrolls far enough to finish
+  // the shrink, and its scroll length does not change while the cover shrinks. What the slim cover
+  // frees after the article is filled by the closing line. The article's height depends on the font.
+  function measure() {
+    MIN  = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--cover-min')) || 56;
+    FULL = Math.round(stage.clientHeight * 0.85);
+    scene.style.minHeight = Math.max(FULL + article.offsetHeight, stage.clientHeight + 440) + 'px';
+    endCue.style.height = (FULL - MIN) + 'px';
+    cover.style.height = FULL + 'px'; CONTENT = FULL - spacer.getBoundingClientRect().height;
+    delete G.h; // the cover's slide is written again with the new FULL and CONTENT
+  }
+
+  // Scroll progress -> collapse amount. Snapping at halfway and reduced motion snap by design.
+  const snaps = () => motionMQ.matches || snapTog.checked;
+  const curveOf = p => snaps() ? (p > 0.5 ? 1 : 0) : ease(p);
+
+  // Takes the finished collapse value, so easing it bounds how far the header can
+  // travel in one frame — easing raw progress instead lets easeOutCubic (slope 3
+  // near zero) re-amplify a wheel notch back into a jump.
+  function render(e) {
+    // The cover keeps its full height and slides up by what it has shrunk; the article slides with it, so no frame lays the page out
+    set('h', q(lerp(FULL, MIN, e), 1), v => {
+      const d = FULL - v;
+      cover.style.transform = article.style.transform = `translateY(${-d}px)`;
+      headerChip.style.transform = `translateY(${d}px)`;
+      coverBg.style.transform = `translateY(${d}px) scaleY(${v / FULL})`;
+      coverInner.style.transform = `translateY(${Math.max(0, CONTENT - v)}px)`;
+    });
+    set('bgOp',  q(lerp(1, .12, e), .01),        v => coverBg.style.opacity = v);
+    set('blur',  q(lerp(0, 6, e), BLUR_STEP),    v => coverBg.style.filter = v > 0 ? `blur(${v}px)` : 'none');
+    set('scale', q(lerp(1, 13 / 26, e), .002),   v => coverTitle.style.transform = `scale(${v})`);
+    set('fade',  q(1 - clamp(e * 3, 0, 1), .01), v => { coverMeta.style.opacity = v; coverSub.style.opacity = v; });
+    set('auth',  q(1 - clamp(e * 2, 0, 1), .01), v => coverAuthor.style.opacity = v);
+    set('chip',  q(clamp((e - .5) * 2, 0, 1), .01), v => headerChip.style.opacity = v);
+    set('rule',  q(e, .01),                      v => coverRule.style.opacity = v);
+  }
+
+  function tick(now) {
+    const d = target - current;
+    if (Math.abs(d) < 0.0005) { current = target; render(current); raf = null; return; }
+    const dt = last ? Math.min(now - last, 50) : FRAME; last = now; // the first frame after a restart counts as 1/60 s
+    current += d * (1 - Math.pow(1 - EASE, dt / FRAME));            // the same pace on a 30, 60 or 120Hz screen
+    render(current);
+    raf = requestAnimationFrame(tick);
+  }
+  function schedule() {
+    if (snaps()) { current = target; render(current); return; }
+    if (raf === null) { last = 0; raf = requestAnimationFrame(tick); }
+  }
+
+  stage.addEventListener('scroll', () => {
+    target = curveOf(clamp(stage.scrollTop / RANGE, 0, 1));
+    schedule();
+  }, { passive: true });
+  // Back to top, and Play starting again from the top, jump the box (the shared script moves it before the click reaches the document): the cover jumps with it
+  document.addEventListener('click', e => { if (e.target.closest('#btn-top,#btn-scroll')) { target = current = curveOf(clamp(stage.scrollTop / RANGE, 0, 1)); render(current); } });
+
+  function choices(id, pick) {
+    const buttons = document.querySelectorAll('#' + id + ' button');
+    buttons.forEach(b => b.addEventListener('click', () => {
+      buttons.forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+      pick(b.dataset);
+    }));
+  }
+  choices('range-seg', d => {
+    RANGE = +d.range;
+    target = curveOf(clamp(stage.scrollTop / RANGE, 0, 1));
+    schedule();
+  });
+
+  snapTog.addEventListener('change', () => {
+    for (const k in G) delete G[k];        // the curve changed, so every value is stale
+    target = curveOf(clamp(stage.scrollTop / RANGE, 0, 1));
+    schedule();
+  });
+
+  let rt;
+  addEventListener('resize', () => {
+    clearTimeout(rt);
+    rt = setTimeout(() => { measure(); render(current); }, 150);
+  });
+
+  measure();
+  target = current = curveOf(clamp(stage.scrollTop / RANGE, 0, 1));
+  render(current);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => { measure(); render(current); });
+  }
+</script>
+</body>
+</html>

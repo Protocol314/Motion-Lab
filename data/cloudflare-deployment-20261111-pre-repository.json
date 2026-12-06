@@ -1,0 +1,71 @@
+{
+  "version": 14,
+  "verifiedAt": "2026-11-10T19:54:36Z",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "0eeb74f5-f3ff-4382-84c3-8472e4c00da8",
+    "sourceCommitBeforeDeployment": "099c5180d9878977023fe5a47793a11dfc9f8900",
+    "databaseName": "motion-lab-3e36220717e5",
+    "databaseId": "b03fc744-d4f5-4dae-a5e1-925f2a6b96ea",
+    "databaseBytes": 79724544,
+    "databaseQuickCheck": "ok",
+    "databaseUpdateMode": "new-version-database-full-import",
+    "databaseSeedCatalogSha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1706,
+    "sqlSha256": "87f7a9d3967ac82971308d8f2eb2cce82bf1e478cea2db7bd5a95eabc2440490",
+    "stageManifestSha256": "5da7ef83707c021c07f104395f3540bc0f2066571b61a16a38705511e75464bb"
+  },
+  "previousDeployment": {
+    "workerVersionId": "dbae68e8-2769-4975-a354-9e2dab782aeb",
+    "databaseName": "motion-lab-1d59eb767ac7",
+    "databaseId": "0d371965-3c2c-4626-b815-cb844282194e",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261103.json",
+    "fullRecordSha256": "1655dd028be2101a79eafd980a4b457972c2ed395fec4ecb3d4ca5ff5affeac5"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json"
+  },
+  "catalog": {
+    "total": 13494,
+    "motion": 4170,
+    "design": 8454,
+    "references": 870,
+    "storedAssets": 12624,
+    "aliases": 243,
+    "bytes": 147451495,
+    "sha256": "3e36220717e5b55401b20ea76c62cab442e5269eb9b7089ba75665e1cb2615ae",
+    "updatedAt": "2026-11-11"
+  },
+  "verification": {
+    "fullCatalogStreamSha256Matches": true,
+    "siteAndLibraryHttp200": true,
+    "statsTotal": 13494,
+    "searchZtdCharts": 29,
+    "searchPolyfork": 4,
+    "all33ItemPreviewHashesAndClassificationsMatchLocal": true,
+    "exampleStoredSourceAndLicenseAccessible": true,
+    "existingAliasLookup": "vivify-fadein",
+    "securityHeadersPresent": ["strict-transport-security", "content-security-policy", "x-content-type-options", "x-frame-options", "referrer-policy"],
+    "privatePaths404": ["/.env", "/.git/config"],
+    "browser": "Deployed library loaded; chart search, paused poster, one-at-a-time playback and four Polyfork reference results were checked.",
+    "preDeployment": "Full catalog verification; 58 tests passed and one directory-symlink test skipped for missing Windows privilege; 24 Worker checks passed.",
+    "securityReview": "Focused pattern scans found no medium-or-higher results in motionlab, scripts or Cloudflare code. The whole-directory automated scan was stopped after an extended run to limit PC load; the 2026-10-28 audit remains available."
+  },
+  "reviewEvidence": "data/upstream/expansion12-ztd-charts/preview-review-20261111.json",
+  "cleanup": {
+    "stageRemovedAfterOwnershipAndHashValidation": true,
+    "stagedFilesRemoved": 1707,
+    "stagedBytesReclaimed": 1073445552,
+    "rebuildInputsAndPreviousDatabasePreserved": true
+  },
+  "gitPushPerformed": false,
+  "restrictedOriginalReferenceMediaRedistributed": false
+}

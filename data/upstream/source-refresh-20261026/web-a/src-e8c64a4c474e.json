@@ -1,0 +1,35 @@
+{
+  "sourceId": "src-e8c64a4c474e",
+  "title": "LURE Studio",
+  "url": "https://lurestudio.org/",
+  "baselineOriginalRecords": 1,
+  "verifiedAt": "2026-10-26T11:19:28.422137+00:00",
+  "method": "sequential bounded HTTPS GET; source programs are never executed",
+  "status": "unchanged-verified",
+  "upstreamCodeExecuted": false,
+  "motionPlayback": false,
+  "httpStatus": 200,
+  "finalUrl": "https://lurestudio.org/",
+  "contentType": "text/html",
+  "etag": "\"129f1-6ad136a3-0;;;\"",
+  "lastModified": "Thu, 15 Oct 2026 20:25:07 GMT",
+  "bytes": 76273,
+  "sha256": "4e79e57784e585d2ae6624ffedeecfb368b8e1ec566eb37e04d0e4795be55d8a",
+  "artifact": ".cache/source-refresh-20261026/web-a/raw/src-e8c64a4c474e.html",
+  "robotsPolicy": {
+    "url": "https://lurestudio.org/robots.txt",
+    "checkedAt": "2026-10-26T11:20:46.870556+00:00",
+    "httpStatus": 200,
+    "sha256": "366209ebd76fa25acd04a349edbb112ca8663fd91978ee9f4eb17ded4c103eed",
+    "allowed": true,
+    "basis": "Robots policy for MotionLab-Upstream-Review/1.0",
+    "reviewTextSha256": "366209ebd76fa25acd04a349edbb112ca8663fd91978ee9f4eb17ded4c103eed",
+    "artifact": ".cache/source-refresh-20261026/web-a/raw/robots-366209ebd76fa25acd04a349edbb112ca8663fd91978ee9f4eb17ded4c103eed.txt"
+  },
+  "policyChronology": "Policy checked after initial page snapshot; no further page fetch for blocked sources",
+  "disposition": {
+    "scope": "the registered source document",
+    "decision": "The actual current registered document has an exact SHA256 match to the prior reviewed source document. This verifies that document, not every linked external or dynamically fetched asset in the platform.",
+    "newEligibleAssets": 0
+  }
+}

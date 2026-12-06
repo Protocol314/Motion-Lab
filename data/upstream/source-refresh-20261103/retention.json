@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-03",
+  "status": "complete",
+  "archives": [
+    {
+      "path": ".review-evidence/source-refresh-web-20261103.zip",
+      "sha256": "ba30ce9a0dd0f20f19777ce397230d01d64ef370d8aaccad81f45e1f7bfde84b",
+      "bytes": 3017064,
+      "originalFileCount": 109
+    },
+    {
+      "path": ".review-evidence/source-refresh-final-20261103.zip",
+      "sha256": "29bd5696220fdd6b1d6e2a8607f4f0f5655e180de7cb0451097f24a1773a60a0",
+      "bytes": 708652,
+      "originalFileCount": 12
+    }
+  ],
+  "retiredLooseFiles": [
+    [
+      "data/upstream/source-refresh-20261103/github-a/accepted-candidates.json",
+      "6413cf536ff6701b4206a1a314b2f04392429a1ed315460df4ec1644e714b515",
+      68503
+    ],
+    [
+      "data/upstream/source-refresh-20261103/github-a/stable-update-candidates.json",
+      "ffb626773bbfce6d9438cf5f69f0369be972dd4ec71e248201e0d549e21ba975",
+      87377
+    ],
+    [
+      "data/upstream/source-refresh-20261103/github-b/accepted-candidates.json",
+      "90ddf7e8b5b77c317bd9a1d62352753c7232fe1e86778ea87d5358a73fa58a84",
+      172946
+    ],
+    [
+      "data/upstream/source-refresh-20261103/github-b/stable-update-candidates.json",
+      "5728d9b890054f66b4580514bcce7aebccf1a74770a89e0fe281d4f684309c26",
+      21053
+    ],
+    [
+      "data/upstream/expansion12-refresh-november/discovery/accepted-candidates.json",
+      "0482d83d3621b3b87896566190f852d97db97acada2b21d48f37b3a1ef33b17d",
+      26791
+    ],
+    [
+      "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/critters/jellyfish.js",
+      "3c0b982905bc44849ec75387cea37cea8c272e2327d31d06646b391b2b101d14",
+      10758
+    ],
+    [
+      "data/upstream/expansion12-refresh-november/discovery/pixelfx/src/fx/critters/_lib.js",
+      "168a5d6d7a9c68a6b5eacec49226e81516b51da145229b0a6d03422cee090dd7",
+      16187
+    ],
+    [
+      ".review-evidence/source-refresh-20261103/baseline-invariants.json",
+      "e293d4d0f5222134390ff48bcf00519ba061ca98a215e914df2f03cdd5bde476",
+      1389309
+    ],
+    [
+      ".review-evidence/source-refresh-20261103/catalog-verification.json",
+      "dddfe58153040d6cef3a9a552e741df8b4ef3a85dfa1c5ddca9f822b407cb1d5",
+      3831
+    ],
+    [
+      ".review-evidence/source-refresh-20261103/http-checks.json",
+      "61ca3ae79089bb481a7d8e87b8003426694ea6228b1cdbbfd32fb23c319cbe82",
+      873
+    ],
+    [
+      ".review-evidence/source-refresh-20261103/node-results.json",
+      "574ec4bd0fe1ec28f8577ec6c67939dd221698632450f0f9e0d4362a374c1457",
+      1473
+    ],
+    [
+      ".review-evidence/source-refresh-20261103/test-results.json",
+      "e7dc3884986c9393603d3e01411bfddb1e64f5f40f82b58a78c6138de21f3e61",
+      576
+    ]
+  ],
+  "retiredWebAcquisitionFiles": 109,
+  "removedBytes": 19109848,
+  "allArchivedObjectsReadBackVerified": true,
+  "acceptedOriginalsDependenciesNoticesAndFinalManifestsPreserved": true,
+  "coverageAndRightsRecordsPreserved": true,
+  "testFixturesAndRawFetchWorkDirectoriesRemoved": true,
+  "activeMotionScenesAtCompletion": 0,
+  "githubPushPerformed": false,
+  "cloudflareDeploymentPerformed": false,
+  "historicalPathResolution": "Use data/review-evidence-index.json with original path and SHA256. Archives are local-only, not published or committed. Accepted sources and required licenses remain on rebuild paths.",
+  "postCleanupRebuild": [
+    {
+      "collection": "refresh-november",
+      "records": 43,
+      "byteIdentical": true,
+      "sha256": "168dd4c73240fa8ba33343290c3d09aed3303baa0be4af29e932da3c572f9c10"
+    },
+    {
+      "collection": "source-refresh",
+      "records": 474,
+      "byteIdentical": true,
+      "sha256": "f77a06ae1bf6dc0a84bc29e760978e1266ee0f37abb235726fa0612e05b4d88b"
+    }
+  ],
+  "reproduciblePythonCacheRemoved": [
+    {
+      "path": "motionlab/__pycache__/analysis_schema.cpython-314.pyc",
+      "bytes": 1317
+    },
+    {
+      "path": "motionlab/__pycache__/catalog.cpython-314.pyc",
+      "bytes": 13418
+    },
+    {
+      "path": "motionlab/__pycache__/mcp.cpython-314.pyc",
+      "bytes": 11140
+    },
+    {
+      "path": "motionlab/__pycache__/payload_codec.cpython-314.pyc",
+      "bytes": 4753
+    },
+    {
+      "path": "motionlab/__pycache__/server.cpython-314.pyc",
+      "bytes": 14542
+    },
+    {
+      "path": "motionlab/__pycache__/validation.cpython-314.pyc",
+      "bytes": 4451
+    },
+    {
+      "path": "motionlab/__pycache__/__init__.cpython-314.pyc",
+      "bytes": 280
+    },
+    {
+      "path": "motionlab/__pycache__/__main__.cpython-314.pyc",
+      "bytes": 11495
+    }
+  ]
+}
