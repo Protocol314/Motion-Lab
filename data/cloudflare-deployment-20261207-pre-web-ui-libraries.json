@@ -1,0 +1,140 @@
+{
+  "version": 26,
+  "verifiedAt": "2026-12-06T16:25:45+00:00",
+  "provider": "Cloudflare Workers Static Assets + D1",
+  "deployment": {
+    "worker": "motion-lab",
+    "versionId": "3ff5a2bc-7158-438b-b87c-391f25675ae8",
+    "sourceCommitBeforeDeployment": "a1689fc0e5239429be230044569b66a08152434e",
+    "databaseName": "motion-lab-ee23edde8ded",
+    "databaseId": "14b0082d-5968-4346-b4d9-4dec01c7fc03",
+    "databaseBytes": 82550784,
+    "databaseQuickCheck": "ok (remote D1)",
+    "databaseUpdateMode": "existing-database-unchanged-site-only",
+    "databaseSeedCatalogSha256": "ee23edde8dedf5aff2f1a396a402348d33ab074456c99651fdcde35722db3043",
+    "existingDatabaseDeleted": false,
+    "existingDatabaseMutated": false,
+    "wrangler": "4.154.0",
+    "stagedAssetFiles": 1731,
+    "uploadedChangedAssetFiles": 6,
+    "sqlSha256": "72534afdb17b9af7808d756d3df2bf72c1500d0a01fc228f49947f4452346579",
+    "stageManifestSha256": "23879b8a60da60ce56a350ad0159c193f6dfebf912302bb0ca1d541505d6474c",
+    "productionDeploymentId": "1ae26ee0-b5b6-4593-9432-ef608b4c490b",
+    "deployedAt": "2026-12-06T16:19:40.129117Z",
+    "trafficPercentage": 100
+  },
+  "previousDeployment": {
+    "workerVersionId": "a25fc313-6b6c-417d-ae92-693b520101f8",
+    "productionDeploymentId": "6e3eb9ff-0280-429b-8c7f-e719912c2b12",
+    "databaseName": "motion-lab-ee23edde8ded",
+    "databaseId": "14b0082d-5968-4346-b4d9-4dec01c7fc03",
+    "databaseResourcePreserved": true,
+    "fullRecord": "data/cloudflare-deployment-20261207-pre-protocol314-links.json",
+    "fullRecordSha256": "f1d231a5eda8c80a6e10ff387a8bf0062d63be31f3e18b79abc75d4f14976d1e"
+  },
+  "urls": {
+    "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
+    "library": "https://motion-lab.jtech-co.workers.dev/dist/library.html",
+    "stats": "https://motion-lab.jtech-co.workers.dev/api/stats",
+    "fullCatalog": "https://motion-lab.jtech-co.workers.dev/dist/catalog.json",
+    "repository": "https://motion-lab.jtech-co.workers.dev/repository",
+    "llms": "https://motion-lab.jtech-co.workers.dev/llms.txt",
+    "designSystems": "https://motion-lab.jtech-co.workers.dev/repository?domain=design&type=design-system",
+    "designSystemSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?domain=design&asset_type=design-system&limit=100",
+    "designSystemExample": "https://motion-lab.jtech-co.workers.dev/api/items/getdesign-apple-design-md",
+    "getdesignLinkReferences": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&type=design-system&q=getdesign",
+    "getdesignLinkSearchIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&asset_type=design-system&q=getdesign&limit=100",
+    "favicon": "https://motion-lab.jtech-co.workers.dev/favicon.ico",
+    "faviconVersioned": "https://motion-lab.jtech-co.workers.dev/dist/favicon.ico?v=3850bbceae1a1029",
+    "obsidianUISearch": "https://motion-lab.jtech-co.workers.dev/repository?domain=references&q=ObsidianUI",
+    "obsidianUIIndex": "https://motion-lab.jtech-co.workers.dev/api/search-index?kind=reference&q=ObsidianUI&limit=30",
+    "homepageStats": "https://motion-lab.jtech-co.workers.dev/dist/catalog-stats.json",
+    "projectSource": "https://github.com/Protocol314/Motion-Lab"
+  },
+  "catalog": {
+    "total": 13953,
+    "motion": 4170,
+    "design": 8538,
+    "references": 1245,
+    "designSystems": 84,
+    "sourceProjects": 356,
+    "storedAssets": 12708,
+    "aliases": 243,
+    "bytes": 151937206,
+    "sha256": "ee23edde8dedf5aff2f1a396a402348d33ab074456c99651fdcde35722db3043",
+    "updatedAt": "2026-12-06",
+    "getdesignPublicLinkReferences": 26,
+    "obsidianUIReferences": 13
+  },
+  "verification": {
+    "projectSourceLinks": {
+      "target": "https://github.com/Protocol314/Motion-Lab",
+      "livePages": [
+        "/",
+        "/dist/index.html",
+        "/dist/library.html",
+        "/repository",
+        "/dist/repository.html"
+      ],
+      "githubReadmeFiles": [
+        "README.md",
+        "README-KO.md"
+      ],
+      "embeddedLibraryChecked": true
+    },
+    "catalogTransfer": {
+      "stagedSha256MatchesPrevious": true,
+      "liveEtagAndLength": "matched",
+      "etagAnd304": "passed",
+      "liveSampleBytesMatched": 262144,
+      "fullDownload": "timed out"
+    },
+    "liveCatalog": {
+      "total": 13953,
+      "references": 1245,
+      "obsidianUIReferences": 13,
+      "statsMatchStagedBytes": true
+    },
+    "homepageChart": {
+      "checkedInBrowser": true,
+      "ready": true,
+      "total": 13953,
+      "browserViewportWidth": 390
+    },
+    "licenseAndProvenance": {
+      "sourceInputsPreserved": true,
+      "skillCodeAndInstructionsByteIdenticalToPreviousDeployment": true,
+      "skillLicenseTextMatchesRepository": true,
+      "priorCopyrightNoticePreserved": true,
+      "skillZipSha256": "0da4c101425eaffff0220a49715a5f11c44edc52f068e18dc659c412e313f860"
+    },
+    "originProtections": {
+      "privatePathsReturned404": [
+        "/.env",
+        "/.git/config",
+        "/wrangler.jsonc",
+        "/backup.sql",
+        "/data/catalog.json",
+        "/__bulk/"
+      ],
+      "httpStaticRedirect": true,
+      "securityHeaders": true
+    },
+    "tests": {
+      "cloudflareWorkerChecksPassed": 25,
+      "readmeTestsPassed": 6,
+      "referenceUI": "passed",
+      "repositoryUI": "passed",
+      "changedFilesScanFindings": 0
+    }
+  },
+  "reviewEvidence": "data/upstream/obsidianui/reference-manifest.json",
+  "stageEvidence": ".review-evidence/protocol314-links-release-20261207/stage-manifest.json",
+  "publishedReferenceManifests": [
+    "data/design-diversity-reference-items.json",
+    "data/refresh-20261130-reference-items.json",
+    "data/3dtextures-followup-20261130-reference-items.json",
+    "data/obsidianui-reference-items.json"
+  ],
+  "gitPushPerformed": true
+}
