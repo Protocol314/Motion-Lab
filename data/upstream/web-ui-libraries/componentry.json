@@ -1,0 +1,1107 @@
+{
+  "name": "Componentry",
+  "catalogUrl": "https://componentry.dev/docs",
+  "licenseUrl": "https://github.com/harshjdhv/componentry/blob/main/LICENSE",
+  "entries": [
+    {
+      "slug": "heatmap-logo",
+      "title": "Heatmap Logo",
+      "url": "https://componentry.dev/docs/components/heatmap-logo",
+      "ko": "로고 안을 따라 열과 색이 천천히 번지는 발광 효과입니다.",
+      "en": "Heat colors and highlights drift across a logo.",
+      "domain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "tags": [
+        "logo",
+        "heat-map"
+      ]
+    },
+    {
+      "slug": "image-ripple-effect",
+      "title": "Image Ripple Effect",
+      "url": "https://componentry.dev/docs/components/image-ripple-effect",
+      "ko": "포인터가 만든 파동이 WebGL 이미지 카드를 실시간으로 굴절시킵니다.",
+      "en": "Pointer motion creates displacement waves across layered images in WebGL.",
+      "domain": "mixed",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "webgl",
+        "cursor",
+        "refraction"
+      ]
+    },
+    {
+      "slug": "liquid-glass-carousel",
+      "title": "Liquid Glass Carousel",
+      "url": "https://componentry.dev/docs/components/liquid-glass-carousel",
+      "ko": "유리 렌즈처럼 굴절되는 이미지 캐러셀에서 항목 단위 스크롤과 선택 이미지 확대를 보여 줍니다.",
+      "en": "A looping gallery with snap points and focus enlargement, viewed through a refractive lens.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "scale"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "carousel",
+        "webgl",
+        "refraction"
+      ]
+    },
+    {
+      "slug": "newsletter-bookshelf",
+      "title": "Newsletter Bookshelf",
+      "url": "https://componentry.dev/docs/components/newsletter-bookshelf",
+      "ko": "포인터와 드래그로 탐색하는 3D 뉴스레터 서가입니다.",
+      "en": "A 3D newsletter archive that uses camera motion and dragging to browse book covers.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "slide"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "archive",
+        "bookshelf",
+        "webgl"
+      ]
+    },
+    {
+      "slug": "dithered-logo",
+      "title": "Dithered Logo",
+      "url": "https://componentry.dev/docs/components/dithered-logo",
+      "ko": "로고 이미지를 디더링 입자로 바꾸고 커서가 다가가면 입자를 밀어냅니다.",
+      "en": "An image-to-particle logo treatment with dithered rendering and cursor repulsion.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "wave"
+      ],
+      "components": [
+        "shape",
+        "particles"
+      ],
+      "tags": [
+        "logo",
+        "canvas",
+        "dither"
+      ]
+    },
+    {
+      "slug": "ripple-transition",
+      "title": "Ripple Transition",
+      "url": "https://componentry.dev/docs/components/ripple-transition",
+      "ko": "클릭한 지점에서 굴절 파동이 출발해 다음 이미지로 전환합니다.",
+      "en": "A WebGL scene change that propagates a refractive wave from the clicked point.",
+      "domain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "webgl",
+        "refraction",
+        "image-transition"
+      ]
+    },
+    {
+      "slug": "scroll-based-velocity",
+      "title": "Velocity Scroll",
+      "url": "https://componentry.dev/docs/components/scroll-based-velocity",
+      "ko": "화면을 가로지르는 글줄의 속도가 페이지 스크롤 속도에 따라 바뀝니다.",
+      "en": "A horizontal text marquee whose speed responds to page scrolling.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "slide",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "scroll",
+        "velocity",
+        "marquee"
+      ]
+    },
+    {
+      "slug": "letter-cascade",
+      "title": "Letter Cascade",
+      "url": "https://componentry.dev/docs/components/letter-cascade",
+      "ko": "글자마다 원근과 흐림, 스프링 움직임이 있는 3D 뒤집기 효과를 적용합니다.",
+      "en": "A split-flap text change with perspective, blur, and spring motion on individual letters.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "flip",
+        "spring",
+        "blur",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "split-flap",
+        "kinetic-typography"
+      ]
+    },
+    {
+      "slug": "text-repel",
+      "title": "Text Repel",
+      "url": "https://componentry.dev/docs/components/text-repel",
+      "ko": "커서가 가까워지면 글자가 밀려나고 멀어지면 제자리로 돌아옵니다.",
+      "en": "Characters move away from a nearby pointer and spring back after it passes.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "spring",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "cursor",
+        "kinetic-typography"
+      ]
+    },
+    {
+      "slug": "text-morph",
+      "title": "Text Morph",
+      "url": "https://componentry.dev/docs/components/text-morph",
+      "ko": "서체 스타일과 시각적 중심을 유지하면서 한 문구를 다른 문구로 변형합니다.",
+      "en": "A text morph that preserves the visual center and surrounding type styles.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "text-transition",
+        "kinetic-typography"
+      ]
+    },
+    {
+      "slug": "flipping-word-swap",
+      "title": "Flipping Word Swap",
+      "url": "https://componentry.dev/docs/components/flipping-word-swap",
+      "ko": "상호작용하면 글자가 하나씩 회전하며 다음 단어로 바뀝니다.",
+      "en": "An interaction-driven word swap that turns letters over individually.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "flip",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "text-transition",
+        "kinetic-typography"
+      ]
+    },
+    {
+      "slug": "kinetic-text-reveal",
+      "title": "Kinetic Text Reveal",
+      "url": "https://componentry.dev/docs/components/kinetic-text-reveal",
+      "ko": "글자·단어·줄에 시간차를 두고 방향과 흐림을 적용해 글을 드러냅니다.",
+      "en": "A directional reveal that can stagger words, characters, or lines and soften their entrance with blur.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "slide",
+        "blur",
+        "text",
+        "stagger"
+      ],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "text-reveal",
+        "kinetic-typography"
+      ]
+    },
+    {
+      "slug": "cursor-driven-particle-typography",
+      "title": "Particle Typography",
+      "url": "https://componentry.dev/docs/components/cursor-driven-particle-typography",
+      "ko": "입자로 만든 글자가 커서 근처에서 흩어진 뒤 다시 글자 형태로 모입니다.",
+      "en": "Pointer proximity scatters a particle-built word, then spring motion brings its particles back.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "spring",
+        "text"
+      ],
+      "components": [
+        "text",
+        "particles"
+      ],
+      "tags": [
+        "cursor",
+        "particles",
+        "kinetic-typography"
+      ]
+    },
+    {
+      "slug": "lens-clock",
+      "title": "Lens Clock",
+      "url": "https://componentry.dev/docs/components/lens-clock",
+      "ko": "문자판 일부를 가까이 보여 주고 가장자리를 흐리게 처리한 시계입니다. 시점은 시침을 따라갑니다.",
+      "en": "A clock widget with a moving close-up that tracks the hour hand and softens the edges of the dial.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "blur"
+      ],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "clock",
+        "focus"
+      ]
+    },
+    {
+      "slug": "annotated-text",
+      "title": "Annotated Text",
+      "url": "https://componentry.dev/docs/components/annotated-text",
+      "ko": "본문 일부에 손으로 그린 듯한 원, 밑줄, 괄호와 형광 표시를 덧붙입니다.",
+      "en": "Inline typography decorated with sketch-like circles, highlights, underlines, and other editorial marks.",
+      "domain": "design",
+      "assetType": "typography",
+      "effects": [],
+      "components": [
+        "text",
+        "stroke"
+      ],
+      "tags": [
+        "annotation",
+        "editorial"
+      ]
+    },
+    {
+      "slug": "case-study-flip-stack",
+      "title": "Case Study Flip Stack",
+      "url": "https://componentry.dev/docs/components/case-study-flip-stack",
+      "ko": "스크롤하면 사례 카드가 위로 접히며 뒤에 놓인 다음 사례가 드러납니다.",
+      "en": "An editorial case-study stack whose panels fold upward on scroll to uncover the next story.",
+      "domain": "mixed",
+      "assetType": "transition",
+      "effects": [
+        "flip"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ],
+      "tags": [
+        "scroll",
+        "portfolio",
+        "cards"
+      ]
+    },
+    {
+      "slug": "sticky-scroll-cards",
+      "title": "Sticky Scroll Cards",
+      "url": "https://componentry.dev/docs/components/sticky-scroll-cards",
+      "ko": "스크롤에 맞춰 이미지를 고정하고 축소해 카드가 겹쳐 쌓이는 깊이감을 만듭니다.",
+      "en": "A pinned card sequence that scales images during scrolling to create a layered composition.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "scale"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "scroll",
+        "pin",
+        "cards"
+      ]
+    },
+    {
+      "slug": "music-player",
+      "title": "Music Player",
+      "url": "https://componentry.dev/docs/components/music-player",
+      "ko": "원형 레코드가 회전하고 톤암이 움직이는 오디오 재생 인터페이스입니다.",
+      "en": "An audio player styled around a rotating vinyl record and an animated tonearm.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "tags": [
+        "audio",
+        "player",
+        "vinyl"
+      ]
+    },
+    {
+      "slug": "scroll-split-card",
+      "title": "Scroll Split Card",
+      "url": "https://componentry.dev/docs/components/scroll-split-card",
+      "ko": "스크롤에 따라 한 장의 카드가 세 조각으로 나뉘어 뒤집힙니다.",
+      "en": "A scroll-driven transition that divides a card into three panels and flips them.",
+      "domain": "mixed",
+      "assetType": "transition",
+      "effects": [
+        "flip"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ],
+      "tags": [
+        "scroll",
+        "cards",
+        "panels"
+      ]
+    },
+    {
+      "slug": "hover-transition",
+      "title": "Hover Transition",
+      "url": "https://componentry.dev/docs/components/hover-transition",
+      "ko": "카드마다 방향과 색을 바꿀 수 있는 여덟 가지 호버 전환입니다.",
+      "en": "Eight hover transitions with independent direction, color, and alternate content for each card.",
+      "domain": "mixed",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "layer"
+      ],
+      "tags": [
+        "hover",
+        "cards",
+        "presets"
+      ]
+    },
+    {
+      "slug": "mac-keyboard",
+      "title": "Mac Keyboard",
+      "url": "https://componentry.dev/docs/components/mac-keyboard",
+      "ko": "Mac 키보드 배열을 재현하고 입력된 키의 누름 상태를 화면에 표시합니다.",
+      "en": "A Mac-style keyboard visualization that highlights key presses on the rendered layout.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "keyboard",
+        "input-feedback"
+      ]
+    },
+    {
+      "slug": "circuit-board",
+      "title": "Circuit Board",
+      "url": "https://componentry.dev/docs/components/circuit-board",
+      "ko": "회로판 노드와 연결선을 움직이는 그래픽으로 보여 줍니다.",
+      "en": "An animated circuit-board diagram built around linked nodes and traces.",
+      "domain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "stroke",
+        "shape"
+      ],
+      "tags": [
+        "circuit",
+        "diagram",
+        "visualization"
+      ]
+    },
+    {
+      "slug": "flight-status-card",
+      "title": "Flight Status Card",
+      "url": "https://componentry.dev/docs/components/flight-status-card",
+      "ko": "도트 매트릭스 공항 코드와 항공편 진행률, 도착 예정 시간을 한 카드에 표시합니다.",
+      "en": "A flight information card with dot-matrix airport codes, progress, and estimated arrival.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "grid",
+        "shape"
+      ],
+      "tags": [
+        "status",
+        "card",
+        "flight"
+      ]
+    },
+    {
+      "slug": "magnetic-dock",
+      "title": "Magnetic Dock",
+      "url": "https://componentry.dev/docs/components/magnetic-dock",
+      "ko": "포인터 근처의 항목부터 스프링 움직임으로 커지는 macOS 스타일 독입니다.",
+      "en": "A macOS-style dock that magnifies nearby items with a spring response to pointer distance.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "spring"
+      ],
+      "components": [
+        "shape"
+      ],
+      "tags": [
+        "dock",
+        "cursor",
+        "navigation"
+      ]
+    },
+    {
+      "slug": "collection-surfer",
+      "title": "Collection Surfer",
+      "url": "https://componentry.dev/docs/components/collection-surfer",
+      "ko": "스크롤에 따라 항목이 원근감 있는 경로를 이동하는 3D 컬렉션 탐색기입니다.",
+      "en": "A scroll-controlled collection viewer that moves items along a track with perspective.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "scroll",
+        "gallery",
+        "perspective"
+      ]
+    },
+    {
+      "slug": "fisheye-infinite-grid",
+      "title": "Fisheye Infinite Grid",
+      "url": "https://componentry.dev/docs/components/fisheye-infinite-grid",
+      "ko": "양방향으로 드래그할 수 있는 이미지 벽에 어안 왜곡과 관성 이동을 적용합니다.",
+      "en": "A draggable two-axis image wall with continuous fisheye distortion and weighted momentum.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "grid"
+      ],
+      "tags": [
+        "drag",
+        "fisheye",
+        "inertia"
+      ]
+    },
+    {
+      "slug": "github-calendar",
+      "title": "Github Calendar",
+      "url": "https://componentry.dev/docs/components/github-calendar",
+      "ko": "GitHub 기여 기록을 테마와 표시 방식에 맞춰 히트맵 달력으로 나타냅니다.",
+      "en": "A configurable heatmap calendar for displaying GitHub contribution activity.",
+      "domain": "design",
+      "assetType": "pattern",
+      "effects": [],
+      "components": [
+        "grid",
+        "color"
+      ],
+      "tags": [
+        "heatmap",
+        "calendar",
+        "data-visualization"
+      ]
+    },
+    {
+      "slug": "scroll-choreography",
+      "title": "Scroll Choreography",
+      "url": "https://componentry.dev/docs/components/scroll-choreography",
+      "ko": "스크롤에 맞춰 이미지가 이동하고 겹쳤다가 다시 배치되는 장면 구성입니다.",
+      "en": "A choreography example where scrolling moves images through stacked and spread compositions.",
+      "domain": "mixed",
+      "assetType": "animation",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "scroll",
+        "framer-motion",
+        "composition"
+      ]
+    },
+    {
+      "slug": "scroll-tilted-grid",
+      "title": "Scroll Tilted Grid",
+      "url": "https://componentry.dev/docs/components/scroll-tilted-grid",
+      "ko": "두 열의 이미지가 뷰포트를 지날 때 기울기와 초점이 바뀝니다.",
+      "en": "A two-column gallery that changes tilt and focus as each image crosses the viewport.",
+      "domain": "mixed",
+      "assetType": "animation",
+      "effects": [
+        "rotate",
+        "blur"
+      ],
+      "components": [
+        "grid",
+        "image"
+      ],
+      "tags": [
+        "scroll",
+        "gallery",
+        "focus"
+      ]
+    },
+    {
+      "slug": "layered-stack",
+      "title": "Layered Stack",
+      "url": "https://componentry.dev/docs/components/layered-stack",
+      "ko": "포인터를 올리면 겹친 카드가 스프링 움직임으로 펼쳐졌다가 원래 위치로 돌아옵니다.",
+      "en": "A layered deck that springs outward on hover and closes back into its rest state.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "spring"
+      ],
+      "components": [
+        "layer"
+      ],
+      "tags": [
+        "hover",
+        "cards",
+        "gsap"
+      ]
+    },
+    {
+      "slug": "orbit-card-stack",
+      "title": "Orbit Card Stack",
+      "url": "https://componentry.dev/docs/components/orbit-card-stack",
+      "ko": "포인터를 올리면 카드 묶음이 부채꼴로 열리고 선택한 카드가 위로 올라옵니다.",
+      "en": "A deck that opens into a fan on hover and lifts the active card above its neighbors.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ],
+      "tags": [
+        "hover",
+        "cards",
+        "deck"
+      ]
+    },
+    {
+      "slug": "wheel-carousel",
+      "title": "Wheel Carousel",
+      "url": "https://componentry.dev/docs/components/wheel-carousel",
+      "ko": "드래그 관성이 있는 회전형 선택기로, 곡선 위의 제목과 선택 이미지가 함께 달라집니다.",
+      "en": "An inertial wheel selector with curved labels and a picture that crossfades as the active item changes.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "fade"
+      ],
+      "components": [
+        "text",
+        "image"
+      ],
+      "tags": [
+        "carousel",
+        "drag",
+        "inertia"
+      ]
+    },
+    {
+      "slug": "spiral-3d-slider",
+      "title": "Spiral 3D Slider",
+      "url": "https://componentry.dev/docs/components/spiral-3d-slider",
+      "ko": "이미지가 3D 나선 경로를 따라 자동 이동하며 스크롤로도 위치를 바꿀 수 있습니다.",
+      "en": "An autoplaying image gallery that follows a 3D spiral and responds to scrolling.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "rotate"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "carousel",
+        "scroll",
+        "gallery"
+      ]
+    },
+    {
+      "slug": "eye-tracking",
+      "title": "Eye Tracking",
+      "url": "https://componentry.dev/docs/components/eye-tracking",
+      "ko": "눈 그래픽이 포인터를 따라 움직이고 깜빡임과 동공 크기 변화를 보여 줍니다.",
+      "en": "A rendered pair of eyes tracks the pointer, with blinking and animated pupil size.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "spring",
+        "scale"
+      ],
+      "components": [
+        "shape"
+      ],
+      "tags": [
+        "cursor",
+        "pupil",
+        "blink"
+      ]
+    },
+    {
+      "slug": "signature",
+      "title": "Signature",
+      "url": "https://componentry.dev/docs/components/signature",
+      "ko": "텍스트를 SVG 획으로 그려 손으로 서명을 쓰는 듯한 움직임을 만듭니다.",
+      "en": "A handwriting-style reveal that draws the SVG strokes of a signature.",
+      "domain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text",
+        "stroke"
+      ],
+      "tags": [
+        "svg",
+        "handwriting",
+        "stroke-draw"
+      ]
+    },
+    {
+      "slug": "hero-geometric",
+      "title": "Hero Geometric",
+      "url": "https://componentry.dev/docs/components/hero-geometric",
+      "ko": "기하학적 도형을 겹쳐 편집 디자인 분위기를 내는 WebGL 히어로 배경입니다.",
+      "en": "A WebGL hero backdrop that layers geometric forms in an editorial composition.",
+      "domain": "mixed",
+      "assetType": "background",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "tags": [
+        "hero",
+        "geometry",
+        "webgl"
+      ]
+    },
+    {
+      "slug": "dither-prism-hero",
+      "title": "Dither Prism Hero",
+      "url": "https://componentry.dev/docs/components/dither-prism-hero",
+      "ko": "디더링 질감과 프리즘 굴절로 중앙에 무지갯빛이 모이는 WebGL 배경입니다.",
+      "en": "A WebGL hero treatment with dithered texture, prismatic refraction, and an iridescent center.",
+      "domain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "pixel"
+      ],
+      "components": [
+        "color",
+        "shape"
+      ],
+      "tags": [
+        "hero",
+        "webgl",
+        "refraction"
+      ]
+    },
+    {
+      "slug": "webgl-liquid",
+      "title": "WebGL Liquid",
+      "url": "https://componentry.dev/docs/components/webgl-liquid",
+      "ko": "액체가 흐르는 WebGL 히어로 배경에서 색상과 입자 질감, 표시 시점과 흐름을 조절합니다.",
+      "en": "A liquid WebGL backdrop with controls for palette, grain, reveal timing, and the way the field flows.",
+      "domain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "tags": [
+        "hero",
+        "webgl",
+        "fluid"
+      ]
+    },
+    {
+      "slug": "spectral-ribbon",
+      "title": "Spectral Ribbon",
+      "url": "https://componentry.dev/docs/components/spectral-ribbon",
+      "ko": "검은 바탕 위로 천천히 휘는 빛의 띠와 무지갯빛 테두리를 연출합니다.",
+      "en": "A slowly bending ribbon of light with a spectral fringe on a black background.",
+      "domain": "motion",
+      "assetType": "background",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "shape"
+      ],
+      "tags": [
+        "hero",
+        "light",
+        "ribbon"
+      ]
+    },
+    {
+      "slug": "silk-aurora",
+      "title": "Silk Aurora",
+      "url": "https://componentry.dev/docs/components/silk-aurora",
+      "ko": "어두운 오로라 띠에 진주빛 반사와 미세한 입자를 더하고 포인터에 따른 깊이감을 만듭니다.",
+      "en": "A WebGL aurora backdrop with dark ribbons, pearly highlights, fine grain, and pointer-responsive depth.",
+      "domain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "layer"
+      ],
+      "tags": [
+        "hero",
+        "aurora",
+        "webgl"
+      ]
+    },
+    {
+      "slug": "aurora-flow",
+      "title": "Aurora Flow",
+      "url": "https://componentry.dev/docs/components/aurora-flow",
+      "ko": "색이 흐르는 여러 층과 퍼지는 오로라 빛을 절차적으로 만드는 히어로 배경입니다.",
+      "en": "A procedural hero background that combines layered color flow and diffused aurora light.",
+      "domain": "motion",
+      "assetType": "background",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "layer"
+      ],
+      "tags": [
+        "hero",
+        "aurora",
+        "procedural"
+      ]
+    },
+    {
+      "slug": "closing-plasma",
+      "title": "Closing Plasma",
+      "url": "https://componentry.dev/docs/components/closing-plasma",
+      "ko": "포인터에 따라 노이즈가 부드럽게 흐르는 푸터·행동 유도 영역용 플라스마 배경입니다.",
+      "en": "A plasma field for footer and call-to-action sections, textured with noise and responsive to pointer motion.",
+      "domain": "motion",
+      "assetType": "background",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "tags": [
+        "footer",
+        "cta",
+        "plasma"
+      ]
+    },
+    {
+      "slug": "animated-gradient",
+      "title": "Animated Gradient",
+      "url": "https://componentry.dev/docs/components/animated-gradient",
+      "ko": "색상 전이와 노이즈 질감을 조절할 수 있는 WebGL 애니메이션 그라디언트입니다.",
+      "en": "A moving WebGL gradient with configurable colors and noise texture.",
+      "domain": "motion",
+      "assetType": "gradient",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "tags": [
+        "gradient",
+        "webgl",
+        "noise"
+      ]
+    },
+    {
+      "slug": "prism-gradient",
+      "title": "Prism Gradient",
+      "url": "https://componentry.dev/docs/components/prism-gradient",
+      "ko": "테마에 맞춰 색이 바뀌고 체크무늬가 액체처럼 흐르는 프리즘 굴절 배경입니다.",
+      "en": "A theme-aware WebGL field that uses liquid checkered motion, blue refraction, and fine grain.",
+      "domain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "grid"
+      ],
+      "tags": [
+        "hero",
+        "webgl",
+        "refraction"
+      ]
+    },
+    {
+      "slug": "liquid-chrome",
+      "title": "Liquid Chrome",
+      "url": "https://componentry.dev/docs/components/liquid-chrome",
+      "ko": "반사광이 있는 액체 금속 표면을 포인터 위치에 맞춰 왜곡합니다.",
+      "en": "A reflective liquid-metal shader that distorts the surface in response to cursor motion.",
+      "domain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "tags": [
+        "webgl",
+        "metal",
+        "distortion"
+      ]
+    },
+    {
+      "slug": "ascii-effect",
+      "title": "ASCII Effect",
+      "url": "https://componentry.dev/docs/components/ascii-effect",
+      "ko": "이미지를 문자로 바꾸고 포인터 근처에 파동을 더합니다.",
+      "en": "An image-to-ASCII renderer with a moving ripple driven by the pointer.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "wave",
+        "text"
+      ],
+      "components": [
+        "text",
+        "image"
+      ],
+      "tags": [
+        "ascii",
+        "canvas",
+        "cursor"
+      ]
+    },
+    {
+      "slug": "image-trail",
+      "title": "Image Trail",
+      "url": "https://componentry.dev/docs/components/image-trail",
+      "ko": "포인터 경로에 여러 이미지가 시간차를 두고 나타났다가 서서히 사라집니다.",
+      "en": "A cursor effect that stamps images along a pointer path and fades older impressions.",
+      "domain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "fade",
+        "stagger"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "tags": [
+        "cursor",
+        "trail",
+        "gsap"
+      ]
+    },
+    {
+      "slug": "infinite-image-field",
+      "title": "Infinite Image Field",
+      "url": "https://componentry.dev/docs/components/infinite-image-field",
+      "ko": "이미지가 여러 방향으로 계속 이어지는 화면에서 포인터 위치에 따라 시점이 이동합니다.",
+      "en": "An endlessly tiled photo field that pans across the images with pointer movement.",
+      "domain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "grid"
+      ],
+      "tags": [
+        "cursor",
+        "gallery",
+        "tiling"
+      ]
+    },
+    {
+      "slug": "dither-gradient",
+      "title": "Dither Gradient",
+      "url": "https://componentry.dev/docs/components/dither-gradient",
+      "ko": "캔버스 그라디언트에 Bayer 디더링을 적용해 움직이는 도트 질감을 만듭니다.",
+      "en": "An animated canvas gradient that uses Bayer dithering to produce an ordered dot texture.",
+      "domain": "motion",
+      "assetType": "gradient",
+      "effects": [
+        "pixel"
+      ],
+      "components": [
+        "color",
+        "grid"
+      ],
+      "tags": [
+        "canvas",
+        "gradient",
+        "dither"
+      ]
+    },
+    {
+      "slug": "magnet-lines",
+      "title": "Magnet Lines",
+      "url": "https://componentry.dev/docs/components/magnet-lines",
+      "ko": "그리드의 선분들이 포인터 방향을 향해 회전해 자기장 같은 패턴을 만듭니다.",
+      "en": "A grid of lines that turn toward the pointer and form a magnetic-field pattern.",
+      "domain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "grid",
+        "stroke"
+      ],
+      "tags": [
+        "cursor",
+        "magnetic-field"
+      ]
+    },
+    {
+      "slug": "pixel-canvas",
+      "title": "Pixel Canvas",
+      "url": "https://componentry.dev/docs/components/pixel-canvas",
+      "ko": "커서 아래에 있는 픽셀이 켜졌다가 잔상을 남기며 점차 사라집니다.",
+      "en": "A pointer-responsive pixel grid that lights nearby cells and leaves a fading trail.",
+      "domain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "fade"
+      ],
+      "components": [
+        "grid"
+      ],
+      "tags": [
+        "cursor",
+        "pixel",
+        "trail"
+      ]
+    },
+    {
+      "slug": "pixel-image-trail",
+      "title": "Pixel Image Trail",
+      "url": "https://componentry.dev/docs/components/pixel-image-trail",
+      "ko": "포인터 경로에 잠시 나타나는 사각 픽셀을 통해 이미지 일부를 드러냅니다.",
+      "en": "An image reveal that shows square fragments along the cursor path and clears older fragments.",
+      "domain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "fade"
+      ],
+      "components": [
+        "grid",
+        "image",
+        "mask"
+      ],
+      "tags": [
+        "cursor",
+        "pixel",
+        "image-reveal"
+      ]
+    },
+    {
+      "slug": "matrix-rain",
+      "title": "Matrix Rain",
+      "url": "https://componentry.dev/docs/components/matrix-rain",
+      "ko": "글자가 여러 열에서 아래로 떨어지는 디지털 레인 배경입니다. 색상과 속도를 조절할 수 있습니다.",
+      "en": "A configurable digital-rain effect with columns of falling characters.",
+      "domain": "motion",
+      "assetType": "background",
+      "effects": [
+        "text",
+        "slide"
+      ],
+      "components": [
+        "text",
+        "grid"
+      ],
+      "tags": [
+        "digital-rain",
+        "terminal",
+        "characters"
+      ]
+    }
+  ]
+}

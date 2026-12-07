@@ -31,7 +31,7 @@ from motionlab.reference_review import (REVIEW_INPUTS, REMOVAL_INPUT, apply_refe
 
 BASE_INPUTS = ("imported-items.json", "research-sources.json", "discovery-reference-items.json", "source-refresh-reference-items.json", "polyfork-reference-items.json", "whitespace-reference-items.json", "getdesign-reference-items.json",
                "takayu-reference-items.json", "design-diversity-reference-items.json", "refresh-20261130-reference-items.json",
-               "3dtextures-followup-20261130-reference-items.json", "obsidianui-reference-items.json",
+               "3dtextures-followup-20261130-reference-items.json", "obsidianui-reference-items.json", "web-ui-reference-items.json",
                "manual-items.json", "glsl-items.json", "jtech-items.json", "expanded-assets.json")
 WAVE_INPUTS = ("css-wave-items.json", "vector-wave-items.json", "color-wave-items.json",
                "phase2-motion-items.json", "phase2-design-items.json", "phase2-material-items.json",
@@ -188,8 +188,12 @@ def project_url(value):
         return "https://github.com/" + "/".join(segments[:2]).casefold()
     if parts.hostname in {"obsidianui.dev", "www.obsidianui.dev", "temp.obsidianui.dev"}:
         return "https://www.obsidianui.dev/components"
+    if parts.hostname in {"beautifului.dev", "www.beautifului.dev"}:
+        return "https://www.beautifului.dev/"
+    if parts.hostname == "coss.com" and segments[:1] == ["ui"]:
+        return "https://coss.com/ui"
     if parts.hostname in {"ambientcg.com", "polyhaven.com", "3dtextures.me", "kenney.nl", "getdesign.md",
-                          "design-diversity.vercel.app"}:
+                          "design-diversity.vercel.app", "originkit.com", "componentry.dev"}:
         return "https://" + parts.hostname
     return canonical
 

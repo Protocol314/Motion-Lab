@@ -1,0 +1,1049 @@
+{
+  "name": "coss ui",
+  "catalogUrl": "https://coss.com/ui",
+  "licenseUrl": "https://github.com/cosscom/ui/blob/main/LICENSE",
+  "entries": [
+    {
+      "slug": "accordion",
+      "title": "Accordion",
+      "url": "https://coss.com/ui/docs/components/accordion",
+      "ko": "질문이나 설정을 제목별로 묶고 각 패널을 펼쳐 세부 내용을 볼 수 있는 아코디언입니다.",
+      "en": "Expandable sections organize details under individual headings.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "disclosure",
+        "navigation"
+      ]
+    },
+    {
+      "slug": "alert",
+      "title": "Alert",
+      "url": "https://coss.com/ui/docs/components/alert",
+      "ko": "본문 흐름 안에서 안내나 경고를 제목과 설명으로 강조하는 알림 상자입니다.",
+      "en": "An in-page callout gives important messages a dedicated heading and body.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "feedback",
+        "notice"
+      ]
+    },
+    {
+      "slug": "alert-dialog",
+      "title": "Alert Dialog",
+      "url": "https://coss.com/ui/docs/components/alert-dialog",
+      "ko": "삭제처럼 확인이 필요한 동작에 취소와 진행 선택지를 제시하는 모달입니다.",
+      "en": "A modal prompt asks the user to confirm or cancel a consequential action.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "overlays",
+        "confirmation"
+      ]
+    },
+    {
+      "slug": "autocomplete",
+      "title": "Autocomplete",
+      "url": "https://coss.com/ui/docs/components/autocomplete",
+      "ko": "입력한 문자열에 맞는 제안 목록을 보여 주며 후보를 키보드로 탐색할 수 있습니다.",
+      "en": "Typing filters a suggestion list that users can navigate from the input.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "forms",
+        "search",
+        "keyboard"
+      ]
+    },
+    {
+      "slug": "avatar",
+      "title": "Avatar",
+      "url": "https://coss.com/ui/docs/components/avatar",
+      "ko": "사용자 이미지를 표시하고 이미지가 없을 때 대체 표시를 제공하는 아바타입니다.",
+      "en": "An identity marker combines a profile image with a fallback when the image is unavailable.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "image",
+        "shape"
+      ],
+      "tags": [
+        "identity",
+        "data-display"
+      ]
+    },
+    {
+      "slug": "badge",
+      "title": "Badge",
+      "url": "https://coss.com/ui/docs/components/badge",
+      "ko": "상태나 분류를 짧은 레이블로 표시하는 배지입니다.",
+      "en": "A compact label marks a status or category within other content.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "status",
+        "data-display"
+      ]
+    },
+    {
+      "slug": "breadcrumb",
+      "title": "Breadcrumb",
+      "url": "https://coss.com/ui/docs/components/breadcrumb",
+      "ko": "상위 경로 링크를 이어 보여 주고 현재 페이지의 위치를 알려 주는 탐색 요소입니다.",
+      "en": "A sequence of parent links gives orientation within a site hierarchy.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "navigation",
+        "hierarchy"
+      ]
+    },
+    {
+      "slug": "button",
+      "title": "Button",
+      "url": "https://coss.com/ui/docs/components/button",
+      "ko": "텍스트나 아이콘을 담아 명령을 실행하는 기본 버튼과 그 시각 변형입니다.",
+      "en": "An action control demonstrates visual variants for text and icon buttons.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "controls",
+        "actions"
+      ]
+    },
+    {
+      "slug": "calendar",
+      "title": "Calendar",
+      "url": "https://coss.com/ui/docs/components/calendar",
+      "ko": "날짜를 달력 격자에서 탐색하고 단일 날짜, 여러 날짜 또는 범위를 선택할 수 있습니다.",
+      "en": "An interactive date grid accommodates single dates, multiple selections, and ranges.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "grid",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "date",
+        "selection"
+      ]
+    },
+    {
+      "slug": "card",
+      "title": "Card",
+      "url": "https://coss.com/ui/docs/components/card",
+      "ko": "제목과 본문, 필요한 동작을 한 단위로 묶는 카드 컨테이너입니다.",
+      "en": "A bordered container groups related headings, content, and card actions.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "layout",
+        "content"
+      ]
+    },
+    {
+      "slug": "checkbox",
+      "title": "Checkbox",
+      "url": "https://coss.com/ui/docs/components/checkbox",
+      "ko": "사용자가 하나의 항목을 체크하거나 해제하는 폼 컨트롤입니다.",
+      "en": "A checkable mark lets users include or clear an individual option.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "stroke"
+      ],
+      "tags": [
+        "forms",
+        "selection"
+      ]
+    },
+    {
+      "slug": "checkbox-group",
+      "title": "Checkbox Group",
+      "url": "https://coss.com/ui/docs/components/checkbox-group",
+      "ko": "여러 체크박스의 선택값을 한 그룹에서 관리하는 폼 패턴입니다.",
+      "en": "A shared selection model coordinates multiple checkbox options.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "selection"
+      ]
+    },
+    {
+      "slug": "collapsible",
+      "title": "Collapsible",
+      "url": "https://coss.com/ui/docs/components/collapsible",
+      "ko": "하나의 트리거로 연결된 콘텐츠 영역을 열고 닫을 수 있습니다.",
+      "en": "A trigger reveals or hides its associated content region.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "disclosure",
+        "controls"
+      ]
+    },
+    {
+      "slug": "combobox",
+      "title": "Combobox",
+      "url": "https://coss.com/ui/docs/components/combobox",
+      "ko": "입력으로 후보를 검색하고 정해진 목록의 값으로 선택하는 콤보박스입니다.",
+      "en": "A searchable input is paired with a list of values the user can select.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "search",
+        "selection"
+      ]
+    },
+    {
+      "slug": "composer",
+      "title": "Composer",
+      "url": "https://coss.com/ui/docs/components/composer",
+      "ko": "채팅과 AI 입력에 맞춰 높이가 커지는 입력 영역과 고정 동작을 묶고, 멘션과 슬래시 명령을 선택적으로 제공합니다.",
+      "en": "A chat input grows with its content, keeps actions in place, and supports optional mention and slash-command suggestions.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "chat",
+        "input",
+        "commands"
+      ]
+    },
+    {
+      "slug": "command",
+      "title": "Command",
+      "url": "https://coss.com/ui/docs/components/command",
+      "ko": "검색 가능한 동작 목록을 모달에 열고 원하는 명령을 실행하는 커맨드 팔레트입니다.",
+      "en": "A searchable command palette lets users find an action and run it from a dialog.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "search",
+        "commands",
+        "overlays"
+      ]
+    },
+    {
+      "slug": "context-menu",
+      "title": "Context Menu",
+      "url": "https://coss.com/ui/docs/components/context-menu",
+      "ko": "우클릭이나 길게 누르기로 대상에 맞는 작업 메뉴를 가리킨 위치에 엽니다.",
+      "en": "A right-click or long press brings context-sensitive actions to the pointer location.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "menus",
+        "pointer",
+        "overlays"
+      ]
+    },
+    {
+      "slug": "date-picker",
+      "title": "Date Picker",
+      "url": "https://coss.com/ui/docs/components/date-picker",
+      "ko": "입력 영역에 연결된 팝오버에서 달력을 열고 날짜를 고르는 패턴입니다.",
+      "en": "A popover connects a calendar to its date input for visual selection.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "grid",
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "date",
+        "overlays"
+      ]
+    },
+    {
+      "slug": "dialog",
+      "title": "Dialog",
+      "url": "https://coss.com/ui/docs/components/dialog",
+      "ko": "기존 화면 위에 콘텐츠나 작업을 열며 배경과 작업 영역을 분리하는 모달입니다.",
+      "en": "An overlay presents a focused task or message above the current page.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "overlays",
+        "modal"
+      ]
+    },
+    {
+      "slug": "drawer",
+      "title": "Drawer",
+      "url": "https://coss.com/ui/docs/components/drawer",
+      "ko": "화면 가장자리에서 들어오는 패널에 스와이프 제스처와 스냅 위치를 적용하고 패널을 중첩할 수 있습니다.",
+      "en": "An edge panel can be swiped, stopped at snap positions, or opened from another drawer.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "shape"
+      ],
+      "tags": [
+        "overlays",
+        "gestures",
+        "snap-points"
+      ]
+    },
+    {
+      "slug": "empty",
+      "title": "Empty",
+      "url": "https://coss.com/ui/docs/components/empty",
+      "ko": "표시할 자료가 없는 상태를 설명하고 필요한 다음 동작을 안내하는 빈 상태 컨테이너입니다.",
+      "en": "A dedicated empty-state container presents a message and a place for a follow-up action.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "feedback",
+        "empty-state"
+      ]
+    },
+    {
+      "slug": "field",
+      "title": "Field",
+      "url": "https://coss.com/ui/docs/components/field",
+      "ko": "입력 컨트롤에 레이블, 설명, 검증 오류를 연결하는 필드 조합입니다.",
+      "en": "A field composition connects a control with its label, description, and validation feedback.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "forms",
+        "validation",
+        "accessibility"
+      ]
+    },
+    {
+      "slug": "fieldset",
+      "title": "Fieldset",
+      "url": "https://coss.com/ui/docs/components/fieldset",
+      "ko": "범례가 있는 네이티브 그룹으로 서로 연관된 폼 컨트롤을 설명합니다.",
+      "en": "A fieldset and its legend group related form controls semantically.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "forms",
+        "grouping",
+        "accessibility"
+      ]
+    },
+    {
+      "slug": "form",
+      "title": "Form",
+      "url": "https://coss.com/ui/docs/components/form",
+      "ko": "관련 필드를 묶어 입력값 검증과 제출 흐름을 구성하는 폼 래퍼입니다.",
+      "en": "A form wrapper coordinates field validation and submission.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "forms",
+        "validation",
+        "submission"
+      ]
+    },
+    {
+      "slug": "frame",
+      "title": "Frame",
+      "url": "https://coss.com/ui/docs/components/frame",
+      "ko": "외곽이 있는 프레임 안에서 관련 내용을 분리하고 묶는 레이아웃 구성입니다.",
+      "en": "A framed surface visually collects related information within a boundary.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "layer",
+        "stroke"
+      ],
+      "tags": [
+        "layout",
+        "grouping"
+      ]
+    },
+    {
+      "slug": "group",
+      "title": "Group",
+      "url": "https://coss.com/ui/docs/components/group",
+      "ko": "여러 컨트롤을 시각적으로 연결해 하나의 그룹으로 묶습니다.",
+      "en": "A visual grouping connects adjacent controls within a single cluster.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "tags": [
+        "layout",
+        "controls"
+      ]
+    },
+    {
+      "slug": "input",
+      "title": "Input",
+      "url": "https://coss.com/ui/docs/components/input",
+      "ko": "한 줄 입력에 기본 필드 스타일을 적용한 네이티브 입력 요소입니다.",
+      "en": "A styled native input provides the core single-line field.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "text-input"
+      ]
+    },
+    {
+      "slug": "input-group",
+      "title": "Input Group",
+      "url": "https://coss.com/ui/docs/components/input-group",
+      "ko": "입력 필드와 보조 텍스트, 버튼 또는 기타 요소를 한 줄에 결합합니다.",
+      "en": "An input cluster combines the editable area with addons or action buttons.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text",
+        "layer"
+      ],
+      "tags": [
+        "forms",
+        "actions",
+        "layout"
+      ]
+    },
+    {
+      "slug": "kbd",
+      "title": "Kbd",
+      "url": "https://coss.com/ui/docs/components/kbd",
+      "ko": "키보드의 키와 단축키 조합을 작은 키캡 형태로 보여 줍니다.",
+      "en": "Keyboard keys and shortcuts are rendered as compact keycap labels.",
+      "domain": "design",
+      "assetType": "typography",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "keyboard",
+        "shortcuts"
+      ]
+    },
+    {
+      "slug": "label",
+      "title": "Label",
+      "url": "https://coss.com/ui/docs/components/label",
+      "ko": "입력 컨트롤과 설명 텍스트를 의미적으로 연결하는 접근 가능한 레이블입니다.",
+      "en": "A semantic label associates descriptive text with the corresponding control.",
+      "domain": "design",
+      "assetType": "typography",
+      "effects": [],
+      "components": [
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "accessibility"
+      ]
+    },
+    {
+      "slug": "menu",
+      "title": "Menu",
+      "url": "https://coss.com/ui/docs/components/menu",
+      "ko": "트리거에서 펼쳐지는 작업 목록을 열고 키보드로 메뉴 항목을 탐색합니다.",
+      "en": "A dropdown action list supports keyboard navigation from its trigger.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "menus",
+        "keyboard",
+        "overlays"
+      ]
+    },
+    {
+      "slug": "meter",
+      "title": "Meter",
+      "url": "https://coss.com/ui/docs/components/meter",
+      "ko": "정해진 범위에서 현재 수치가 위치한 정도를 그래픽으로 보여 줍니다.",
+      "en": "A meter visualizes where a measurement falls within a known range.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "tags": [
+        "data-display",
+        "indicators"
+      ]
+    },
+    {
+      "slug": "number-field",
+      "title": "Number Field",
+      "url": "https://coss.com/ui/docs/components/number-field",
+      "ko": "값을 직접 입력하거나 증감 버튼과 드래그 영역으로 숫자를 조절할 수 있습니다.",
+      "en": "A number field allows direct entry, step buttons, and scrubbing to change a value.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "forms",
+        "numeric-input",
+        "gestures"
+      ]
+    },
+    {
+      "slug": "otp-field",
+      "title": "OTP Field",
+      "url": "https://coss.com/ui/docs/components/otp-field",
+      "ko": "일회용 인증 코드를 여러 자릿수 칸에 나누어 입력하는 필드입니다.",
+      "en": "A segmented control gathers the characters of a one-time verification code.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "forms",
+        "verification",
+        "text-input"
+      ]
+    },
+    {
+      "slug": "pagination",
+      "title": "Pagination",
+      "url": "https://coss.com/ui/docs/components/pagination",
+      "ko": "페이지 번호와 이전·다음 동작으로 여러 페이지의 결과를 탐색합니다.",
+      "en": "Page links and previous or next controls navigate a paginated result set.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "navigation",
+        "pagination"
+      ]
+    },
+    {
+      "slug": "popover",
+      "title": "Popover",
+      "url": "https://coss.com/ui/docs/components/popover",
+      "ko": "버튼을 기준으로 작은 콘텐츠 패널을 열어 문맥 정보를 제공하거나 추가 조작을 받습니다.",
+      "en": "A small panel opens near its trigger for contextual content or controls.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "overlays",
+        "anchored-ui"
+      ]
+    },
+    {
+      "slug": "preview-card",
+      "title": "Preview Card",
+      "url": "https://coss.com/ui/docs/components/preview-card",
+      "ko": "링크에 포인터를 올렸을 때 관련 콘텐츠를 미리 보여 주는 팝업 카드입니다.",
+      "en": "Hovering over a link reveals a compact preview before navigation.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "overlays",
+        "hover",
+        "preview"
+      ]
+    },
+    {
+      "slug": "progress",
+      "title": "Progress",
+      "url": "https://coss.com/ui/docs/components/progress",
+      "ko": "시간이 걸리는 작업의 진행 정도를 시각적 표시와 레이블로 전달합니다.",
+      "en": "A progress indicator communicates the completion level of an ongoing task.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "shape",
+        "color",
+        "text"
+      ],
+      "tags": [
+        "feedback",
+        "status",
+        "indicators"
+      ]
+    },
+    {
+      "slug": "radio-group",
+      "title": "Radio Group",
+      "url": "https://coss.com/ui/docs/components/radio-group",
+      "ko": "그룹 내에서 한 번에 한 가지 옵션만 선택하도록 하는 컨트롤입니다.",
+      "en": "A set of radio options shares a single selected value.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "selection"
+      ]
+    },
+    {
+      "slug": "scroll-area",
+      "title": "Scroll Area",
+      "url": "https://coss.com/ui/docs/components/scroll-area",
+      "ko": "네이티브 스크롤 영역에 프로젝트 스타일의 스크롤바를 적용합니다.",
+      "en": "A native scrollable region adds custom scrollbar presentation.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "tags": [
+        "layout",
+        "scrolling"
+      ]
+    },
+    {
+      "slug": "select",
+      "title": "Select",
+      "url": "https://coss.com/ui/docs/components/select",
+      "ko": "펼침 목록에 있는 미리 정의된 값 중 하나를 고르는 폼 컨트롤입니다.",
+      "en": "A dropdown control lets users pick a predefined value.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "forms",
+        "selection",
+        "menus"
+      ]
+    },
+    {
+      "slug": "segmented-control",
+      "title": "Segmented Control",
+      "url": "https://coss.com/ui/docs/components/segmented-control",
+      "ko": "서로 관련된 보기, 목적지, 또는 필터를 세그먼트 단위로 제시합니다.",
+      "en": "Adjacent segments present a compact set of views, destinations, or filters.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "navigation",
+        "selection",
+        "filters"
+      ]
+    },
+    {
+      "slug": "separator",
+      "title": "Separator",
+      "url": "https://coss.com/ui/docs/components/separator",
+      "ko": "레이아웃 속 영역을 선으로 구분하고 보조 기술에 그 구조를 전달하는 구분선입니다.",
+      "en": "A semantic divider separates regions visually and communicates structure to assistive technology.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "stroke"
+      ],
+      "tags": [
+        "layout",
+        "accessibility"
+      ]
+    },
+    {
+      "slug": "sheet",
+      "title": "Sheet",
+      "url": "https://coss.com/ui/docs/components/sheet",
+      "ko": "다이얼로그 구조를 바탕으로 화면 옆에서 열리는 패널을 구성합니다.",
+      "en": "A dialog-based side panel slides into view for a focused secondary task.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "shape"
+      ],
+      "tags": [
+        "overlays",
+        "side-panel"
+      ]
+    },
+    {
+      "slug": "skeleton",
+      "title": "Skeleton",
+      "url": "https://coss.com/ui/docs/components/skeleton",
+      "ko": "콘텐츠 레이아웃을 닮은 자리 표시자가 밝기를 반복 변화시키며 로딩 상태를 보여 줍니다.",
+      "en": "Pulsing placeholder shapes preview the content layout while it loads.",
+      "domain": "design",
+      "assetType": "loader",
+      "effects": [
+        "pulse"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "tags": [
+        "loading",
+        "placeholder"
+      ]
+    },
+    {
+      "slug": "slider",
+      "title": "Slider",
+      "url": "https://coss.com/ui/docs/components/slider",
+      "ko": "손잡이를 트랙 위에서 움직여 정해진 범위 안의 값을 고르는 컨트롤입니다.",
+      "en": "A thumb moves along a track to select a value within a range.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "stroke"
+      ],
+      "tags": [
+        "forms",
+        "range",
+        "controls"
+      ]
+    },
+    {
+      "slug": "spinner",
+      "title": "Spinner",
+      "url": "https://coss.com/ui/docs/components/spinner",
+      "ko": "응답을 기다리는 곳에 작게 배치할 수 있는 회전형 로딩 표시입니다.",
+      "en": "A compact spinning indicator marks a waiting state.",
+      "domain": "design",
+      "assetType": "loader",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape",
+        "stroke"
+      ],
+      "tags": [
+        "loading",
+        "status"
+      ]
+    },
+    {
+      "slug": "switch",
+      "title": "Switch",
+      "url": "https://coss.com/ui/docs/components/switch",
+      "ko": "설정을 켜거나 끄는 이진 상태를 전환하는 스위치입니다.",
+      "en": "A switch expresses and changes an on or off setting.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "tags": [
+        "forms",
+        "settings",
+        "controls"
+      ]
+    },
+    {
+      "slug": "table",
+      "title": "Table",
+      "url": "https://coss.com/ui/docs/components/table",
+      "ko": "열과 행으로 값의 관계를 읽을 수 있는 표 레이아웃입니다.",
+      "en": "A table lays out comparable values in labeled rows and columns.",
+      "domain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "grid",
+        "text"
+      ],
+      "tags": [
+        "layout",
+        "data-display"
+      ]
+    },
+    {
+      "slug": "tabs",
+      "title": "Tabs",
+      "url": "https://coss.com/ui/docs/components/tabs",
+      "ko": "같은 화면에 놓인 여러 패널 사이를 탭 표시줄에서 전환합니다.",
+      "en": "A tab list selects one of several related content panels in place.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "navigation",
+        "selection",
+        "panels"
+      ]
+    },
+    {
+      "slug": "textarea",
+      "title": "Textarea",
+      "url": "https://coss.com/ui/docs/components/textarea",
+      "ko": "여러 줄 텍스트를 입력받는 기본 네이티브 요소입니다.",
+      "en": "A native multiline field handles longer text entry.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "tags": [
+        "forms",
+        "text-input"
+      ]
+    },
+    {
+      "slug": "toast",
+      "title": "Toast",
+      "url": "https://coss.com/ui/docs/components/toast",
+      "ko": "현재 작업을 가로막지 않고 화면에 잠시 나타나 피드백을 전달합니다.",
+      "en": "A temporary notification delivers feedback without interrupting the current task.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "feedback",
+        "notification",
+        "overlays"
+      ]
+    },
+    {
+      "slug": "toggle",
+      "title": "Toggle",
+      "url": "https://coss.com/ui/docs/components/toggle",
+      "ko": "눌린 상태가 유지되는 버튼으로 하나의 동작을 켜거나 끕니다.",
+      "en": "A pressable button visibly retains its selected or unselected state.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "tags": [
+        "controls",
+        "selection"
+      ]
+    },
+    {
+      "slug": "toggle-group",
+      "title": "Toggle Group",
+      "url": "https://coss.com/ui/docs/components/toggle-group",
+      "ko": "관련 토글 버튼의 선택 상태를 그룹 단위로 공유합니다.",
+      "en": "Related toggle buttons coordinate their selection state in one group.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "tags": [
+        "controls",
+        "selection",
+        "grouping"
+      ]
+    },
+    {
+      "slug": "toolbar",
+      "title": "Toolbar",
+      "url": "https://coss.com/ui/docs/components/toolbar",
+      "ko": "여러 버튼과 컨트롤을 작업 도구 모음으로 배치합니다.",
+      "en": "A toolbar keeps commands and controls together as a working set.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "shape"
+      ],
+      "tags": [
+        "controls",
+        "actions",
+        "layout"
+      ]
+    },
+    {
+      "slug": "tooltip",
+      "title": "Tooltip",
+      "url": "https://coss.com/ui/docs/components/tooltip",
+      "ko": "마우스를 올리거나 키보드 포커스를 옮기면 요소에 관한 짧은 힌트를 표시합니다.",
+      "en": "A brief hint appears when the associated item is hovered or receives focus.",
+      "domain": "design",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "tags": [
+        "overlays",
+        "hover",
+        "keyboard"
+      ]
+    }
+  ]
+}

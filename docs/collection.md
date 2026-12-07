@@ -167,6 +167,12 @@ TakayuStudio Motion Reference는 공개 목록 782개를 정적 데이터와 개
 
 수집 근거는 `data/upstream/design-diversity/catalog.json`과 `data/upstream/design-diversity/LICENSE`에 보존합니다. `python -B scripts/import_design_diversity.py`로 레퍼런스 입력을 오프라인에서 재생성하고, `python -B scripts/import_design_diversity.py --check`로 기존 입력과 일치하는지 확인합니다. [Design Diversity 고정 커밋](https://github.com/epoko77-ai/design-diversity/tree/4435fb31c22be72eaa52463ede159aef1c18125e)
 
+## 웹 UI 레퍼런스
+
+Beautiful UI의 인터랙티브 시연, coss ui와 Componentry의 공식 컴포넌트 문서, 출시 예정인 Origin Kit의 브랜드 디자인 시연을 개별 링크와 한국어·영어 설명으로 수록합니다. 모션 효과, 타이포그래피, 상호작용 및 디자인 시스템은 각 항목이 보여 주는 동작과 용도에 맞춰 분류합니다. 원본 시연은 항목의 출처 링크에서 열 수 있습니다. [Beautiful UI](https://www.beautifului.dev/) · [Origin Kit](https://originkit.com/) · [coss ui](https://coss.com/ui) · [Componentry](https://componentry.dev/)
+
+검토한 목록은 `data/upstream/web-ui-libraries/`에 보관합니다. `python -B scripts/import_web_ui_libraries.py`로 입력을 재생성하고, `--check`로 결과를 대조할 수 있습니다.
+
 ## Cloudflare 배포
 
 `wrangler.jsonc`는 Workers Static Assets, 읽기 전용 API, D1 및 호출 제한을 구성합니다. GitHub 연결 없이 Wrangler로 직접 배포합니다. 다른 계정에서는 `account_id`와 D1 바인딩을 해당 계정의 값으로 바꿉니다.

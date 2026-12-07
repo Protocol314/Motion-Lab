@@ -12,14 +12,14 @@
 A library of motion code, design assets and reviewed references for people and AI tools. Explore local previews and retrieve code, colors or images with their sources and licenses.
 
 <!-- motionlab:catalog-summary:start -->
-**12,708 stored assets + 1,245 reviewed references**, across 356 registered sources.
-Counts below reflect the catalog on 2026-12-06; run `python -m motionlab stats` for the current totals.
+**12,708 stored assets + 1,376 reviewed references**, across 360 registered sources.
+Counts below reflect the catalog on 2026-12-07; run `python -m motionlab stats` for the current totals.
 
 | Collection | Entries | Contents |
 | --- | ---: | --- |
 | Motion | 4,170 | Animation, transitions, typography, loaders and interaction effects |
 | Design | 8,538 | Patterns, shapes, illustrations, color, material images and design system documents |
-| References | 1,245 | Reviewed examples, libraries, tools, case studies and learning resources |
+| References | 1,376 | Reviewed examples, libraries, tools, case studies and learning resources |
 <!-- motionlab:catalog-summary:end -->
 
 [Explore Motion Lab](https://motion-lab.jtech-co.workers.dev/) · [Browse the data repository](https://motion-lab.jtech-co.workers.dev/repository) · [GitHub source (Protocol314)](https://github.com/Protocol314/Motion-Lab)

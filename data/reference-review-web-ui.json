@@ -1,0 +1,5103 @@
+{
+  "version": 1,
+  "reviews": [
+    {
+      "id": "ref-beautiful-ui-loading-state",
+      "sourceSha256": "c78e20922d479657df66c0ddc174d422503da40e7fa2663e1d6aa8d4ea44ba7d",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "loader",
+      "effects": [
+        "pixel"
+      ],
+      "components": [
+        "grid",
+        "text"
+      ],
+      "useCases": [
+        "status"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "픽셀 격자 로더에 이동 효과와 경과 시간을 표시하고 네 가지 로딩 표현을 전환합니다.",
+        "summaryEN": "A pixel-grid loader with animated patterns, elapsed time, and four selectable styles.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#loading-state"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-thinking-state",
+      "sourceSha256": "5b05cb5719075ed1dcb030b3e58f4bb4a6db68be8b99d8db6786cdea38e6cc8c",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "status"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "작업 흐름의 단계와 검색·코딩 상태를 펼쳐 볼 수 있는 진행 표시입니다.",
+        "summaryEN": "An expandable progress indicator that presents agent steps, search, and coding activity.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#thinking-state"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-streaming-text",
+      "sourceSha256": "a7116cc707b0da6cec33d9dba103fbf908de458ec85b3fd2e6db66a22567a48a",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "답변이 순차적으로 나타나고 인라인 출처와 후속 질문을 제공합니다.",
+        "summaryEN": "An answer streams into view with inline citations and follow-up prompts.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#streaming-text"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-approval-card",
+      "sourceSha256": "65b61fca17eccdf07cb2c752aa5697c721a51cdd1cb50c3bff0d50cc8876055d",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "feedback"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "에이전트가 진행하기 전에 사용자가 선택지를 답하거나 건너뛸 수 있는 다단계 확인 카드입니다.",
+        "summaryEN": "A multi-step approval card gives the user choices before an agent proceeds.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#approval-card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-tool-chips",
+      "sourceSha256": "6941b1c982c6a257d8b9d4b63e1c2f3f051249ea155d35ff3b6b97dc4422140c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "status"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "코드 편집과 도구 호출을 짧은 칩으로 표시해 작업 내역을 한눈에 보여줍니다.",
+        "summaryEN": "Compact chips summarize tool calls and code edits in an activity history.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#tool-chips"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-task-rows",
+      "sourceSha256": "e9314db092c09f3ee40496037fc6ccfd5e46b28ceed73138c27871dec351f6f9",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "status"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "실행 중·실패·완료 상태를 행으로 보여주고 목록과 캡슐 형태를 전환할 수 있습니다.",
+        "summaryEN": "Task rows indicate running, completed, and failed states with list and capsule views.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#task-rows"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-chat-composer",
+      "sourceSha256": "b0ad4b0f2caa456d78ef19dc10ec0b218be834fae19180a3245dc0b74e927b12",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "대화 탭과 작업 단계가 포함된 답변, 작성 입력창을 한 화면에 배치한 채팅 패널입니다.",
+        "summaryEN": "A tabbed conversation panel pairs agent updates and replies with a message composer.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#chat-composer"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-prompt-bar",
+      "sourceSha256": "2d575050b9538c25c10916b5425c96dd5bc5d7d15624f216a6d5496495253458",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "출처 멘션과 슬래시 명령, 모델 선택, 음성 입력 버튼을 갖춘 프롬프트 입력창입니다.",
+        "summaryEN": "A prompt composer combines source mentions, slash commands, a model picker, and a dictation control.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#prompt-bar"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-recommendation-card",
+      "sourceSha256": "4bdb495d0a57b9c3d9747c34fa4ded618561d6902b1e186983a5892e12d9db7b",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "에이전트의 추천 내용과 확신 수준을 보여주고 대안을 확인하거나 추천을 수락할 수 있습니다.",
+        "summaryEN": "A recommendation card displays confidence and offers controls to review alternatives or accept the suggestion.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#recommendation-card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-context-cards",
+      "sourceSha256": "c119f9627166730e89bfc5495b81673f9f17583dc68e149dfa656086902f826e",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "검색된 자료 조각을 PDF나 CSV 등 원본 파일 정보와 함께 카드로 표시합니다.",
+        "summaryEN": "Cards present retrieved passages alongside their document or data file sources.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#context-cards"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-diff-table",
+      "sourceSha256": "d3467e3cb0004ba6796e5bad2efa5f705b191ee94f78b2ca92d06d9701fc2177",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "grid",
+        "text",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "표에서 에이전트가 제안한 행과 셀의 변경을 강조해 편집 전후를 비교할 수 있습니다.",
+        "summaryEN": "A tabular diff highlights proposed edits so readers can compare changes to structured data.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#diff-table"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-records-table",
+      "sourceSha256": "c1892b201e8b4cb64c487a94f93bbf1c18d0cda4573bf6369cfc5643f0e795ed",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "grid",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "태그·정렬·관계 상태와 원본 링크를 한 행에서 확인할 수 있는 레코드 표입니다.",
+        "summaryEN": "A records grid combines sortable data, tags, relationship indicators, and source links.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#records-table"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-filter-table",
+      "sourceSha256": "4a93266e201d88559ded6110fa6ee455537052f63e39a98a1bbbabb59dcceb0f",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "grid",
+        "text",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "상태 칩을 선택해 작업 목록을 해당 상태로 필터링합니다.",
+        "summaryEN": "Status chips filter a live task table by workflow state.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#filter-table"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-sidebar-nav",
+      "sourceSha256": "338ff282301a3438e6729724482f1ba4b1bfa0b0ea633a517068d213c8642f3b",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "작업 공간과 채팅 목록을 접을 수 있고 포인터를 올리면 탐색 항목의 배경이 움직입니다.",
+        "summaryEN": "A collapsible workspace sidebar shows chats and a moving hover highlight across navigation items.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#sidebar-nav"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-search",
+      "sourceSha256": "cf5735ffb770d0b1ee33dc3e19154b82c432584277a99ee69e6a4e227c2a562d",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "검색어에 따라 명령 제안을 즉시 좁히고 일치하는 결과가 없을 때 빈 상태를 안내합니다.",
+        "summaryEN": "A command search filters suggestions as the query changes and shows an empty state for no matches.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#search"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-flowchart",
+      "sourceSha256": "2307f90b704ba3e736de57299253d13c2b8a7ef9c0747c35cb85e6d681a5d7ee",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "grid",
+        "shape",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "점 격자 캔버스에 워크플로의 트리거와 조건 분기를 노드로 배치합니다.",
+        "summaryEN": "A dotted workflow canvas lays out triggers and conditional branches as nodes.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#flowchart"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-insight-cards",
+      "sourceSha256": "f4460ccb2165c710bf93f5a612fb57183f6f4da852902de815a61f0ca828fc08",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "에이전트 인사이트를 카드로 넘기며 차트의 구간과 관련 수치를 탐색할 수 있습니다.",
+        "summaryEN": "Paged insight cards pair agent observations with a chart that supports scrubbing through data.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#insight-cards"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-code-block",
+      "sourceSha256": "8dc60e7ba2effa65bd30f9a1be78b7848fd54d4eae340508bc74d3e35152ea0c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "줄 번호가 붙은 코드와 변경 차이를 전환하고 코드 복사 버튼을 제공합니다.",
+        "summaryEN": "A code panel combines line numbers, a copy control, and a separate diff view.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#code-block"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-fine-tune-card",
+      "sourceSha256": "0f2fdaf5417e4218b1f509f7472f18033354826fc20407e7b40f6c32eae665d1",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "속성 패널에서 디자인의 너비·높이·모서리 반경·불투명도를 조정하는 예제입니다.",
+        "summaryEN": "An inspector card groups width, height, corner radius, and opacity controls for design adjustments.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#fine-tune-card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-selection-actions",
+      "sourceSha256": "036385200d2702d5033e2b6af2d747b8add9352770d4f064f5ffd249ff8f938b",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "선택한 문단 근처에서 요약·말투 변경·문법 수정 같은 재작성 동작을 고릅니다.",
+        "summaryEN": "A contextual toolbar offers rewriting actions for a selected passage.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#selection-actions"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-beautiful-ui-agent-screen",
+      "sourceSha256": "34bb560e50e276b8b91c09d04a297231003144ff6309cf9c38bfc6b9a520df71",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "status"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "에이전트 작업 화면의 미리보기와 작업 중·로딩 상태를 보여주는 패널입니다.",
+        "summaryEN": "A panel previews an agent's screen and presents its working or loading state.",
+        "signals": [
+          "official-reference:https://www.beautifului.dev/#agent-screen"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/beautiful-ui.json",
+            "sha256": "90eff4b988fb1802bec675996c1083743596cc900cdf500256b76b6139a44ab2",
+            "sourceUrl": "https://www.beautifului.dev/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-origin-kit-brand-design-kit",
+      "sourceSha256": "47e26e3e940d2f0f48e5d82cc62c221bfea22361748bd0f05fdc2653e8a1d765",
+      "targetDomain": "design",
+      "resourceType": "design-system",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "color",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "출시 예정인 브랜드 디자인 키트의 공개 시연입니다. 공통 색상·타이포그래피·이미지 설정을 웹 페이지, 앱 화면과 인쇄 디자인에 적용하는 방식을 보여줍니다.",
+        "summaryEN": "A public preview of a forthcoming brand design kit. Its examples show shared colors, typography, and image settings applied across web pages, app screens, and print designs.",
+        "signals": [
+          "official-reference:https://originkit.com/"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/origin-kit.json",
+            "sha256": "0fd41afbfa097771679695e71463e88ae64808a0ae06b594f0ad5e6dccade930",
+            "sourceUrl": "https://originkit.com/"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-accordion",
+      "sourceSha256": "51fbaaae11386f9eab2c7a11eceeaa7c11debf3301ef6457172d3cfe268383b7",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "질문이나 설정을 제목별로 묶고 각 패널을 펼쳐 세부 내용을 볼 수 있는 아코디언입니다.",
+        "summaryEN": "Expandable sections organize details under individual headings.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/accordion"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-alert",
+      "sourceSha256": "c59bfbf6e2ecfa1a2bb6cf602b62e7e226a15406c07754e5119220b70b4f775b",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "본문 흐름 안에서 안내나 경고를 제목과 설명으로 강조하는 알림 상자입니다.",
+        "summaryEN": "An in-page callout gives important messages a dedicated heading and body.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/alert"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-alert-dialog",
+      "sourceSha256": "de3c5b201ff4b164fe20cdcaf35cf00216d2a4cc4943cf9a862ee3d72bd4ee4e",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "삭제처럼 확인이 필요한 동작에 취소와 진행 선택지를 제시하는 모달입니다.",
+        "summaryEN": "A modal prompt asks the user to confirm or cancel a consequential action.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/alert-dialog"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-autocomplete",
+      "sourceSha256": "ccdc119cdd926964039449b1a15e3de8d2a29a6a0ae0cfa709a63482363efbce",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입력한 문자열에 맞는 제안 목록을 보여 주며 후보를 키보드로 탐색할 수 있습니다.",
+        "summaryEN": "Typing filters a suggestion list that users can navigate from the input.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/autocomplete"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-avatar",
+      "sourceSha256": "cee40a70c50fec5101f1a568bccd75d9ae9667c17de50ee75695a293be5d15c1",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "image",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "사용자 이미지를 표시하고 이미지가 없을 때 대체 표시를 제공하는 아바타입니다.",
+        "summaryEN": "An identity marker combines a profile image with a fallback when the image is unavailable.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/avatar"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-badge",
+      "sourceSha256": "29763418cf3d5763372b6ae01fa62e2dd4925292b44884129b16f3514d551a37",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "상태나 분류를 짧은 레이블로 표시하는 배지입니다.",
+        "summaryEN": "A compact label marks a status or category within other content.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/badge"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-breadcrumb",
+      "sourceSha256": "adf1ba5fac34bf4eb1d61748e973086f9866bcd8fe8067058601e49d8aca0ecb",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "상위 경로 링크를 이어 보여 주고 현재 페이지의 위치를 알려 주는 탐색 요소입니다.",
+        "summaryEN": "A sequence of parent links gives orientation within a site hierarchy.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/breadcrumb"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-button",
+      "sourceSha256": "28d6242c7ef26864dce332d520a81a74d3a62aafaa03d457e2257e5d5ef8c413",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "텍스트나 아이콘을 담아 명령을 실행하는 기본 버튼과 그 시각 변형입니다.",
+        "summaryEN": "An action control demonstrates visual variants for text and icon buttons.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/button"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-calendar",
+      "sourceSha256": "a936696e25a1556a0ee23d1bf7a15cdc1d98e3fc8f72b26d63d3d37056a2bdaf",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "grid",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "날짜를 달력 격자에서 탐색하고 단일 날짜, 여러 날짜 또는 범위를 선택할 수 있습니다.",
+        "summaryEN": "An interactive date grid accommodates single dates, multiple selections, and ranges.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/calendar"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-card",
+      "sourceSha256": "7ec0d14a94ace47e0cb9fea8ff014af2f62f4f73ddea2c73f8f78cbe5b69450b",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "제목과 본문, 필요한 동작을 한 단위로 묶는 카드 컨테이너입니다.",
+        "summaryEN": "A bordered container groups related headings, content, and card actions.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-checkbox",
+      "sourceSha256": "ab14b49654c5a569f0cce3cb84b5d6bd9886d5fcb685249a75b75b1d98e9c363",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "사용자가 하나의 항목을 체크하거나 해제하는 폼 컨트롤입니다.",
+        "summaryEN": "A checkable mark lets users include or clear an individual option.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/checkbox"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-checkbox-group",
+      "sourceSha256": "1a0b3c3f51ebede805f71fa85535b36b94c11aae646677ac7e9d034ca48cecea",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "여러 체크박스의 선택값을 한 그룹에서 관리하는 폼 패턴입니다.",
+        "summaryEN": "A shared selection model coordinates multiple checkbox options.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/checkbox-group"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-collapsible",
+      "sourceSha256": "bfd747600a557d71301405ed3ace8dda2c74dcc3bbf5ea0aae6552dd1088427c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "하나의 트리거로 연결된 콘텐츠 영역을 열고 닫을 수 있습니다.",
+        "summaryEN": "A trigger reveals or hides its associated content region.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/collapsible"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-combobox",
+      "sourceSha256": "37bafe7955c074cd29e8defc3b9d2c15fafdab73ab351d3e5d56bfaade678b05",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입력으로 후보를 검색하고 정해진 목록의 값으로 선택하는 콤보박스입니다.",
+        "summaryEN": "A searchable input is paired with a list of values the user can select.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/combobox"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-composer",
+      "sourceSha256": "21e71792bbab47e7eb2f486f3bd88aac6f019aad0ebc067ed3c5829041b54478",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "채팅과 AI 입력에 맞춰 높이가 커지는 입력 영역과 고정 동작을 묶고, 멘션과 슬래시 명령을 선택적으로 제공합니다.",
+        "summaryEN": "A chat input grows with its content, keeps actions in place, and supports optional mention and slash-command suggestions.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/composer"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-command",
+      "sourceSha256": "d0116cc9cde1595340c5b4a03ae6aa441edc1df93f4e31793ce92aa5af5a109c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "검색 가능한 동작 목록을 모달에 열고 원하는 명령을 실행하는 커맨드 팔레트입니다.",
+        "summaryEN": "A searchable command palette lets users find an action and run it from a dialog.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/command"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-context-menu",
+      "sourceSha256": "952214f446dd41c68d6c0a30f341492f3133630fe0b55adbd9450855663e3222",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "우클릭이나 길게 누르기로 대상에 맞는 작업 메뉴를 가리킨 위치에 엽니다.",
+        "summaryEN": "A right-click or long press brings context-sensitive actions to the pointer location.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/context-menu"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-date-picker",
+      "sourceSha256": "69f70d095e312f26a7921e30932d17ee5c8c65de2c8902b71171c03ab12d9126",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "grid",
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입력 영역에 연결된 팝오버에서 달력을 열고 날짜를 고르는 패턴입니다.",
+        "summaryEN": "A popover connects a calendar to its date input for visual selection.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/date-picker"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-dialog",
+      "sourceSha256": "840d7cc9e710dbac9322d8b836d9d36415c08b905d040dae6124748350a02407",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "기존 화면 위에 콘텐츠나 작업을 열며 배경과 작업 영역을 분리하는 모달입니다.",
+        "summaryEN": "An overlay presents a focused task or message above the current page.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/dialog"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-drawer",
+      "sourceSha256": "6bffa5bd0416ffc263705a5a4b98746f72009232fc881837a9de4bd8c412fd32",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "화면 가장자리에서 들어오는 패널에 스와이프 제스처와 스냅 위치를 적용하고 패널을 중첩할 수 있습니다.",
+        "summaryEN": "An edge panel can be swiped, stopped at snap positions, or opened from another drawer.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/drawer"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-empty",
+      "sourceSha256": "82efd9ec6120268ff1830550c13c49670144cb4537b88c4679047a7a28aa08f6",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "표시할 자료가 없는 상태를 설명하고 필요한 다음 동작을 안내하는 빈 상태 컨테이너입니다.",
+        "summaryEN": "A dedicated empty-state container presents a message and a place for a follow-up action.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/empty"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-field",
+      "sourceSha256": "35e4bf18be0addce48548ab03e5d1c02d91224c366bd9e7ba15501396c805dc2",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입력 컨트롤에 레이블, 설명, 검증 오류를 연결하는 필드 조합입니다.",
+        "summaryEN": "A field composition connects a control with its label, description, and validation feedback.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/field"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-fieldset",
+      "sourceSha256": "cfcef3881286963a1148f48779a12bb50562dbec5628787f4118eaa09ab4e4f2",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "범례가 있는 네이티브 그룹으로 서로 연관된 폼 컨트롤을 설명합니다.",
+        "summaryEN": "A fieldset and its legend group related form controls semantically.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/fieldset"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-form",
+      "sourceSha256": "23bcba914c123799bc60db5df533a8bf289ae7314cd2d91b29e3e2a57457f4c0",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "관련 필드를 묶어 입력값 검증과 제출 흐름을 구성하는 폼 래퍼입니다.",
+        "summaryEN": "A form wrapper coordinates field validation and submission.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/form"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-frame",
+      "sourceSha256": "f27615d04bfcbb595d33c08846e54620c5f2874032bf048ed6844accbbdcde2c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "layer",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "외곽이 있는 프레임 안에서 관련 내용을 분리하고 묶는 레이아웃 구성입니다.",
+        "summaryEN": "A framed surface visually collects related information within a boundary.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/frame"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-group",
+      "sourceSha256": "75ff9bcd5b1124dd4b972a6a31ce97ccaa8db0ae08b6cbed96fce68f1b5abf1a",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "여러 컨트롤을 시각적으로 연결해 하나의 그룹으로 묶습니다.",
+        "summaryEN": "A visual grouping connects adjacent controls within a single cluster.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/group"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-input",
+      "sourceSha256": "f5cdde11c382f3b64871a224332642829879f370e04bd6000054594391269962",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "한 줄 입력에 기본 필드 스타일을 적용한 네이티브 입력 요소입니다.",
+        "summaryEN": "A styled native input provides the core single-line field.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/input"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-input-group",
+      "sourceSha256": "f12ea86669e8d17d3a262e3bfc001ac6ee15e2f5f32ab47f8b302df9c849c0be",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입력 필드와 보조 텍스트, 버튼 또는 기타 요소를 한 줄에 결합합니다.",
+        "summaryEN": "An input cluster combines the editable area with addons or action buttons.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/input-group"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-kbd",
+      "sourceSha256": "08065b09120b591a94382a01af2efa35751f935b165f6e9c67b34f9fddc7a4b5",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "키보드의 키와 단축키 조합을 작은 키캡 형태로 보여 줍니다.",
+        "summaryEN": "Keyboard keys and shortcuts are rendered as compact keycap labels.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/kbd"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-label",
+      "sourceSha256": "e7f0037edd891a52a835430ebc02020af9d488a03136c7d8a77807b4617230b0",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입력 컨트롤과 설명 텍스트를 의미적으로 연결하는 접근 가능한 레이블입니다.",
+        "summaryEN": "A semantic label associates descriptive text with the corresponding control.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/label"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-menu",
+      "sourceSha256": "89849bd4a49ab81ba2be21db04429642e8ebf3a97d5b25caa5958cd30a6235f7",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "트리거에서 펼쳐지는 작업 목록을 열고 키보드로 메뉴 항목을 탐색합니다.",
+        "summaryEN": "A dropdown action list supports keyboard navigation from its trigger.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/menu"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-meter",
+      "sourceSha256": "2debaa2198f782bfb0472880ef772af4288ecca39f8d3ad05d05875d8ee94441",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "정해진 범위에서 현재 수치가 위치한 정도를 그래픽으로 보여 줍니다.",
+        "summaryEN": "A meter visualizes where a measurement falls within a known range.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/meter"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-number-field",
+      "sourceSha256": "1273dffa86c410eb9fe0486435fac5238ae184fbc202b60d02646d25b8dfafbe",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "값을 직접 입력하거나 증감 버튼과 드래그 영역으로 숫자를 조절할 수 있습니다.",
+        "summaryEN": "A number field allows direct entry, step buttons, and scrubbing to change a value.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/number-field"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-otp-field",
+      "sourceSha256": "41fdce3df5809f93aba08effcbd217b33e6374b4f2f4910da2854785c7630dbf",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "일회용 인증 코드를 여러 자릿수 칸에 나누어 입력하는 필드입니다.",
+        "summaryEN": "A segmented control gathers the characters of a one-time verification code.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/otp-field"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-pagination",
+      "sourceSha256": "5163fb9b220c4d3d421d54261d39376707761bf288e6d89ec0ca15e68e814483",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "페이지 번호와 이전·다음 동작으로 여러 페이지의 결과를 탐색합니다.",
+        "summaryEN": "Page links and previous or next controls navigate a paginated result set.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/pagination"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-popover",
+      "sourceSha256": "86ccf3581ed6929bbc6abca266111740d1326f96e8d34c468621ea416e2d48b9",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "버튼을 기준으로 작은 콘텐츠 패널을 열어 문맥 정보를 제공하거나 추가 조작을 받습니다.",
+        "summaryEN": "A small panel opens near its trigger for contextual content or controls.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/popover"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-preview-card",
+      "sourceSha256": "ac0160928394287d710b0fb8a675dec57cd9167e840cc4f2aaf1840fca4ed7d4",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "링크에 포인터를 올렸을 때 관련 콘텐츠를 미리 보여 주는 팝업 카드입니다.",
+        "summaryEN": "Hovering over a link reveals a compact preview before navigation.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/preview-card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-progress",
+      "sourceSha256": "e95d82df6209a421efe6edca56c3546b250eb9db8f677a90bc5bbc4f98dd61dd",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "shape",
+        "color",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "시간이 걸리는 작업의 진행 정도를 시각적 표시와 레이블로 전달합니다.",
+        "summaryEN": "A progress indicator communicates the completion level of an ongoing task.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/progress"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-radio-group",
+      "sourceSha256": "4b1c105e348fd4d04b30ff1e691057f8e15a5874cfa24f05b33fbc4366d5cf8c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "그룹 내에서 한 번에 한 가지 옵션만 선택하도록 하는 컨트롤입니다.",
+        "summaryEN": "A set of radio options shares a single selected value.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/radio-group"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-scroll-area",
+      "sourceSha256": "98dbc9b37779767e01d3b21d01eb03548cdf53cd8fbd2fe21c27464685d70bf5",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "네이티브 스크롤 영역에 프로젝트 스타일의 스크롤바를 적용합니다.",
+        "summaryEN": "A native scrollable region adds custom scrollbar presentation.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/scroll-area"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-select",
+      "sourceSha256": "aff85e95c5236236571b0e58445a43e263936bc8dceb7063f03d70407866a767",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "펼침 목록에 있는 미리 정의된 값 중 하나를 고르는 폼 컨트롤입니다.",
+        "summaryEN": "A dropdown control lets users pick a predefined value.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/select"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-segmented-control",
+      "sourceSha256": "82adec197a0687a37a14b09a977aa185db5cdc2943680a26335a6ddbe255d1ee",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "서로 관련된 보기, 목적지, 또는 필터를 세그먼트 단위로 제시합니다.",
+        "summaryEN": "Adjacent segments present a compact set of views, destinations, or filters.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/segmented-control"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-separator",
+      "sourceSha256": "5e5d5741ed157422f0ccc38c80fa1b616b2239771161aafb459ff0ce4493d96c",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "레이아웃 속 영역을 선으로 구분하고 보조 기술에 그 구조를 전달하는 구분선입니다.",
+        "summaryEN": "A semantic divider separates regions visually and communicates structure to assistive technology.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/separator"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-sheet",
+      "sourceSha256": "c35a704c903b86b0833d59926e6de5930069f1a151ff3142a12792b2cc7608ef",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "다이얼로그 구조를 바탕으로 화면 옆에서 열리는 패널을 구성합니다.",
+        "summaryEN": "A dialog-based side panel slides into view for a focused secondary task.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/sheet"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-skeleton",
+      "sourceSha256": "a843c87383b4c7d96a83e95c6806b9f6176e9f3c43fea4857425f61c8a83b9c0",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "loader",
+      "effects": [
+        "pulse"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "콘텐츠 레이아웃을 닮은 자리 표시자가 밝기를 반복 변화시키며 로딩 상태를 보여 줍니다.",
+        "summaryEN": "Pulsing placeholder shapes preview the content layout while it loads.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/skeleton"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-slider",
+      "sourceSha256": "824cd004cc3ac73815a69ccd33abc681e888909c0f6eb63f797bb7293f917756",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "손잡이를 트랙 위에서 움직여 정해진 범위 안의 값을 고르는 컨트롤입니다.",
+        "summaryEN": "A thumb moves along a track to select a value within a range.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/slider"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-spinner",
+      "sourceSha256": "085b5d41ee54605846ea83a576254a6c270dd9a673bffea141647091a7bc954a",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "loader",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "응답을 기다리는 곳에 작게 배치할 수 있는 회전형 로딩 표시입니다.",
+        "summaryEN": "A compact spinning indicator marks a waiting state.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/spinner"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-switch",
+      "sourceSha256": "3afd652757043ccfabfb70b9d7704a34e378e5c4b244afe279d3be987baa0bed",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "설정을 켜거나 끄는 이진 상태를 전환하는 스위치입니다.",
+        "summaryEN": "A switch expresses and changes an on or off setting.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/switch"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-table",
+      "sourceSha256": "347e6149d15ae9726cff24b2f4fff9dc69948834e28cf36db0bdf241a3f3740b",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "grid",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "열과 행으로 값의 관계를 읽을 수 있는 표 레이아웃입니다.",
+        "summaryEN": "A table lays out comparable values in labeled rows and columns.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/table"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-tabs",
+      "sourceSha256": "0455d27b55d971cd1a0328cc4d77c3f17f6b753d81b5259b91bb977873b0406f",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "같은 화면에 놓인 여러 패널 사이를 탭 표시줄에서 전환합니다.",
+        "summaryEN": "A tab list selects one of several related content panels in place.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/tabs"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-textarea",
+      "sourceSha256": "f4f315b9b5a1f5ba03178bfc19ec404a6d57636d228c38d82e1c9f6532955084",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "여러 줄 텍스트를 입력받는 기본 네이티브 요소입니다.",
+        "summaryEN": "A native multiline field handles longer text entry.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/textarea"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-toast",
+      "sourceSha256": "4f8efee50e2eb7bd6b378095f106344ada1a71b41ca582722be1b37a5768158f",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "현재 작업을 가로막지 않고 화면에 잠시 나타나 피드백을 전달합니다.",
+        "summaryEN": "A temporary notification delivers feedback without interrupting the current task.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/toast"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-toggle",
+      "sourceSha256": "5c182037937bd6b88931de10c933c0a3e50cbea0f0233f85a879f55cfdaefd87",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "눌린 상태가 유지되는 버튼으로 하나의 동작을 켜거나 끕니다.",
+        "summaryEN": "A pressable button visibly retains its selected or unselected state.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/toggle"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-toggle-group",
+      "sourceSha256": "1588b0e29a0a2512426217025e079a8f5bb69da24c791bd755ed53d0f118581d",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "관련 토글 버튼의 선택 상태를 그룹 단위로 공유합니다.",
+        "summaryEN": "Related toggle buttons coordinate their selection state in one group.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/toggle-group"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-toolbar",
+      "sourceSha256": "644f7749bb37be97ad1ee2d18879991a6c836e53de4bbc3789069a4cb21c55a9",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "여러 버튼과 컨트롤을 작업 도구 모음으로 배치합니다.",
+        "summaryEN": "A toolbar keeps commands and controls together as a working set.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/toolbar"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-coss-ui-tooltip",
+      "sourceSha256": "13cac1456d9595dedb845645ab5f7ebc1e95d89b27ffdf88b97f4b8c74b23e11",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "마우스를 올리거나 키보드 포커스를 옮기면 요소에 관한 짧은 힌트를 표시합니다.",
+        "summaryEN": "A brief hint appears when the associated item is hovered or receives focus.",
+        "signals": [
+          "official-reference:https://coss.com/ui/docs/components/tooltip"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/coss-ui.json",
+            "sha256": "7388352d0beda42d7008cb620e0b6b15e7138f94f78ab29c58d27a77a753c8e9",
+            "sourceUrl": "https://coss.com/ui"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-heatmap-logo",
+      "sourceSha256": "abc816101c4c40053921788b3ba06cc83f96d51b6a57a03a2d144b558642e6c4",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "animation",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "로고 안을 따라 열과 색이 천천히 번지는 발광 효과입니다.",
+        "summaryEN": "Heat colors and highlights drift across a logo.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/heatmap-logo"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-image-ripple-effect",
+      "sourceSha256": "d432e0cdfeb9ad897614436f2f932689fbb773d38ceac55360eca2f63c3c9372",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터가 만든 파동이 WebGL 이미지 카드를 실시간으로 굴절시킵니다.",
+        "summaryEN": "Pointer motion creates displacement waves across layered images in WebGL.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/image-ripple-effect"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-liquid-glass-carousel",
+      "sourceSha256": "90685731b88e09f2520337453711288d22071e23ff08f2be6760e22f8dc3017c",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "scale"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "유리 렌즈처럼 굴절되는 이미지 캐러셀에서 항목 단위 스크롤과 선택 이미지 확대를 보여 줍니다.",
+        "summaryEN": "A looping gallery with snap points and focus enlargement, viewed through a refractive lens.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/liquid-glass-carousel"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-newsletter-bookshelf",
+      "sourceSha256": "fcc3731046bc6812a7eb6da41a1ff4f7e2b25b7620e52f43c243d5e9fd64c600",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "slide"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터와 드래그로 탐색하는 3D 뉴스레터 서가입니다.",
+        "summaryEN": "A 3D newsletter archive that uses camera motion and dragging to browse book covers.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/newsletter-bookshelf"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-dithered-logo",
+      "sourceSha256": "6b0562540d4c77c8ccd043d1dbecb83658187222b338947de657ed56f094ea65",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "wave"
+      ],
+      "components": [
+        "shape",
+        "particles"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "로고 이미지를 디더링 입자로 바꾸고 커서가 다가가면 입자를 밀어냅니다.",
+        "summaryEN": "An image-to-particle logo treatment with dithered rendering and cursor repulsion.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/dithered-logo"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-ripple-transition",
+      "sourceSha256": "862cdc13925da9fcdff0112e7121ab5a50fce0f6dc1c670cc162416a5161a9c4",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "transition",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "클릭한 지점에서 굴절 파동이 출발해 다음 이미지로 전환합니다.",
+        "summaryEN": "A WebGL scene change that propagates a refractive wave from the clicked point.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/ripple-transition"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-scroll-based-velocity",
+      "sourceSha256": "0d127a7828a738890107599da38cd444eda73e7170545bd76a11a49080e04678",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "slide",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "화면을 가로지르는 글줄의 속도가 페이지 스크롤 속도에 따라 바뀝니다.",
+        "summaryEN": "A horizontal text marquee whose speed responds to page scrolling.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/scroll-based-velocity"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-letter-cascade",
+      "sourceSha256": "d095477bab8d08b4719652131ebc32d6976556f32c2e63db6bdae114e1169a3a",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "flip",
+        "spring",
+        "blur",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "글자마다 원근과 흐림, 스프링 움직임이 있는 3D 뒤집기 효과를 적용합니다.",
+        "summaryEN": "A split-flap text change with perspective, blur, and spring motion on individual letters.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/letter-cascade"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-text-repel",
+      "sourceSha256": "4e0e8cc23a812d07507135503654f87ef1b32c52c9abfc731b4c29e0d29245b9",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "spring",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "커서가 가까워지면 글자가 밀려나고 멀어지면 제자리로 돌아옵니다.",
+        "summaryEN": "Characters move away from a nearby pointer and spring back after it passes.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/text-repel"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-text-morph",
+      "sourceSha256": "84abb59c10feca3c9c6764dae640d66e3747c8b5f4f0aaf6b9ff9035f0df66be",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "서체 스타일과 시각적 중심을 유지하면서 한 문구를 다른 문구로 변형합니다.",
+        "summaryEN": "A text morph that preserves the visual center and surrounding type styles.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/text-morph"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-flipping-word-swap",
+      "sourceSha256": "2254bec5ecc1b07df2bb8b88cb36bb287247a00c4dc7add521c14c817a7dc321",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "flip",
+        "text"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "상호작용하면 글자가 하나씩 회전하며 다음 단어로 바뀝니다.",
+        "summaryEN": "An interaction-driven word swap that turns letters over individually.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/flipping-word-swap"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-kinetic-text-reveal",
+      "sourceSha256": "dbf16a31c40a9cf94c0f90d8b11295bb2b9c74cb9b2a81566d6cadd6710e67f9",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "slide",
+        "blur",
+        "text",
+        "stagger"
+      ],
+      "components": [
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "글자·단어·줄에 시간차를 두고 방향과 흐림을 적용해 글을 드러냅니다.",
+        "summaryEN": "A directional reveal that can stagger words, characters, or lines and soften their entrance with blur.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/kinetic-text-reveal"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-cursor-driven-particle-typography",
+      "sourceSha256": "1c60cc43403aa361ce27e7af20a748ab0ef3494b2cc1a02861100c98b725d249",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "spring",
+        "text"
+      ],
+      "components": [
+        "text",
+        "particles"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "입자로 만든 글자가 커서 근처에서 흩어진 뒤 다시 글자 형태로 모입니다.",
+        "summaryEN": "Pointer proximity scatters a particle-built word, then spring motion brings its particles back.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/cursor-driven-particle-typography"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-lens-clock",
+      "sourceSha256": "c13b506bd2845879350a2896d472d05b44bb33ce15320c1335132f206eb684a0",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "blur"
+      ],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "문자판 일부를 가까이 보여 주고 가장자리를 흐리게 처리한 시계입니다. 시점은 시침을 따라갑니다.",
+        "summaryEN": "A clock widget with a moving close-up that tracks the hour hand and softens the edges of the dial.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/lens-clock"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-annotated-text",
+      "sourceSha256": "5d80d587a86a24e3c8a44d28d42afaac6f06efa0231f491d28f358b6915770eb",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [],
+      "components": [
+        "text",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "본문 일부에 손으로 그린 듯한 원, 밑줄, 괄호와 형광 표시를 덧붙입니다.",
+        "summaryEN": "Inline typography decorated with sketch-like circles, highlights, underlines, and other editorial marks.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/annotated-text"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-case-study-flip-stack",
+      "sourceSha256": "6cf38b5d7bb46849c3be57825ebf797f6e93f111dc9621cd9947b9ed0e8933a1",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "transition",
+      "effects": [
+        "flip"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "스크롤하면 사례 카드가 위로 접히며 뒤에 놓인 다음 사례가 드러납니다.",
+        "summaryEN": "An editorial case-study stack whose panels fold upward on scroll to uncover the next story.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/case-study-flip-stack"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-sticky-scroll-cards",
+      "sourceSha256": "a30de72031f7b6eec4baf66b4401c4f260563a6dedfa03961435b70069774a4b",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "scale"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "스크롤에 맞춰 이미지를 고정하고 축소해 카드가 겹쳐 쌓이는 깊이감을 만듭니다.",
+        "summaryEN": "A pinned card sequence that scales images during scrolling to create a layered composition.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/sticky-scroll-cards"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-music-player",
+      "sourceSha256": "eef25fe4aade4677023e6f46215800bd5bc3e7c4fdf78aa4bdf799d9ce1ca9ec",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "원형 레코드가 회전하고 톤암이 움직이는 오디오 재생 인터페이스입니다.",
+        "summaryEN": "An audio player styled around a rotating vinyl record and an animated tonearm.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/music-player"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-scroll-split-card",
+      "sourceSha256": "81e2f696fc82b6281a61a2e9ec3b6be5bdeab464ab325fff43ade257825bc7be",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "transition",
+      "effects": [
+        "flip"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "스크롤에 따라 한 장의 카드가 세 조각으로 나뉘어 뒤집힙니다.",
+        "summaryEN": "A scroll-driven transition that divides a card into three panels and flips them.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/scroll-split-card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-hover-transition",
+      "sourceSha256": "2cd66d1dfd56731d576186098941a7212a4592658c5a46f7d87c703f01bf44cd",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "카드마다 방향과 색을 바꿀 수 있는 여덟 가지 호버 전환입니다.",
+        "summaryEN": "Eight hover transitions with independent direction, color, and alternate content for each card.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/hover-transition"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-mac-keyboard",
+      "sourceSha256": "845b630b05a2154fde7bb4512396e3b71bfcede2d10c88fa98d758154c996038",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "Mac 키보드 배열을 재현하고 입력된 키의 누름 상태를 화면에 표시합니다.",
+        "summaryEN": "A Mac-style keyboard visualization that highlights key presses on the rendered layout.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/mac-keyboard"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-circuit-board",
+      "sourceSha256": "7b241b7d2465c32658421c4a0ce372bd8c58c27eac271f3e9637058dcc14fdd0",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "stroke",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "회로판 노드와 연결선을 움직이는 그래픽으로 보여 줍니다.",
+        "summaryEN": "An animated circuit-board diagram built around linked nodes and traces.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/circuit-board"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-flight-status-card",
+      "sourceSha256": "e5c7bbd2ef91d803c0b2ba42cea4975c22caec318f0c96d2e572fe373fbe9423",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [],
+      "components": [
+        "text",
+        "grid",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "도트 매트릭스 공항 코드와 항공편 진행률, 도착 예정 시간을 한 카드에 표시합니다.",
+        "summaryEN": "A flight information card with dot-matrix airport codes, progress, and estimated arrival.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/flight-status-card"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-magnetic-dock",
+      "sourceSha256": "3ea3441735f3926de4c034904ccb9628c156647f3f4f12f3515b04d0e79d1d5e",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "spring"
+      ],
+      "components": [
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터 근처의 항목부터 스프링 움직임으로 커지는 macOS 스타일 독입니다.",
+        "summaryEN": "A macOS-style dock that magnifies nearby items with a spring response to pointer distance.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/magnetic-dock"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-collection-surfer",
+      "sourceSha256": "4fdffdb3cf5859fdd68cfe47ac5597cd10bb120857cf2cca34e671c3c0b85bee",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "스크롤에 따라 항목이 원근감 있는 경로를 이동하는 3D 컬렉션 탐색기입니다.",
+        "summaryEN": "A scroll-controlled collection viewer that moves items along a track with perspective.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/collection-surfer"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-fisheye-infinite-grid",
+      "sourceSha256": "f584b29f89e1b17ecac466b5f8421e84f40aae7256ccb47b6cbce95a682c4c33",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "양방향으로 드래그할 수 있는 이미지 벽에 어안 왜곡과 관성 이동을 적용합니다.",
+        "summaryEN": "A draggable two-axis image wall with continuous fisheye distortion and weighted momentum.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/fisheye-infinite-grid"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-github-calendar",
+      "sourceSha256": "31c13ff8e9bd6f7d2f0c859d938bd0f1efa2c5f3217c7036083d1ddc15495332",
+      "targetDomain": "design",
+      "resourceType": "example",
+      "assetType": "pattern",
+      "effects": [],
+      "components": [
+        "grid",
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "GitHub 기여 기록을 테마와 표시 방식에 맞춰 히트맵 달력으로 나타냅니다.",
+        "summaryEN": "A configurable heatmap calendar for displaying GitHub contribution activity.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/github-calendar"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-scroll-choreography",
+      "sourceSha256": "82971de42e99b082f3df9586ac77f71515ac9af613ed9a1e6d5870045b3e440c",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "animation",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "스크롤에 맞춰 이미지가 이동하고 겹쳤다가 다시 배치되는 장면 구성입니다.",
+        "summaryEN": "A choreography example where scrolling moves images through stacked and spread compositions.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/scroll-choreography"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-scroll-tilted-grid",
+      "sourceSha256": "69f9591e115746d118fb11fc8ed4f8316614c436a0afa4269ba946c6c8fb6d15",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "animation",
+      "effects": [
+        "rotate",
+        "blur"
+      ],
+      "components": [
+        "grid",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "두 열의 이미지가 뷰포트를 지날 때 기울기와 초점이 바뀝니다.",
+        "summaryEN": "A two-column gallery that changes tilt and focus as each image crosses the viewport.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/scroll-tilted-grid"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-layered-stack",
+      "sourceSha256": "380a3715fda1724fb9ade7937514da9b3aea354765e54507df66e5648c2bd5fb",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "spring"
+      ],
+      "components": [
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터를 올리면 겹친 카드가 스프링 움직임으로 펼쳐졌다가 원래 위치로 돌아옵니다.",
+        "summaryEN": "A layered deck that springs outward on hover and closes back into its rest state.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/layered-stack"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-orbit-card-stack",
+      "sourceSha256": "3cb96af3a5b7eaf72e50d83dbeba6440163efc54d1bc53f9672a21a394193a11",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터를 올리면 카드 묶음이 부채꼴로 열리고 선택한 카드가 위로 올라옵니다.",
+        "summaryEN": "A deck that opens into a fan on hover and lifts the active card above its neighbors.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/orbit-card-stack"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-wheel-carousel",
+      "sourceSha256": "47ce0e28ec188ba15bcd402b63700f9617658d814de1cf68b919c052c6ed12bf",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "fade"
+      ],
+      "components": [
+        "text",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "드래그 관성이 있는 회전형 선택기로, 곡선 위의 제목과 선택 이미지가 함께 달라집니다.",
+        "summaryEN": "An inertial wheel selector with curved labels and a picture that crossfades as the active item changes.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/wheel-carousel"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-spiral-3d-slider",
+      "sourceSha256": "872e4e11593c7dca8dbd6eddacd5d763ce9dd3a34d4d6967c124925ed49f78f0",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "rotate"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "이미지가 3D 나선 경로를 따라 자동 이동하며 스크롤로도 위치를 바꿀 수 있습니다.",
+        "summaryEN": "An autoplaying image gallery that follows a 3D spiral and responds to scrolling.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/spiral-3d-slider"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-eye-tracking",
+      "sourceSha256": "e640454f7af7184c4e76c579c3d00d6c737dc2b732c392a5bc4aefadec394e03",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "spring",
+        "scale"
+      ],
+      "components": [
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "눈 그래픽이 포인터를 따라 움직이고 깜빡임과 동공 크기 변화를 보여 줍니다.",
+        "summaryEN": "A rendered pair of eyes tracks the pointer, with blinking and animated pupil size.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/eye-tracking"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-signature",
+      "sourceSha256": "357328aaf8b30f8d81901b0db316357b6a415fccf3fa3503a61adbd6453482a1",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "텍스트를 SVG 획으로 그려 손으로 서명을 쓰는 듯한 움직임을 만듭니다.",
+        "summaryEN": "A handwriting-style reveal that draws the SVG strokes of a signature.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/signature"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-hero-geometric",
+      "sourceSha256": "2c44ab1d6e454ca8229671d41281185386454f3b323bb56823ba3286257c07e7",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "기하학적 도형을 겹쳐 편집 디자인 분위기를 내는 WebGL 히어로 배경입니다.",
+        "summaryEN": "A WebGL hero backdrop that layers geometric forms in an editorial composition.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/hero-geometric"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-dither-prism-hero",
+      "sourceSha256": "cf25272d6dff2313427eb1b31545cc46fdab171a69c60f6bb9c8de7bfa9b7e7b",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [
+        "pixel"
+      ],
+      "components": [
+        "color",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "디더링 질감과 프리즘 굴절로 중앙에 무지갯빛이 모이는 WebGL 배경입니다.",
+        "summaryEN": "A WebGL hero treatment with dithered texture, prismatic refraction, and an iridescent center.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/dither-prism-hero"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-webgl-liquid",
+      "sourceSha256": "9449432be5760934927df37d4abd555a2527ac1a5fed5db6e522cf74996dbf46",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "액체가 흐르는 WebGL 히어로 배경에서 색상과 입자 질감, 표시 시점과 흐름을 조절합니다.",
+        "summaryEN": "A liquid WebGL backdrop with controls for palette, grain, reveal timing, and the way the field flows.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/webgl-liquid"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-spectral-ribbon",
+      "sourceSha256": "6b9fbf306daca761c9fcdabf452e5afd7fd58099adf9fcc021c757a8909cc583",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "shape"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "검은 바탕 위로 천천히 휘는 빛의 띠와 무지갯빛 테두리를 연출합니다.",
+        "summaryEN": "A slowly bending ribbon of light with a spectral fringe on a black background.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/spectral-ribbon"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-silk-aurora",
+      "sourceSha256": "96304ccd4106ea689cf2c2163e4f8d8c934b5c7a28f4a52b48e752c5b94e5a8d",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "어두운 오로라 띠에 진주빛 반사와 미세한 입자를 더하고 포인터에 따른 깊이감을 만듭니다.",
+        "summaryEN": "A WebGL aurora backdrop with dark ribbons, pearly highlights, fine grain, and pointer-responsive depth.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/silk-aurora"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-aurora-flow",
+      "sourceSha256": "857d6b448bb431f640178ac26c99a6d1446963faeb02238f21dbfcd03f1996fa",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "색이 흐르는 여러 층과 퍼지는 오로라 빛을 절차적으로 만드는 히어로 배경입니다.",
+        "summaryEN": "A procedural hero background that combines layered color flow and diffused aurora light.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/aurora-flow"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-closing-plasma",
+      "sourceSha256": "777be6c2a7df95a4ef0b3a750a7d10510693f268dd1a2a88c87209efe47a5633",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터에 따라 노이즈가 부드럽게 흐르는 푸터·행동 유도 영역용 플라스마 배경입니다.",
+        "summaryEN": "A plasma field for footer and call-to-action sections, textured with noise and responsive to pointer motion.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/closing-plasma"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-animated-gradient",
+      "sourceSha256": "69a7ffa07716a7db535fb66eaa95376531bd73de9138520ae8e77a62018db11e",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "gradient",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "색상 전이와 노이즈 질감을 조절할 수 있는 WebGL 애니메이션 그라디언트입니다.",
+        "summaryEN": "A moving WebGL gradient with configurable colors and noise texture.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/animated-gradient"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-prism-gradient",
+      "sourceSha256": "c72e5edb3f25433d3e28e3009c2ce88ab63ee44ea5b2bfbbf1e5afb2978e3848",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color",
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "테마에 맞춰 색이 바뀌고 체크무늬가 액체처럼 흐르는 프리즘 굴절 배경입니다.",
+        "summaryEN": "A theme-aware WebGL field that uses liquid checkered motion, blue refraction, and fine grain.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/prism-gradient"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-liquid-chrome",
+      "sourceSha256": "f1725d1705dee4cd31bce3b63511a3809ee3ec0f8081080c010ad7c2599bfed9",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "color"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "반사광이 있는 액체 금속 표면을 포인터 위치에 맞춰 왜곡합니다.",
+        "summaryEN": "A reflective liquid-metal shader that distorts the surface in response to cursor motion.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/liquid-chrome"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-ascii-effect",
+      "sourceSha256": "070682d9982c4c41385c17ed13e1ce232bada2069c8935db75efb9de4f8f4878",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "wave",
+        "text"
+      ],
+      "components": [
+        "text",
+        "image"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "이미지를 문자로 바꾸고 포인터 근처에 파동을 더합니다.",
+        "summaryEN": "An image-to-ASCII renderer with a moving ripple driven by the pointer.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/ascii-effect"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-image-trail",
+      "sourceSha256": "ab2db0cab8b514e3641093d020ae0d41fb24c79e9efae8dc77f17c6cff6176ac",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "fade",
+        "stagger"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터 경로에 여러 이미지가 시간차를 두고 나타났다가 서서히 사라집니다.",
+        "summaryEN": "A cursor effect that stamps images along a pointer path and fades older impressions.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/image-trail"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-infinite-image-field",
+      "sourceSha256": "c9c1ca827d628ac01b9ba4d427e5cb0e140783d80471d03694b35441a575211e",
+      "targetDomain": "mixed",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "image",
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "이미지가 여러 방향으로 계속 이어지는 화면에서 포인터 위치에 따라 시점이 이동합니다.",
+        "summaryEN": "An endlessly tiled photo field that pans across the images with pointer movement.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/infinite-image-field"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-dither-gradient",
+      "sourceSha256": "43127c893467388bb25bb1409865b7fed38f62a768ab0a5bf39eef8bcaa73409",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "gradient",
+      "effects": [
+        "pixel"
+      ],
+      "components": [
+        "color",
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "캔버스 그라디언트에 Bayer 디더링을 적용해 움직이는 도트 질감을 만듭니다.",
+        "summaryEN": "An animated canvas gradient that uses Bayer dithering to produce an ordered dot texture.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/dither-gradient"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-magnet-lines",
+      "sourceSha256": "a6dac7ea546b089035c7aecbd2779be016016eca41b26486909b6fd0cfb80bfa",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "grid",
+        "stroke"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "그리드의 선분들이 포인터 방향을 향해 회전해 자기장 같은 패턴을 만듭니다.",
+        "summaryEN": "A grid of lines that turn toward the pointer and form a magnetic-field pattern.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/magnet-lines"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-pixel-canvas",
+      "sourceSha256": "e57a603c5872df0ae5b77baee42540f5bcb4f0a9a5fe989ed23757f77cdf07f4",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "fade"
+      ],
+      "components": [
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "커서 아래에 있는 픽셀이 켜졌다가 잔상을 남기며 점차 사라집니다.",
+        "summaryEN": "A pointer-responsive pixel grid that lights nearby cells and leaves a fading trail.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/pixel-canvas"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-pixel-image-trail",
+      "sourceSha256": "3bd0b11e2c986dd4a4bdb9e4466c51d35ff5b138591cdc84f1129f91e3bfeac8",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "interaction",
+      "effects": [
+        "pixel",
+        "fade"
+      ],
+      "components": [
+        "grid",
+        "image",
+        "mask"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "포인터 경로에 잠시 나타나는 사각 픽셀을 통해 이미지 일부를 드러냅니다.",
+        "summaryEN": "An image reveal that shows square fragments along the cursor path and clears older fragments.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/pixel-image-trail"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    },
+    {
+      "id": "ref-componentry-matrix-rain",
+      "sourceSha256": "53c569087126a94bef63afbc8520e11950636bbab240d86456ed2dc463af22cb",
+      "targetDomain": "motion",
+      "resourceType": "example",
+      "assetType": "background",
+      "effects": [
+        "text",
+        "slide"
+      ],
+      "components": [
+        "text",
+        "grid"
+      ],
+      "useCases": [
+        "reference"
+      ],
+      "evidence": {
+        "basis": "reviewed-source",
+        "confidence": "high",
+        "status": "source-reviewed",
+        "summaryKO": "글자가 여러 열에서 아래로 떨어지는 디지털 레인 배경입니다. 색상과 속도를 조절할 수 있습니다.",
+        "summaryEN": "A configurable digital-rain effect with columns of falling characters.",
+        "signals": [
+          "official-reference:https://componentry.dev/docs/components/matrix-rain"
+        ],
+        "artifacts": [
+          {
+            "path": "data/upstream/web-ui-libraries/componentry.json",
+            "sha256": "b594dfff9acf03cefbb3f6218f9a4b37f2c6f06507c0e01b373c9f94d800395f",
+            "sourceUrl": "https://componentry.dev/docs"
+          }
+        ]
+      },
+      "preview": {
+        "mode": "link-only",
+        "limitations": [
+          "Open the publisher's page to view the original design or demonstration."
+        ]
+      }
+    }
+  ]
+}

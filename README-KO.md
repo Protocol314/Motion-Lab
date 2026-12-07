@@ -12,14 +12,14 @@
 사람과 AI 도구가 함께 활용하는 모션 코드, 디자인 에셋, 검토 레퍼런스 라이브러리입니다. 로컬 미리보기를 탐색하고 출처와 라이선스가 포함된 코드, 색상, 이미지를 가져올 수 있습니다.
 
 <!-- motionlab:catalog-summary:start -->
-**저장 에셋 12,708개 + 검토 레퍼런스 1,245개**, 등록된 출처 356개.
-아래 수량은 2026-12-06 카탈로그 기준입니다. 현재 수량은 `python -m motionlab stats`로 확인하세요.
+**저장 에셋 12,708개 + 검토 레퍼런스 1,376개**, 등록된 출처 360개.
+아래 수량은 2026-12-07 카탈로그 기준입니다. 현재 수량은 `python -m motionlab stats`로 확인하세요.
 
 | 자료 모음 | 수량 | 내용 |
 | --- | ---: | --- |
 | 모션 | 4,170 | 애니메이션, 전환, 타이포그래피, 로더, 인터랙션 효과 |
 | 디자인 | 8,538 | 패턴, 형상, 일러스트, 색상, 소재 이미지, 디자인 시스템 문서 |
-| 레퍼런스 | 1,245 | 검토한 예제, 라이브러리, 도구, 사례 연구, 학습 자료 |
+| 레퍼런스 | 1,376 | 검토한 예제, 라이브러리, 도구, 사례 연구, 학습 자료 |
 <!-- motionlab:catalog-summary:end -->
 
 [Motion Lab 열기](https://motion-lab.jtech-co.workers.dev/) · [데이터 저장소 탐색](https://motion-lab.jtech-co.workers.dev/repository) · [GitHub 소스 (Protocol314)](https://github.com/Protocol314/Motion-Lab)
