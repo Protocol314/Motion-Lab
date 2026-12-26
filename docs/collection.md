@@ -80,6 +80,23 @@ Whitespace는 개별 실험을 단위로 분류합니다. MIT가 확인된 Jungl
 
 새 이미지 비교는 `scripts/duplicate_audit_incremental_images.py --candidates 후보.json --baseline-features 이전-특징.json.gz --output 결과.json`으로 수행합니다. 각 후보는 `record`와 작업 파일의 `workImagePath`를 제공하며 SHA256이 일치해야 합니다. 기존 파일 해시를 전부 검증한 뒤 새 자료와 기존 자료, 새 자료끼리만 비교합니다. D4 방향·반사 및 위치 구조 검사는 후보 선별용이며, 색상·풍화만 다른 재질은 원본을 보존한 하나의 변형 묶음으로 검토합니다. 이 이미지 분석에만 NumPy와 Pillow가 필요합니다. 일반 빌드·CLI·MCP에는 추가 패키지가 필요 없습니다.
 
+### 2026-12-07 기존 출처 점검
+
+[갱신 보고서](../data/source-refresh-report-20261207.json)와 [점검 전 출처 목록](../data/upstream/refresh-20261207/coverage.json)은 대표 항목과 보존 변형을 포함합니다. [GitHub 비교](../data/upstream/refresh-20261207/github.json)는 한국 시간 12월 7일까지의 기본 브랜치 변경을, [웹 점검](../data/upstream/refresh-20261207/web.json)은 공식 목록과 개별 자료의 확인 범위를 기록합니다. [기존 링크 대조](../data/upstream/refresh-20261207/registered-links.json)는 고정 커밋의 트리에서 실제 파일 경로를 대조한 결과와 일부 개별 페이지 응답을 담습니다. 수집이 제한된 출처, 게시일 미상 자료와 확인이 필요한 변형은 새 게시물로 단정하지 않습니다.
+
+이번 수록분에는 11월 점검 때 보류했던 전환 셰이더와 기존 예제집의 미수록 자료도 포함됩니다. [수록 기준과 제외 내역](../data/upstream/refresh-20261207/collection-decisions.json)에 비교 기준을 기록했습니다. 기존 자료의 고정 버전과 고지는 보존합니다. Animation Handbook은 각 예제의 인라인 스크립트를, GL Transitions는 전환 함수와 원본 주석을 담습니다. 미리보기는 원본 실행 없이 작동 원리를 설명하는 개념도입니다. 별도 사용 조건이 있는 라이브러리와 공개 갤러리는 자체 분류 및 소개와 개별 링크만 제공합니다.
+
+같은 갤러리의 개별 문서는 프로젝트 단위로 집계합니다. 이번 정규화로 점검 전의 출처 키 360개가 265개 프로젝트로 묶였습니다. 개별 주소와 원래 식별자는 유지합니다. [파일 변경 대조표](../data/upstream/refresh-20261207/path-changes.json)에서 이전 수록 경로 중 수정된 226개와 사라진 1개, 신규 파일과 새 항목의 대응 관계를 확인할 수 있습니다. 파일 변경만으로 이미 수록한 구간이나 그래픽이 바뀌었다고 판단하지 않습니다.
+
+다음 명령은 보존한 근거로 입력을 재생성하거나 대조합니다. 이후 일반 빌드와 카탈로그 검증을 실행합니다.
+
+```sh
+python -B -X utf8 scripts/import_discovery.py --collection refresh-december
+python -B -X utf8 scripts/import_refresh_references.py --collection refresh-20261207 --check
+python -B -X utf8 scripts/import_dec_motion_refs.py --check
+python -B -X utf8 scripts/import_dec_web_refs.py --check
+```
+
 ## 저장 공간과 수집 캐시
 
 채택한 원본, 전체 고지, 현재 입력이 참조하는 증빙은 `data/upstream/`에 보존합니다. 사이트에서 사용하는 JPEG는 `dist/assets/materials/`를 기준으로 삼으며 같은 미리보기를 upstream에 다시 복사하지 않습니다. 원본과 배포 JPEG가 같아 보여도 원본 영수증이 가리키는 파일을 삭제하거나 재인코딩하지 않습니다.

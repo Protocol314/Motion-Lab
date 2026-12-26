@@ -32,6 +32,7 @@ from motionlab.reference_review import (REVIEW_INPUTS, REMOVAL_INPUT, apply_refe
 BASE_INPUTS = ("imported-items.json", "research-sources.json", "discovery-reference-items.json", "source-refresh-reference-items.json", "polyfork-reference-items.json", "whitespace-reference-items.json", "getdesign-reference-items.json",
                "takayu-reference-items.json", "design-diversity-reference-items.json", "refresh-20261130-reference-items.json",
                "3dtextures-followup-20261130-reference-items.json", "obsidianui-reference-items.json", "web-ui-reference-items.json",
+               "dec-motion-reference-items.json", "dec-web-reference-items.json", "refresh-20261207-reference-items.json",
                "manual-items.json", "glsl-items.json", "jtech-items.json", "expanded-assets.json")
 WAVE_INPUTS = ("css-wave-items.json", "vector-wave-items.json", "color-wave-items.json",
                "phase2-motion-items.json", "phase2-design-items.json", "phase2-material-items.json",
@@ -43,11 +44,12 @@ WAVE_INPUTS = ("css-wave-items.json", "vector-wave-items.json", "color-wave-item
                "expansion12-promptfilm-items.json", "expansion12-discovery-items.json",
                "expansion12-lucian-items.json", "expansion12-lucian-update-items.json",
                "expansion12-lucian-icons-items.json", "whitespace-source-items.json", "expansion12-source-refresh-items.json",
-               "refresh-november-items.json", "ztd-charts-items.json", "getdesign-items.json")
+               "refresh-november-items.json", "ztd-charts-items.json", "getdesign-items.json",
+               "expansion12-refresh-december-items.json")
 REVIEWED_SOURCE_INPUTS = frozenset(("expansion12-discovery-items.json", "expansion12-lucian-items.json",
                                   "expansion12-lucian-update-items.json", "expansion12-lucian-icons-items.json",
                                   "whitespace-source-items.json", "expansion12-source-refresh-items.json", "refresh-november-items.json",
-                                  "ztd-charts-items.json", "getdesign-items.json"))
+                                  "ztd-charts-items.json", "getdesign-items.json", "expansion12-refresh-december-items.json"))
 
 
 MAX_INPUT_JSON_BYTES = 100 * 1024 * 1024
@@ -192,6 +194,12 @@ def project_url(value):
         return "https://www.beautifului.dev/"
     if parts.hostname == "coss.com" and segments[:1] == ["ui"]:
         return "https://coss.com/ui"
+    if parts.hostname in {"reactbits.dev", "magicui.design", "ui.aceternity.com",
+                          "tricklekit.dev", "experiments.thisiswhitespace.com", "polyfork.dev", "threejs.org"}:
+        return "https://" + parts.hostname + "/"
+    if (parts.hostname, *segments[:1]) in {("motion.dev", "examples"), ("aicanvas.me", "components"),
+                                          ("tympanus.net", "codrops")}:
+        return f"https://{parts.hostname}/{segments[0]}"
     if parts.hostname in {"ambientcg.com", "polyhaven.com", "3dtextures.me", "kenney.nl", "getdesign.md",
                           "design-diversity.vercel.app", "originkit.com", "componentry.dev"}:
         return "https://" + parts.hostname

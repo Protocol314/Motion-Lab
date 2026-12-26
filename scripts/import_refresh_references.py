@@ -1,4 +1,4 @@
-"""Regenerate the public link references from the November 30 source reviews."""
+"""Regenerate public link references from dated source reviews."""
 
 import argparse
 from datetime import date
@@ -16,11 +16,11 @@ from scripts.build import canonical_url, validate_item  # noqa: E402
 from scripts.import_getdesign import json_text, read_regular  # noqa: E402
 from scripts.readme_assets import write_text  # noqa: E402
 
-REVIEWED_AT = "2026-11-30"
 DEFAULT_COLLECTION = "refresh-20261130"
 COLLECTIONS = {
-    DEFAULT_COLLECTION: ("source-refresh-20261130", "2026-11-03"),
-    "3dtextures-followup-20261130": ("3dtextures-followup-20261130", "2026-10-21"),
+    DEFAULT_COLLECTION: ("source-refresh-20261130", "2026-11-03", "2026-11-30"),
+    "3dtextures-followup-20261130": ("3dtextures-followup-20261130", "2026-10-21", "2026-11-30"),
+    "refresh-20261207": ("refresh-20261207", "2026-11-30", "2026-12-07"),
 }
 MAX_BYTES = 2 * 1024 * 1024
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
@@ -38,7 +38,7 @@ def public_https(value):
 
 
 def make_record(row, digest, collection=DEFAULT_COLLECTION):
-    upstream, publication_floor = COLLECTIONS[collection]
+    upstream, publication_floor, reviewed_at = COLLECTIONS[collection]
     if not isinstance(row, dict) or not REQUIRED <= set(row) <= REQUIRED | {"publishedAt", "licenseUrl"}:
         raise ValueError("Invalid source review entry fields")
     slug = text_value(row["id"], "reference slug", 120, allow_empty=False)
@@ -46,7 +46,7 @@ def make_record(row, digest, collection=DEFAULT_COLLECTION):
         raise ValueError(f"Invalid refresh reference slug: {slug}")
     published = row.get("publishedAt")
     if published is not None and (date.fromisoformat(published).isoformat() != published
-                                  or not publication_floor < published <= REVIEWED_AT):
+                                  or not publication_floor < published <= reviewed_at):
         raise ValueError(f"Reference date falls outside the review window: {slug}")
     links = row["evidenceUrls"]
     if not isinstance(links, list) or not 1 <= len(links) <= 4:
@@ -66,7 +66,7 @@ def make_record(row, digest, collection=DEFAULT_COLLECTION):
         "sourceUrl": public_https(row["sourceUrl"]),
         "sourceName": text_value(row["sourceName"], "publisher name", 150, allow_empty=False),
         "license": "reference-only", "licenseText": NOTICE,
-        "verifiedAt": REVIEWED_AT, "verification": "official-source-refresh-reviewed",
+        "verifiedAt": reviewed_at, "verification": "official-source-refresh-reviewed",
         "kind": "reference", "preview": {"type": "reference", "variant": "link-only"},
         "code": None, "colors": [], "language": "link", "access": "public",
     }
@@ -90,13 +90,13 @@ def make_record(row, digest, collection=DEFAULT_COLLECTION):
 
 
 def build_references(root, *, check=False, collection=DEFAULT_COLLECTION):
-    upstream, publication_floor = COLLECTIONS[collection]
+    upstream, publication_floor, reviewed_at = COLLECTIONS[collection]
     manifest_path = root / "data/upstream" / upstream / "reference-manifest.json"
     body = read_regular(manifest_path, root, limit=MAX_BYTES)
     digest = sha256(body).hexdigest()
     manifest = json.loads(body)
     entries = manifest["entries"]
-    if (manifest["version"] != 1 or manifest["reviewedAt"] != REVIEWED_AT
+    if (manifest["version"] != 1 or manifest["reviewedAt"] != reviewed_at
             or manifest.get("publicationAfter", manifest.get("previousCompleteReview")) != publication_floor
             or not isinstance(entries, list) or not 1 <= len(entries) <= 500):
         raise ValueError("Unexpected source review manifest")

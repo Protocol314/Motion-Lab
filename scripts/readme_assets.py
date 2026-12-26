@@ -86,7 +86,7 @@ def render_summary(stats, lang):
     counts = composition(stats)
     if lang == "ko":
         lines = [
-            f"**저장 에셋 {stats['storedAssets']:,}개 + 검토 레퍼런스 {counts['references']:,}개**, 등록된 출처 {stats['sources']:,}개.",
+            f"**총 {stats['total']:,}건** · 저장 에셋 {stats['storedAssets']:,}개 + 검토 레퍼런스 {counts['references']:,}개 · 등록 출처 {stats['sources']:,}개",
             f"아래 수량은 {stats['updatedAt']} 카탈로그 기준입니다. 현재 수량은 `python -m motionlab stats`로 확인하세요.",
             "", "| 자료 모음 | 수량 | 내용 |", "| --- | ---: | --- |",
             f"| 모션 | {counts['motion']:,} | 애니메이션, 전환, 타이포그래피, 로더, 인터랙션 효과 |",
@@ -95,8 +95,8 @@ def render_summary(stats, lang):
         ]
     else:
         lines = [
-            f"**{stats['storedAssets']:,} stored assets + {counts['references']:,} reviewed references**, across {stats['sources']:,} registered sources.",
-            f"Counts below reflect the catalog on {stats['updatedAt']}; run `python -m motionlab stats` for the current totals.",
+            f"**{stats['total']:,} entries** · {stats['storedAssets']:,} stored assets + {counts['references']:,} reviewed references · {stats['sources']:,} registered sources",
+            f"Counts reflect the catalog on {stats['updatedAt']}. Run `python -m motionlab stats` for the current totals.",
             "", "| Collection | Entries | Contents |", "| --- | ---: | --- |",
             f"| Motion | {counts['motion']:,} | Animation, transitions, typography, loaders and interaction effects |",
             f"| Design | {counts['design']:,} | Patterns, shapes, illustrations, color, material images and design system documents |",

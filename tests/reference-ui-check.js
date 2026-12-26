@@ -320,8 +320,19 @@ async function checkDesignDocuments(){
   const browse=JSON.parse(fs.readFileSync(path.join(dist,'catalog-browse.json'),'utf8'));
   const docs=browse.items.filter(item=>item.id.startsWith('getdesign-')&&item.language==='markdown');
   const byId=new Map(docs.map(item=>[item.id,item]));
-  assert.equal(byId.size,snapshot.documents.length);
-  const sourceRoot=snapshot.repository+'/blob/'+snapshot.revision+'/';
+  const refresh=JSON.parse(fs.readFileSync(path.join(upstream,'../expansion12-refresh-december/accepted-manifest.json'),'utf8'));
+  const audit=JSON.parse(fs.readFileSync(path.join(upstream,'../refresh-20261207/github.json'),'utf8'));
+  const revision=audit.sources.find(row=>row.url===snapshot.repository.toLowerCase()).currentHead;
+  const documents=snapshot.documents.map(doc=>({...doc,revision:snapshot.revision}));
+  for(const {record} of refresh){
+    if(record?.language!=='markdown')continue;
+    const {path:original,sha256}=record.collectionEvidence.original;
+    const slug=original.split('/').at(-2);
+    assert.equal(original,'data/upstream/expansion12-getdesign/design-md/'+slug+'/DESIGN.md');
+    documents.push({slug,sha256,revision});
+  }
+  assert.equal(new Set(documents.map(doc=>doc.slug)).size,documents.length);
+  assert.equal(byId.size,documents.length);
   const panel=document.getElementById('detail-content');
   const rendererCalls=previews.length;
 
@@ -334,11 +345,13 @@ async function checkDesignDocuments(){
   Object.assign(api.state,{items:browse.items,data:browse,view:'design',detail:null});
   api.ensureIndex();
   const card=document.createElement('button');
-  for(const {slug} of snapshot.documents){
+  for(const {slug,revision,sha256} of documents){
+    const sourceRoot=snapshot.repository+'/blob/'+revision+'/';
     assert.match(slug,/^[a-z0-9][a-z0-9.-]*$/);
     const item=byId.get('getdesign-'+slug.replaceAll('.','-')+'-design-md');
     assert.ok(item&&item.detailShard,slug);
     const expected=fs.readFileSync(path.join(upstream,'design-md',slug,'DESIGN.md'),'utf8');
+    assert.equal(createHash('sha256').update(expected).digest('hex'),sha256,slug);
     card.dataset.itemId=item.id;
     api.state.lang='ko';
     await api.openDetail(item,card);

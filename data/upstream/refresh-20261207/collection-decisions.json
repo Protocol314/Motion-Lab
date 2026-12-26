@@ -1,0 +1,1890 @@
+{
+  "reviewedAt": "2026-12-07",
+  "baseline": "d99f593d7e093a48761b0ff2443284c7ab37a8b4",
+  "decisions": [
+    "GL Transitions compared against the last imported November 3 tree. Only previously absent MIT shader paths with an explicit from/to transition are included. Existing paths retain their pins.",
+    "Animation Handbook uses one inline demo per example directory. Existing IDs are retained even when gallery wrappers change.",
+    "SDS X handlers are grouped by effect family and share one original file. No runtime libraries are bundled.",
+    "Lucide and Tabler use selected new 24-unit outline geometries. Status badges, rotations, alternate fills and possible renames do not establish a distinct silhouette.",
+    "VoltAgent adds only new complete documents. All previous 84 documents and the MIT license were unchanged in the repository snapshot. No website-only assets are redistributed.",
+    "Scientific Colour Maps retains all original sample positions in an 8-bit SVG gradient. Shader Effects sources are displayed as text."
+  ],
+  "archives": [
+    {
+      "project": "https://github.com/salkomdesignstudio/sds-motion-forge",
+      "revision": "cc469a495b40e5104a07586780272f4b39ee4f21",
+      "sha256": "941de78bb6874962183598cab6e918d1622d549b0b12023c5b9d351eb0acfd6f"
+    },
+    {
+      "project": "https://github.com/gl-transitions/gl-transitions",
+      "revision": "5029bd7a9a4e4172697a9388e4febc54c71e76cf",
+      "sha256": "a1bbac6c3c60fcb1857c93258cd2890a24b76d2138370299da100f154e4ae271"
+    },
+    {
+      "project": "https://github.com/callumrollo/cmcrameri",
+      "revision": "5e4853d6ea536810965d900d512598aa4c706307",
+      "sha256": "1ff2a13550ba93d584bb74042705153c66213256fc4002ab2bc7fe0efc099ea4"
+    },
+    {
+      "project": "https://github.com/lucide-icons/lucide",
+      "revision": "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a",
+      "sha256": "dc64b6a0a4a74729b69989bb098e539f0dbfd02976efdd49db57f3079c338bc2"
+    },
+    {
+      "project": "https://github.com/tabler/tabler-icons",
+      "revision": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
+      "sha256": "55519651175af5911a7b646e9c6308b21cdeb88351120c354d85c00a457635a2"
+    },
+    {
+      "project": "https://github.com/matinmonshizadeh/animation-handbook",
+      "revision": "02ef1f4dd387203d696a925f856fc8217309f8fa",
+      "sha256": "7c4e293497460d82ed4ac632ff0ba1fdcc9edd64b172fa66b053c233920498fd"
+    },
+    {
+      "project": "https://github.com/shader-effects-inc/shaders",
+      "revision": "2ec1d92664475defd215d264ad9a2b66e91e0853",
+      "sha256": "d35d4230d438f8194255f2f728a0dbca0f630bbc71f55a77f957dea72394d051"
+    },
+    {
+      "project": "https://github.com/voltagent/awesome-design-md",
+      "revision": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+      "sha256": "78697b5b8577695ea49e1e9244eddd25a5b9f37edc0f7631845369f4c2308807"
+    }
+  ],
+  "skipped": [
+    [
+      "transitions/BoxClose.glsl",
+      "existing or renamed transition family"
+    ],
+    [
+      "icons/app-window-mac-minus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/app-window-mac-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/app-window-mac-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/app-window-minus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/app-window-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/app-window-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-from-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-from-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-from-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-from-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-to-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-to-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-to-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/arrows-to-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/badge-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/battery-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/book-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/bot-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/bot-minus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/bot-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/bot-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/box-dashed.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/bug-stop.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/bug-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/camcorder-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-from-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-from-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-from-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-from-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-to-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-to-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-to-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/carets-to-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-down-up-offset.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-from-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-from-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-from-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-from-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-right-left-offset.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-to-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-to-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-to-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/chevrons-to-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-arrow-down-left-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-arrow-down-right-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-arrow-up-left-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-arrow-up-right-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-fading-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-list.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/circle-person-arms-spread.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/clock-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/cloud-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/columns-2-plus-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/columns-2-plus-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/exclamation-mark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/file-text-sparkles.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/folder-plus-corner.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/grid-3x3-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/grid-lines-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/grid-lines-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/house-arrow-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/house-arrow-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/house-plus-center.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/image-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/image-sparkles.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/layout-grid-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/link-broken.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/link-horizontal-broken.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/link-horizontal-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/link-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/link-interlocked.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/link-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/list-x-corner.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/mail-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/mail-send.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/message-circle-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/message-square-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/navigation-vertical-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/navigation-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/octagon-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/package-arrow-bend-up-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/package-pen.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/package-question-mark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person-arms-spread.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person-cycling.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person-ellipse.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person-walking-stick.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person-wheelchair-mobility.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person-wheelchair.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/person.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/plane-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/question-mark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/rectangle-horizontal-play.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/rectangle-horizontal-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/rectangle-vertical-arrow-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/route-arrow-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/rows-2-plus-bottom.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/rows-2-plus-top.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/search-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/search-sparkles.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/shield-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-down-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-down-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-down-left-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-down-left-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-down-right-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-down-right-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-left-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-left-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-up-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-up-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-up-left-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-up-left-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-up-right-enter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-arrow-up-right-exit.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-axis-dashed-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-axis-dashed-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-axis-horizontal.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-axis-vertical.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-dashed-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-list.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-plus-corner.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-bottom-center.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-bottom-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-bottom-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-middle-center.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-middle-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-middle-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-top-center.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-top-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/square-text-align-top-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stairs-arrow-down-left.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stairs-arrow-up-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stroke-line-cap-butt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stroke-line-cap-round.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stroke-line-cap-square.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stroke-line-join-bevel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stroke-line-join-miter.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/stroke-line-join-round.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/train-high-speed.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/triangle-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/user-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/user-round-clock.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/user-round-exclamation-point.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/adjustments-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/adjustments-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/align-left-justified.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/align-right-justified.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/arrow-move-down-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/arrow-move-left-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/arrow-move-right-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/arrow-move-up-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/basket-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/basket-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/basket-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bed-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bell-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bell-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bell-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bike-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-heart.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bookmark-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/briefcase-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-heart.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-hospital-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-store-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/building-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/bus-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/calendar-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/calendar-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/calendar-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/camera-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/camera-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/car-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-banknote-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cash-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/clock-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/clock-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/clock-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cloud-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cloud-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/cloud-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/coffee-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/database-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-desktop-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-desktop-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-desktop-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-imac-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-imac-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-imac-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-ipad-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-ipad-horizontal-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-ipad-horizontal-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-ipad-horizontal-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-ipad-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-ipad-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-mobile-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-mobile-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-mobile-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-tablet-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-tablet-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-tablet-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-watch-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-watch-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/device-watch-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/devices-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/devices-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/devices-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/droplet-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/droplet-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/droplet-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/eye-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/eye-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-heart.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-minus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/file-text-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/filter-2-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/filter-2-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/filter-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/filter-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/flag-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/flag-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/folder-arrow-right.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/folder-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/folder-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/folder-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/gas-station-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/heart-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/heart-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/home-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/home-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/home-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-heart.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/link-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/location-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/location-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/location-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/lock-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/lock-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/lock-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/mail-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/mail-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/map-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/map-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/map-pin-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/map-pin-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/map-pin-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/map-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-2-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-2-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-2-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-circle-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-circle-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-circle-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/message-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/music-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/music-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/music-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/navigation-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/navigation-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/navigation-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/package-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/parking-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/pencil-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/pencil-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/pencil-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/phone-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/photo-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/photo-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/plane-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/pointer-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/pointer-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/pointer-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/school-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/settings-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/settings-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shield-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shield-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shield-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-bag-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-cart-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-cart-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/shopping-cart-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/sitemap-minus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/sitemap-plus.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/sort-ascending-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/sort-descending-off.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/table-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-heart.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tag-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tent-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/text-width.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/tools-kitchen-2-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/truck-delivery-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/user-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/user-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-bolt.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-cancel.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-check.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-code.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-cog.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-dollar.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-down.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-exclamation.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-heart.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-pause.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-pin.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-question.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-search.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-share.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-star.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-up.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/users-x.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/world-flame.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/world-key.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ],
+    [
+      "icons/outline/world-spark.svg",
+      "not selected: status, orientation, badge, rename or insufficiently distinct silhouette"
+    ]
+  ],
+  "totals": {
+    "GL Transitions": 323,
+    "Animation Handbook": 167,
+    "getdesign.md / VoltAgent": 50,
+    "Scientific Colour Maps": 3,
+    "Shaders / Shader Effects Inc.": 16,
+    "Lucide": 57,
+    "Tabler Icons": 13,
+    "SDS Motion Forge": 4
+  }
+}

@@ -1,0 +1,3119 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-07",
+  "publicationAfter": "2026-11-30",
+  "baselineCatalogSha256": "7fe51bc5e5cfa90fc3e896aa3259767d7f5b75623362320e4ee7d72759970ca3",
+  "admission": "Backfill from the reviewed GitHub trees. Entries without publishedAt are previously omitted examples and are not counted as newly published this week. Links and original bilingual summaries only. No remote assets or code are embedded.",
+  "scope": [
+    "Motion FX Lab published films, with alternate crops, copy swaps, the compilation and studies already covered by the same effect excluded.",
+    "Framefields visual examples, one per project. Excludes the audio-only demo and examples already in the catalogue.",
+    "ZTD standalone chart implementations without an existing item. Helper modules and alternate screenshots are excluded.",
+    "GLSL Daily Practice selected named studies with individual source headers. One entry per subject, excluding previously retained studies and earlier variants.",
+    "HyperFrames selected visual examples, blocks and components. Excludes the existing retained blocks and component, repetitive preset series, families of rendering variants and external shader ports."
+  ],
+  "entries": [
+    {
+      "id": "framefields-capabilities-reel",
+      "title": "Framefields · Capabilities Reel",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/29_capabilities_reel/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/29_capabilities_reel/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "벡터 아이콘과 움직이는 이모지를 짧은 챕터에 배치해 전환 방식에 따른 리듬 차이를 보여줍니다.",
+      "summaryEN": "Short chapters pair animated icons and emoji with varied cuts to demonstrate pacing in a showreel.",
+      "tags": [
+        "Lottie",
+        "showreel",
+        "sequencing"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "image",
+        "shape"
+      ]
+    },
+    {
+      "id": "framefields-data-story",
+      "title": "Framefields · Data Story",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/23_data_story/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/23_data_story/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "막대와 원형 차트가 시점에 따라 재배열되고 이동하는 구간 안에서 수치가 계속 갱신됩니다.",
+      "summaryEN": "Bars and rings redistribute as time advances and a sliding chart window keeps the latest data in view.",
+      "tags": [
+        "data story",
+        "animated charts",
+        "counter"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "grid",
+        "shape",
+        "text"
+      ]
+    },
+    {
+      "id": "framefields-framefields-film",
+      "title": "Framefields · Framefields Film",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/19_framefields_film/src/film.ts",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/19_framefields_film/src/film.ts",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "색보정과 코드, 트래킹을 보여주는 장면을 겹쳐 30초짜리 소개 영상의 전환을 구성합니다.",
+      "summaryEN": "Overlapping cuts join grading, code and tracking demonstrations in a thirty-second introduction.",
+      "tags": [
+        "editing",
+        "showreel",
+        "compositing"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "image",
+        "layer"
+      ]
+    },
+    {
+      "id": "framefields-framefields-launch",
+      "title": "Framefields · Framefields Launch",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/22_framefields_launch/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/22_framefields_launch/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "빠른 발화에 단어별 등장 프레임을 맞추고 박자에 따라 화면의 구획을 전환합니다.",
+      "summaryEN": "Kinetic words arrive on their spoken frames while a beat grid sets the pace for chapter changes.",
+      "tags": [
+        "word timing",
+        "kinetic type",
+        "launch film"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "stagger"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ]
+    },
+    {
+      "id": "framefields-full-circle",
+      "title": "Framefields · Full Circle",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/21_full_circle/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/21_full_circle/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "일식과 눈동자, 창문 등 여덟 장면의 원형 물체를 같은 위치에 맞춰 시선을 이어갑니다.",
+      "summaryEN": "A shared circular landmark guides the eye through eight match cuts, from an eclipse to a moon.",
+      "tags": [
+        "match cut",
+        "continuity",
+        "circle"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "mask"
+      ],
+      "components": [
+        "shape",
+        "image"
+      ]
+    },
+    {
+      "id": "framefields-mac-keyboard-from-3d-primitives",
+      "title": "Framefields · Mac Keyboard",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/26_mac_keyboard_from_3d_primitives/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/26_mac_keyboard_from_3d_primitives/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "중앙에서 양쪽으로 키캡이 떨어져 자리 잡고 타건에 맞춰 켜진 조명이 물결처럼 번집니다.",
+      "summaryEN": "Keycaps settle from the middle outward before individual backlights give way to a travelling colour wave.",
+      "tags": [
+        "keyboard",
+        "product animation",
+        "3D"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "stagger",
+        "wave"
+      ],
+      "components": [
+        "shape",
+        "color",
+        "grid"
+      ]
+    },
+    {
+      "id": "framefields-news-explainer",
+      "title": "Framefields · News Explainer",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/33_news_explainer/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/33_news_explainer/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "종이 콜라주 위의 지도와 도표에 손으로 표시를 더하며 사건의 순서를 설명합니다.",
+      "summaryEN": "Paper layers, hand-drawn annotations and maps make the chronology of a report easy to follow.",
+      "tags": [
+        "paper collage",
+        "explanatory graphics",
+        "map"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "layer",
+        "stroke",
+        "text"
+      ]
+    },
+    {
+      "id": "framefields-physics-dancer",
+      "title": "Framefields · Physics Dancer",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/28_physics_dancer/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/28_physics_dancer/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "무용수의 팔과 머리에 글자 카드가 부딪혀 튀고 옷자락을 따라 불씨가 갈라집니다.",
+      "summaryEN": "Glass word cards rebound from a moving figure while sparks flow around the edge of a dress.",
+      "tags": [
+        "collision",
+        "dance",
+        "physics"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "particles",
+        "text",
+        "layer"
+      ]
+    },
+    {
+      "id": "framefields-product-demo",
+      "title": "Framefields · Product Demo",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/30_product_demo/src/film.ts",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/30_product_demo/src/film.ts",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "포인터가 배포 화면을 이동하면 카메라가 클릭을 따라가고 새 행과 알림이 차례로 나타납니다.",
+      "summaryEN": "A camera follows the pointer through a deployment dashboard as clicks trigger row updates and a confirmation.",
+      "tags": [
+        "pointer",
+        "dashboard",
+        "focus zoom"
+      ],
+      "targetDomain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "stagger"
+      ],
+      "components": [
+        "layer",
+        "text"
+      ]
+    },
+    {
+      "id": "framefields-relay",
+      "title": "Framefields · Relay",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/32_relay/src/film.ts",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/32_relay/src/film.ts",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "받은 메시지를 담당자와 기한이 있는 작업으로 바꾸고 입력 창을 보드의 카드로 축소합니다.",
+      "summaryEN": "A request becomes an assigned task as its scheduling dialog shrinks into a card on the project board.",
+      "tags": [
+        "workflow",
+        "task board",
+        "modal"
+      ],
+      "targetDomain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "scale",
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "text"
+      ]
+    },
+    {
+      "id": "framefields-rtl-text",
+      "title": "Framefields · Right-to-left Text",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/27_rtl_text/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/27_rtl_text/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "아랍어와 히브리어를 입체 글자와 평면 문장으로 배치해 오른쪽에서 시작하는 줄바꿈과 글자 연결을 비교합니다.",
+      "summaryEN": "Arabic and Hebrew samples show right-aligned wrapping, joining forms and text depth in two and three dimensions.",
+      "tags": [
+        "RTL",
+        "bidirectional text",
+        "OpenType"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "framefields-shard-storm",
+      "title": "Framefields · Shard Storm",
+      "sourceName": "Framefields",
+      "sourceUrl": "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/31_shard_storm/README.md",
+      "evidenceUrls": [
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/examples/31_shard_storm/README.md",
+        "https://github.com/gatewai-dev/framefields/blob/a3d401e761a51e369810d49487dfe328add48412/README.md"
+      ],
+      "summaryKO": "회전하던 다면체 파편이 바닥에 부딪힐 때 반사와 마찰에 따른 불꽃이 나타납니다.",
+      "summaryEN": "A vortex of faceted fragments sheds sparks as it strikes and skids over a reflective floor.",
+      "tags": [
+        "3D",
+        "collision",
+        "reflections"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "particles",
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-agent-cursor",
+      "title": "HyperFrames · Agent Cursor",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/agent-cursor/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/agent-cursor/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "이름표가 붙은 포인터가 화면의 작업 순서를 설명하고 클릭한 위치에 고리를 남깁니다.",
+      "summaryEN": "A labelled pointer narrates each step and leaves a ring at each click before confirming completion.",
+      "tags": [
+        "agent UI",
+        "components"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "shape",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-ai-chat-reveal",
+      "title": "HyperFrames · AI Chat Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/ai-chat-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/ai-chat-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "키보드가 올라오고 질문을 보낸 뒤 답변이 한 단어씩 화면에 채워집니다.",
+      "summaryEN": "A rising keyboard leads into a submitted question and a reply that builds word by word.",
+      "tags": [
+        "chat",
+        "blocks"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "text"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-arc-motion-path",
+      "title": "HyperFrames · Arc Motion Path",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/arc-motion-path/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/arc-motion-path/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "설명 상자를 곡선으로 이동시키고 진행 방향을 따라 각도를 조정합니다.",
+      "summaryEN": "A callout turns to face its direction of travel along a curved track.",
+      "tags": [
+        "motion path",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape",
+        "stroke"
+      ]
+    },
+    {
+      "id": "hyperframes-ascii-render-pass",
+      "title": "HyperFrames · ASCII Render Pass",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ascii-render-pass/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ascii-render-pass/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "장면의 밝기를 격자로 나눠 측정하고 각 칸을 대응하는 문자로 바꿉니다.",
+      "summaryEN": "A luminance grid maps the underlying image to a moving field of characters.",
+      "tags": [
+        "ASCII",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "text",
+        "pixel"
+      ],
+      "components": [
+        "grid",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-ascii-trail-reveal",
+      "title": "HyperFrames · ASCII Trail Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ascii-trail-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ascii-trail-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "문자 격자를 가로지르는 S자 경로를 따라 칸이 뒤집히고 아래 장면이 드러납니다.",
+      "summaryEN": "An S-shaped trail turns away cells in a character grid to uncover the layer beneath.",
+      "tags": [
+        "ASCII",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "flip"
+      ],
+      "components": [
+        "grid",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-bar-chart-race",
+      "title": "HyperFrames · Bar Chart Race",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/bar-chart-race/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/bar-chart-race/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "시간이 흐르면서 막대가 자라고 서로 순위를 바꾸며 축의 눈금도 조정됩니다.",
+      "summaryEN": "Changing values reorder the bars while the axis adapts to the evolving range.",
+      "tags": [
+        "ranking",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "slide",
+        "scale"
+      ],
+      "components": [
+        "shape",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-before-after-wipe",
+      "title": "HyperFrames · Before After Wipe",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/before-after-wipe/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/before-after-wipe/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "두 화면 사이의 구분선을 이동해 같은 위치의 이전 상태와 이후 상태를 비교합니다.",
+      "summaryEN": "A travelling divider exposes matching regions of two full-frame states for comparison.",
+      "tags": [
+        "comparison",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "slide",
+        "mask"
+      ],
+      "components": [
+        "mask",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-camcorder-hud",
+      "title": "HyperFrames · Camcorder HUD",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/camcorder-hud/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/camcorder-hud/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "녹화 표시와 배터리, 날짜, 경과 시간 카운터를 영상 위에 배치합니다.",
+      "summaryEN": "Recording indicators and a time counter recreate a camera viewfinder over footage.",
+      "tags": [
+        "viewfinder",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "layer",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-camera-rig-depth-stack",
+      "title": "HyperFrames · Camera Rig Depth Stack",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/camera-rig-depth-stack/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/camera-rig-depth-stack/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "카드의 앞뒤 간격에 따라 시차가 달라지고 카메라가 카드 사이로 초점을 옮깁니다.",
+      "summaryEN": "Layered cards move at different apparent speeds as focus travels through the stack.",
+      "tags": [
+        "parallax",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "blur"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-caption-camera-follow",
+      "title": "HyperFrames · Camera Follow Captions",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/caption-camera-follow/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/caption-camera-follow/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "큰 화면에 펼쳐진 문장 속 단어들을 카메라가 차례로 따라갑니다.",
+      "summaryEN": "A moving viewport follows individual words across an oversized field of text.",
+      "tags": [
+        "caption",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "slide",
+        "text"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-caption-clip-wipe",
+      "title": "HyperFrames · Clip Wipe",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/caption-clip-wipe/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/caption-clip-wipe/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "자막의 각 단어를 왼쪽에서 오른쪽으로 클리핑해 순서대로 드러냅니다.",
+      "summaryEN": "A horizontal clip reveals successive caption words from their left edges.",
+      "tags": [
+        "caption",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "mask",
+        "text"
+      ],
+      "components": [
+        "mask",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-caption-weight-shift",
+      "title": "HyperFrames · Weight Shift",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/caption-weight-shift/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/caption-weight-shift/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "자막 줄이 바뀔 때 글자 굵기를 조절해 읽을 부분을 강조합니다.",
+      "summaryEN": "Font weight shifts between caption lines to redirect the reader's attention.",
+      "tags": [
+        "caption",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-chromatic-aberration-wipe",
+      "title": "HyperFrames · Chromatic Aberration Wipe",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/chromatic-aberration-wipe/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/chromatic-aberration-wipe/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "빠른 슬라이드에서 움직임이 가장 클 때만 색 채널이 갈라집니다.",
+      "summaryEN": "A quick travelling edge briefly separates colour channels at peak movement.",
+      "tags": [
+        "RGB split",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-chromatic-radial-split",
+      "title": "HyperFrames · Chromatic Radial Split",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/chromatic-radial-split/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/chromatic-radial-split/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "색 채널이 중심에서 바깥쪽으로 갈라지며 다음 장면으로 이어집니다.",
+      "summaryEN": "Colour channels separate along radial paths during the cut to the next shot.",
+      "tags": [
+        "chromatic aberration",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "layer",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-cinemagraph",
+      "title": "HyperFrames · Cinemagraph",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/cinemagraph/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/cinemagraph/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "정지 사진의 한 영역만 부드러운 경계 안에서 움직이게 합니다.",
+      "summaryEN": "A soft-edged moving patch gives a single region of a still photograph a sense of life.",
+      "tags": [
+        "selective motion",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "mask"
+      ],
+      "components": [
+        "mask",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-code-diff",
+      "title": "HyperFrames · Code Diff",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-diff/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-diff/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "삭제한 코드는 빨간 줄로 접고 새 코드는 초록색 영역으로 펼쳐 수정 전후를 보여줍니다.",
+      "summaryEN": "Red lines collapse and green lines open to show what changed in an edit.",
+      "tags": [
+        "code review",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "scale"
+      ],
+      "components": [
+        "text",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-code-morph",
+      "title": "HyperFrames · Code Morph",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-morph/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-morph/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "두 코드 조각에 공통으로 쓰인 토큰을 새 위치로 옮기고 사라지는 부분은 흐리게 지웁니다.",
+      "summaryEN": "Matching tokens travel to their new positions while discarded ones fade out.",
+      "tags": [
+        "code animation",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "slide",
+        "fade"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-code-particle-assemble",
+      "title": "HyperFrames · Code Particle Assemble",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-particle-assemble/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-particle-assemble/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "공간에 흩어진 점들이 글자 모양으로 모여 코드의 각 줄을 완성합니다.",
+      "summaryEN": "Floating dots converge on glyph contours until the code becomes legible.",
+      "tags": [
+        "point cloud",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "particles",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-code-shader-dissolve",
+      "title": "HyperFrames · Code Shader Dissolve",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-shader-dissolve/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/code-shader-dissolve/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "불규칙한 노이즈가 걷히면서 코드가 읽을 수 있는 글자로 나타납니다.",
+      "summaryEN": "A fragment shader gradually resolves noisy pixels into readable source text.",
+      "tags": [
+        "shader dissolve",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "pixel"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-conic-progress-ring",
+      "title": "HyperFrames · Conic Progress Ring",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/conic-progress-ring/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/conic-progress-ring/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "원형 진행 표시와 중앙 수치가 한 값에 맞춰 동시에 멈춥니다.",
+      "summaryEN": "The angular fill of a progress ring and its central number settle on the same value.",
+      "tags": [
+        "progress",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "loader",
+      "effects": [],
+      "components": [
+        "shape",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-cross-warp-morph",
+      "title": "HyperFrames · Cross Warp Morph",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/cross-warp-morph/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/cross-warp-morph/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "서로 다른 두 장면을 교차 방향으로 휘어 연결하는 전환입니다.",
+      "summaryEN": "Opposing distortions pull two shots through each other during the transition.",
+      "tags": [
+        "warp",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-cursor-drag-drop",
+      "title": "HyperFrames · Drag and Drop Cursor",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/cursor-drag-drop/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/cursor-drag-drop/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "커서가 작업 카드를 들면 이동 방향으로 기울고 놓을 때 새 위치에 안착합니다.",
+      "summaryEN": "A task card tilts into the drag direction and travels with the pointer to its new slot.",
+      "tags": [
+        "drag and drop",
+        "components"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "rotate",
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-curtain-reveal",
+      "title": "HyperFrames · Curtain Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/curtain-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/curtain-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "주름진 무대 커튼이 가운데에서 양옆으로 모이며 다음 장면을 공개합니다.",
+      "summaryEN": "Fabric folds gather toward the sides as a pair of curtains opens from the centre.",
+      "tags": [
+        "stage",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "mask",
+        "slide"
+      ],
+      "components": [
+        "mask",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-domain-warp-dissolve",
+      "title": "HyperFrames · Domain Warp Dissolve",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/domain-warp-dissolve/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/domain-warp-dissolve/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "프랙털 노이즈로 화면 좌표를 뒤틀어 전환 경계가 불규칙하게 퍼집니다.",
+      "summaryEN": "Fractal distortion breaks the edge of the dissolve into irregular moving patches.",
+      "tags": [
+        "fractal noise",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "mask"
+      ],
+      "components": [
+        "mask",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-echo-smear",
+      "title": "HyperFrames · Echo Smear",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/echo-smear/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/echo-smear/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "요소가 지나온 위치와 회전, 크기를 기록해 이동 거리에 맞는 잔상을 남깁니다.",
+      "summaryEN": "Copies of earlier transforms form a streak whose length reflects the distance travelled.",
+      "tags": [
+        "motion trails",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "blur"
+      ],
+      "components": [
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-exploded-stack",
+      "title": "HyperFrames · Exploded Stack",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/exploded-stack/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/exploded-stack/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "등각 투영으로 쌓은 판을 분리해 설명을 붙이고 다시 하나로 모읍니다.",
+      "summaryEN": "Isometric plates separate to expose labels before reassembling into a single stack.",
+      "tags": [
+        "exploded view",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-facet-morph",
+      "title": "HyperFrames · Facet Morph",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/facet-morph/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/facet-morph/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "서른여섯 개 삼각형이 자리를 바꾸며 세 가지 실루엣을 이어 만듭니다.",
+      "summaryEN": "Thirty-six facets shift their vertices to move between three different silhouettes.",
+      "tags": [
+        "low poly",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-flash-through-white",
+      "title": "HyperFrames · Flash Through White",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/flash-through-white/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/flash-through-white/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "두 장면이 교차하는 순간 짧은 흰색 섬광을 넣어 전환합니다.",
+      "summaryEN": "A brief peak of white light bridges two overlapping shots.",
+      "tags": [
+        "white flash",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "fade"
+      ],
+      "components": [
+        "layer",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-flowchart",
+      "title": "HyperFrames · Flowchart",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/flowchart/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/flowchart/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "포인터와 타이핑 동작에 맞춰 메모 형태의 노드를 연결하고 의사결정 경로를 만듭니다.",
+      "summaryEN": "A moving pointer and typed notes build a branching diagram with vector connectors.",
+      "tags": [
+        "decision tree",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "stroke",
+        "text",
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-freeze-frame-dressing",
+      "title": "HyperFrames · Freeze-Frame Dressing",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/freeze-frame-dressing/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/freeze-frame-dressing/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "정지한 피사체 주위에 종이와 테이프를 배치하고 플래시로 강조합니다.",
+      "summaryEN": "A flash punctuates a freeze frame as paper and tape elements frame the subject.",
+      "tags": [
+        "freeze frame",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "layer",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-gallery-tunnel",
+      "title": "HyperFrames · Gallery Tunnel",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/gallery-tunnel/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/gallery-tunnel/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "사각 통로의 벽과 바닥에 패널을 배치하고 소실점을 향해 시선을 이끕니다.",
+      "summaryEN": "Panelled walls and floor tiles recede toward a shared vanishing point in a gallery corridor.",
+      "tags": [
+        "perspective",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "scale"
+      ],
+      "components": [
+        "image",
+        "grid"
+      ]
+    },
+    {
+      "id": "hyperframes-gooey-split",
+      "title": "HyperFrames · Gooey Split",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/gooey-split/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/gooey-split/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "하나의 점이 끈적하게 늘어나다가 세 점 메뉴로 나뉘고 소용돌이 모양으로 회전합니다.",
+      "summaryEN": "A connected blob separates into a three-dot menu and spins into a swirling symbol.",
+      "tags": [
+        "metaballs",
+        "blocks"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-gravitational-lens",
+      "title": "HyperFrames · Gravitational Lens",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/gravitational-lens/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/gravitational-lens/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "중심 부근의 영상이 렌즈를 통과하듯 휘어지면서 화면이 전환됩니다.",
+      "summaryEN": "A lens-like bend around the centre pulls the outgoing image into the next scene.",
+      "tags": [
+        "lensing",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-grid-pixelate-wipe",
+      "title": "HyperFrames · Grid Pixelate Wipe",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/grid-pixelate-wipe/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/grid-pixelate-wipe/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "장면을 정사각 격자로 나누고 칸마다 다른 시점에 투명하게 만듭니다.",
+      "summaryEN": "Square tiles disappear on staggered cues to break the image into a pixelated wipe.",
+      "tags": [
+        "mosaic",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "pixel",
+        "stagger",
+        "fade"
+      ],
+      "components": [
+        "grid",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-halftone-dissolve",
+      "title": "HyperFrames · Halftone Dissolve",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/halftone-dissolve/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/halftone-dissolve/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "인쇄 잉크 같은 망점의 크기를 키워 다음 장면으로 넘깁니다.",
+      "summaryEN": "Expanding ink dots carry the picture across a halftone dissolve.",
+      "tags": [
+        "print",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "scale",
+        "mask"
+      ],
+      "components": [
+        "shape",
+        "mask"
+      ]
+    },
+    {
+      "id": "hyperframes-ink-bleed-reveal",
+      "title": "HyperFrames · Ink Bleed Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ink-bleed-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ink-bleed-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "종이에 번진 잉크 자국이 서로 합쳐졌다가 줄어들며 아래 화면을 보여줍니다.",
+      "summaryEN": "Spreading ink patches merge and contract to expose the image beneath the paper.",
+      "tags": [
+        "ink",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "blur",
+        "mask"
+      ],
+      "components": [
+        "shape",
+        "mask"
+      ]
+    },
+    {
+      "id": "hyperframes-kinetic-type",
+      "title": "HyperFrames · Kinetic Type",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/kinetic-type/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/kinetic-type/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "짧은 홍보 문구의 크기와 위치를 바꿔 굵은 활자가 화면의 움직임을 이끕니다.",
+      "summaryEN": "Heavy lettering carries a promotional sequence through changes of scale and placement.",
+      "tags": [
+        "kinetic type",
+        "examples"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-logo-outro",
+      "title": "HyperFrames · Logo Outro",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/logo-outro/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/logo-outro/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "조각들이 로고를 이루고 빛이 퍼진 뒤 슬로건과 주소가 차례로 나타납니다.",
+      "summaryEN": "Logo fragments lock together before a glow introduces the tagline and address.",
+      "tags": [
+        "brand outro",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "fade",
+        "stagger"
+      ],
+      "components": [
+        "shape",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-lottie-character-walk",
+      "title": "HyperFrames · Lottie Character Walk",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/lottie-character-walk/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/lottie-character-walk/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "평면 캐릭터가 발을 디디며 걸어 들어온 뒤 멈춰 서서 카드 쪽을 가리킵니다.",
+      "summaryEN": "A jointed figure walks into view, plants both feet and points at an information card.",
+      "tags": [
+        "Lottie",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-matrix-decode",
+      "title": "HyperFrames · Matrix Decode",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/matrix-decode/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/matrix-decode/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "무작위로 바뀌던 문자들이 왼쪽부터 정해진 문장으로 굳어집니다.",
+      "summaryEN": "Scrambled characters settle into a readable line from left to right.",
+      "tags": [
+        "scramble",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "glitch"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-news-ticker",
+      "title": "HyperFrames · News Ticker",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/news-ticker/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/news-ticker/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "생방송 표시와 주요 제목 아래에 흐르는 뉴스 자막을 배치합니다.",
+      "summaryEN": "A scrolling line of updates sits beneath a headline and live broadcast tag.",
+      "tags": [
+        "lower third",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "slide"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-notification-cascade",
+      "title": "HyperFrames · Notification Cascade",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/notification-cascade/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/notification-cascade/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "휴대폰 알림이 하나씩 도착하고 새 배너가 기존 묶음을 위로 밀어 올립니다.",
+      "summaryEN": "Successive phone banners push the earlier notifications up the screen.",
+      "tags": [
+        "notifications",
+        "blocks"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide",
+        "stagger"
+      ],
+      "components": [
+        "layer",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-nyc-paris-flight",
+      "title": "HyperFrames · NYC Paris Flight",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/nyc-paris-flight/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/nyc-paris-flight/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "지도 위에서 뉴욕과 파리를 잇는 비행 경로를 따라 이동하는 항공기와 표식을 보여줍니다.",
+      "summaryEN": "An aircraft marker traces a route across a map from New York to Paris.",
+      "tags": [
+        "map",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "image",
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-nyt-graph",
+      "title": "HyperFrames · NYT Graph",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/nyt-graph/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/nyt-graph/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "인쇄 기사와 어울리는 차트에 동작을 더해 수치 흐름을 따라가게 합니다.",
+      "summaryEN": "An animated chart guides the eye through a data story laid out like a printed article.",
+      "tags": [
+        "editorial graphics",
+        "examples"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "text",
+        "stroke"
+      ]
+    },
+    {
+      "id": "hyperframes-offset-path-traveler",
+      "title": "HyperFrames · Offset Path Traveler",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/offset-path-traveler/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/offset-path-traveler/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "물체가 경로의 접선을 따라 회전하면서 곡선으로 진입하고 이탈합니다.",
+      "summaryEN": "An object follows the tangent of a path through curved entrance and exit segments.",
+      "tags": [
+        "offset path",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape",
+        "stroke"
+      ]
+    },
+    {
+      "id": "hyperframes-ordered-dither-pass",
+      "title": "HyperFrames · Ordered Dither Pass",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ordered-dither-pass/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/ordered-dither-pass/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "바이어 행렬로 명암 단계를 줄여 이미지를 규칙적인 점 무늬로 표현합니다.",
+      "summaryEN": "A Bayer threshold pattern converts tonal changes into an ordered texture of dots.",
+      "tags": [
+        "dithering",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "pixel"
+      ],
+      "components": [
+        "grid",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-paper-collage-reveal",
+      "title": "HyperFrames · Paper Collage Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/paper-collage-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/paper-collage-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "각도가 다른 종잇조각이 하나씩 흩날리며 아래 이미지를 드러냅니다.",
+      "summaryEN": "Tilted scraps lift away in sequence to uncover a picture beneath a paper collage.",
+      "tags": [
+        "collage",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "rotate",
+        "stagger"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-particle-image-reveal",
+      "title": "HyperFrames · Particle Image Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/particle-image-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/particle-image-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "흩어진 입자가 한곳에 모여 멈추는 타이밍에 맞춰 뒤의 이미지를 표시합니다.",
+      "summaryEN": "A particle cloud converges and settles as a picture becomes visible behind it.",
+      "tags": [
+        "image reveal",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "particles",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-particle-text-dissolve",
+      "title": "HyperFrames · Particle Text Dissolve",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/particle-text-dissolve/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/particle-text-dissolve/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "글자의 픽셀을 도착점으로 삼아 입자로 문장을 만들거나 다시 흩어냅니다.",
+      "summaryEN": "Particles move between a loose cloud and positions sampled from the lettering.",
+      "tags": [
+        "particle type",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "particles",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-pendulum-swing",
+      "title": "HyperFrames · Pendulum Swing",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/pendulum-swing/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/pendulum-swing/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "한 점에 매단 요소가 좌우로 흔들리다가 진폭이 줄며 멈춥니다.",
+      "summaryEN": "A hanging element swings around a fixed pivot with progressively smaller oscillations.",
+      "tags": [
+        "damping",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-play-mode",
+      "title": "HyperFrames · Play Mode",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/play-mode/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/play-mode/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "탄성 있는 움직임으로 화면의 요소가 튀어 오르며 자리를 잡습니다.",
+      "summaryEN": "Springy arrivals and rebounds set a playful rhythm across the composition.",
+      "tags": [
+        "elastic motion",
+        "examples"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "spring"
+      ],
+      "components": [
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-product-promo",
+      "title": "HyperFrames · Product Promo",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/product-promo/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/product-promo/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "벡터로 그린 제품을 여러 장면에 걸쳐 소개하는 프로모션 시퀀스입니다.",
+      "summaryEN": "Several scenes build a short product presentation from scalable vector artwork.",
+      "tags": [
+        "product video",
+        "examples"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-product-turntable",
+      "title": "HyperFrames · Product Turntable",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/product-turntable/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/product-turntable/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "제품을 받침대 위에서 한 바퀴 돌리고 시작 자세로 자연스럽게 이어줍니다.",
+      "summaryEN": "A studio pedestal presents a full product rotation that returns to its initial pose.",
+      "tags": [
+        "3D",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "rotate"
+      ],
+      "components": [
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-pull-to-refresh",
+      "title": "HyperFrames · Pull to Refresh",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/pull-to-refresh/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/pull-to-refresh/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "목록을 당길 때 저항을 점차 키우고 기준점을 넘으면 새로고침 상태로 바꿉니다.",
+      "summaryEN": "A list resists the pull until it crosses a threshold and commits to a refresh.",
+      "tags": [
+        "mobile",
+        "components"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "spring",
+        "slide"
+      ],
+      "components": [
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-rack-focus",
+      "title": "HyperFrames · Rack Focus",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/rack-focus/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/rack-focus/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "초점면이 가까운 피사체에서 먼 피사체로 옮겨 가며 배경의 빛망울이 달라집니다.",
+      "summaryEN": "The focal plane shifts from foreground to distance, changing the softness of highlights.",
+      "tags": [
+        "depth of field",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "blur"
+      ],
+      "components": [
+        "image",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-scan-band",
+      "title": "HyperFrames · Scan Band",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/scan-band/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/scan-band/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "로고 글자를 비스듬히 지나가는 좁은 띠 안에서 빨강과 청록 채널이 분리됩니다.",
+      "summaryEN": "A diagonal scan briefly splits a wordmark into offset red and cyan regions.",
+      "tags": [
+        "scan line",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "glitch",
+        "text"
+      ],
+      "components": [
+        "mask",
+        "text",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-sdf-iris",
+      "title": "HyperFrames · SDF Iris",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/sdf-iris/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/sdf-iris/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "거리장으로 원형 경계의 크기를 제어하며 다음 장면을 엽니다.",
+      "summaryEN": "A distance field controls a circular aperture as it opens onto another scene.",
+      "tags": [
+        "signed distance field",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "mask",
+        "scale"
+      ],
+      "components": [
+        "mask",
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-shutter-slam",
+      "title": "HyperFrames · Shutter Slam",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/shutter-slam/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/shutter-slam/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "한 단어의 속성과 움직임을 여섯 구간으로 나눠 셔터 잔상을 비교합니다.",
+      "summaryEN": "Six short movements isolate changes to a single word under simulated shutter blur.",
+      "tags": [
+        "shutter",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "blur"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-slit-scan-reveal",
+      "title": "HyperFrames · Slit Scan Reveal",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/slit-scan-reveal/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/slit-scan-reveal/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "가로줄마다 다른 시점의 영상을 표시해 움직임의 시간차를 드러냅니다.",
+      "summaryEN": "Horizontal slices sample different instants to turn a time delay into spatial distortion.",
+      "tags": [
+        "slit scan",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [],
+      "components": [
+        "image",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-split-flap-board",
+      "title": "HyperFrames · Split-Flap Board",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/split-flap-board/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/blocks/split-flap-board/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "각 칸의 문자판이 목표 글자에 닿을 때까지 차례로 넘어가며 출발 정보를 갱신합니다.",
+      "summaryEN": "Individual flaps cycle through intermediate characters until the departure board settles.",
+      "tags": [
+        "departures",
+        "blocks"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "flip",
+        "text"
+      ],
+      "components": [
+        "grid",
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-spring-stack-shuffle",
+      "title": "HyperFrames · Spring Stack Shuffle",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/spring-stack-shuffle/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/spring-stack-shuffle/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "맨 뒤 카드가 묶음 위를 넘어 앞으로 튀어나온 뒤 탄력 있게 안착합니다.",
+      "summaryEN": "The last card in a deck swings over its neighbours and settles at the front with a rebound.",
+      "tags": [
+        "card stack",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "spring"
+      ],
+      "components": [
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-stagger-lattice",
+      "title": "HyperFrames · Stagger Lattice",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/stagger-lattice/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/stagger-lattice/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "격자 위의 요소가 위치에 따른 시간차를 두고 차례로 나타납니다.",
+      "summaryEN": "A position-dependent delay sends a reveal across an array of elements.",
+      "tags": [
+        "lattice",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "stagger"
+      ],
+      "components": [
+        "grid",
+        "shape"
+      ]
+    },
+    {
+      "id": "hyperframes-stop-motion-cadence",
+      "title": "HyperFrames · Stop Motion Cadence",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/stop-motion-cadence/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/stop-motion-cadence/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "일정한 시간 간격마다 한 프레임을 유지해 연속 동작에 끊어지는 리듬을 부여합니다.",
+      "summaryEN": "Holding a pose between sampled times turns continuous motion into a stepped sequence.",
+      "tags": [
+        "stop motion",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-svg-line-draw-loader",
+      "title": "HyperFrames · SVG Line Draw Loader",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/svg-line-draw-loader/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/svg-line-draw-loader/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "벡터 경로를 따라 선이 점차 그려지는 과정을 로딩 표시로 사용합니다.",
+      "summaryEN": "A progressing stroke traces a vector path to signal that an operation is in progress.",
+      "tags": [
+        "SVG",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "loader",
+      "effects": [],
+      "components": [
+        "stroke"
+      ]
+    },
+    {
+      "id": "hyperframes-swiss-grid",
+      "title": "HyperFrames · Swiss Grid",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/swiss-grid/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/swiss-grid/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "정렬 기준이 분명한 모듈 격자로 화면의 정보 위계를 구성합니다.",
+      "summaryEN": "Aligned modules establish the visual order of a grid-based composition.",
+      "tags": [
+        "Swiss typography",
+        "examples"
+      ],
+      "targetDomain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "grid"
+      ]
+    },
+    {
+      "id": "hyperframes-torn-paper-rip",
+      "title": "HyperFrames · Torn Paper Rip",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/torn-paper-rip/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/torn-paper-rip/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "화면을 가로지르며 종이가 찢어지고 가장자리의 흰 섬유가 드러납니다.",
+      "summaryEN": "A travelling tear exposes the white interior of a paper layer along its ragged edge.",
+      "tags": [
+        "paper",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "mask"
+      ],
+      "components": [
+        "mask",
+        "layer"
+      ]
+    },
+    {
+      "id": "hyperframes-variable-axis-type",
+      "title": "HyperFrames · Variable Axis Type",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/variable-axis-type/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/variable-axis-type/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "한 줄 제목의 너비나 굵기 축을 움직여 특정 순간에 힘을 줍니다.",
+      "summaryEN": "A variable typeface pushes a single headline toward emphasis by changing width or weight.",
+      "tags": [
+        "variable fonts",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text"
+      ]
+    },
+    {
+      "id": "hyperframes-velocity-throw-snap",
+      "title": "HyperFrames · Velocity Throw Snap",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/velocity-throw-snap/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/velocity-throw-snap/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "다섯 장면을 빠르게 넘기다가 목표 지점을 살짝 지나쳐 선택한 장면에 맞춥니다.",
+      "summaryEN": "A strip of five shots slows past its target and snaps back to the selected view.",
+      "tags": [
+        "snap",
+        "components"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "spring",
+        "slide"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ]
+    },
+    {
+      "id": "hyperframes-vignelli",
+      "title": "HyperFrames · Vignelli",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/vignelli/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/vignelli/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "굵은 글자와 선명한 붉은색 강조를 조합해 시선이 머물 지점을 만듭니다.",
+      "summaryEN": "Strong letterforms are punctuated by red accents to create a focal point.",
+      "tags": [
+        "editorial design",
+        "examples"
+      ],
+      "targetDomain": "design",
+      "assetType": "typography",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-warm-grain",
+      "title": "HyperFrames · Warm Grain",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/warm-grain/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/examples/warm-grain/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "따뜻한 크림색 바탕 위에 미세한 입자 질감을 얹은 배경 디자인입니다.",
+      "summaryEN": "A fine layer of grain adds texture to a pale cream background.",
+      "tags": [
+        "grain",
+        "examples"
+      ],
+      "targetDomain": "design",
+      "assetType": "background",
+      "effects": [],
+      "components": [
+        "layer",
+        "color"
+      ]
+    },
+    {
+      "id": "hyperframes-whiteboard-ink",
+      "title": "HyperFrames · Whiteboard Ink",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/whiteboard-ink/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/whiteboard-ink/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "펜 끝이 움직이는 위치에 맞춰 흰 판 위의 스케치를 한 획씩 완성합니다.",
+      "summaryEN": "A pen tip follows the currently drawn stroke as a whiteboard sketch takes shape.",
+      "tags": [
+        "drawing",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "stroke"
+      ]
+    },
+    {
+      "id": "hyperframes-zoom-through-transition",
+      "title": "HyperFrames · Zoom Through Transition",
+      "sourceName": "HyperFrames",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/zoom-through-transition/registry-item.json",
+      "evidenceUrls": [
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/components/zoom-through-transition/registry-item.json",
+        "https://github.com/heygen-com/hyperframes/blob/d697881041a79211952865284b812e1dbd996fc1/registry/registry.json"
+      ],
+      "summaryKO": "선택한 카드 안으로 화면을 확대해 다음 장면으로 진입합니다.",
+      "summaryEN": "The viewport dives into a focal card and emerges inside the next scene.",
+      "tags": [
+        "camera zoom",
+        "components"
+      ],
+      "targetDomain": "motion",
+      "assetType": "transition",
+      "effects": [
+        "scale"
+      ],
+      "components": [
+        "layer",
+        "image"
+      ]
+    },
+    {
+      "id": "motion-fx-broll",
+      "title": "Motion FX Lab · Background loops in place",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/broll.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/broll.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "오프닝과 인터뷰, 방송 대기 화면에서 배경이 끊김 없이 반복되는 구성을 비교합니다.",
+      "summaryEN": "Three looping backdrops show how motion can support opening titles, interview footage and a standby screen.",
+      "tags": [
+        "seamless loop",
+        "broadcast",
+        "background"
+      ],
+      "targetDomain": "motion",
+      "assetType": "background",
+      "effects": [],
+      "components": [
+        "layer",
+        "text"
+      ]
+    },
+    {
+      "id": "motion-fx-character-dialogue",
+      "title": "Motion FX Lab · The Final Final",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/character-dialogue.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/character-dialogue.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "두 캐릭터의 대화 사이에 짧은 홍보 영상을 삽입해 입 모양, 표정과 화면 속 장면의 타이밍을 맞춥니다.",
+      "summaryEN": "An embedded promo interrupts a character exchange, coordinating mouth shapes and expressions with cuts to the inner film.",
+      "tags": [
+        "character animation",
+        "dialogue",
+        "cutaway"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ]
+    },
+    {
+      "id": "motion-fx-countdown",
+      "title": "Motion FX Lab · Event countdown",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/countdown.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/countdown.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "링이 줄어드는 동안 일정 안내를 띄우고 마지막 세 숫자 뒤에 금속 질감의 로고를 드러냅니다.",
+      "summaryEN": "A shrinking ring makes room for event details, then a three-count gives way to a reflective logo.",
+      "tags": [
+        "event",
+        "countdown",
+        "logo reveal"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "text",
+        "scale"
+      ],
+      "components": [
+        "stroke",
+        "text",
+        "shape"
+      ]
+    },
+    {
+      "id": "motion-fx-dot-story",
+      "title": "Motion FX Lab · One dot. Many roles.",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/dot-story.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/dot-story.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "주황색 점이 스위치와 글자, 스프링 자취를 오간 뒤 첫 화면으로 이어지는 순환 애니메이션입니다.",
+      "summaryEN": "One orange mark changes roles from control to letter to spring trace and brings the loop back to its opening.",
+      "tags": [
+        "loop",
+        "graphic narrative",
+        "shape motion"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "spring",
+        "text"
+      ],
+      "components": [
+        "shape",
+        "text",
+        "stroke"
+      ]
+    },
+    {
+      "id": "motion-fx-fluid-overflow",
+      "title": "Motion FX Lab · Overflow",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/fluid-overflow.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/fluid-overflow.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "그릇에서 물이 차오르고 가장자리를 넘은 뒤 수면이 다시 잔잔해지는 과정을 보여줍니다.",
+      "summaryEN": "A bowl fills, spills at its rim and settles, exposing the timing of a simulated liquid surface.",
+      "tags": [
+        "liquid simulation",
+        "overflow",
+        "Blender"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "shape"
+      ]
+    },
+    {
+      "id": "motion-fx-fluid-smoke",
+      "title": "Motion FX Lab · Find the Form",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/fluid-smoke.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/fluid-smoke.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "입체 연기가 부풀고 흩어지는 동안 덩어리의 윤곽과 내부 밀도가 변하는 과정을 관찰합니다.",
+      "summaryEN": "A volumetric smoke study follows changes in density and silhouette as the plume spreads.",
+      "tags": [
+        "volumetric smoke",
+        "simulation",
+        "Blender"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [],
+      "components": [
+        "shape",
+        "layer"
+      ]
+    },
+    {
+      "id": "motion-fx-infographic",
+      "title": "Motion FX Lab · Year in numbers",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/infographic.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/infographic.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "증가하는 수치와 원형 목표 표시를 차트로 연결하고 데이터에 맞춰 결론 문장을 바꿉니다.",
+      "summaryEN": "Animated totals and a progress ring lead into charts with a closing line derived from the same values.",
+      "tags": [
+        "infographic",
+        "count up",
+        "data visualization"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text",
+        "stroke",
+        "shape"
+      ]
+    },
+    {
+      "id": "motion-fx-product",
+      "title": "Motion FX Lab · Feature launch in 15 seconds",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/product.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/product.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "쌓인 요청이 새 기능으로 정리되는 과정을 보여준 뒤 절약한 시간과 다음 행동을 제시합니다.",
+      "summaryEN": "A feature walkthrough moves from a crowded queue to a resolved task and quantifies the time saved.",
+      "tags": [
+        "feature launch",
+        "product demo",
+        "interface"
+      ],
+      "targetDomain": "motion",
+      "assetType": "interaction",
+      "effects": [
+        "text"
+      ],
+      "components": [
+        "text",
+        "layer"
+      ]
+    },
+    {
+      "id": "motion-fx-reel",
+      "title": "Motion FX Lab · This weekend only",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/reel.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/reel.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "세로 화면에서 제품과 주말 혜택을 차례로 보여주고 주문 문구를 앱 버튼이 가리지 않는 위치에 둡니다.",
+      "summaryEN": "A vertical promo sequences a product, offer and order prompt within the unobscured area of a mobile screen.",
+      "tags": [
+        "vertical video",
+        "promo",
+        "safe area"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "stagger",
+        "scale"
+      ],
+      "components": [
+        "text",
+        "shape"
+      ]
+    },
+    {
+      "id": "motion-fx-spotlight",
+      "title": "Motion FX Lab · Product spotlight",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/spotlight.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/spotlight.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "제품이 내려앉으면 설명선 세 곳을 차례로 펼치고 색상과 가격을 바꿔 보여줍니다.",
+      "summaryEN": "A product drops into frame before three callouts, a colour change and a pricing cue guide the eye.",
+      "tags": [
+        "product motion",
+        "callouts",
+        "promotion"
+      ],
+      "targetDomain": "motion",
+      "assetType": "animation",
+      "effects": [
+        "slide",
+        "stagger"
+      ],
+      "components": [
+        "stroke",
+        "shape",
+        "text"
+      ]
+    },
+    {
+      "id": "motion-fx-titles",
+      "title": "Motion FX Lab · Titles & logo stings",
+      "sourceName": "Motion FX Lab",
+      "sourceUrl": "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/titles.html",
+      "evidenceUrls": [
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/titles.html",
+        "https://github.com/howardc38/motion-fx-lab/blob/0a5b96ea35f092a3877c6c117f77f564f53a26bb/examples/films.json"
+      ],
+      "summaryKO": "같은 이름을 광선과 입자, 윤곽선으로 표현해 로고가 나타나는 속도와 마무리를 비교합니다.",
+      "summaryEN": "Short treatments of a single name demonstrate light shafts, a particle assembly and a glitch across contours.",
+      "tags": [
+        "logo sting",
+        "title design",
+        "particles"
+      ],
+      "targetDomain": "motion",
+      "assetType": "typography",
+      "effects": [
+        "text",
+        "glitch"
+      ],
+      "components": [
+        "particles",
+        "text",
+        "stroke"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260106",
+      "title": "Rikiya GLSL Daily Practice · Enhanced Topology",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260106.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260106.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "클라인 병과 뫼비우스 형태의 굴곡 위에 무지갯빛 반사와 번지는 광원을 더합니다.",
+      "summaryEN": "Iridescent surfaces and bloom emphasise the curves of a Klein bottle and Möbius forms.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "topology",
+        "iridescence"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260117",
+      "title": "Rikiya GLSL Daily Practice · Ethereal Garden",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260117.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260117.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "유기적인 곡면이 흐르듯 움직이며 정원 같은 추상 풍경을 만듭니다.",
+      "summaryEN": "Flowing organic shapes build a changing abstract garden.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "organic",
+        "abstract"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260121",
+      "title": "Rikiya GLSL Daily Practice · Celtic Sacred Geometry",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260121.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260121.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "흑백 기하 무늬 속에서 켈트 매듭의 선이 서로 교차하고 이어집니다.",
+      "summaryEN": "Interlaced knotwork threads through a field of monochrome geometric motifs.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "knotwork",
+        "monochrome"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260127",
+      "title": "Rikiya GLSL Daily Practice · Celestial Temple",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260127.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/01_January/20260127.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "짙은 보라와 파랑의 색 변화로 기하학적 장식의 층을 구분합니다.",
+      "summaryEN": "Violet and blue shifts separate layers of geometric ornament.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "geometry",
+        "colour"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260209",
+      "title": "Rikiya GLSL Daily Practice · Triply Periodic Minimal Surfaces",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/02_February/20260209.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/02_February/20260209.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "자이로이드와 두 종류의 슈바르츠 곡면이 서로 변형되면서 반복 구조가 드러납니다.",
+      "summaryEN": "A raymarched surface interpolates between gyroid, Schwarz P and diamond structures.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "minimal surface",
+        "raymarching"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260403",
+      "title": "Rikiya GLSL Daily Practice · Babylonian Fibonacci",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260403.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260403.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "피보나치 수열을 이용한 기하 배치에서 분홍색 점들이 반복 구조를 강조합니다.",
+      "summaryEN": "Pink points accent a geometric composition built around a Fibonacci progression.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Fibonacci",
+        "dots"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260404",
+      "title": "Rikiya GLSL Daily Practice · Quantum Lattice",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260404.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260404.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "어두운 배경 위에 네온빛 입체 격자를 레이마칭으로 그려 깊이를 표현합니다.",
+      "summaryEN": "A raymarched lattice uses luminous edges against a dark field to express depth.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "lattice",
+        "raymarching"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260420",
+      "title": "Rikiya GLSL Daily Practice · Sacred Bloom",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260420.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260420.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "패턴 종류와 만화경 왜곡을 조절하고 박자 입력으로 꽃 모양에 맥동을 더합니다.",
+      "summaryEN": "A pattern selector, kaleidoscopic warp and pulse input control a blooming motif.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "kaleidoscope",
+        "pulse"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "pulse"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260426",
+      "title": "Rikiya GLSL Daily Practice · Sacred Mandala",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260426.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/04_April/20260426.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "겹겹이 쌓은 만다라 무늬를 하나의 화면에서 시간에 따라 변형합니다.",
+      "summaryEN": "Layered mandala geometry deforms over time within a single composition.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "mandala",
+        "layering"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260503",
+      "title": "Rikiya GLSL Daily Practice · Aurora Nebula",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260503.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260503.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "빛의 띠와 미세한 먼지를 공간에 겹치고 난류 강도로 흐름을 바꿉니다.",
+      "summaryEN": "Luminous bands and scattered specks share a volume with adjustable turbulence.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "volumetric",
+        "aurora"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "wave"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260507",
+      "title": "Rikiya GLSL Daily Practice · Comb Jelly",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260507.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260507.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "반투명 입체 몸체 위에 평면 섬모 무늬를 겹쳐 깊이에 따라 달라지는 굴절을 표현합니다.",
+      "summaryEN": "A planar cilia pattern sits over a translucent raymarched body with depth-sensitive refraction.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "translucency",
+        "refraction"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260512",
+      "title": "Rikiya GLSL Daily Practice · Abyssal Veil Jelly",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260512.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260512.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "빛이 통과하는 종 모양과 절차적으로 생성한 얇은 촉수를 결합한 심해 장면입니다.",
+      "summaryEN": "A translucent bell, fine procedural arms and a trailing veil form a deep-sea silhouette.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "deep sea",
+        "translucency"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260531",
+      "title": "Rikiya GLSL Daily Practice · Pikaia",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260531.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/05_May/20260531.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "가느다란 몸을 따라 빛나는 등선과 반복되는 갈매기 모양 무늬를 배치합니다.",
+      "summaryEN": "A glowing dorsal strip and rows of chevrons trace a narrow aquatic form.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Pikaia",
+        "neon"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260630",
+      "title": "Rikiya GLSL Daily Practice · Leanchoilia",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/06_June/20260630.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/06_June/20260630.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "납작한 몸의 분절과 앞쪽의 긴 부속지, 톱니 모양 가장자리를 네온색으로 구분합니다.",
+      "summaryEN": "Neon contours outline paired appendages, a segmented body and serrated edges.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Leanchoilia",
+        "neon"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260706",
+      "title": "Rikiya GLSL Daily Practice · Cambroraster",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/07_July/20260706.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/07_July/20260706.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "넓은 말굽형 등딱지 아래에 작은 지느러미와 굽은 앞다리를 조합합니다.",
+      "summaryEN": "A broad horseshoe shell shelters rows of swimming flaps and hooked frontal limbs.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Cambroraster",
+        "raymarching"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260720",
+      "title": "Rikiya GLSL Daily Practice · Hallucigenia",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/07_July/20260720.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/07_July/20260720.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "등의 긴 가시가 두드러지는 생물의 움직임을 30초 길이로 반복합니다.",
+      "summaryEN": "A thirty-second seamless cycle animates a creature with a distinctive row of spines.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Hallucigenia",
+        "loop"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260727",
+      "title": "Rikiya GLSL Daily Practice · Wiwaxia",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/07_July/20260727.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/07_July/20260727.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "수백 개의 반복 비늘과 길게 솟은 등판을 조합해 30초 길이의 순환 동작을 만듭니다.",
+      "summaryEN": "Hundreds of repeated scales and taller blades move together in a half-minute loop.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Wiwaxia",
+        "loop"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260802",
+      "title": "Rikiya GLSL Daily Practice · Nectocaris",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260802.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260802.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "제트 추진으로 헤엄치는 모습을 네온빛으로 표현한 10초 길이의 반복 애니메이션입니다.",
+      "summaryEN": "A luminous jet-swimming form follows a ten-second cycle with a continuous seam.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Nectocaris",
+        "loop"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260811",
+      "title": "Rikiya GLSL Daily Practice · Marrella",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260811.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260811.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "레이마칭으로 마렐라의 섬세한 윤곽을 그리고 10초마다 동작을 처음으로 연결합니다.",
+      "summaryEN": "A raymarched Marrella silhouette completes a continuous ten-second movement study.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Marrella",
+        "raymarching"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260818",
+      "title": "Rikiya GLSL Daily Practice · Tamisiocaris",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260818.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260818.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "여과 기관이 특징인 타미시오카리스를 입체로 표현하고 10초 주기로 움직입니다.",
+      "summaryEN": "A procedural model of Tamisiocaris cycles through ten seconds of underwater motion.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Tamisiocaris",
+        "loop"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260825",
+      "title": "Rikiya GLSL Daily Practice · Odaraia",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260825.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260825.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "촘촘한 다리와 세 갈래 꼬리의 움직임을 12초짜리 순환 장면에 담습니다.",
+      "summaryEN": "Rows of articulated appendages and a three-bladed tail define the silhouette during a twelve-second drift.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Odaraia",
+        "loop"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260830",
+      "title": "Rikiya GLSL Daily Practice · Tribrachidium",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260830.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/08_August/20260830.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "원반 모양 바탕에서 세 방향으로 굽은 나선형 능선을 만들고 반복 동작을 더합니다.",
+      "summaryEN": "Three sets of spiral ridges animate over a disc in a repeating procedural reconstruction.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Tribrachidium",
+        "radial symmetry"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260922",
+      "title": "Rikiya GLSL Daily Practice · Opabinia · Voronoi Form",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/09_September/20260922.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/09_September/20260922.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "얕은 부조로 표현한 몸체 위로 평면 보로노이 조각들이 이동합니다.",
+      "summaryEN": "Travelling Voronoi cells break up a shallow relief depiction of Opabinia.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Voronoi",
+        "relief"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "rikiya-glsl-20260929",
+      "title": "Rikiya GLSL Daily Practice · Nautilus · Reaction Diffusion",
+      "sourceName": "Rikiya GLSL Daily Practice",
+      "sourceUrl": "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/09_September/20260929.frag",
+      "evidenceUrls": [
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/2026/09_September/20260929.frag",
+        "https://github.com/Rikiya89/glsl_daily_practice/blob/16ae1fad442482953bbd873e8a29ee1a9f9859f3/README.md"
+      ],
+      "summaryKO": "나선 껍질의 방을 따라 에너지가 이동하고 반응 확산 무늬가 겹쳐집니다.",
+      "summaryEN": "Reaction-diffusion patterns overlay a spiral shell as its chambers light in sequence.",
+      "tags": [
+        "GLSL",
+        "TouchDesigner",
+        "Nautilus",
+        "reaction diffusion"
+      ],
+      "targetDomain": "motion",
+      "assetType": "shader",
+      "effects": [
+        "stagger"
+      ],
+      "components": [
+        "shape",
+        "color"
+      ]
+    },
+    {
+      "id": "ztd-chart-dumbbell",
+      "title": "ZTD Charts · Dumbbell",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/dumbbell.tsx",
+      "evidenceUrls": [
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/dumbbell.tsx",
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/README.md"
+      ],
+      "summaryKO": "한 항목의 두 값을 점으로 표시하고 선으로 이어 변화의 크기를 비교합니다.",
+      "summaryEN": "Two markers and their connecting line make the gap between paired observations visible.",
+      "tags": [
+        "charts",
+        "data visualization",
+        "dumbbell"
+      ],
+      "targetDomain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "stroke",
+        "shape"
+      ]
+    },
+    {
+      "id": "ztd-chart-live",
+      "title": "ZTD Charts · Live Line",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/live.tsx",
+      "evidenceUrls": [
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/live.tsx",
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/README.md"
+      ],
+      "summaryKO": "실시간 수치가 들어오면 선을 왼쪽으로 밀고 특정 지점에 초점을 맞추면 이동을 잠시 멈춥니다.",
+      "summaryEN": "A scrolling line advances with incoming readings and pauses when a point receives focus.",
+      "tags": [
+        "charts",
+        "data visualization",
+        "live line"
+      ],
+      "targetDomain": "mixed",
+      "assetType": "interaction",
+      "effects": [
+        "slide"
+      ],
+      "components": [
+        "stroke",
+        "text"
+      ]
+    },
+    {
+      "id": "ztd-chart-lollipop",
+      "title": "ZTD Charts · Lollipop",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/lollipop.tsx",
+      "evidenceUrls": [
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/lollipop.tsx",
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/README.md"
+      ],
+      "summaryKO": "공통 기준선에서 뻗은 가는 막대 끝에 원을 놓아 항목별 수치를 비교합니다.",
+      "summaryEN": "A dot at the tip of each slender stem marks a value relative to a shared baseline.",
+      "tags": [
+        "charts",
+        "data visualization",
+        "lollipop"
+      ],
+      "targetDomain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "stroke",
+        "shape"
+      ]
+    },
+    {
+      "id": "ztd-chart-slope",
+      "title": "ZTD Charts · Slope",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/slope.tsx",
+      "evidenceUrls": [
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/slope.tsx",
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/README.md"
+      ],
+      "summaryKO": "두 시점의 수치를 잇는 선의 기울기와 교차를 통해 항목별 방향 전환을 보여줍니다.",
+      "summaryEN": "Slopes and crossings reveal which categories moved up or down between two observations.",
+      "tags": [
+        "charts",
+        "data visualization",
+        "slope"
+      ],
+      "targetDomain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "stroke",
+        "text"
+      ]
+    },
+    {
+      "id": "ztd-chart-sparkline",
+      "title": "ZTD Charts · Sparkline",
+      "sourceName": "ZTD Charts",
+      "sourceUrl": "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/sparkline.tsx",
+      "evidenceUrls": [
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/packages/ztd-charts/src/charts/sparkline.tsx",
+        "https://github.com/Junhan2/ztd-charts/blob/01dc108a8904d2852220e9a6a922c9e857176926/README.md"
+      ],
+      "summaryKO": "작은 영역에 수치 흐름만 그려 목록 안에서도 추세를 빠르게 읽을 수 있게 합니다.",
+      "summaryEN": "A compact line distils a sequence of values into a trend that fits alongside a label.",
+      "tags": [
+        "charts",
+        "data visualization",
+        "sparkline"
+      ],
+      "targetDomain": "design",
+      "assetType": "design-system",
+      "effects": [],
+      "components": [
+        "stroke"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ray Marching / SDF Scene: Live Demo and AI Prompt — Animation Handbook</title>
+  <meta name="description" content="A 3D scene drawn only from formulas, circled by a camera. Best for art pages. Live demo, how it works and a ready AI prompt.">
+  <link rel="canonical" href="https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/ray-marching-sdf/">
+  <link rel="icon" type="image/png" sizes="96x96" href="../../../favicon.png">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Animation Handbook">
+  <meta property="og:title" content="Ray Marching / SDF Scene: Live Demo and AI Prompt — Animation Handbook">
+  <meta property="og:description" content="A 3D scene drawn only from formulas, circled by a camera. Best for art pages. Live demo, how it works and a ready AI prompt.">
+  <meta property="og:url" content="https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/ray-marching-sdf/">
+  <meta property="og:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ray Marching / SDF Scene: Live Demo and AI Prompt — Animation Handbook">
+  <meta name="twitter:description" content="A 3D scene drawn only from formulas, circled by a camera. Best for art pages. Live demo, how it works and a ready AI prompt.">
+  <meta name="twitter:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Ray Marching / SDF Scene", "name": "Ray Marching / SDF Scene", "description": "A 3D scene drawn only from formulas, circled by a camera. Best for art pages. Live demo, how it works and a ready AI prompt.", "url": "https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/ray-marching-sdf/", "inLanguage": "en", "articleSection": "3D & Advanced", "isPartOf": {"@type": "WebSite", "name": "Animation Handbook", "url": "https://matinmonshizadeh.github.io/animation-handbook/"}, "author": {"@type": "Person", "name": "matinmonshizadeh"}, "keywords": "web animation, CSS animation, 3D & Advanced, Ray Marching / SDF Scene"}</script>
+  <style>
+    :root{--ui-accent:#3fd6c4}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    .stage{position:relative;background:#0b0b0d}
+    canvas{display:block;width:100%;height:100%}
+    .fallback{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;gap:8px;padding:clamp(16px,5vw,32px);background:#0b0b0d;font-size:13px;line-height:1.7;color:rgba(255,255,255,.72);overflow-y:auto;white-space:pre-wrap}
+    .fallback strong{color:#f4f4f2;font-weight:600}
+    /* See inside and Compare: plain words over the picture, and a side view of one ray (the scene itself is drawn by the shader) */
+    .cap{position:absolute;padding:3px 8px;border-radius:5px;background:rgba(11,11,13,.92);color:#f4f4f2;font:600 13px/17px var(--hb-font);pointer-events:none}
+    .ibox,.xcap,.key,.half{display:none}
+    .stage[data-hb-mode="inside"] :is(.ibox,.xcap){display:flex}
+    .stage[data-hb-mode="inside"].steps .key{display:grid}
+    .stage[data-hb-mode="compare"] .half{display:block}
+    .stage.no-gl :is(.ibox,.xcap,.key,.half),.stage.no-gl::after{display:none!important}
+    .ibox{position:absolute;left:10px;bottom:10px;width:min(300px,calc(50% - 30px));max-height:62%;flex-direction:column;gap:6px;pointer-events:none}
+    .ibox>.cap{position:static;flex:none;align-self:flex-start}
+    .pane{position:relative;flex:0 1 150px;min-height:56px;border:1px solid rgba(255,255,255,.2);border-radius:8px;overflow:hidden;background:#0d1117}
+    .pane canvas{position:absolute;inset:0}
+    .stop{top:6px;right:6px;white-space:nowrap}
+    .stage[data-hb-mode="inside"]::after{content:"";position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;pointer-events:none;filter:drop-shadow(0 0 1px #000);
+      background:linear-gradient(#ffd166,#ffd166) center/100% 2px no-repeat,linear-gradient(#ffd166,#ffd166) center/2px 100% no-repeat}
+    .xcap{left:calc(50% + 18px);top:calc(50% - 22px);white-space:nowrap}
+    .key{left:10px;top:10px;white-space:nowrap}
+    .key i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px;background:#0000cc}
+    .key span+span i{background:#ff4d00}
+    .half{top:10px;white-space:nowrap}
+    .h1{left:10px}.h2{left:calc(50% + 10px)}
+    @media (max-width:600px) and (min-height:501px){.ibox{width:auto;right:10px;max-height:calc(50% - 22px)}.pane{flex-basis:84px}}
+    @media (max-width:600px),(max-height:500px){.cap{font-size:12px;line-height:16px}}
+  </style>
+  <link rel="stylesheet" href="../../../assets/css/demo-page.css?v=12">
+  <script src="../../../assets/js/demo-page.js?v=12" defer></script>
+</head>
+<body class="hb" data-hb-kind="loop">
+<nav class="hb-bar" aria-label="Animation Handbook">
+  <a class="hb-home" href="../../../"><svg class="hb-mark" viewBox="0 0 32 32" aria-hidden="true"><g class="g"><circle cx="11.16" cy="20.84" r="6.1"/><circle cx="15.12" cy="16.88" r="6.1"/><circle cx="18.51" cy="13.49" r="6.1"/></g><circle class="b" cx="21.2" cy="10.8" r="6.6"/></svg><span>Animation Handbook</span></a>
+  <span class="hb-pager"><a href="../2-5d-pseudo-3d/" rel="prev" aria-label="Previous: 2.5D / Pseudo-3D"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span><span class="hb-dir">Previous: </span>2.5D / Pseudo-3D</span></a><a href="../gpgpu-particle-system/" rel="next" aria-label="Next: GPGPU Particle System"><span><span class="hb-dir">Next: </span>GPGPU Particle System</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></span>
+  <a class="hb-star" href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener" aria-label="Star on GitHub"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span>Star on GitHub</span></a>
+</nav>
+<main class="hb-page">
+  <header class="hb-head">
+    <p class="hb-cat">06.12 · 3D &amp; Advanced</p>
+    <h1>Ray Marching / SDF Scene</h1>
+    <p class="hb-lede">A 3D scene drawn only from formulas, circled by a camera. Best for art pages.</p>
+  </header>
+
+  <section class="hb-step hb-watch" aria-labelledby="hb-watch-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">1</span>
+      <div><h2 id="hb-watch-title">Watch it</h2><p>It moves by itself. Pause it to look closely, or turn on slow motion to see each part of the movement.</p></div>
+    </div>
+    <div class="seg hb-modes" role="group" aria-label="What the box shows" data-hb-modes>
+      <button type="button" data-hb-mode="normal" class="on" aria-pressed="true">Normal</button>
+      <button type="button" data-hb-mode="inside" aria-pressed="false">See inside</button>
+      <button type="button" data-hb-mode="compare" aria-pressed="false">Compare</button>
+    </div>
+    <div class="stage" id="stage">
+      <canvas id="cvs" role="img" aria-label="A 3D scene of shapes on a floor, seen by a camera that keeps circling them"></canvas>
+      <div class="fallback" id="fallback"></div>
+      <div class="ibox" aria-hidden="true">
+        <p class="cap" data-hb-caption>One ray, seen from the side: each circle reaches the nearest surface, so the ray jumps that far</p>
+        <div class="pane"><canvas id="side"></canvas><p class="cap stop" id="stop-cap" data-hb-caption hidden>Ran out of steps</p></div>
+      </div>
+      <p class="cap xcap" aria-hidden="true" data-hb-caption>This pixel's ray</p>
+      <p class="cap key" aria-hidden="true" data-hb-caption><span><i></i>Blue: the ray finished in a few steps</span><span><i></i>Red: it needed many steps</span></p>
+      <p class="cap half h1" aria-hidden="true" data-hb-caption>Too few steps</p>
+      <p class="cap half h2" aria-hidden="true" data-hb-caption>Enough steps</p>
+    </div>
+    <div class="hb-player">
+      <button class="hb-play" type="button" id="btn-pause" data-hb-pause data-state="playing"><svg class="hb-ic hb-i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><svg class="hb-ic hb-i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z"/></svg><span class="hb-pause-label">Pause</span></button>
+      <label class="hb-toggle"><input class="hb-switch" type="checkbox" role="switch" id="slow-tog" data-hb-slowmo autocomplete="off"><span>Slow motion</span></label>
+    </div>
+    <div class="hb-mode-notes" aria-live="polite">
+      <p data-hb-for="inside" hidden>Inside, every pixel sends a ray into the scene. The side view shows one: each circle reaches the nearest surface, so the ray jumps that far, in smaller and smaller steps near a shape.</p>
+      <p data-hb-for="compare" hidden>Too few steps stops many rays before they reach a surface, so the floor and edges go missing. Enough steps, as set in Detail, lets far more arrive; Low still loses some.</p>
+    </div>
+  </section>
+
+  <section class="hb-step hb-try" aria-labelledby="hb-try-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">2</span>
+      <div><h2 id="hb-try-title">Try it</h2><p>Change a setting and see the difference as it moves.</p></div>
+    </div>
+    <div class="hb-settings">
+      <div class="hb-setting">
+        <p class="hb-setting-name" id="scene-lbl">Scene</p>
+        <div class="seg" id="scene-seg" role="group" aria-labelledby="scene-lbl">
+          <button type="button" data-scene="0" class="on" aria-pressed="true">Blend</button>
+          <button type="button" data-scene="1" aria-pressed="false">Cut-out</button>
+          <button type="button" data-scene="2" aria-pressed="false">Endless</button>
+        </div>
+        <p class="hb-hint">Shapes that melt, shapes cut from shapes, or endless copies.</p>
+      </div>
+      <div class="hb-setting">
+        <p class="hb-setting-name" id="cam-lbl">Camera speed</p>
+        <div class="seg" id="cam-seg" role="group" aria-labelledby="cam-lbl">
+          <button type="button" data-spd="0.35" aria-pressed="false">Slow</button>
+          <button type="button" data-spd="0.6" class="on" aria-pressed="true">Normal</button>
+          <button type="button" data-spd="1" aria-pressed="false">Fast</button>
+        </div>
+        <p class="hb-hint">How fast the camera circles the shapes.</p>
+      </div>
+      <div class="hb-setting">
+        <label class="hb-switch-row"><span>Soft shadows</span><input class="hb-switch" type="checkbox" role="switch" id="shadow-tog" autocomplete="off"></label>
+        <p class="hb-hint">Real soft shadows; costly, so best left off on phones.</p>
+      </div>
+    </div>
+    <details class="hb-options">
+      <summary><span class="hb-more-label">More options</span><span class="hb-less">Fewer options</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="hb-settings">
+        <div class="hb-setting">
+          <label class="hb-switch-row"><span>Corner shading</span><input class="hb-switch" type="checkbox" role="switch" id="ao-tog" checked autocomplete="off"></label>
+          <p class="hb-hint">Darkens creases where surfaces meet.</p>
+        </div>
+        <div class="hb-setting">
+          <p class="hb-setting-name" id="detail-lbl">Detail</p>
+          <div class="seg" id="detail-seg" role="group" aria-labelledby="detail-lbl">
+            <button type="button" data-detail="0" aria-pressed="false">Low</button>
+            <button type="button" data-detail="1" class="on" aria-pressed="true">Medium</button>
+            <button type="button" data-detail="2" aria-pressed="false">High</button>
+          </div>
+          <p class="hb-hint">More steps find thin edges; phones use fewer.</p>
+        </div>
+        <div class="hb-setting">
+          <label class="hb-switch-row"><span>Step count view</span><input class="hb-switch" type="checkbox" role="switch" id="debug-tog" autocomplete="off"></label>
+          <p class="hb-hint">Colors each pixel by how many steps it took.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section class="hb-step hb-prompt-step" aria-labelledby="hb-prompt-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">3</span>
+      <div><h2 id="hb-prompt-title">Copy the prompt</h2><p>Paste it into an AI assistant such as ChatGPT, Claude or Cursor to build this in your own project.</p></div>
+    </div>
+    <div class="hb-card">
+      <p class="hb-prompt">Add a ray-marched 3D scene to [the section you want it in]. Draw the whole scene in a fragment shader, with no 3D models: describe each shape as a formula that gives the distance to its surface, then for every pixel step a ray forward by that distance until it touches a surface, and light that point. Formulas let shapes melt together, be carved out of each other or repeat without end, while a camera circles them. Every pixel does a lot of work, so draw fewer pixels and take fewer steps on phones. If the visitor has reduced motion turned on, show one still frame. Match the settings listed below.</p>
+      <div class="hb-chips-box" hidden>
+        <p class="hb-chips-title">Your settings</p>
+        <ul class="hb-chips"></ul>
+      </div>
+      <div class="hb-copy-row">
+        <button class="hb-copy" type="button"><svg class="hb-ic hb-i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="hb-ic hb-i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="hb-copy-label" aria-live="polite">Copy prompt</span></button>
+        <p class="hb-hint">Replace the words in brackets with your own element. Your settings are added at the end.</p>
+      </div>
+    </div>
+    <div class="hb-star-row"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class="hb-star-btn" href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Star on GitHub</a></div>
+  </section>
+
+  <section class="hb-about" aria-labelledby="hb-what-title">
+    <div class="hb-what">
+      <h2 id="hb-what-title">What it is</h2>
+      <div class="hb-what-text"><p>Ray marching draws a 3D scene without any 3D models. Each shape is a formula that gives the distance to its surface, and for every pixel the shader steps a ray forward by that distance until it touches something, then lights that point. Because the shapes are formulas, they can melt together, be carved out of each other or repeat forever.</p></div>
+    </div>
+    <div class="hb-fit">
+      <h2>Good for</h2>
+      <ul class="hb-tags hb-good"><li>Art pages</li><li>Hero visuals</li><li>Tech demos</li></ul>
+      <h3>Avoid on</h3>
+      <ul class="hb-tags hb-avoid"><li>Behind text</li><li>Low-power devices</li></ul>
+    </div>
+  </section>
+
+  <section class="hb-related" aria-labelledby="hb-related-title">
+    <h2 id="hb-related-title">Similar animations</h2>
+    <div class="hb-rel-list"><a class="hb-rel" href="../volumetric-smoke/"><b>Volumetric Smoke / 3D Noise</b><span>Rays that add up smoke instead of stopping at a surface</span></a><a class="hb-rel" href="../webgl-shader-animation/"><b>WebGL Shader Animation</b><span>Simpler shaders on the same setup</span></a><a class="hb-rel" href="../fluid-simulation/"><b>Fluid / Liquid Simulation</b><span>The same melting of shapes, in 2D</span></a></div>
+  </section>
+</main>
+<footer class="hb-foot"><span>Animation Handbook</span><a href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener">Source on GitHub</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const VS=`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`;
+const FS=`
+precision mediump float;
+uniform vec2 uRes,uOrigin;uniform float uT,uCamAng;uniform int uScene,uMaxSteps;uniform bool uAO,uShadow,uDebug;
+
+float sdSph(vec3 p,float r){return length(p)-r;}
+float sdBox(vec3 p,vec3 b){vec3 q=abs(p)-b;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.);}
+float sdTor(vec3 p,vec2 t){vec2 q=vec2(length(p.xz)-t.x,p.y);return length(q)-t.y;}
+float sdPl(vec3 p){return p.y+1.2;}
+float smin(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+
+vec2 map(vec3 p){
+  float d,id;
+  if(uScene==0){
+    float t1=uT*.3;
+    vec3 q=p;q.y+=sin(uT*.4)*.1;
+    d=sdSph(q,0.62);
+    vec3 q2=p-vec3(-1.4,0.,.2);q2.xz*=rot(uT*.5);
+    d=smin(d,sdBox(q2,vec3(.38)),0.42);
+    vec3 q3=p-vec3(1.4,-.15,0.);q3.xy*=rot(uT*.4);
+    d=smin(d,sdTor(q3,vec2(.52,.19)),0.32);
+    id=d<sdPl(p)?1.:0.;d=min(d,sdPl(p));
+  }else if(uScene==1){
+    float a=sdSph(p,.82),b=sdBox(p,vec3(.56)),c=sdSph(p-.12,.38);
+    float s1=max(a,-b);id=1.;
+    float s2=min(s1,c);if(s2==c)id=2.;
+    d=min(s2,sdPl(p));if(d==sdPl(p))id=0.;
+  }else{
+    vec3 q=p;q.xz=mod(q.xz+1.5,3.)-1.5;
+    vec3 r=q;r.xz*=rot(uT*.2);
+    float base=sdBox(r,vec3(.5));
+    vec3 cr=abs(mod(p.xzy*2.,2.))-1.;
+    float cross3=min(sdBox(cr,vec3(.22,1.,1.)),min(sdBox(cr.yxz,vec3(.22,1.,1.)),sdBox(cr.zyx,vec3(.22,1.,1.))));
+    d=max(base,-cross3);id=1.;d=min(d,sdPl(p));if(d==sdPl(p))id=0.;
+  }
+  return vec2(d,id);
+}
+
+vec3 norm(vec3 p){vec2 e=vec2(.001,0.);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+
+float ao(vec3 p,vec3 n){float a=0.;for(int i=1;i<=5;i++){float d=float(i)*.12;a+=max(0.,d-map(p+n*d).x)/d;}return 1.-a*.3;}
+
+float softshadow(vec3 ro,vec3 rd){float t=.05,sh=1.;for(int i=0;i<20;i++){float d=map(ro+rd*t).x;if(d<.001)return 0.;sh=min(sh,10.*d/t);t+=d;if(t>6.)break;}return sh;}
+
+void main(){
+  vec2 uv=(gl_FragCoord.xy-uOrigin-.5*uRes)/min(uRes.x,uRes.y);
+  float angle=uCamAng;
+  vec3 ro=vec3(sin(angle)*3.8,.6+sin(uT*.2)*.3,cos(angle)*3.8);
+  vec3 ta=vec3(0.,-.1,0.);
+  vec3 ww=normalize(ta-ro),uu=normalize(cross(ww,vec3(0,1,0))),vv=cross(uu,ww);
+  vec3 rd=normalize(uv.x*uu+uv.y*vv+1.6*ww);
+
+  vec3 sky=vec3(.04,.05,.09)+rd.y*.04;
+  vec2 res=vec2(-1.,0.);float t=0.;int steps=0;
+  for(int i=0;i<96;i++){
+    if(i>=uMaxSteps)break;
+    vec2 h=map(ro+rd*t);
+    if(h.x<.001){res=vec2(t,h.y);break;}
+    t+=h.x*0.9;steps=i;
+    if(t>22.)break;
+  }
+
+  if(uDebug){float f=float(steps)/float(uMaxSteps);gl_FragColor=vec4(f,f*.3,(1.-f)*.8,1.);return;}
+
+  vec3 col=sky;
+  if(res.x>0.){
+    vec3 p=ro+rd*res.x,n=norm(p);
+    vec3 lp=vec3(2.5,3.,2.);vec3 ld=normalize(lp-p);
+    float dif=max(dot(n,ld),0.);
+    float sp=pow(max(dot(reflect(-ld,n),-rd),0.),40.);
+    float shd=uShadow?softshadow(p+n*.01,ld):1.;
+    float occ=uAO?ao(p,n):1.;
+    vec3 mat=res.y<.5?vec3(.3,.35,.38):res.y<1.5?vec3(.22,.44,.82):vec3(.78,.38,.18);
+    col=(mat*.12+mat*dif*shd+.7*sp*shd)*occ;
+    // Fog
+    float fog=1.-exp(-res.x*.04);
+    col=mix(col,sky,fog);
+  }
+  gl_FragColor=vec4(sqrt(clamp(col,0.,1.)),1.);
+}`;
+
+const stage=document.getElementById('stage'),cvs=document.getElementById('cvs');
+const fallback=document.getElementById('fallback'),slowTog=document.getElementById('slow-tog');
+let W=0,H=0,gl,prog,U=null,raf=null,paused=false,last=null,curT=0,camA=0;
+let SCENE=0,CAM_SPD=0.6,DETAIL=1,AO=true,SHADOW=false,DEBUG=false;
+// See inside and Compare: the mode on show, and what the canvas says it shows in each one
+let mode='normal';
+const NAMES={normal:cvs.getAttribute('aria-label'),
+  inside:'The 3D scene with one ray drawn from the side: it steps toward the shapes in jumps as big as the gap to the nearest surface',
+  compare:'The scene twice: rays allowed too few steps, with the floor and edges missing, and rays allowed enough'};
+const UNIFORMS=['uRes','uOrigin','uT','uCamAng','uScene','uMaxSteps','uAO','uShadow','uDebug'];
+// The most steps a ray may take at Low, Medium and High: on computers, then on phones
+const STEPS=[[24,48,96],[16,32,64]];
+// Phones are screens up to 600px wide, or up to 500px tall when held sideways
+const PHONE=matchMedia('(max-width:600px),(max-height:500px)');
+function steps(){return STEPS[PHONE.matches?1:0][DETAIL];}
+let MAX_STEPS=steps();
+
+// Cost is one full ray march per *pixel*, so the backing store is what sets the bill. Phones render below CSS resolution, computers
+// cap the pixel ratio at 1.5, and the canvas holds about 300,000 pixels at most (the browser scales it up), which keeps 60 fps on
+// integrated graphics on 1.5x and 2x screens, big desktop stages and tablets.
+function qScale(){const dpr=window.devicePixelRatio||1;return Math.min(PHONE.matches?Math.min(dpr,0.7):Math.min(dpr,1.5),Math.sqrt(300000/Math.max(1,stage.clientWidth*stage.clientHeight)));}
+function fail(msg,detail){
+  cvs.hidden=true;
+  fallback.style.display='flex';stage.classList.add('no-gl');
+  fallback.innerHTML='';
+  const s=document.createElement('strong');s.textContent=msg;fallback.appendChild(s);
+  if(detail){const p=document.createElement('div');p.textContent=detail;fallback.appendChild(p);}
+}
+
+function init(){
+  U=null;
+  gl=cvs.getContext('webgl');
+  if(!gl){fail('WebGL is unavailable in this browser.','The whole scene is a fragment shader — without a GL context there is no geometry left to draw. Try a browser with hardware acceleration enabled.');return false;}
+  let log='';
+  function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))log+=(gl.getShaderInfoLog(x)||'shader compile failed')+'\n';return x;}
+  prog=gl.createProgram();
+  gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));
+  gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));
+  gl.linkProgram(prog);
+  if(!gl.getProgramParameter(prog,gl.LINK_STATUS))log+=(gl.getProgramInfoLog(prog)||'program link failed')+'\n';
+  // A failed compile normally leaves a silent black canvas — say so instead.
+  if(log){console.error(log);fail('The shader failed to build on this GPU.',log.trim());return false;}
+  const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const a=gl.getAttribLocation(prog,'a');
+  gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  U={};UNIFORMS.forEach(n=>{U[n]=gl.getUniformLocation(prog,n);});
+  fallback.style.display='none';stage.classList.remove('no-gl');cvs.hidden=false;
+  return true;
+}
+// Sizes the canvas to the stage and the phone limits, and says whether anything changed. Setting the size clears the
+// canvas, so nothing is touched when the stage is the same size (a phone's address bar showing or hiding also fires resize).
+function layout(force){
+  const s=qScale(),w=Math.max(1,Math.round(stage.clientWidth*s)),h=Math.max(1,Math.round(stage.clientHeight*s)),n=steps();
+  if(!force&&w===W&&h===H&&n===MAX_STEPS)return false;
+  W=cvs.width=w;H=cvs.height=h;MAX_STEPS=n;
+  if(gl&&U)gl.viewport(0,0,W,H);
+  return true;
+}
+// While paused a setting still draws the picture again, so its effect shows without anything moving.
+function refresh(){if(paused&&gl&&U)draw(curT);}
+
+// The loop keeps exactly one pending frame in raf. The clock and the camera's angle add up the time of each drawn frame
+// (at most 50 ms, and a third of it while Slow motion is on), so a pause or a new camera speed never makes the camera jump.
+function render(ts){
+  raf=requestAnimationFrame(render);
+  if(last===null){last=ts;return;} // the first frame after a start only takes the time
+  const dt=ts-last;if(dt<16)return;
+  last=ts;
+  const step=Math.min(dt,50)/1000/(slowTog.checked?3:1);
+  curT+=step;camA+=step*CAM_SPD;
+  draw(curT);
+}
+function draw(t){
+  gl.useProgram(prog);
+  gl.uniform1f(U.uT,t);
+  gl.uniform1f(U.uCamAng,camA);
+  gl.uniform1i(U.uScene,SCENE);
+  gl.uniform1i(U.uAO,AO?1:0);
+  gl.uniform1i(U.uShadow,SHADOW?1:0);
+  gl.uniform1i(U.uDebug,DEBUG?1:0);
+  // Compare: one context, two pictures with a thin line between them; the first lets each ray take a quarter of the steps
+  if(mode==='compare'){
+    const w=(W>>1)-Math.max(1,Math.round(W/400));
+    gl.viewport(0,0,W,H);gl.clearColor(.17,.17,.2,1);gl.clear(gl.COLOR_BUFFER_BIT);
+    view(0,w,Math.max(1,MAX_STEPS>>2));view(W-w,w,MAX_STEPS);
+    gl.viewport(0,0,W,H);
+  }else{
+    view(0,W,MAX_STEPS);
+    if(mode==='inside')drawSide(t);
+  }
+}
+// One picture in a part of the canvas, x and w in canvas pixels; the shader measures from the part's own corner
+function view(x,w,maxSteps){
+  gl.viewport(x,0,w,H);
+  gl.uniform2f(U.uOrigin,x,0);
+  gl.uniform2f(U.uRes,w,H);
+  gl.uniform1i(U.uMaxSteps,maxSteps);
+  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+}
+
+// See inside: one ray, seen from the side. A copy of the shader's scene (the same shapes, numbers and clock) is cut by the upright
+// plane through the camera and the middle of the scene; the middle pixel's ray is then marched through that cut, step by step, as the shader does.
+const mod=(x,y)=>x-y*Math.floor(x/y);
+const sdBox=(x,y,z,a,b,c)=>{const qx=Math.abs(x)-a,qy=Math.abs(y)-b,qz=Math.abs(z)-c;return Math.sqrt(Math.max(qx,0)**2+Math.max(qy,0)**2+Math.max(qz,0)**2)+Math.min(Math.max(qx,qy,qz),0);};
+const smin=(a,b,k)=>{const h=Math.min(Math.max(.5+.5*(b-a)/k,0),1);return b+(a-b)*h-k*h*(1-h);};
+let hitId=0; // which material the last mapJS call ended on: 0 floor, 1 blue, 2 orange
+function mapJS(x,y,z,t,sc){
+  const pl=y+1.2;let d,a,c,s,u,v;
+  if(sc===0){
+    d=Math.sqrt(x*x+(y+Math.sin(t*.4)*.1)**2+z*z)-.62;
+    a=t*.5;c=Math.cos(a);s=Math.sin(a);u=x+1.4;v=z-.2;
+    d=smin(d,sdBox(u*c-v*s,y,u*s+v*c,.38,.38,.38),.42);
+    a=t*.4;c=Math.cos(a);s=Math.sin(a);u=x-1.4;v=y+.15;
+    d=smin(d,Math.sqrt((Math.sqrt((u*c-v*s)**2+z*z)-.52)**2+(u*s+v*c)**2)-.19,.32);
+    hitId=d<pl?1:0;return Math.min(d,pl);
+  }
+  if(sc===1){
+    const A=Math.sqrt(x*x+y*y+z*z)-.82,B=sdBox(x,y,z,.56,.56,.56),C=Math.sqrt((x-.12)**2+(y-.12)**2+(z-.12)**2)-.38;
+    const s2=Math.min(Math.max(A,-B),C);hitId=s2===C?2:1;
+    d=Math.min(s2,pl);if(d===pl)hitId=0;return d;
+  }
+  u=mod(x+1.5,3)-1.5;v=mod(z+1.5,3)-1.5;a=t*.2;c=Math.cos(a);s=Math.sin(a);
+  const X=Math.abs(mod(x*2,2))-1,Y=Math.abs(mod(z*2,2))-1,Z=Math.abs(mod(y*2,2))-1;
+  const cross=Math.min(sdBox(X,Y,Z,.22,1,1),Math.min(sdBox(Y,X,Z,.22,1,1),sdBox(Z,Y,X,.22,1,1)));
+  d=Math.min(Math.max(sdBox(u*c-v*s,y,u*s+v*c,.5,.5,.5),-cross),pl);hitId=d===pl?0:1;return d;
+}
+const side=document.getElementById('side'),sctx=side.getContext('2d'),pane=side.parentNode,stopCap=document.getElementById('stop-cap');
+const grid=document.createElement('canvas'),gctx=grid.getContext('2d'),RT=new Float64Array(96),RH=new Float64Array(96); // RT: where each step of the ray started, RH: how far the nearest surface was
+const MATS=[[.3,.35,.38],[.22,.44,.82],[.78,.38,.18]].map(m=>m.map(c=>c*255));
+const ray={n:0,end:'',te:0,ox:0,oy:0,oz:0,dy:0,dh:0},gridN=[0,0];
+let dist=null,did=null,gimg=null,vk=1,vh=1; // the coarse grid (distance, nearest material), the smoothed picture and the view's scale
+// Scene units to bitmap pixels: the camera sits half a unit in from the left, the floor's foot at the bottom
+const SX=s=>(s+.5)*vk,SY=y=>vh-(y+1.45)*vk,rx=i=>SX(RT[i]*ray.dh),ry=i=>SY(ray.oy+RT[i]*ray.dy);
+function dot(x,y,r){sctx.beginPath();sctx.arc(x,y,r,0,6.2832);sctx.fill();}
+function marchRay(t,ang,sc,maxSteps){
+  const ox=Math.sin(ang)*3.8,oy=.6+Math.sin(t*.2)*.3,oz=Math.cos(ang)*3.8,l=Math.sqrt(ox*ox+(oy+.1)**2+oz*oz),dx=-ox/l,dy=(-.1-oy)/l,dz=-oz/l;
+  let tt=0;ray.end='out';ray.n=0;
+  for(let i=0;i<maxSteps;i++){
+    const h=mapJS(ox+dx*tt,oy+dy*tt,oz+dz*tt,t,sc);RT[i]=tt;RH[i]=h;ray.n=i+1;
+    if(h<.001){ray.end='hit';break;}
+    tt+=h*.9;if(tt>22){ray.end='away';break;}
+  }
+  ray.te=tt;ray.ox=ox;ray.oy=oy;ray.oz=oz;ray.dy=dy;ray.dh=Math.sqrt(dx*dx+dz*dz);
+}
+function sizeSide(){
+  const cw=pane.clientWidth,ch=pane.clientHeight;if(!cw||!ch)return;
+  // About 80 by 45 points on computers, half as many on phones; the picture is smoothed between them at about two pixels a cell
+  const q=Math.min(window.devicePixelRatio||1,2),cell=PHONE.matches?4.2:3.5,nx=Math.ceil(cw/cell),ny=Math.ceil(ch/cell),ox=Math.ceil(cw/2),oy=Math.ceil(ch/2);
+  side.width=Math.round(cw*q);side.height=Math.round(ch*q);grid.width=ox;grid.height=oy;
+  gridN[0]=nx;gridN[1]=ny;dist=new Float32Array(nx*ny);did=new Uint8Array(nx*ny);gimg=gctx.createImageData(ox,oy);
+}
+function drawSide(t){
+  const w=side.width,h=side.height;if(!gimg||!w)return;
+  const q=w/pane.clientWidth,nx=gridN[0],ny=gridN[1],ox=gimg.width,oy=gimg.height,px=gimg.data,hx=-Math.sin(camA),hz=-Math.cos(camA);
+  vk=Math.min(w/6.5,h/2.5);vh=h;marchRay(t,camA,SCENE,MAX_STEPS);
+  const cw=(w/vk)/nx,pw=(w/vk)/ox,n=ray.n; // a grid cell and an output pixel, in scene units
+  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){
+    const s=(i+.5)*cw-.5;dist[j*nx+i]=mapJS(ray.ox+s*hx,(ny-j-.5)/ny*(h/vk)-1.45,ray.oz+s*hz,t,SCENE);did[j*nx+i]=hitId;
+  }
+  // The cut: the distance is blended between grid points at every output pixel. Walls thinner than a cell fall between grid points,
+  // so just outside a surface it is worked out exactly at the pixel, and the edge is drawn half a pixel out so no wall is lost
+  for(let j=0,o=0,reach=(SCENE>1?1.5:.75)*cw;j<oy;j++){
+    const v=Math.min(Math.max((j+.5)/oy*ny-.5,0),ny-1.001),j0=v|0,fy=v-j0,y=(oy-j-.5)/oy*(h/vk)-1.45;
+    for(let i=0;i<ox;i++,o+=4){
+      const u=Math.min(Math.max((i+.5)/ox*nx-.5,0),nx-1.001),fx=u-(u|0),p=j0*nx+(u|0),s=(i+.5)*pw-.5;
+      let d=(dist[p]*(1-fx)+dist[p+1]*fx)*(1-fy)+(dist[p+nx]*(1-fx)+dist[p+nx+1]*fx)*fy,m=MATS[did[p+(fx>.5)+(fy>.5)*nx]];
+      if(d<reach&&d>-.5*cw){d=mapJS(ray.ox+s*hx,y,ray.oz+s*hz,t,SCENE);m=MATS[hitId];}
+      const e=.8+.45*Math.exp(Math.min(d,0)*28);
+      px[o]=m[0]*e;px[o+1]=m[1]*e;px[o+2]=m[2]*e;px[o+3]=(1-d/pw)*255;
+    }
+  }
+  gctx.putImageData(gimg,0,0);sctx.clearRect(0,0,w,h);sctx.drawImage(grid,0,0,w,h);
+  // The ray, with a circle at each step as big as the gap to the nearest surface
+  sctx.lineWidth=1.5*q;sctx.strokeStyle='rgba(63,214,196,.95)';sctx.fillStyle='rgba(63,214,196,.1)';
+  for(let i=0;i<n;i++){sctx.beginPath();sctx.arc(rx(i),ry(i),Math.max(RH[i],0)*vk,0,6.2832);sctx.fill();sctx.stroke();}
+  const ex=SX(ray.te*ray.dh),ey=SY(ray.oy+ray.te*ray.dy),lost=ray.end==='out';
+  sctx.lineWidth=2*q;sctx.strokeStyle=sctx.fillStyle='#ffd166';
+  sctx.beginPath();sctx.moveTo(SX(0),SY(ray.oy));
+  for(let i=0;i<n;i++)sctx.lineTo(rx(i),ry(i));
+  sctx.lineTo(ex,ey);sctx.stroke();
+  for(let i=1;i<n;i++)dot(rx(i),ry(i),2.5*q);
+  sctx.fillStyle='#fff';dot(SX(0),SY(ray.oy),4.5*q);
+  sctx.strokeStyle='#ff6b5e';sctx.beginPath();
+  if(ray.end==='hit')sctx.arc(ex,ey,6*q,0,6.2832);
+  else if(lost){const r=5*q;sctx.moveTo(ex-r,ey-r);sctx.lineTo(ex+r,ey+r);sctx.moveTo(ex+r,ey-r);sctx.lineTo(ex-r,ey+r);}
+  sctx.stroke();
+  if(stopCap.hidden===lost)stopCap.hidden=!lost;
+}
+new ResizeObserver(()=>{sizeSide();if(mode==='inside'&&gl&&U)draw(curT);}).observe(pane);
+
+// Play carries on from the clock and the angle it stopped at; it never stacks a second loop.
+function start(){if(raf!==null||!gl||!U)return;last=null;raf=requestAnimationFrame(render);}
+function stop(){if(raf!==null)cancelAnimationFrame(raf);raf=null;}
+
+// Registered at the top level, before the shared script (deferred) can run: under reduced motion it pauses the
+// loop on arrival, which this listener must catch. Pause cancels the pending frame and the picture stays.
+document.addEventListener('hb:pause',e=>{
+  paused=e.detail.paused;
+  if(paused)stop();else start();
+});
+
+// The mode switch: draw the mode at once; the canvas's name says what it shows.
+document.addEventListener('hb:mode',e=>{
+  mode=e.detail.mode;
+  cvs.setAttribute('aria-label',NAMES[mode]);
+  sizeSide();
+  if(gl&&U)draw(curT);
+});
+
+if(init()){
+  layout(true);
+  draw(0); // the first picture, so a loop that is paused on arrival never shows an empty stage
+  start();
+  window.addEventListener('resize',()=>{if(layout()&&gl&&U)draw(curT);});
+  cvs.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();});
+  cvs.addEventListener('webglcontextrestored',()=>{
+    if(!init())return;
+    layout(true);draw(curT);
+    if(!paused)start();
+  });
+}
+
+function choices(id,pick){
+  const buttons=document.querySelectorAll('#'+id+' button');
+  buttons.forEach(b=>b.addEventListener('click',()=>{
+    buttons.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});
+    pick(b.dataset);
+  }));
+}
+choices('scene-seg',d=>{SCENE=+d.scene;refresh();});
+choices('cam-seg',d=>{CAM_SPD=+d.spd;});
+choices('detail-seg',d=>{DETAIL=+d.detail;MAX_STEPS=steps();refresh();});
+document.getElementById('shadow-tog').addEventListener('change',e=>{SHADOW=e.target.checked;refresh();});
+document.getElementById('ao-tog').addEventListener('change',e=>{AO=e.target.checked;refresh();});
+document.getElementById('debug-tog').addEventListener('change',e=>{DEBUG=e.target.checked;stage.classList.toggle('steps',DEBUG);refresh();});
+</script>
+</body>
+</html>

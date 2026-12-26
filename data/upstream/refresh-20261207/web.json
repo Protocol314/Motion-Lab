@@ -1,0 +1,3062 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-07",
+  "after": "2026-11-30",
+  "baselineCatalogSha256": "7fe51bc5e5cfa90fc3e896aa3259767d7f5b75623362320e4ee7d72759970ca3",
+  "scope": {
+    "externalWebSources": 229,
+    "firstPartySources": 1,
+    "uniqueHosts": 117,
+    "registeredUrls": 3013,
+    "statusCounts": {
+      "same-document": 34,
+      "no-comparable-document": 41,
+      "changed-document": 149,
+      "robots-restricted": 5,
+      "http-error": 1
+    }
+  },
+  "method": "Public HTTPS source documents plus selected publisher APIs, sitemaps, linked content bundles and code revisions. Prior document hashes come from source-refresh-20261130. A changed response hash alone is not an asset release. Source indices refer to the pre-refresh catalog.",
+  "limitations": [
+    "A source-level HTTP check does not prove all linked resources or dynamic components are unchanged. Detailed collection comparisons are recorded where performed.",
+    "HTTP errors and pages skipped after a robots.txt 403 have no change verdict. Updated layouts, analytics, page timestamps or revised text alone do not qualify as new items.",
+    "Some publishers served snapshots dated after the review window. Explicitly later releases were excluded. Unversioned observations do not prove publication dates."
+  ],
+  "sources": [
+    {
+      "index": 2,
+      "sourceId": "src-083a2c3767c6",
+      "url": "https://www.careerhackeralex.com/sharings/cha-motion-kit",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "848824145caa22c27b257d7c25b0cd1c7882da09ad20f1271d58ddefd8fcbae5",
+      "sha256": "848824145caa22c27b257d7c25b0cd1c7882da09ad20f1271d58ddefd8fcbae5"
+    },
+    {
+      "index": 10,
+      "sourceId": "src-c0d7dabb3ed2",
+      "url": "https://animejs.com/",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "53bc1ab942ab04ba5c10ad69b8568f66ef51591dae56711275860ac0ed1124d2",
+      "comparison": {
+        "note": "Supplementary public code history in review window. For three.js, only commits affecting examples/files.json.",
+        "requests": [],
+        "commitCount": 4,
+        "commits": [
+          "7c07a1fe1c6d434164261cfc54ba78f809b9f9f5",
+          "7335a6585502055b8ee85272822d9dafac0f4310",
+          "fbe87edc3cea9edf6012e252c70463b513669e10",
+          "ba162d7b2f6fd2c323eb623ba56d3f49c9cb7cd3"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "sourceId": "src-13d2290b9c41",
+      "url": "https://gsap.com/docs/v3/GSAP",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6ba5f3c7601d955b590d197661bad9cd2e2d43d0b826274e621bfe81344955b9",
+      "sha256": "9ea33adcdded2ce121f1ca5c9c9d02c4812076eabd32e4aa6a6fb2f0f2957bc7",
+      "resolvedUrl": "https://gsap.com/docs/v3/GSAP/"
+    },
+    {
+      "index": 12,
+      "sourceId": "src-239d42adc879",
+      "url": "https://motion.dev/docs/animate",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "d97a67d4f10a9c1183794f6d87fdf6d570e0e4974c5b4cc7ef1c447536203a7d",
+      "sha256": "08216d40837c66c6597e717fdffd6700a5cf0dfeec44dda328205b605664bcd5",
+      "comparison": {
+        "note": "Supplementary public index or changelog. Entry-level decisions are recorded separately.",
+        "requests": [
+          {
+            "url": "https://motion.dev/changelog",
+            "status": 200,
+            "bytes": 649225,
+            "sha256": "8ee8219ae8a2ccfd0d93529761c4abaf67d4f8f179e22a1e24886eaac27b2aa6"
+          }
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "sourceId": "src-e9d9396d339e",
+      "url": "https://www.motion-svg.com/docs",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "b988c38118507d37ae730f23a6d2709918be91cc4491d93e0b748f4c874d53e0",
+      "sha256": "b988c38118507d37ae730f23a6d2709918be91cc4491d93e0b748f4c874d53e0"
+    },
+    {
+      "index": 15,
+      "sourceId": "src-210a3d302c70",
+      "url": "https://docs.svgsketch.com/sdk/animation",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "419521dc91963120f80dd7c127b787e47b502b7096bc53aceca7f01732661911",
+      "sha256": "9e6808dd8d83fa808b7eef350dda04266495a158809d87236dacff68cf060f04",
+      "resolvedUrl": "https://docs.svgsketch.com/sdk/animation/"
+    },
+    {
+      "index": 16,
+      "sourceId": "src-f9a480c48f11",
+      "url": "https://motion.page/docs/sdk/motion-factory",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "5eabcbfcfafdcfe42ae99a69da6a1b4a95f90beb9faf94c5d07bcf94274155b5",
+      "sha256": "f707db94b2e77cc04e49cc6854f7bb1465d8b60ac56220a6d84dd2f29d470d2a"
+    },
+    {
+      "index": 17,
+      "sourceId": "src-7d1db4d766ee",
+      "url": "https://glaze.dev/docs/timelines",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "aaf5bcf6f55aa5fd6520fc7b5fe3a32b6db60f93d00f0730f40ebbef78bbd7fa",
+      "sha256": "f8abadb06740822e05793e88d1067cc3f23bdccb32393f8ff223d3b0d311b239",
+      "resolvedUrl": "https://glaze.dev/docs/timelines/"
+    },
+    {
+      "index": 19,
+      "sourceId": "src-92fdf7ad5b51",
+      "url": "https://webdevpuneet.com/gsap-playground",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "8c07546c315ed471b0d3d813d80c7a85c26175729fea8fa11ba466068bc19a2f",
+      "sha256": "671b572a79abcb9059a5bb0f57fe1a948eccd39ef4916ee9cff27581911f5c86",
+      "resolvedUrl": "https://webdevpuneet.com/gsap-playground/"
+    },
+    {
+      "index": 20,
+      "sourceId": "src-f7ad29e2504a",
+      "url": "https://www.blossom-carousel.com/docs/examples/advanced/custom-scrollbar",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "4dd9773223d3d7fc37dc6ece16e81b16ace9bff4f4e7f3c59c62e53614196a54",
+      "sha256": "7a7a41e148f6428288c723d6e57d6843cdc5b42b6487061057db524e90b29c41"
+    },
+    {
+      "index": 21,
+      "sourceId": "src-123b4837a520",
+      "url": "https://pmndrs.github.io/timeline/getting-started/3-overview",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "8add2e2c9e542f143592bbf5325ec33677a4128d8ad23f3d492210c238a96ecf",
+      "sha256": "8add2e2c9e542f143592bbf5325ec33677a4128d8ad23f3d492210c238a96ecf"
+    },
+    {
+      "index": 22,
+      "sourceId": "src-625fa1a81a8a",
+      "url": "https://mafhper.github.io/nebula",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "6214fe6e33621daf7ad7d603de186944959b2ca6d0d9b7c850fec37052d65d4c",
+      "sha256": "6214fe6e33621daf7ad7d603de186944959b2ca6d0d9b7c850fec37052d65d4c",
+      "resolvedUrl": "https://mafhper.github.io/nebula/"
+    },
+    {
+      "index": 26,
+      "sourceId": "src-fb42041271e5",
+      "url": "https://codeberg.org/evasync/creative-coding-resources",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f0346989df13becb3a924ba9457ed5db94adbdbb9baac7028d2f18758559a942",
+      "sha256": "a9370e18f9b41044f5dcd506c92d1a7a48851c47cb6c299a6482df4f073e5a8c"
+    },
+    {
+      "index": 41,
+      "sourceId": "src-b5bc8cfa039f",
+      "url": "https://bounshy.framer.website/",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "b46ea9682f2d0b9e9cb23621ca6042cafdfc174f452bbd4ae5fe69405970ce6b"
+    },
+    {
+      "index": 42,
+      "sourceId": "src-e987049e78e8",
+      "url": "https://tricklekit.dev/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "2678345983d43de868c68bb07520a15eacf34650c9ffb4b85b4f9155337aefb6",
+      "sha256": "2678345983d43de868c68bb07520a15eacf34650c9ffb4b85b4f9155337aefb6"
+    },
+    {
+      "index": 43,
+      "sourceId": "src-13aa3cb785b7",
+      "url": "https://tympanus.net/codrops/2026/04/10/the-exat-microsite-pushing-a-typography-showcase-to-new-creative-extremes",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ac71596db4dc6db94c302605e299dd32d75c9a210c8bfbbb0a46ce9b6262939c",
+      "sha256": "f2a42d3f6b9a2a7352a6f5bb7807b7bce24eebc7c22785e4af666a3f73fa89aa",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/04/10/the-exat-microsite-pushing-a-typography-showcase-to-new-creative-extremes/",
+      "comparison": {
+        "note": "Supplementary public index or changelog. Entry-level decisions are recorded separately.",
+        "requests": [
+          {
+            "url": "https://tympanus.net/codrops/feed/",
+            "status": 200,
+            "bytes": 9067,
+            "sha256": "ffb6ad7f0042cf809bd165b4e820b66a645563812e43e9d0daa945b6627ac8b0"
+          }
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "sourceId": "src-3f0115e7381e",
+      "url": "https://www.framer.com/marketplace/plugins/text-effects-kit",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "69c720d39b35c2de43221c20d29f822d7b6daa12c63bf91efb7fdd77ba0eab01",
+      "sha256": "2be0e7a9f353d1a01ca1cb594e79d0e2bfeede55a00a4de6e4c97e3722880568",
+      "resolvedUrl": "https://www.framer.com/marketplace/plugins/text-effects-kit/"
+    },
+    {
+      "index": 46,
+      "sourceId": "src-cf91b3823953",
+      "url": "https://www.hontran.dev/blog/mat-voyce-case-study-award-winning-portfolio",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "5a0250093b223eb1c07df9719ae4f25af6868ca60999a3c4d97254e3ccd5b285",
+      "sha256": "f0628b9b261db9e5141cf024cf4e12cd573c85a1f75bfb7abe2d2838ce57eb9c"
+    },
+    {
+      "index": 47,
+      "sourceId": "src-777f7a7ddb85",
+      "url": "https://realmaker.de/texttweener",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b1fea7c2b62dcf80ce57400eb57028d899e735cd43eeaaf231c0ef2e59437624",
+      "sha256": "120f6f2d858446cdfbc53329a9f204df1a579c2861f2c5dbe5a73f2785b485eb",
+      "resolvedUrl": "https://realmaker.de/texttweener/"
+    },
+    {
+      "index": 48,
+      "sourceId": "src-f95b68b64cd7",
+      "url": "https://aicanvas.me/components/playful",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "63d7fbffd89fdce5082e3971bd994b56c34a15a5c5eb55842886f03bd4deac88",
+      "sha256": "85d995069e9b9d98ed9c495aa225f8bc45dfee151702abba602e4e0a5254fe0c"
+    },
+    {
+      "index": 49,
+      "sourceId": "src-1e7d67afcd8f",
+      "url": "https://voidenergy.dev/kinetic-text",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "ed0db1b6e6c7a02b8c4f94295e0e4930a2e4be53c970e0f239e22401be2165eb",
+      "sha256": "ed0db1b6e6c7a02b8c4f94295e0e4930a2e4be53c970e0f239e22401be2165eb"
+    },
+    {
+      "index": 50,
+      "sourceId": "src-7c18a2172194",
+      "url": "https://crucibleui.com/components/text/recast",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "afb1a0f83eff902475fc90681c645c00f5b650e595d9fed7321b7f16fe18f68c",
+      "sha256": "afb1a0f83eff902475fc90681c645c00f5b650e595d9fed7321b7f16fe18f68c"
+    },
+    {
+      "index": 51,
+      "sourceId": "src-d8d669a2d046",
+      "url": "https://cojeev.com/ui/docs/falling-text",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "9bfb1f1934ac475877892adbea4d5c0627784de4788abcfc82b2771869ea2481",
+      "sha256": "ab37bc6f40d1de91d44cfeb22680e3b2a04fefbf32306b476528962c008c6682",
+      "resolvedUrl": "https://cojeev.com/ui/docs/falling-text/"
+    },
+    {
+      "index": 52,
+      "sourceId": "src-cfad80ab1b95",
+      "url": "https://atlassian.design/foundations/motion",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "94d9dce69e1b5e79073e98f75eebec5a0f37dd95a83ea829ca08ede191bc3470",
+      "sha256": "d9688c8f13e9fae831c1817c55bbd514c4eb9aa742c79d7d86161d6405b8aff6"
+    },
+    {
+      "index": 53,
+      "sourceId": "src-f2a8553ad295",
+      "url": "https://xd.adobe.com/ideas/wp-content/uploads/2021/06/Animation-in-Design-Systems.pdf",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "c7906be62638285cb431db503ba029fc71eba563607800a8b4d3521e6ebe3b74",
+      "sha256": "c7906be62638285cb431db503ba029fc71eba563607800a8b4d3521e6ebe3b74"
+    },
+    {
+      "index": 54,
+      "sourceId": "src-4f8f2f2bfc63",
+      "url": "https://design.gitlab.com/brand-design/motion",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "626e27620eb719a92fcc4061119cd212c2bac99e860ce6976ad208f20513db0c",
+      "resolvedUrl": "https://design.gitlab.com/brand-design/motion/"
+    },
+    {
+      "index": 55,
+      "sourceId": "src-dd32cdf72276",
+      "url": "https://motion-studio.mtmograph.com/libraries/color",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "d584b943fb3fda18753912e68b6438bd5ba809de822a91475117914f51cffbc7",
+      "sha256": "b6f1e5d676c2d953ef1b9ce3d4cc4bacf94d0141d8a6933407b9c1fe2d95ac03"
+    },
+    {
+      "index": 56,
+      "sourceId": "src-26ff4c09b13c",
+      "url": "https://brand.github.com/motion/principles",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ebcdd9b3be6ea7c18ab0df346af1abfa970f46998ebdc71be9ba5a27605d962e",
+      "sha256": "5ffe356daf938de3daf37166342c8712057cda7abb9a254ef3a247195a3e7e3a"
+    },
+    {
+      "index": 57,
+      "sourceId": "src-31607873ae66",
+      "url": "https://kaleidoscope.qwilr.com/design/guides/motion",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f1e77ae489ece901f2b68b37e49a0c10d018c6ef4a9b5b1a57056ad4b12eeceb",
+      "sha256": "9e107420142c35c4429677fc37098c38fb90d05afbf7802db7f4dd8a915d5a62",
+      "resolvedUrl": "https://kaleidoscope.qwilr.com/design/guides/motion/"
+    },
+    {
+      "index": 58,
+      "sourceId": "src-e914a1db735d",
+      "url": "https://brand.gocardless.com/motion",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "1f8db731a4e2551a9090b375348df69e5aaf89bf77ad65adffd0b15b21c43d54",
+      "sha256": "1f8db731a4e2551a9090b375348df69e5aaf89bf77ad65adffd0b15b21c43d54"
+    },
+    {
+      "index": 59,
+      "sourceId": "src-0112e4737e4b",
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b00977b2835807e647d3a230b6deaeafa8b429d68ab58cba0a88ef495bbae4c2",
+      "sha256": "3abf061e6ed7c89fdbaf976efde4f11d84252776ed03a393d60f19ca2b6c4e22"
+    },
+    {
+      "index": 60,
+      "sourceId": "src-4631169c1e98",
+      "url": "https://atlan.com/brand/motion",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b9afcd4ae91d61e0d5a7ac2d738738ce9b0f352861878a557341a226b4d9988c",
+      "sha256": "c0b2bb34d9f61edf7f2077e560665ffa298b07087c437e5228f7b1f0a5b97a95",
+      "resolvedUrl": "https://atlan.com/brand/motion/"
+    },
+    {
+      "index": 61,
+      "sourceId": "src-278e3a8aad57",
+      "url": "https://designbetter.style/motion",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "6352dd0f9fc4d73faa4b1a2214bf9bb04670617950c5230858d0464b83ee592c",
+      "sha256": "6352dd0f9fc4d73faa4b1a2214bf9bb04670617950c5230858d0464b83ee592c"
+    },
+    {
+      "index": 62,
+      "sourceId": "src-0034eecafcec",
+      "url": "https://www.designsystems.com/5-steps-for-including-motion-design-in-your-system",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "7365c2e2443863d0c87a2be25844299bc39bf4fd01c8b3f522b1e5d552115946",
+      "sha256": "3a648b99357106d3768d3ea48be173faea9c9619e938ed2b1488c1a731dde718",
+      "resolvedUrl": "https://www.designsystems.com/5-steps-for-including-motion-design-in-your-system/"
+    },
+    {
+      "index": 64,
+      "sourceId": "src-169825d70c6c",
+      "url": "https://motion.dev/ui",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "651f5755ae436a7c61f250465259b476dae97b7480859f4245e9f04511766151",
+      "sha256": "3fff540190accacd9d3af08e153dd112403773b21e621f2aa5c11fd3b7616269"
+    },
+    {
+      "index": 75,
+      "sourceId": "src-cbc173e5d425",
+      "url": "https://suplab.cc/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "de9af119dd304412017a046a37ca904816c0c06181a9ad9eb04920f8a4ff20a7",
+      "sha256": "2c2662bef289e558cf0f7a1e4b668afa03c289a40dd26bcbab992a5fe0282378"
+    },
+    {
+      "index": 76,
+      "sourceId": "src-0394015ed6d2",
+      "url": "https://sailor.studio/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a5ef23d52af58abf8c86f265838404df0bfbe97a7f828d777d8f91dc2c376a59",
+      "sha256": "a8553c162bdfcecd41911d19174d62b26c1a292004d3274642aadd3cedf7db5b",
+      "comparison": {
+        "note": "Project sitemap screened for changes in window.",
+        "requests": [
+          {
+            "url": "https://sailor.studio/project-sitemap.xml",
+            "status": 200,
+            "bytes": 97464,
+            "sha256": "492a34af52226ec7216be369ce02816ac59d53c5a006335c9455d292f1a33b38"
+          }
+        ],
+        "modified": []
+      }
+    },
+    {
+      "index": 77,
+      "sourceId": "src-e79b23f1819f",
+      "url": "https://superfluidestudio.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "34270159eadebbad3e71bdc715241a0e72f1764b6e8970f30fee367372cc9852",
+      "sha256": "dd64533596246d68f4a1122a9c36959a33d42ff1834ca731767ab53ec5965253"
+    },
+    {
+      "index": 78,
+      "sourceId": "src-17c018595dc1",
+      "url": "https://www.asquareportal.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "0e56d60f8e5dea9f5c04e1bb9c75dd8d70edd14cfffeffb78b96deb8e1930a12",
+      "sha256": "e12d4794dff25e3698d4b699317328ee47d3343caa0e9fe0df3c19ab644b42d3"
+    },
+    {
+      "index": 79,
+      "sourceId": "src-831a5681388c",
+      "url": "https://pekingpeking.de/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "797afcebdbdff3485586670f12236a3052472dc4b482bd6c846da77e0f1190bd",
+      "sha256": "797afcebdbdff3485586670f12236a3052472dc4b482bd6c846da77e0f1190bd"
+    },
+    {
+      "index": 80,
+      "sourceId": "src-38b23d6fb080",
+      "url": "https://studiocarlos.fr/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "9a65053b36feef87ca592a5cba54f4c1f184b0438413736ad6c5d9b9d3682552",
+      "sha256": "057b3fdbf25128088f567a481b99d9b77881c32b7032d26c9e360fefd1345164",
+      "initialStatus": "ReadTimeout"
+    },
+    {
+      "index": 81,
+      "sourceId": "src-ab540bfcb3c8",
+      "url": "https://sordello.net/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "95e9aa9c75665c26e1b2d9e2c58282934321c9d31da221973d00d87db3f151e2",
+      "sha256": "95e9aa9c75665c26e1b2d9e2c58282934321c9d31da221973d00d87db3f151e2",
+      "initialStatus": "ReadTimeout"
+    },
+    {
+      "index": 82,
+      "sourceId": "src-67d29bb6b1c9",
+      "url": "https://bewegtbildgrafik.de/studio",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "d4a55330b62e3524dc5bd4975ed613ea1ac782b2de550c307aa2b8b2232e13c6",
+      "sha256": "5f4e76abed10211c7c7bdc413e45c17a6748221a579b39ebbfd22b4baa162348"
+    },
+    {
+      "index": 83,
+      "sourceId": "src-0c9d96909092",
+      "url": "https://ggfx.com.br/en",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "2b684f62a50cb9f33b66d28539818446a19abc9eb88a0d5fe8e50159af6aaf40",
+      "sha256": "2b684f62a50cb9f33b66d28539818446a19abc9eb88a0d5fe8e50159af6aaf40",
+      "resolvedUrl": "https://ggfx.com.br/en/"
+    },
+    {
+      "index": 84,
+      "sourceId": "src-9d634748079d",
+      "url": "https://obj.studio/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "daa4c66be464f686e254f5c7e5b0db0fdbb890606929e8904349f4b244f45bcb",
+      "sha256": "daa4c66be464f686e254f5c7e5b0db0fdbb890606929e8904349f4b244f45bcb"
+    },
+    {
+      "index": 85,
+      "sourceId": "src-5afec08fff45",
+      "url": "https://vjsuave.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "c5b80fb4725dce2623156a7b4333f4f4a673fc19a65ebaf54d79adb99a1046e5",
+      "sha256": "a04fdffaded61383960b7ad4b20b2722fd294ef2b0e0ee01506cdcab625367aa"
+    },
+    {
+      "index": 86,
+      "sourceId": "src-ef1e865f7cd4",
+      "url": "https://www.julienlevy.studio/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "fd1091c512bac340a2748766288ac49e1bc4705910febf791224d8b938dafd17",
+      "sha256": "fd1091c512bac340a2748766288ac49e1bc4705910febf791224d8b938dafd17",
+      "initialStatus": "ReadTimeout"
+    },
+    {
+      "index": 87,
+      "sourceId": "src-14e1c727d6a3",
+      "url": "https://geronimo-paris.fr/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "7f6f80da5455f4e681c061a900d932cfa565c303f6bbe4ebeb416bc68c05d432",
+      "sha256": "71e4b4b4ea6e41546c1fc578f3aa54a5efa92ece2a453231f43e8014a0692298"
+    },
+    {
+      "index": 88,
+      "sourceId": "src-e8c64a4c474e",
+      "url": "https://lurestudio.org/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "d4feeaa8042924763280ce103cb9f8613e5ba31e6067139b5611c3ed69df2c80",
+      "sha256": "ef4528a74688554dff52023c78dc05d7ecd1c47c016ea174453b2f37bc5a977c"
+    },
+    {
+      "index": 89,
+      "sourceId": "src-8d0ca9fc6772",
+      "url": "https://www.behance.net/zeofmotion",
+      "registeredUrls": 1,
+      "status": "robots-restricted",
+      "http": "robots-stop",
+      "robotsHttpStatus": 403
+    },
+    {
+      "index": 90,
+      "sourceId": "src-5a9875b195c8",
+      "url": "https://p5js.org/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "8d29cc393e6587d3b92bbe52256964804abe995f33085cebed533048766d65e3",
+      "sha256": "17067898a637347922257a79c21e99a62d80b0917ac8ea9752dca914813d5bfe",
+      "comparison": {
+        "note": "Supplementary public code history in review window. For three.js, only commits affecting examples/files.json.",
+        "requests": [
+          {
+            "url": "https://p5js.org/examples/",
+            "status": 200,
+            "bytes": 122888,
+            "sha256": "0ecc526572bb3a70c782f4658b0cb7a882f25ba7ada9c38135fd404ff3bb09a9"
+          }
+        ],
+        "commitCount": 7,
+        "commits": [
+          "57cd67d718525cd0f1e5e9a7d54b67017dc502f9",
+          "77da0dc8a5e154b000aa054d74429a8723ee364e",
+          "985ee24f30b14683ae9675df732b5737abab3877",
+          "66189d4de6754d32b3afdc6f89ccc59b8df94d17",
+          "c16759debf592afd9dfb1842eac613907927c48c",
+          "e650f2ca88a72d47d43a9323c065fe1376171ea0",
+          "72941642b90b79f06626ef8bedc65f23e888bd0a"
+        ]
+      }
+    },
+    {
+      "index": 91,
+      "sourceId": "src-be9e40b9672b",
+      "url": "https://threejs.org/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "874bf40021a302e61fa29ee53016e3c37e910dcdc01d404eacd06cf27f058d81",
+      "sha256": "29280f06670c13e0ca4efb469a0f4e8c04e881cb6e3d8386bc369c27aa4f34e3",
+      "comparison": {
+        "note": "Supplementary public code history in review window. For three.js, only commits affecting examples/files.json.",
+        "requests": [
+          {
+            "url": "https://threejs.org/examples/files.json",
+            "status": 200,
+            "bytes": 18221,
+            "sha256": "654aa6d8151608ba72d526dcf11120bc0932f144a9bae9da9850de0156c9703c"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/mrdoob/three.js/8c808ac855be78ef06f37f28f4ef5465254e03c9/examples/files.json",
+            "status": 200,
+            "bytes": 18290,
+            "sha256": "2900cdf4e71a3cdc3c552738643e871838966b953dd821c42540f0b0e9783c03"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/mrdoob/three.js/a5bab9e04c0666fd27d6b5c4b0d5f8800bc2984f/examples/files.json",
+            "status": 200,
+            "bytes": 18322,
+            "sha256": "35be8cce990d5a7781312f7f66cddee5c77ec5dd7f4a46db07c1d361d1a0ed03"
+          }
+        ],
+        "commitCount": 2,
+        "commits": [
+          "a5bab9e04c0666fd27d6b5c4b0d5f8800bc2984f",
+          "443b7e237d6e42d1e5bacb78c447c75f1199684a"
+        ],
+        "repository": "https://github.com/mrdoob/three.js",
+        "addedAtRevision": "a5bab9e04c0666fd27d6b5c4b0d5f8800bc2984f",
+        "newExamples": [
+          "webgpu_impostors",
+          "webgpu_meshlets_impostors"
+        ],
+        "removed": [
+          "webgl_simple_gi"
+        ],
+        "evidence": "web-links.json"
+      }
+    },
+    {
+      "index": 92,
+      "sourceId": "src-b3edae2f8ac3",
+      "url": "https://thebookofshaders.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "7dc09065ac601f75f6583dbbed465dd41c1ccefb1d44175db424184583ae445f",
+      "sha256": "5e41ab562587b50ee74be27c80d3d0c1dfe17bd4b6dd57df07179ffe46533ae3"
+    },
+    {
+      "index": 93,
+      "sourceId": "src-27c4ee9c1f6d",
+      "url": "https://www.openprocessing.org/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "24bd7bb255a907cef1e46ad88d4f8cda325027d94919bbbc88a843702460da9b",
+      "sha256": "68fc8f4c8921c2e71e0342f102138667352545313f00ae46c506059d9808d68f",
+      "resolvedUrl": "https://openprocessing.org/"
+    },
+    {
+      "index": 94,
+      "sourceId": "src-6f5b453c8cb9",
+      "url": "https://rive.app/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "4f382a20a56febfc9cf28f911ddfd7dc1180d4b2b1f2a7774ed557984f35ee00",
+      "sha256": "1692d11eaab30f975f78bd411b755941091b4fbbc1cc5f2735c07617a7a7ee47",
+      "comparison": {
+        "note": "Supplementary public code history in review window. For three.js, only commits affecting examples/files.json.",
+        "requests": [],
+        "commitCount": 2,
+        "commits": [
+          "9db89c3bdc5cf6ca0f6e4c84dc3417740465da88",
+          "99824458d69847e031d6bc5bc630a5427d98ba3a"
+        ]
+      }
+    },
+    {
+      "index": 95,
+      "sourceId": "src-d696b2741a55",
+      "url": "https://www.shadergradient.co/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "c5b13a97a3f31cdc05d65f1c5ee705c761688a982ef12b3a6a513eeed0b1fdcd",
+      "sha256": "c5b13a97a3f31cdc05d65f1c5ee705c761688a982ef12b3a6a513eeed0b1fdcd",
+      "resolvedUrl": "https://shadergradient.co/"
+    },
+    {
+      "index": 96,
+      "sourceId": "src-0b9ed6cb83f0",
+      "url": "https://haikei.app/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "3ccc806e23827b7f06fe3a23cda38f478e966ae4594995d4920d03d55a83e134",
+      "sha256": "2a3a28951d5ad48ee8c6bf8ae5bf9667f11e452837ed6c6de3c9d889d05622d7"
+    },
+    {
+      "index": 97,
+      "sourceId": "src-78844f4df3ce",
+      "url": "https://animista.net/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f25be4a7255907e348bd5b0c1b4130962df784eb7ce4a38b2fdc6b1e69351f93",
+      "sha256": "c2f56c79c13a620082324e33f8dd5b8b45be72e2ad862a346db019a0613aaf71"
+    },
+    {
+      "index": 98,
+      "sourceId": "src-90b777d56f3d",
+      "url": "https://easings.net/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "10720a769f341225064833565ee9817a94c84bc3de320784874cfe8d760022c0",
+      "sha256": "10720a769f341225064833565ee9817a94c84bc3de320784874cfe8d760022c0"
+    },
+    {
+      "index": 99,
+      "sourceId": "src-79b90a44f8fc",
+      "url": "https://coolors.co/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f423617372ca3beb50b621b1053367ef94f24bf3f467d0b0bf919434866df0d6",
+      "sha256": "3c48627bd46f9695d4883d9b1d62561a93f23461c333c62417a6e425e268294d"
+    },
+    {
+      "index": 100,
+      "sourceId": "src-b2aeb96d5fed",
+      "url": "https://colorhunt.co/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b76e11f124599e40ac0226dd20673035d3dc089dec1d40a6e63c3181053681fc",
+      "sha256": "f969981c3547e5dc62938dc35c7d843154bf1e5dc12e6903cc4be03d2f383d49"
+    },
+    {
+      "index": 101,
+      "sourceId": "src-1ad346fb0330",
+      "url": "https://color.adobe.com/create/color-wheel",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "1036e83af758ddaf1c749c6bf21867822d796bd208134065f63419e5f0575d14",
+      "sha256": "5a2976219e9a0bf72ab0c0d8fc550dc838203699bddbfb0917d59e474d0c2e6a"
+    },
+    {
+      "index": 102,
+      "sourceId": "src-546795e38db3",
+      "url": "https://cssgradient.io/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "a2fd722c200a7b0cc4d0ec1e8756d709777b20871f9ad8f95607b92c53b2399f",
+      "sha256": "a2fd722c200a7b0cc4d0ec1e8756d709777b20871f9ad8f95607b92c53b2399f"
+    },
+    {
+      "index": 103,
+      "sourceId": "src-761a08d2ec8b",
+      "url": "https://uigradients.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a4fcf664c5db424ba286b50135aa6ab3fe8d6f1efea5ca6b7509ce46fd2790d1",
+      "sha256": "39f7ddee7c064a50f53e3b023eb326864e10730bc831bd3065e75ca1e03eb80d"
+    },
+    {
+      "index": 104,
+      "sourceId": "src-43e9ca32c333",
+      "url": "https://oodesign.github.io/mesh-gradients",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "03915cee25c6d2d8d7ef3726c8700b738e771fdb88122b44704ba2eb5d1bf98d",
+      "sha256": "ff12c5a99108ac8975ebb8ed65300242029a43678dd5833e49740a16b670d039",
+      "resolvedUrl": "https://meshgradients.com"
+    },
+    {
+      "index": 105,
+      "sourceId": "src-3296cab297ad",
+      "url": "https://mycolor.space/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "70b094fad21e4bb4a67443c9278424ca09de81067699ad98115c015f8be10e2c",
+      "sha256": "70b094fad21e4bb4a67443c9278424ca09de81067699ad98115c015f8be10e2c"
+    },
+    {
+      "index": 106,
+      "sourceId": "src-de01ac3290ef",
+      "url": "https://paletton.com/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "ee945f8bf6d183a4e974218c3ea8e4616d17029aa353d378cb597675203c5d5b",
+      "sha256": "ee945f8bf6d183a4e974218c3ea8e4616d17029aa353d378cb597675203c5d5b"
+    },
+    {
+      "index": 107,
+      "sourceId": "src-fe4479fd63ff",
+      "url": "https://gradient.shapefactory.co/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "2ab4624ee742b8f766b3c11970fdf130c2185550aa196f9b6fbd109cfaea4529",
+      "sha256": "7efeb1e613cf8070347039e9444fb477fb1161ab080f1e5d76512314af845ab2"
+    },
+    {
+      "index": 108,
+      "sourceId": "src-803b72c778d1",
+      "url": "https://cubic-bezier.com/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "cf99ae7c7b0999e4789a530bfb5ab437b81c9ddc7ad1854341f6bdbfb43f2edc",
+      "sha256": "cf99ae7c7b0999e4789a530bfb5ab437b81c9ddc7ad1854341f6bdbfb43f2edc"
+    },
+    {
+      "index": 109,
+      "sourceId": "src-995b57b28377",
+      "url": "https://www.svgbackgrounds.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "8c6550bf3221764831fb4f8d841cdc103ef2ed50f67ceecd5d5395df5dd5d1b9",
+      "sha256": "2f57d9cde30c2b9b255f37dc366eebf37429c9075821c25de72478f2b7749457"
+    },
+    {
+      "index": 110,
+      "sourceId": "src-2ae6d03e0af6",
+      "url": "https://barba.js.org/docs/advanced/transitions",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "b5330086c46053e00168968d9247bf8a869d01e19bf205154d16715c46a28dbb",
+      "sha256": "b5330086c46053e00168968d9247bf8a869d01e19bf205154d16715c46a28dbb",
+      "resolvedUrl": "https://barba.js.org/docs/advanced/transitions/",
+      "initialStatus": "ValueError"
+    },
+    {
+      "index": 111,
+      "sourceId": "src-862de4cb4c56",
+      "url": "https://swup.js.org/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "8a976d2c01cfc1967e3dca674bc1a3f67e4374e8ed026aac68b6da93c4a86543",
+      "sha256": "481ad8b79db742df8dac2a5edc6733bdf25097c54af4bd1c1e254a01b5a7d1f5",
+      "comparison": {
+        "note": "Supplementary public code history in review window. For three.js, only commits affecting examples/files.json.",
+        "requests": [],
+        "commitCount": 0,
+        "commits": []
+      }
+    },
+    {
+      "index": 112,
+      "sourceId": "src-9ced77981010",
+      "url": "https://highway.js.org/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "a9b98bf6106d3c65ce474a2fe2336a3ed486e51a5b1824b688f1b6552c10eb8d",
+      "sha256": "a9b98bf6106d3c65ce474a2fe2336a3ed486e51a5b1824b688f1b6552c10eb8d"
+    },
+    {
+      "index": 113,
+      "sourceId": "src-4954943e6cf7",
+      "url": "https://reactbits.dev/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "52214ce48e897b2c714fdd7ae4d0bdc1c94e8738be81e912e144409cbea44b53",
+      "sha256": "5d82bcdbedb8825f2ab59da2a6be0ba1e6b5ee081191933bbef6b8497bae3f78",
+      "comparison": {
+        "note": "Supplementary public index or changelog. Entry-level decisions are recorded separately.",
+        "requests": [
+          {
+            "url": "https://reactbits.dev/get-started/changelog",
+            "status": 200,
+            "bytes": 90678,
+            "sha256": "fb58f8796a36a889c10b2c78e300845bcbc82427d26b0bf9e0cd4bea21980741"
+          }
+        ]
+      }
+    },
+    {
+      "index": 114,
+      "sourceId": "src-d367e4b4939b",
+      "url": "https://magicui.design/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ef974ce734bb691c30813df6ad2895c132fabf4dee636ba7f6f31e0364117441",
+      "sha256": "9cf2a5857af17f8683a20b1866f938292747f27223eb7dd79e9fe290d8a3139a",
+      "comparison": {
+        "note": "Supplementary public index or changelog. Entry-level decisions are recorded separately.",
+        "requests": [
+          {
+            "url": "https://magicui.design/sitemap.xml",
+            "status": 200,
+            "bytes": 31515,
+            "sha256": "f703f684a5d69ebc1558ac2488b57c9ace77d673e70d761820fdb5060ca062bc"
+          }
+        ]
+      }
+    },
+    {
+      "index": 115,
+      "sourceId": "src-5705016d6201",
+      "url": "https://ui.aceternity.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "22a7fdf6b6ff1fccb36c0b19aac4a8c3dc5997c532acc49f3b9d255629aa488e",
+      "sha256": "2c65c183a76995a62aa63cf04d3804cdeffd390c93c270b63f1da7aa6beec1b5",
+      "comparison": {
+        "note": "Supplementary public index or changelog. Entry-level decisions are recorded separately.",
+        "requests": [
+          {
+            "url": "https://ui.aceternity.com/changelog",
+            "status": 200,
+            "bytes": 596415,
+            "sha256": "328548e5e4db51d6a4578653467ed96509ce5f9f79d581fd9a4a708580c939d9"
+          }
+        ]
+      }
+    },
+    {
+      "index": 117,
+      "sourceId": "src-50418b743a5c",
+      "url": "https://pixijs.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "bd6e2acd71d62b9d79d016edd21ccc8c609608f4beb9dfb4e9269b651e0c50b3",
+      "sha256": "6a0aee6f37f41c079d4d67bd65f58b72dfe15697dade2b77d5a2af5f0a26bea7",
+      "comparison": {
+        "note": "Supplementary public code history in review window. For three.js, only commits affecting examples/files.json.",
+        "requests": [
+          {
+            "url": "https://pixijs.com/sitemap.xml",
+            "status": 200,
+            "bytes": 41338,
+            "sha256": "ea2e0d7853466f6d8975d53824779b0caac853ac500e8600416ebeafd3c1c48d"
+          }
+        ],
+        "commitCount": 9,
+        "commits": [
+          "4f9e736f0010c2fa153a7aac81af324c77450d62",
+          "5b4464bfa61fed190211a9afae096756f1bf211a",
+          "b7dc6d9b73b9bdec65b9772d43aa75334d98c102",
+          "8a50d7d55433d834a5ef771df22a592bc399d935",
+          "90190bc90c7cb5caaf93bf506f62e7d9140def35",
+          "74de7062689adbfa418ec5dbf6f02a9ac6c43279",
+          "788d6f53ffe2e19c22d84fb200e3d7c6d49048b4",
+          "b4475b87653791fe3f44423e7715b84e49f337c1",
+          "546c48e1114aeec76b37a521c0e497d06a3ea6a1"
+        ]
+      }
+    },
+    {
+      "index": 118,
+      "sourceId": "src-5ea41f3555bd",
+      "url": "https://shaders.com/",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "cefda70389fd5427bd0eba0d2335b71a819eeaac347878308341e081ec345aad",
+      "sha256": "2830d880968067f8704bad97446bf7b1abfbd37d5a9fbeffa5b1dfc56ad2474d",
+      "comparison": {
+        "note": "No per-entry last modification dates advertised in the public sitemap.",
+        "requests": [
+          {
+            "url": "https://shaders.com/sitemap.xml",
+            "status": 200,
+            "bytes": 542278,
+            "sha256": "70f2a287de5a7310635bc78b2dbe8cdbfe0c9e66f615b70c7105018dfc551415"
+          }
+        ],
+        "listed": 917
+      }
+    },
+    {
+      "index": 119,
+      "sourceId": "src-21d86b227fe6",
+      "url": "https://field.io/work/113-spring-generative-brand-expressions",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "574dfdac807d819b7eac1266e3bacdf8869257bb72bf7f512de7f9a9b931c8e1",
+      "sha256": "3fcaa0b67972fdac98df531e3a6af256e04ee1311d16b25752cdf5838756382e"
+    },
+    {
+      "index": 120,
+      "sourceId": "src-603a1502b75b",
+      "url": "https://www.cleverfranke.com/research/adc-brand-identity",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "511fedd9eacb52c8ae9eedb2b305d97062211285dbe066f6b3330c71d54e0887",
+      "sha256": "58c8251f2d39eea0cdde6246a1adbc55fd82c1ea1690c4e0ee92c12b752149cd"
+    },
+    {
+      "index": 121,
+      "sourceId": "src-40e5ab628315",
+      "url": "https://www.brand.airbus.com/en/guidelines/imagery-and-audiovisual/motion-design",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b24cbeedcb2bd39e86a2b1fe93da86d471618f3b8540894ca6590b7369091cba",
+      "sha256": "f609f3ae859055478a46c59b45cc9ff24547085df25b611b1e7ff4ae049a9abf"
+    },
+    {
+      "index": 122,
+      "sourceId": "src-590ac11edec4",
+      "url": "https://arxiv.org/abs/2510.07638",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "71c80c3dfd8013068de9c454a4ada0a1dab9d21472659c8e180875c477eca092",
+      "sha256": "71c80c3dfd8013068de9c454a4ada0a1dab9d21472659c8e180875c477eca092"
+    },
+    {
+      "index": 124,
+      "sourceId": "src-e62a0c3321fe",
+      "url": "https://www.animastudio.co.uk/work/frakt-motion-system",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "18b8cd46c4f2abca3331774ab42fa7c3f941fb6954caf6d7e02cc2a0503070d4",
+      "sha256": "d55fbb73451df1126e29c7573bfb1f5a1889bf31b1ae932a38e5e7ccb9480858",
+      "resolvedUrl": "https://www.animastudio.co.uk/work/frakt-motion-system/"
+    },
+    {
+      "index": 125,
+      "sourceId": "src-1bf250c2d182",
+      "url": "https://mellomotion.co/goodman",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ca7f0697ca9a31a55a875af9aa25f27e30807c7a40b087953c7a6a54aa3a98cd",
+      "sha256": "8db00444ddae61bc9e0c11f0521c6883ae00a342321e43672e1576c6f58dde38"
+    },
+    {
+      "index": 127,
+      "sourceId": "src-f70d68176ee6",
+      "url": "https://levymsn.github.io/LiveSVG",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "102e57967a68a560d4183a08373076adc3d409fb4cb7266b3d4d44e48797c64b",
+      "resolvedUrl": "https://matanlevy.com/LiveSVG/"
+    },
+    {
+      "index": 130,
+      "sourceId": "src-f4cf9d7c7932",
+      "url": "https://yukinonooo.github.io/VAnimProject",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "fc68fe3df82d270765021e381e5085b2202fd6e67c11997b098eb3a3618c1440",
+      "sha256": "fc68fe3df82d270765021e381e5085b2202fd6e67c11997b098eb3a3618c1440",
+      "resolvedUrl": "https://yukinonooo.github.io/VAnimProject/"
+    },
+    {
+      "index": 132,
+      "sourceId": "src-33c85709f445",
+      "url": "https://www.ultratype.tv/xiidra-kinetic-typography-video",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "adb301f95eecdfd68576458867ff76c6fa5ed00978f73272ccd21a8c02242009",
+      "sha256": "959f632c480823e2418b64d12f3a257484ed81d913e50997d74a22fc2e6771ce"
+    },
+    {
+      "index": 133,
+      "sourceId": "src-0b2d2f9aec35",
+      "url": "https://brand.zalando.com/identity/motion/motion-typography",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "1cf98592ecbc47c5b9dede64438193c77edd720796a4760c8356ddb53fa71c27",
+      "resolvedUrl": "https://brand.zalando.com/identity/motion/motion-typography/"
+    },
+    {
+      "index": 137,
+      "sourceId": "src-f00aebe87454",
+      "url": "https://ui.aceternity.com/interactions/compare-slider",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "1c40cbcee3889e372b25bf7d5854f628b90333ce26b6f45baf29d39b03997e4a",
+      "sha256": "12f84f7e8ca853a5fc282b09f3c9025bbc394925c820d3fd202847234348e401"
+    },
+    {
+      "index": 138,
+      "sourceId": "src-e3ea9cb46c7d",
+      "url": "https://ui.aceternity.com/interactions/gooey-waitlist",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "045f4a12a2851f598f76aca51ad16773e7180fd87b940b139d8cc8af6653a64d",
+      "sha256": "d328380af9078622dcfb99a59a077c92e91c51d661fba36211c3472ec40c42dc"
+    },
+    {
+      "index": 139,
+      "sourceId": "src-c865a2c3e4c1",
+      "url": "https://ui.aceternity.com/interactions/disintegrating-gallery",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ac3d4dd3310aa4c0b08c12a074ccf573bdb8484e5eaaff57871ed0b0a15b4b51",
+      "sha256": "0d5696d031b0912f940c4d7291faf1a1472c9993579053d310cfb9c0b9aa6b63"
+    },
+    {
+      "index": 140,
+      "sourceId": "src-120bbf4b9aa7",
+      "url": "https://ui.aceternity.com/interactions/infinite-card-grid",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "cc69429c698ccfcb44bc65fe360029e99614a64e82e7d5bdab5e158e43b21829",
+      "sha256": "a8275fe99cd3843292ada341d2c44bb5374992d244609bde9536711a303d3805"
+    },
+    {
+      "index": 141,
+      "sourceId": "src-4a4c9d718940",
+      "url": "https://ui.aceternity.com/interactions/hover-image-links",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f4f392c11797010e1b4e62f42a88146b35e359ef492b01d5dbe04d75d3f83d47",
+      "sha256": "5bf47542702f28744591686a95c183f29bf79e5d140056a1f1d6cce32344ed12"
+    },
+    {
+      "index": 142,
+      "sourceId": "src-e12e04bb0ae3",
+      "url": "https://ui.aceternity.com/interactions/gravity-trail",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "bb6c11d59a704e1a562205e65d0d67466936fe5f63ebb5c2224c44fdee99fea3",
+      "sha256": "953eb77531f1bcbff3c4e4658f3e3eb3224ad75c84760c6d450f891d3f585b71"
+    },
+    {
+      "index": 143,
+      "sourceId": "src-474e219cf6a6",
+      "url": "https://ui.aceternity.com/interactions/grid-zoom-image",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "02376c9f17c6d9eeedd23b680f2f07eaf9355217f84508f150affe9ac6beddb5",
+      "sha256": "e333873734820180e7636daa71a6d4b9590098cbbd5f5469ca58255525905702"
+    },
+    {
+      "index": 144,
+      "sourceId": "src-242fdae02f76",
+      "url": "https://ui.aceternity.com/interactions/image-particles",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "79494190120362e97598804e8e6e2a858185c48c2fbfb80bb008db9e15198ec0",
+      "sha256": "713916547ca8116680c16a7e0f85e74596b697d634a816ccf8a44d412b202b07"
+    },
+    {
+      "index": 145,
+      "sourceId": "src-5e514425e085",
+      "url": "https://ui.aceternity.com/interactions/matrix-trail",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "22132c8b1a6b899d44b3afe5b2e37dcffc43122561c7165441f9197bb23721ad",
+      "sha256": "f0553ccebf51bcf9aa3540ad149a0a230a229e32b0ddb2b8ba77adbe562b249d"
+    },
+    {
+      "index": 146,
+      "sourceId": "src-e2491a40721d",
+      "url": "https://ui.aceternity.com/components/liquid-glass",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a22b39a100ba08f7dd21b3d028ea4075f3c3ccecfbabac10786ab1abbfd15120",
+      "sha256": "81bb422b560a29243bbaf23c206832391116a32a01c6ff09af53ab9e89cf294a"
+    },
+    {
+      "index": 147,
+      "sourceId": "src-45a1a62927db",
+      "url": "https://ui.aceternity.com/components/background-cubes-grid",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a9fae06c71c3ebc728ed6770aa277a0b73a52e3bc602da1b472be140a2a86109",
+      "sha256": "4223a71109df7f59cd50e2f553078c9982c2a75f00402ce2b7b43d4b7d4b9057"
+    },
+    {
+      "index": 148,
+      "sourceId": "src-e4493c0e3126",
+      "url": "https://polyfork.dev/asset/progress-bar-4da04c",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a0fda42a570ab194c74a7227f27e834d1e5c513826a1a10cb38149cc0b64628b",
+      "sha256": "f1160822ff37b9290346c24af788e8882ed9b76a32fcc74638c0e6f09696c559",
+      "comparison": {
+        "note": "Sitemap lastmod indicates modification only. Kit counted once. Individual mesh page edits not treated as new releases.",
+        "requests": [
+          {
+            "url": "https://polyfork.dev/sitemap.xml",
+            "status": 200,
+            "bytes": 469745,
+            "sha256": "aa9781847a72c3e7e6cbaa790e705a149cb4072536fbac0e7d8497f646520e84"
+          },
+          {
+            "url": "https://polyfork.dev/licensing",
+            "status": 200,
+            "bytes": 24523,
+            "sha256": "aa8151a70d93232a4107ddbac1f915cc2de003327f129ad9a56e4e4993ab527d"
+          }
+        ],
+        "registeredPagesMatched": 5,
+        "assetPagesModified": 226,
+        "kitsModified": [
+          "https://polyfork.dev/kit/contemporary-tokyo-downtown-da1b75"
+        ]
+      }
+    },
+    {
+      "index": 149,
+      "sourceId": "src-92a69639e410",
+      "url": "https://polyfork.dev/asset/axis-triad-187443",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "c4bf5dff69f98828427dfe0b716a9570a3012efacd4eca30bee21dd9eefe313b",
+      "sha256": "97c4efbbd67df82126e77be86ce9408bc0c98eea7289d745234921efbc530596",
+      "relatedIndex": 148
+    },
+    {
+      "index": 150,
+      "sourceId": "src-36df6558cac9",
+      "url": "https://polyfork.dev/asset/transform-gizmo-eed249",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b02da93920fa3a2d0bb2ae689ce0cfb63456b3a658d64678375750df3c9fa4df",
+      "sha256": "fab6094b8d8f31689fba318dc02a73c57e01e78d83c0f8aef4d41a4f866ccd08",
+      "relatedIndex": 148
+    },
+    {
+      "index": 151,
+      "sourceId": "src-314b0e7697f3",
+      "url": "https://polyfork.dev/asset/content-card-1e37ea",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "cb52e3c5d993db01c6067b9c542b10ffd59f54f6b2d43cb33368bd4fbad6dac1",
+      "sha256": "bbf418b87f5783a946d3ecf5bd44d552cb2008ff93dd0b7a465cd605d9defc1c",
+      "relatedIndex": 148
+    },
+    {
+      "index": 152,
+      "sourceId": "src-73a25f710f59",
+      "url": "https://experiments.thisiswhitespace.com/liquid-glass-recorder",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f3e5fb6df3e661296fede2cff1e725ad400849103ea593bf450edecb0c0a7057",
+      "sha256": "46c5e2f2a2e42017e193cebe07f1c3934db15813d09bf9801a67783dacbdd682",
+      "comparison": {
+        "note": "Public index and separately reachable prior pages. The jungle cursor has a GitHub source already.",
+        "requests": [
+          {
+            "url": "https://experiments.thisiswhitespace.com/",
+            "status": 200,
+            "bytes": 126747,
+            "sha256": "beaffd148274354db3db1c694e2e2e863720ddb84a6bf9f6577603ee454a105e"
+          }
+        ],
+        "listed": 31,
+        "additionalPaths": [
+          "/longday"
+        ],
+        "notInIndex": [
+          "/clay-toggle",
+          "/creativity-dial",
+          "/elastic-bars",
+          "/folder-gallery",
+          "/microchip-viewer",
+          "/morph-blob",
+          "/neural-burst",
+          "/shape-cards"
+        ]
+      }
+    },
+    {
+      "index": 153,
+      "sourceId": "src-3eb1ac06c3fc",
+      "url": "https://experiments.thisiswhitespace.com/cephalopod",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "43827ed50984031decd38a88359e4ff0cf2bc13774daa6ddb2ec38db4aa2c98d",
+      "sha256": "58d4644a2df607a83167b98be7c4ff10093a0f756237919ec57aeed2046e57d1",
+      "relatedIndex": 152
+    },
+    {
+      "index": 154,
+      "sourceId": "src-2f32020a7b9f",
+      "url": "https://experiments.thisiswhitespace.com/vine-overgrowth",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "d85c7e97ebfa185b619d96ddadaf6414c94ffec95f3f7a0572ac4a79faec03f7",
+      "sha256": "568a184df6bf4e9dd1135c72a786db4ad4737cb8c8f2bb9e174ffecc116b4ada",
+      "relatedIndex": 152
+    },
+    {
+      "index": 155,
+      "sourceId": "src-8a4c3b23aa76",
+      "url": "https://experiments.thisiswhitespace.com/surface-dissolve",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6c343f51740a040e8bf8a577acc33091ac03e30d50a55304d6474673a7ca73bb",
+      "sha256": "b273aacaf425242d5ff46e9ebd62e2591c0aafb0b9cb6477e3827a4bcf41fb7b",
+      "relatedIndex": 152
+    },
+    {
+      "index": 156,
+      "sourceId": "src-b431fb42dcbc",
+      "url": "https://experiments.thisiswhitespace.com/dot-sphere-card",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6332ad8f5581fb659e859ca57ae4055c4f8fd131e20fd8f5da7e9a417f60134d",
+      "sha256": "fcb4e2d894c5d742815758ebf4fc8bb9bd32ba5385d226338b29cf081d89bc99",
+      "relatedIndex": 152
+    },
+    {
+      "index": 157,
+      "sourceId": "src-0d7812a57aa5",
+      "url": "https://experiments.thisiswhitespace.com/glass-hero",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "fd53f4547b8d1acbb5c1fc0540e69db3cbf481d0b3c0720efe44a7822561d29a",
+      "sha256": "77d06bf27f29cd12beb4663dc5cd07737c091488a6edc52f3313938c338d0eec",
+      "relatedIndex": 152
+    },
+    {
+      "index": 158,
+      "sourceId": "src-b12ca70b8274",
+      "url": "https://experiments.thisiswhitespace.com/pendant-lamp",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "8a23161bb5b1ecaa5787c58f7dbeba0d72f9f8dbcfe8749cbe73369ea3df44b0",
+      "sha256": "1e852c5eeb14a77de08b55bead3a08deaa4ef533c6ccd99795b9653ad237f8ec",
+      "relatedIndex": 152
+    },
+    {
+      "index": 159,
+      "sourceId": "src-f5f4076dff8c",
+      "url": "https://experiments.thisiswhitespace.com/action-wheel",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "e736a4977b3ddc9346bbc6f479c72ef4b6d3fa3a93b49cd486a2c525eb62d25f",
+      "sha256": "82ab03bfc52314e69532c44a33424854a0810a67c5c66afffefd1d6d6b56a855",
+      "relatedIndex": 152
+    },
+    {
+      "index": 160,
+      "sourceId": "src-1dd77cc3a358",
+      "url": "https://experiments.thisiswhitespace.com/cuboid-chain",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b7293324fea4896fefa7531b20054f91d6316023ed1bfe325c273b0ed80d9907",
+      "sha256": "43b07ca313c9e5f47ba73c77ab0e2841e51fdf6ed1bcf10b34db2e89ed34523e",
+      "relatedIndex": 152
+    },
+    {
+      "index": 161,
+      "sourceId": "src-bb9c9038c501",
+      "url": "https://experiments.thisiswhitespace.com/trace-cards",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "962b208fec954a2ef447b513996058059c448ac641817e2b0507d72f2ac39479",
+      "sha256": "bc738ae7817d8ecd80d46df9e786ac6b18d181dce711b8cd437bf81dadc1984e",
+      "relatedIndex": 152
+    },
+    {
+      "index": 162,
+      "sourceId": "src-af4f2f8b00c1",
+      "url": "https://experiments.thisiswhitespace.com/pattern-cards",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b0caeb549d0eee8a3430f8faac7762ef08c794df7b38b28c467fcb1f419e5177",
+      "sha256": "60c43cbd75706fe9b528f940e2618c430be41aa3e58f3e8c1cffead7cef2491e",
+      "relatedIndex": 152
+    },
+    {
+      "index": 163,
+      "sourceId": "src-88c0df11e0fb",
+      "url": "https://experiments.thisiswhitespace.com/twisting-ribbons",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b50aafa52dcf43337ae44fddf9ca8c72b99ae8e259b5917911624e597d6f5686",
+      "sha256": "d3cb6178533cd773fa6dd6821bc758c811baaddd633681e5931b6348906f0e9c",
+      "relatedIndex": 152
+    },
+    {
+      "index": 164,
+      "sourceId": "src-7b3e4faa24e5",
+      "url": "https://experiments.thisiswhitespace.com/dot-form",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6652d2dcf6f02acc1002bc5529115a27c0a7842136e3770748559d6feb312cbb",
+      "sha256": "3f6af3f4a37e2095d5db299872032b838397a535821029c3b2812f4da7584caf",
+      "relatedIndex": 152
+    },
+    {
+      "index": 165,
+      "sourceId": "src-9bb6578d1f71",
+      "url": "https://experiments.thisiswhitespace.com/shader-deck",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "43a867ef7190e9be43b2bb8030a33b33c36f170dbd185f16a8cf137e7ed179f5",
+      "sha256": "094a365026b5cff249602d4299e3a416aa0cdcff17bf910fa7ae6d19c91e91f2",
+      "relatedIndex": 152
+    },
+    {
+      "index": 166,
+      "sourceId": "src-e402bf574f21",
+      "url": "https://experiments.thisiswhitespace.com/code-slice-hero",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "c048a52d1807dfdbb20912d7d21489b114e70a1466f0268912dc169c0be0355e",
+      "sha256": "3ccde8b9431f11cda2f367497f8e5cd56682b701f45341b2795cd68a807546f5",
+      "relatedIndex": 152
+    },
+    {
+      "index": 167,
+      "sourceId": "src-3a248464843a",
+      "url": "https://experiments.thisiswhitespace.com/dot-phone-carousel",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6e98a9e69f22db753bfdb8e90f0c13c259bfae57c9bfd2e033ad78eff532f95a",
+      "sha256": "93c912d1dfc95e7ed27a6a8bf4bf88139f0230e6de33707a3b94d9a5150accb5",
+      "relatedIndex": 152
+    },
+    {
+      "index": 168,
+      "sourceId": "src-58edf167753c",
+      "url": "https://experiments.thisiswhitespace.com/cursor-nav",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ca0f719b24c37d0fcf93826133e2f29e80c609ba983e99f14574dd14a59c20b0",
+      "sha256": "bdb50d588b5f81f008f357b1b236f56721d41648726434d53af112b7ff1582a2",
+      "relatedIndex": 152
+    },
+    {
+      "index": 169,
+      "sourceId": "src-820dc9034fe8",
+      "url": "https://experiments.thisiswhitespace.com/particle-phones",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "cedf1c58375561877b229e743f7744faf164966ee148ec1a6c69dbb0e3ec3fd4",
+      "sha256": "aca7bb981c6c60f3379e5e28f852ac4b2ac97a99e98539fc95f751dcfdc7c7ac",
+      "relatedIndex": 152
+    },
+    {
+      "index": 170,
+      "sourceId": "src-296791f1ab84",
+      "url": "https://experiments.thisiswhitespace.com/dot-hover-cards",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "b93e634b18380b37038b9fc7e20043e796bf33163fcfe347b5b208a22b52325b",
+      "sha256": "20c4a0d824974cc50a7ddcfa9ca3996679c6830eaeb4deb4576d7f2d7d5f3fc1",
+      "relatedIndex": 152
+    },
+    {
+      "index": 171,
+      "sourceId": "src-c391930b8091",
+      "url": "https://experiments.thisiswhitespace.com/curtain-sidebar",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "1bc1dc51545381ac723463ff59323c65ce6fe64eec49309f811837f18e1818c9",
+      "sha256": "4f263fcd6dbc6d66681c632eef15ce023be760337730aec9a482bd47da8f0492",
+      "relatedIndex": 152
+    },
+    {
+      "index": 172,
+      "sourceId": "src-ec6b7a0f24af",
+      "url": "https://experiments.thisiswhitespace.com/mobius-strip",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ec928942daffe1c9e73f178ed62baaf53f9c9db355120958d0e50e48c655ae39",
+      "sha256": "6934546c4370219f016264053082774567cad05b0f66809473cff93afdc9ef1a",
+      "relatedIndex": 152
+    },
+    {
+      "index": 173,
+      "sourceId": "src-890abf2c1f9b",
+      "url": "https://experiments.thisiswhitespace.com/shader-cards",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ccbeea4d0c650c7b7daab56e3d97053914adcfdf8b5a48186060ec12f670a02b",
+      "sha256": "068f33c3fc20809a024e1b1374a18dd407926dcac24e53b562c40a7e772b8cd2",
+      "relatedIndex": 152
+    },
+    {
+      "index": 174,
+      "sourceId": "src-abe4e0e94898",
+      "url": "https://experiments.thisiswhitespace.com/html-in-canvas",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "960bffa531b54016171a518b99b11c017e591b83eb24767ee30103594da0b729",
+      "sha256": "f51a92e1a295a4a6d88a48383d5051d14384ca22902b9163acccd71685a03a38",
+      "relatedIndex": 152
+    },
+    {
+      "index": 175,
+      "sourceId": "src-ec8d24482499",
+      "url": "https://experiments.thisiswhitespace.com/shape-cards",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "aaa1f80d6f5b2485086deee93b42b23ccc17daba780c900254465ec9ba262839",
+      "sha256": "b8eaf6cbb76614a809345c776604dca092d35401fc758b65bacd37dd61e8d10e",
+      "relatedIndex": 152
+    },
+    {
+      "index": 176,
+      "sourceId": "src-4ae570a44824",
+      "url": "https://experiments.thisiswhitespace.com/viewport-transition",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "16bb4df7eebe4615c0e3d79973232fc792df4940edf2ae845923941573bc6d1a",
+      "sha256": "418e95d757464f3c3f93bca167ba317706fb864184c574304e52574f68ffa8ed",
+      "relatedIndex": 152
+    },
+    {
+      "index": 177,
+      "sourceId": "src-d550133d8225",
+      "url": "https://experiments.thisiswhitespace.com/folder-gallery",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "fa44e3c97d2c63fe8b495cf93798f3d743e36c976cb174ffc7eb05c5d320b5dc",
+      "sha256": "c26fc66b859a479a7c2816592e0407d708d1165366c74c125e1e4961bb3eb492",
+      "relatedIndex": 152
+    },
+    {
+      "index": 178,
+      "sourceId": "src-e6a908aa66cb",
+      "url": "https://experiments.thisiswhitespace.com/clay-toggle",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "65b22a8f3b58a486ee51e0530ec15aa7f9261d0080078d03c19968ce2568a2d4",
+      "sha256": "65831160bda50b663841db9a41f8c04082894b091bc5172d13bbe01ef393882a",
+      "relatedIndex": 152
+    },
+    {
+      "index": 179,
+      "sourceId": "src-2321bbde6f90",
+      "url": "https://experiments.thisiswhitespace.com/morph-blob",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6fee8a5fcc6e5f51d40530579fc590bbd4c848158cdcda03c1e2e27141e4b78b",
+      "sha256": "f5ab0284acea834b6072f3310539db032a3c4d5993a7c87b25d67502493c7123",
+      "relatedIndex": 152
+    },
+    {
+      "index": 180,
+      "sourceId": "src-a9b41a62af94",
+      "url": "https://experiments.thisiswhitespace.com/neural-burst",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "e124bc13e5c45925bedaa4d9d38546254ebc92cfc022ea2b4e4ef7289727b059",
+      "sha256": "4ec4b9522df07431ae41a83935a3bd9f6814bb06c70f5460b185092fa83bfd5a",
+      "relatedIndex": 152
+    },
+    {
+      "index": 181,
+      "sourceId": "src-03935b5ba98f",
+      "url": "https://experiments.thisiswhitespace.com/creativity-dial",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f926fc917760cd01ed8cc937aeb3246de9a754295e9f0d29391de590acaddc8b",
+      "sha256": "6b8f125ce327662daf00b3813c5a26808c68bfcb26d3149dc7cb2174ab45c2ac",
+      "relatedIndex": 152
+    },
+    {
+      "index": 182,
+      "sourceId": "src-55ccf309c09e",
+      "url": "https://experiments.thisiswhitespace.com/elastic-bars",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "e632b3a063e971967905f68920ecbd2c06fb6d57edd0ab4d2ae2d9f73b52e21b",
+      "sha256": "cb49e4f69d57235fb4290acd10777c996ac813aaa55b66b27096f75ff5475248",
+      "relatedIndex": 152
+    },
+    {
+      "index": 183,
+      "sourceId": "src-d7955ce4c309",
+      "url": "https://experiments.thisiswhitespace.com/microchip-viewer",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6df126741ad1cd3072f250f2385ed1ca3c0e51075b8bfed6bb84e9ab668cd96e",
+      "sha256": "02da8bc983ec3e04ac10c46ed4c405d8b1e03af5380c6f179f2c703f4dfbc7ce",
+      "relatedIndex": 152
+    },
+    {
+      "index": 184,
+      "sourceId": "src-052896ba01a5",
+      "url": "https://aphelion-seven.vercel.app/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "ee6a8612366c9555ceca5ca228dfbf4dfda5945084ea724cf3b8dc085407a67f",
+      "sha256": "ee6a8612366c9555ceca5ca228dfbf4dfda5945084ea724cf3b8dc085407a67f"
+    },
+    {
+      "index": 185,
+      "sourceId": "src-6c9c79accabf",
+      "url": "https://getdesign.md",
+      "registeredUrls": 26,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "99e9be025cb22c05d5c82e839b0d3eb2bfa40e3ef5ed02cfe0089c0007b6faa6",
+      "comparison": {
+        "note": "Both canonical route styles checked in the sitemap. Last modification dates are not release dates. No harvesting of design documents or paid content.",
+        "requests": [
+          {
+            "url": "https://getdesign.md/sitemap.xml",
+            "status": 200,
+            "bytes": 277290,
+            "sha256": "648525e482af60a6330829045083ef00cf3775bfbd8bb3c76e5d3c4256d22cad"
+          },
+          {
+            "url": "https://getdesign.md/license",
+            "status": 200,
+            "bytes": 45831,
+            "sha256": "65c0ad8fc78ad3e15c33a34179777ab1aeab92ad387a62ea893c9e85fb991684"
+          }
+        ],
+        "listings": 903,
+        "matched": 26,
+        "missing": [],
+        "modifiedInWindow": 19
+      }
+    },
+    {
+      "index": 186,
+      "sourceId": "src-09e440f57396",
+      "url": "https://mobbin.com/",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "d8c8d74f3cdddc54cc177b09c1eecf2bb39f34ae43043d99a0e2b9af12e74654"
+    },
+    {
+      "index": 187,
+      "sourceId": "src-2c02d56b4af0",
+      "url": "https://motion-reference.takayustudio.jp/",
+      "registeredUrls": 528,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a8bf1794317e1712be1c237a5781554c0cea18c0b1d8f7fc95f821541386d124",
+      "sha256": "74fcd371c57254f9d4af87632da2915676093b2d79ee020deaf2a124832a3329",
+      "comparison": {
+        "note": "The operator changed the shell. The currently linked library still contains all underlying study IDs. The separate accents counter is from a bundle versioned after the cutoff. No accent additions inferred.",
+        "requests": [
+          {
+            "url": "https://motion-reference.takayustudio.jp/data/library.js?v=20261224-9",
+            "status": 200,
+            "bytes": 624974,
+            "sha256": "5aeb7e882e6ffd4dbe79f71623b6ef862eae27536e6ed090044eecde944cf0b5"
+          }
+        ],
+        "listings": 782,
+        "matched": 528,
+        "missing": [],
+        "priorStudyExamples": 782,
+        "retainedExamplesMatched": 782,
+        "additionalExampleIds": [],
+        "bundleVersion": "20261224-9",
+        "accentsExcluded": 1100
+      }
+    },
+    {
+      "index": 188,
+      "sourceId": "src-9999873acbf8",
+      "url": "https://design-diversity.vercel.app",
+      "registeredUrls": 100,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "c0978f533a3ca31a2dbb45b4a39cb3e741bcb1253af7094decf1fe91f3bdea71",
+      "sha256": "3501e4a93710387d8fc486d49108713d6a81b2c10e17f51a3d142c1f84719d0f",
+      "comparison": {
+        "note": "Current catalog date is after cutoff. Future pack releases excluded. Latest eligible Git commit still matches the retained release.",
+        "requests": [
+          {
+            "url": "https://raw.githubusercontent.com/epoko77-ai/design-diversity/main/catalog.json",
+            "status": 200,
+            "bytes": 440093,
+            "sha256": "5b860fc4a6d668f320c19dc326ec5f214aec425113419dd7b1a5fbaeefa864ff"
+          }
+        ],
+        "listings": 122,
+        "matched": 100,
+        "missing": [],
+        "galleryPathsMatched": 100,
+        "catalogDate": "2026-12-20",
+        "postCutoffPacks": 22,
+        "eligibleCommit": "4435fb31c22be72eaa52463ede159aef1c18125e"
+      }
+    },
+    {
+      "index": 189,
+      "sourceId": "src-73b2c06cf5b9",
+      "url": "https://ui.aceternity.com/interactions/burn-carousel",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "05cbf3617541e0930a74644da1f5737a5942d59adfc7579ee0a452f5f7517a0b",
+      "sha256": "4f1cdce1780d00768621977d559a8098643710190eb19d2861f35dfde55073f1"
+    },
+    {
+      "index": 190,
+      "sourceId": "src-df43285380ef",
+      "url": "https://ui.aceternity.com/blocks/hero-sections/hero-with-generated-prompt",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "816307ba0e52ae3fd50562af1433ba1aa899c7a161428742b58c06c0aecf9dd6",
+      "sha256": "80d4519a8bd9d83436c5145c54d7fc3ceb36840f701603ce39e0a96539ba8bb3"
+    },
+    {
+      "index": 191,
+      "sourceId": "src-5e2d890b53c4",
+      "url": "https://ui.aceternity.com/interactions/liquid-carousel",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "c4ec4b0310dba3348a69343ab8ca3305765c4e86ecca207896895a992ba08572",
+      "sha256": "2878c13f91ea33343d9e89af7d9a66b742a1d02d679be9c4be1ce245809bdaa1"
+    },
+    {
+      "index": 192,
+      "sourceId": "src-a297cc54d628",
+      "url": "https://ui.aceternity.com/interactions/pixel-prompt-button",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "918b131db8d08f2d0aecbbe44de42c1a009364dca000c2dc8e739ad25451a34d",
+      "sha256": "203e683e30cd855fd9c237494873409f43aa5e557ef203d83ab59e35628191ef"
+    },
+    {
+      "index": 193,
+      "sourceId": "src-28ae42d37ca2",
+      "url": "https://ui.aceternity.com/interactions/preview-slider",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "bf07f02486c7f56fb2ab61636299324e4ea34f5a48ea5f9a9ecc0299733bf946",
+      "sha256": "cfca73864f169b6705adec2f4f8a26c2b19332db402184726ee1b3710dad401f"
+    },
+    {
+      "index": 194,
+      "sourceId": "src-cade2396104b",
+      "url": "https://aicanvas.me/components/curved-frame-carousel",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "7beaa95cdf7f1e948b0e47050ac3fa3819b39a02b4b0dc33cb0bd275f49c5da2",
+      "sha256": "6d464f64096aec8c1cefeafe409b8441288c543e430c6df3c9f87dc1bb57e769"
+    },
+    {
+      "index": 195,
+      "sourceId": "src-9dd4dda13a62",
+      "url": "https://aicanvas.me/components/fluid-simulation-hero",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "3f92e590cbfd967778a049b9509c1511ac7168514f198406072f6ddb7508f040",
+      "sha256": "218771ac1fe9649f268e72bb4be913a23ca6f577a2b9f42cf0f08bc7a3b84382"
+    },
+    {
+      "index": 196,
+      "sourceId": "src-53feebfeb165",
+      "url": "https://aicanvas.me/components/magnetic-logo-cluster",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "96e4a822899289032fa47fdf30155024cf68576344206c1be649a81047246c33",
+      "sha256": "58bd589e96951492b5cdb3f9c03755861fccd9465e904b7b56351404cbe755b1"
+    },
+    {
+      "index": 197,
+      "sourceId": "src-2168098981b2",
+      "url": "https://aicanvas.me/components/peel-corner-reveal",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "01d6a6906359079355c1c5b450b2ff24b0c9291d04c37e4611a0400a1f83cbb8",
+      "sha256": "f7c100343f8bd4f60aa236d5e8b40f9e27ff104683da59e811d29ffcba9ac5e1"
+    },
+    {
+      "index": 198,
+      "sourceId": "src-94c91bb8206f",
+      "url": "https://aicanvas.me/components/perspective-showcase-hero",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "c74e14a6326d074e7f434859127fb7eb9d65d48dd141b1a252721f5b4d74d4c3",
+      "sha256": "28ac9012cb43a058c1d629ee1f443b4d40f8958490f5f4cd269019e2348bed9c"
+    },
+    {
+      "index": 199,
+      "sourceId": "src-cc58df752b52",
+      "url": "https://aicanvas.me/components/responsive-letters",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ac5d49dea90c01e439664a30507c4893018b41ced103390cd57ca7d32af0452f",
+      "sha256": "31e2993e6fbc8f70a76ab005a02280e6cb6d295658bc7f67d0df747f3b85dfd7"
+    },
+    {
+      "index": 200,
+      "sourceId": "src-33fb03d994f2",
+      "url": "https://ambientcg.com",
+      "registeredUrls": 374,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "34d38a34f1ca19d506e30035afbd4cc796a8390b54ea5ba476d1beb9e5fdbe0c",
+      "sha256": "c910daa60c07d87510296d0ab2d839850602858ef2ca56db3eb8f068e79bdafc",
+      "comparison": {
+        "note": "All material API pages. Five numbered families have three variants each.",
+        "requests": [
+          {
+            "url": "https://ambientcg.com/api/v3/assets?type=material&sort=latest&limit=500&offset=0&include=type%2CreleaseDate%2Ctitle%2Curl",
+            "status": 200,
+            "bytes": 110005,
+            "sha256": "41c1f9193efc8114b91e347371ef9c2536b2d5362c7fea2ee635d897db4aa9c5"
+          },
+          {
+            "url": "https://ambientcg.com/api/v3/assets?type=material&sort=latest&limit=500&offset=500&include=type%2CreleaseDate%2Ctitle%2Curl",
+            "status": 200,
+            "bytes": 111519,
+            "sha256": "ffb0a2367808d675b2e9e458c2f3b87ff43f1ff378a64b3ddb2b781bc95c0d80"
+          },
+          {
+            "url": "https://ambientcg.com/api/v3/assets?type=material&sort=latest&limit=500&offset=1000&include=type%2CreleaseDate%2Ctitle%2Curl",
+            "status": 200,
+            "bytes": 110335,
+            "sha256": "69738e1a907790cc3086cbae59eb0b49aef0fe6dc91527f2cff2ef7eda34b8c0"
+          },
+          {
+            "url": "https://ambientcg.com/api/v3/assets?type=material&sort=latest&limit=500&offset=1500&include=type%2CreleaseDate%2Ctitle%2Curl",
+            "status": 200,
+            "bytes": 110127,
+            "sha256": "94a9b72e60531f4451166106f283c71afd67f387d22379db8ee1cfbd94e745ba"
+          },
+          {
+            "url": "https://ambientcg.com/api/v3/assets?type=material&sort=latest&limit=500&offset=2000&include=type%2CreleaseDate%2Ctitle%2Curl",
+            "status": 200,
+            "bytes": 16660,
+            "sha256": "419a7b7df1fbd30734cd2c6859ba077f2350452338929f070d35d703e350d6d8"
+          }
+        ],
+        "listings": 2075,
+        "matched": 374,
+        "missing": [],
+        "postCutoff": 13,
+        "inWindow": 15,
+        "inWindowIds": [
+          "Facade025C",
+          "Facade025B",
+          "Facade025A",
+          "Facade024C",
+          "Facade024B",
+          "Facade024A",
+          "Facade023C",
+          "Facade023B",
+          "Facade023A",
+          "Facade022C",
+          "Facade022B",
+          "Facade022A",
+          "Facade021C",
+          "Facade021B",
+          "Facade021A"
+        ]
+      }
+    },
+    {
+      "index": 202,
+      "sourceId": "src-955064ed492c",
+      "url": "https://tympanus.net/codrops/2026/11/18/blue-ink-brand",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f2bccf36bc4af46f482b554f98c4a7c9caab03aa7d6c97ceddd7db45c341a7f2",
+      "sha256": "dfbdc0ecf3deb47937264fdb70a91126434bb554c593c59d0079ea28069f70d1",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/18/blue-ink-brand/"
+    },
+    {
+      "index": 203,
+      "sourceId": "src-2ff212355e9b",
+      "url": "https://tympanus.net/codrops/2026/11/25/brice-deguigne-3d-portfolio",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "eaa45c06198ae41ee78dd9e4381a35ca55e5b0dce0b3591b9067dfa57cc0cfde",
+      "sha256": "eea7e0be0e0ebc8ab4c142a557251faecba01caa8b4562fba24cf4eca2a39f5e",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/25/brice-deguigne-3d-portfolio/"
+    },
+    {
+      "index": 204,
+      "sourceId": "src-f84c04068b08",
+      "url": "https://tympanus.net/codrops/2026/11/17/cloth-posters-webgpu",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "dcbd292f608e8ad38d27784e132c40aa440aaa64bf328a3fea6935f6943959a2",
+      "sha256": "4cd120c95030e7f75c3da3ae7cc7d4d5322022db67b517f30ba747249979fd71",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/17/cloth-posters-webgpu/"
+    },
+    {
+      "index": 205,
+      "sourceId": "src-aee648c8a69d",
+      "url": "https://tympanus.net/codrops/2026/11/24/designing-agents-paper",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ac8ed6d48cefc39ab3e20e7ef6d52cc0115feb208d05cd70235e9eaae6cc6cc6",
+      "sha256": "b4ba3f5549e214a625999f4f25b71afa1c2719fb4bbf91dd511a0db44d8a771d",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/24/designing-agents-paper/"
+    },
+    {
+      "index": 206,
+      "sourceId": "src-589ac69e74d5",
+      "url": "https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6daf17a3a662f7c1f8aac024363404aac3de8eaf7d280b6563dbe0fdbeace937",
+      "sha256": "5670290e9724fdab3c0481943423fd8649a0c8b059a93cd3fc6c9d1c7720e0d4",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/"
+    },
+    {
+      "index": 207,
+      "sourceId": "src-792b29bfcf7a",
+      "url": "https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "1e22d90148a9dd0c7060a56cc282b4a8330f7cc48c5fc6e596bef4f53d9cdd93",
+      "sha256": "847c9e8bacdcae8e30b8a1f8d53af2991d6119be96fa29f0426f2b014e93501a",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/"
+    },
+    {
+      "index": 208,
+      "sourceId": "src-1440118ddc3e",
+      "url": "https://tympanus.net/codrops/2026/11/28/loopsii",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "952661f463397bfa7ab79b1f4e73722d6ad93dd7a5aac3bfe2d843ad91db4a72",
+      "sha256": "905d73ee6d183657c277595a8e93df4b1ee3dd691e3c42732d5a782ccf400b28",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/28/loopsii/"
+    },
+    {
+      "index": 209,
+      "sourceId": "src-bf7f4580cc1c",
+      "url": "https://tympanus.net/codrops/2026/11/16/where-glam-meets-grunge-the-making-of-serotoninn",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "30cdd8da425a904750199d6f2fc8d97e174777c50917cef56884ec9b6a765822",
+      "sha256": "cf8c1d06006feee3cf490960b68a038e86ebaf451f0e4ea4b540dedc47375aff",
+      "resolvedUrl": "https://tympanus.net/codrops/2026/11/16/where-glam-meets-grunge-the-making-of-serotoninn/"
+    },
+    {
+      "index": 210,
+      "sourceId": "src-9bd6d93d302d",
+      "url": "https://endless-painted-world.georgekenwright.workers.dev/",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "aae6d84e5fea0b058bb569e5283afee3928d7a95c180bbcd38ceebde22586a3d"
+    },
+    {
+      "index": 212,
+      "sourceId": "src-1ee2c4f3a7d2",
+      "url": "https://lucianlabs.dev/uxui-prompt",
+      "registeredUrls": 475,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "d56ead5b715311fe4871528f644e30be35fbb62e0c43beeb32ff15abc3554bbd",
+      "resolvedUrl": "https://lucianlabs.dev/uxui-prompt/",
+      "comparison": {
+        "note": "Official public index byte-identical to prior check. Compared all retained anchors to published IDs.",
+        "requests": [
+          {
+            "url": "https://lucianlabs.dev/uxui-prompt/assets/catalog.a9fd251f76459db3.js",
+            "status": 200,
+            "bytes": 553217,
+            "sha256": "a9fd251f76459db3aafcc0f161c8f7b2345995ad87dc8b4587675cffb9637304"
+          }
+        ],
+        "listings": 480,
+        "matched": 475,
+        "missing": [],
+        "priorIndexSha256": "a9fd251f76459db3aafcc0f161c8f7b2345995ad87dc8b4587675cffb9637304"
+      }
+    },
+    {
+      "index": 213,
+      "sourceId": "src-5f1badcc3fb1",
+      "url": "https://howardc38.github.io/motion-fx-lab",
+      "registeredUrls": 5,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "371caa1a04dc84a7c239afc29e752a2923f76a8da625714fe4072e51ade501e1",
+      "resolvedUrl": "https://howardc38.github.io/motion-fx-lab/",
+      "comparison": {
+        "note": "Compared all retained clips with live film section IDs. The film index also includes other formats and variants. No publication dates inferred.",
+        "requests": [],
+        "listings": 46,
+        "matched": 5,
+        "missing": []
+      }
+    },
+    {
+      "index": 214,
+      "sourceId": "src-f2beae99a8d5",
+      "url": "https://motion.dev/examples/react-fx-deep-list",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "618577effce020283705140b3c149aff5e537dd44ca7662e929abca7b4371472"
+    },
+    {
+      "index": 215,
+      "sourceId": "src-16b9e5081454",
+      "url": "https://motion.dev/examples/react-fx-depth-deck",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "f70ec8ea928ba54a321966114cbf4fbabf03767cb8266bfcc4c4f938126e3352"
+    },
+    {
+      "index": 216,
+      "sourceId": "src-ede6c38da94c",
+      "url": "https://motion.dev/examples/react-fx-fallback",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "ebc3776f3ba9f7fd36740b1f89d9a5c149a6952ea6ab60ba6ab10cb6850dde9f"
+    },
+    {
+      "index": 217,
+      "sourceId": "src-23c6540a9dc7",
+      "url": "https://motion.dev/examples/react-fx-layout-shuffle",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "76265d5900c6f1a2d8469227e5a2e509950a0f47aa9a353685531058be248eeb"
+    },
+    {
+      "index": 218,
+      "sourceId": "src-7849a9296804",
+      "url": "https://motion.dev/examples/react-fx-motion-blur",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "e2175de4b7b4e7e61bb31d74e831eacd66c08dd3d65f5d3ac1d01b1f43138d92"
+    },
+    {
+      "index": 219,
+      "sourceId": "src-20b2c3d16696",
+      "url": "https://motion.dev/examples/react-fx-rack-focus",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "6d7e8e6d6795e399c76f19618c84e72c20bc701aa3be77bf2d6820ef6b397a1b"
+    },
+    {
+      "index": 220,
+      "sourceId": "src-c4b3b5275894",
+      "url": "https://motion.dev/examples/react-fx-spin-blur",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "8e47529c373ccdefc611f915283d557ad5bba27545887587b6a7eb8fae2b2543"
+    },
+    {
+      "index": 221,
+      "sourceId": "src-85cfe84e4d24",
+      "url": "https://motion.dev/examples/react-fx-tilt-shift",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "73ecdd8403250506b77f41147c9d27b079ca501c7c2162a4bb6a1363a0e7fd73"
+    },
+    {
+      "index": 222,
+      "sourceId": "src-f75249ccefe1",
+      "url": "https://motion.dev/examples/react-pinch-rotate",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "f43de466f7f0d738fd709ea4ae69fbe33faf4fc7464bec1c14950a0b8717d74c"
+    },
+    {
+      "index": 223,
+      "sourceId": "src-329de5c56d70",
+      "url": "https://motion.dev/examples/react-pinch-zoom",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "d4b205a0e0cd07500b1412e653b4e297fb704805acf4d2a81bcab035d1b7714d"
+    },
+    {
+      "index": 224,
+      "sourceId": "src-d3b349424cd6",
+      "url": "https://motion.dev/examples/react-press-hold",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "582bc918a980ec3eea0e0c7adb3d1e81d92567bcc755d8853220f0c7222e807a"
+    },
+    {
+      "index": 225,
+      "sourceId": "src-23de766d0970",
+      "url": "https://motion.dev/examples/react-press-repeat",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "85913d2d89fcc6cc326333bf65fff20378f9003a4a145176588539ccf6cd3b22"
+    },
+    {
+      "index": 226,
+      "sourceId": "src-df4f1ffb2578",
+      "url": "https://motion.dev/examples/react-split-text-japanese",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "54a3bb2defbea5d1d9964bd50f6a10f1fcc08500d8dd37e738ad98573be0050f"
+    },
+    {
+      "index": 227,
+      "sourceId": "src-3cdfcefd2929",
+      "url": "https://motion.dev/examples/react-split-text-languages",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "dfd9a5b8288908022a32a32450fc4cb9c7dcf2f0f015e762994fe8f6bc236579"
+    },
+    {
+      "index": 228,
+      "sourceId": "src-e21caeaf237c",
+      "url": "https://motion.dev/examples/react-split-text-mask",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "25e0ba4bf50686a73df4207f0be746adb842964d0a7af51ac628a761ae92916c"
+    },
+    {
+      "index": 229,
+      "sourceId": "src-1bd5341e2711",
+      "url": "https://motion.dev/examples/react-split-text-resize",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "844708c69838b3a80933fab7a4419a7627c4d1a5265adbfdd8b113d068de417f"
+    },
+    {
+      "index": 230,
+      "sourceId": "src-0f9b7ae37a6b",
+      "url": "https://motion.dev/examples/react-tap-double",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "4671666e359d31ecd4c4489ce00eabdc4f26378037e234215ce5cbdad452417d"
+    },
+    {
+      "index": 233,
+      "sourceId": "src-9db501c5545d",
+      "url": "https://pixijs.com/3d/examples",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "410e5c1d3b175ed4f955de3fc194375c376421c8d9a5c3971379af972541077f",
+      "sha256": "98d733671d14e2560b3ecf9568850b1df9912ccd4e0d0552166eb4f9a95188d7",
+      "relatedIndex": 117
+    },
+    {
+      "index": 234,
+      "sourceId": "src-5883bc10c882",
+      "url": "https://polyfork.dev/kit/airport-43b137",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "3a34ce3394914de82b23fffe88aeed1af657ae1ba12ec6ccc48d274d7a1ab6a3",
+      "relatedIndex": 148
+    },
+    {
+      "index": 235,
+      "sourceId": "src-5006130de9d1",
+      "url": "https://polyhaven.com",
+      "registeredUrls": 158,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "502ceb2d75946655c702625426ff7b401c57293fffe4920e30545da0791ec0b6",
+      "sha256": "aa091bbb01f81120c79b207e03c9f5adadf3bbe0387ba6fe95143dca8890594c",
+      "comparison": {
+        "note": "Texture API. Release timestamps converted to Korea Standard Time.",
+        "requests": [
+          {
+            "url": "https://api.polyhaven.com/assets?t=textures",
+            "status": 200,
+            "bytes": 864158,
+            "sha256": "e4e2cd03bb9b2f48b3bbe6530608972492ce2eb42225729b344514e9a36e1e8f"
+          }
+        ],
+        "listings": 878,
+        "matched": 158,
+        "missing": [],
+        "postCutoff": 3,
+        "inWindow": 2,
+        "inWindowIds": [
+          "diamond_concrete_pavers",
+          "red_brick_floor"
+        ]
+      }
+    },
+    {
+      "index": 236,
+      "sourceId": "src-8191376c7b2f",
+      "url": "https://reactbits.dev/backgrounds/holo-mosaic",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "9d03a8755c2d3f690d9a4086b947bc4a9f4276039f0f8cb5078eaedd98213c03",
+      "sha256": "48f54e55ed92452eb54207e94112379da49eaa7184e262710c86f5b2fadd3d82"
+    },
+    {
+      "index": 237,
+      "sourceId": "src-325bd3323dc9",
+      "url": "https://reactbits.dev/backgrounds/neon-glyphs",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "abce8c79abc3d0b5143fefd6b08b3525956ec2dcb4553e0c6f3109ca7a1b4789",
+      "sha256": "8e2fb74883c7c21c595407333dfe72e74d590d47698df234c6d73507e0b1974a"
+    },
+    {
+      "index": 238,
+      "sourceId": "src-419471b44ac2",
+      "url": "https://reactbits.dev/animations/neon-logo",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "7c0b51aefa1004309f87bd55655927b36e073a318f41b14a0dabadf4a420eae5",
+      "sha256": "d77e9d1d56013cd2d52fa3200dc3517a73458e6ef479546db16ec6afc713af6a"
+    },
+    {
+      "index": 239,
+      "sourceId": "src-d6bb2b6bc696",
+      "url": "https://pro.reactbits.dev/docs/templates/arclight-template",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "d49545d1f9ff1b604bb3ad816a96cc5cac2ef0257ad91f05218aab198a92e570",
+      "sha256": "f4109d99f740e7532945d958f72673fed87f7a28f372dc6c974f55e34f690484"
+    },
+    {
+      "index": 240,
+      "sourceId": "src-2ae9ec6cf058",
+      "url": "https://pro.reactbits.dev/docs/templates/genai-template",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "11131e9c02e26ea7c72d5708dad1ed2146331b12bdd60c1fba45a5d99c8b99fb",
+      "sha256": "3f1bed995582ad2b66a17a8d25fcfbfedcb9eafc76104a762934180a3caf26e8"
+    },
+    {
+      "index": 241,
+      "sourceId": "src-a4be11f0d303",
+      "url": "https://pro.reactbits.dev/docs/templates/reworker-template",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "9bc67a7cc2a361649a18d1c0af91edac006283e77d0791bdfe912192d719c532",
+      "sha256": "83c7ce8a576d0cf0bd27fbb7f147f93315b6a1389b0c0bfbdc08f8bd25b74076"
+    },
+    {
+      "index": 243,
+      "sourceId": "src-3a103736e29a",
+      "url": "https://sailor.studio/project/bobs-halloween-2026",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "4d2ed3236c5c8e471c132fc7c01e047c6fbc635d574bf98ceace8490f8b71cac",
+      "sha256": "d98a0e46534af1fa124e209488edab2deb1454860f1da8421e04d5a2276a5f28",
+      "relatedIndex": 76
+    },
+    {
+      "index": 244,
+      "sourceId": "src-82f1d4d487f2",
+      "url": "https://sailor.studio/project/honda-seguros-stories-de-quase-terror",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "78d0c775275771e2a07c5178cb0c23d76800fdfe4cc209f9e4e84d2e8a116ff9",
+      "sha256": "8fcfbe3064a981b303a5f519f3c00ddfccb52f259be6d0b2957c98dedbad6fef",
+      "relatedIndex": 76
+    },
+    {
+      "index": 245,
+      "sourceId": "src-eb6a0db63a65",
+      "url": "https://sailor.studio/project/hyundai-mascotes-da-copa",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "2ac112bec18fb59e76da70d771d7613dcb0f563ebe8109801d05b49da6c577de",
+      "sha256": "3ff2ec933914e7b886758fe4b1ace95dee08ae1cdf7ac56f8b8a3688b753693c",
+      "relatedIndex": 76
+    },
+    {
+      "index": 247,
+      "sourceId": "src-8fddef3380f6",
+      "url": "https://shaders.com/collection/orbital-sunrise",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "494ad91fac63ecf7595792add3de8b5ef326f0b8e00a20321309dbfe24b6986f",
+      "sha256": "1bbfaaa06a2112c91cbdc8335b28502e0537483fb0660e7e5fb8bb8f204ef900",
+      "resolvedUrl": "https://shaders.com/pricing",
+      "relatedIndex": 118
+    },
+    {
+      "index": 248,
+      "sourceId": "src-34f18d4e3bf4",
+      "url": "https://tricklekit.dev/c/glitch-split",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "3a4633c9ddea6cea4e16c94656edf50b62c3d9e9a1986f6e273258a898aedee2",
+      "sha256": "3a4633c9ddea6cea4e16c94656edf50b62c3d9e9a1986f6e273258a898aedee2"
+    },
+    {
+      "index": 249,
+      "sourceId": "src-713aa664c517",
+      "url": "https://tricklekit.dev/c/highlighter-sweep",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "f40ffced83813839eb5cb89449051ef8f99abe3c71e6b92a06ee9a5925de31ed",
+      "sha256": "f40ffced83813839eb5cb89449051ef8f99abe3c71e6b92a06ee9a5925de31ed"
+    },
+    {
+      "index": 250,
+      "sourceId": "src-072d70e6d646",
+      "url": "https://tricklekit.dev/c/ink-bleed",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "6fe74a276b09c2784ab47768b731a24460b5c138afc60e42036b69bcb3dd499a",
+      "sha256": "6fe74a276b09c2784ab47768b731a24460b5c138afc60e42036b69bcb3dd499a"
+    },
+    {
+      "index": 251,
+      "sourceId": "src-acb0ee9cd605",
+      "url": "https://tricklekit.dev/c/marquee-ribbon",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "e84fdb04598c975ac8d03409a9d1ab12c7ef063f56c1f9788cc8dce2d03c723c",
+      "sha256": "e84fdb04598c975ac8d03409a9d1ab12c7ef063f56c1f9788cc8dce2d03c723c"
+    },
+    {
+      "index": 252,
+      "sourceId": "src-d9c32f6d684b",
+      "url": "https://tricklekit.dev/c/morph-swap",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "21fc5940e778463d3269d6aee5de2c2738b5b9360ec4ee3b29093b0cb167bf24",
+      "sha256": "21fc5940e778463d3269d6aee5de2c2738b5b9360ec4ee3b29093b0cb167bf24"
+    },
+    {
+      "index": 253,
+      "sourceId": "src-d6d03d06d648",
+      "url": "https://tricklekit.dev/c/tear",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "df6fb45aeab34b0ddfefd0960225106a4dbc68dbddaa20dcd1f1a99b9cb6533e",
+      "sha256": "df6fb45aeab34b0ddfefd0960225106a4dbc68dbddaa20dcd1f1a99b9cb6533e"
+    },
+    {
+      "index": 254,
+      "sourceId": "src-3e2a081dce52",
+      "url": "https://amagi.dev/vfx-js-transitions/presets",
+      "registeredUrls": 11,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "dc5d42bbfda73725a51d3b1685ae42f7a245d60af0950b6537d8d7c254c05529",
+      "comparison": {
+        "note": "Retained fragment URLs compared to published page IDs, including preset groups.",
+        "requests": [],
+        "listings": 21,
+        "matched": 11,
+        "missing": []
+      }
+    },
+    {
+      "index": 255,
+      "sourceId": "src-fc7939d3af65",
+      "url": "https://webdevpuneet.com/ui-snippets/text-animations",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "076c3de6398cfaa2016cb02e45cd55d68fdb17c24903eabc5a5a505d8e15a5c8",
+      "sha256": "c48ac56fa73b95b93f4852c68a900be013057bb8916bef56ec6d365b11bdf3f5",
+      "resolvedUrl": "https://webdevpuneet.com/ui-snippets/text-animations/"
+    },
+    {
+      "index": 256,
+      "sourceId": "src-1dc747739c21",
+      "url": "https://experiments.thisiswhitespace.com/glass-light-toggle",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "37ff66c519a09df0c83d0d5e91107964510b20e345443ad39ec4dd1ef6eee91c",
+      "relatedIndex": 152
+    },
+    {
+      "index": 257,
+      "sourceId": "src-5b34595a6757",
+      "url": "https://experiments.thisiswhitespace.com/lathe-blueprint",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "b8989450f8a8477ff0d5b579c578c2eb42a4965e5543db1bde1b6d77bf2b4838",
+      "relatedIndex": 152
+    },
+    {
+      "index": 258,
+      "sourceId": "src-93ce32051d2b",
+      "url": "https://experiments.thisiswhitespace.com/liquid-tags",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "5d6f1167c06904861655a05ce4763216826d674da1c6a28c260512bda9cc6f14",
+      "relatedIndex": 152
+    },
+    {
+      "index": 259,
+      "sourceId": "src-38757000fae4",
+      "url": "https://experiments.thisiswhitespace.com/one-time-code",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "01afb05058ba51ac2391045dfbfe287ed8c81f7d0b267e841eb78ea8425bb674",
+      "relatedIndex": 152
+    },
+    {
+      "index": 260,
+      "sourceId": "src-90e7d237c1cb",
+      "url": "https://experiments.thisiswhitespace.com/pour",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "7daee0f3c56ebd2da2039348273e6667e536cd415ac74df3f8a115ad03c9ee68",
+      "relatedIndex": 152
+    },
+    {
+      "index": 262,
+      "sourceId": "src-ca6e3e1e7fd0",
+      "url": "https://3dtextures.me",
+      "registeredUrls": 738,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "ae855d775a66a6c73f4ef16f7102fccd3ebe68029c842e4a2f8f2c3c4fc4a20b",
+      "sha256": "272a54b2afc68a4bf5a4efcdb6543309ea0998d87a6e5d43bcf7d84423fae5d9",
+      "comparison": {
+        "note": "All WordPress posts in reverse date order. Provider day compared to source URL.",
+        "requests": [
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 23157,
+            "sha256": "b2073acec1c398e117138b050debb1b23e329af67794297a5dc8cf4de596fbe0"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=2&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20944,
+            "sha256": "4bbd5664380e21a670291dd1cc609aa79a26b1f8d2ac175d353a79d16e616581"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=3&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 21219,
+            "sha256": "ef387e19662a3d93aa92cff8fbd6967d26b3adcc2d533ab2ff53ea5f961f7871"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=4&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20533,
+            "sha256": "1f66cd3c132bafc83c12d181a3bad1093f6923cf8cb3a625efbb9367a7eef500"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=5&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20864,
+            "sha256": "85091bfd13ff2989142cd81f6d5a70320ae4f04adafb355c992e7842e3415c5b"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=6&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20874,
+            "sha256": "0aedb3bb2c0c22e96beb71087264be4834b333665f512f752513f54a4d15c590"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=7&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20956,
+            "sha256": "985c193dc69d3f8d6d0757325553a82ef0b2b2e23f3fb8ed073acb9995c50ab5"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=8&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 21114,
+            "sha256": "192ea0e7fb8c9619797dfbe566db8811b55c0886c7199292ed4152c21f74f921"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=9&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20465,
+            "sha256": "f17f793b1ce087bfc4455b27124213c01c25b5ec6a1a8f640be88e5b7f52fe53"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=10&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20481,
+            "sha256": "74ecccb5ea57cd3584fd61cde3208d9e4404eadd79cedab320b14dc032c5ea74"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=11&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20154,
+            "sha256": "858ca25d2f3d9c80b96c5436a68e4cf788e3a9b6719a6e65d261f2667da12ecc"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=12&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20153,
+            "sha256": "3b24f3b6be8619ae71fc02c2c4ea9e83677703a33d2deeac807f492379d94e45"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=13&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20247,
+            "sha256": "bac97ae2ab126bd02c5d47a099ec87f083b174fd39fc5f46ff8187b69afa4c19"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=14&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20190,
+            "sha256": "21136db2d4cec8d6cfc1281b4732551c58684800acf1a7050bea2ebbfd7a499e"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=15&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 20372,
+            "sha256": "9a20861f77bfb03c819e4a10b7bfb541570c21da9f68ad665d54cbbdd0181f1c"
+          },
+          {
+            "url": "https://3dtextures.me/wp-json/wp/v2/posts?per_page=100&page=16&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle",
+            "status": 200,
+            "bytes": 1826,
+            "sha256": "cdbb59291c66524c149c1d296c5d41c08d91ee68b67a2b3dd2d2c3e99dfdea18"
+          }
+        ],
+        "listings": 1509,
+        "matched": 738,
+        "missing": [],
+        "postCutoff": 1,
+        "inWindow": 0,
+        "latestInScope": "2026-11-02"
+      }
+    },
+    {
+      "index": 263,
+      "sourceId": "src-a55a52bfc1ba",
+      "url": "https://www.obsidianui.dev/components",
+      "registeredUrls": 13,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "c79f9ea9fb616b691bc8051072ade6101e833fa6b583778b9870f0f95458b69d",
+      "comparison": {
+        "note": "Official docs links excluding installation and CLI. The temporary hostname was unavailable.",
+        "requests": [
+          {
+            "url": "https://www.obsidianui.dev/docs/analytics-dashboard",
+            "status": 200,
+            "bytes": 358776,
+            "sha256": "3d8b159b0defbcd51d75002a77469d438d8c9dd8488f0db22b14ef43fdd9c9df"
+          }
+        ],
+        "listings": 13,
+        "matched": 13,
+        "missing": []
+      }
+    },
+    {
+      "index": 264,
+      "sourceId": "src-1211ff45b3bd",
+      "url": "https://www.beautifului.dev/",
+      "registeredUrls": 21,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "1c9224ce199b7cdcfdb26031a012bc47582d10853cb2564689ba07dc67820e26",
+      "comparison": {
+        "note": "Public navigation links checked against actual fragment targets. New unversioned observations are not proof of a release within the window.",
+        "requests": [],
+        "listings": 27,
+        "matched": 21,
+        "missing": [],
+        "additionalObserved": [
+          "https://www.beautifului.dev/#agent-ask",
+          "https://www.beautifului.dev/#agent-avatar",
+          "https://www.beautifului.dev/#approval-expired",
+          "https://www.beautifului.dev/#automation-sentence",
+          "https://www.beautifului.dev/#credential-setup",
+          "https://www.beautifului.dev/#task-rows-plan"
+        ],
+        "decision": "The six additional fragment targets lack publication dates and were not in the same-day retained publisher snapshot. Follow up on the next review."
+      }
+    },
+    {
+      "index": 265,
+      "sourceId": "src-8506a5313503",
+      "url": "https://originkit.com",
+      "registeredUrls": 1,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "a74f5d6655b8f5b19b15600331323a9641247c98ced8ec90c306d8f2e668ec42"
+    },
+    {
+      "index": 266,
+      "sourceId": "src-e7430ab3df44",
+      "url": "https://coss.com/ui",
+      "registeredUrls": 56,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "9a2384fc41ea3761e5037731335bc51791c652c042cf0d5468b2d9bde089ba49",
+      "comparison": {
+        "note": "Core documentation list only. Particle examples are not counted as separate library components.",
+        "requests": [
+          {
+            "url": "https://coss.com/ui/docs/components/accordion",
+            "status": 200,
+            "bytes": 405635,
+            "sha256": "ffd64b0c2d5347f6fba0b15d259bb5b6599d7063246d57cd577c16aaf41efa16"
+          },
+          {
+            "url": "https://coss.com/ui/docs/changelog",
+            "status": 200,
+            "bytes": 618807,
+            "sha256": "157c483cad742648a799721629cabc41546fe8789693f0b6ea85a6c77476772c"
+          }
+        ],
+        "listings": 56,
+        "matched": 56,
+        "missing": []
+      }
+    },
+    {
+      "index": 267,
+      "sourceId": "src-f444369bffff",
+      "url": "https://componentry.dev",
+      "registeredUrls": 53,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "a985b76cc415572bb4183c8e9cf4a9dd8f8b4bfe362cad0f9bbcf309e0cb5d0b",
+      "comparison": {
+        "note": "All retained URLs in public sitemap. The three additional components were added after the cutoff, per Git history in KST.",
+        "requests": [
+          {
+            "url": "https://componentry.dev/sitemap.xml",
+            "status": 200,
+            "bytes": 8774,
+            "sha256": "a8c690ea37fedfbaaebc84c42f15f627d6f783092592f69695089787ca62a831"
+          },
+          {
+            "url": "https://componentry.dev/docs/components/3d-reflection-carousel",
+            "status": 200,
+            "bytes": 893616,
+            "sha256": "4c05a1e02377837aa160e9ec130fdd75beee6948592fca817826e41899e2a940"
+          },
+          {
+            "url": "https://componentry.dev/docs/changelog",
+            "status": 200,
+            "bytes": 231701,
+            "sha256": "cb53d54ce51cc1aec2cdd5d368044b9526993cd0a3710c2be2102b4fd04f1e89"
+          },
+          {
+            "url": "https://componentry.dev/docs/components/motion-carousel",
+            "status": 200,
+            "bytes": 879215,
+            "sha256": "a5649242236842c2443fafd3fcac3eb6b75085f6392af8459872b18203597868"
+          },
+          {
+            "url": "https://componentry.dev/docs/components/paper-tear",
+            "status": 200,
+            "bytes": 667007,
+            "sha256": "20ccb36dec938f0a48907084f167a3b85ce71ee3d83850a5472fe088862451c6"
+          }
+        ],
+        "listings": 56,
+        "matched": 53,
+        "missing": [],
+        "additionalObserved": [
+          "https://componentry.dev/docs/components/3d-reflection-carousel",
+          "https://componentry.dev/docs/components/motion-carousel",
+          "https://componentry.dev/docs/components/paper-tear"
+        ],
+        "excludedAfterCutoff": [
+          {
+            "component": "3d-reflection-carousel",
+            "dateKST": "2026-12-08",
+            "revision": "60916da4bf2db1e4bef2ec00e9d9c7945632fd84"
+          },
+          {
+            "component": "motion-carousel",
+            "dateKST": "2026-12-21",
+            "revision": "e0e158b9c73e12588be4965428e038e09598b81f"
+          },
+          {
+            "component": "paper-tear",
+            "dateKST": "2026-12-25",
+            "revision": "b2d1ab18a63001be75b0411f5dfff2789b86b9bf"
+          }
+        ]
+      }
+    },
+    {
+      "index": 268,
+      "sourceId": "src-dd00625a55d4",
+      "url": "https://motion-lab.jtech-co.workers.dev/",
+      "registeredUrls": 24,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "10b53d2bb50463d025193fff8556409a25b56c39b63083a3d816649c2bfaaa9e",
+      "resolvedUrl": "https://motion-lab.jtech-co.workers.dev/dist/index.html"
+    },
+    {
+      "index": 295,
+      "sourceId": "src-0ea1791d5ec5",
+      "url": "https://heropatterns.com/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "5dc30815ec5283c3d185b08cfc811b5cb38e9c9c48a92ebea0d08e9e6672ce8b",
+      "sha256": "5dc30815ec5283c3d185b08cfc811b5cb38e9c9c48a92ebea0d08e9e6672ce8b"
+    },
+    {
+      "index": 306,
+      "sourceId": "src-54e0fba28bb3",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/loving.svg",
+      "registeredUrls": 1,
+      "status": "robots-restricted",
+      "http": "robots-stop",
+      "robotsHttpStatus": 403
+    },
+    {
+      "index": 307,
+      "sourceId": "src-9a56053fe69e",
+      "url": "https://cdn.prod.website-files.com/64c73d04a946980a4476537e/64d4551598ae5081740c276c_Chilly.svg",
+      "registeredUrls": 1,
+      "status": "robots-restricted",
+      "http": "robots-stop",
+      "robotsHttpStatus": 403
+    },
+    {
+      "index": 308,
+      "sourceId": "src-a9a414a668f9",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53607bc67e7906ad99cf5a_peep-standing-2.svg",
+      "registeredUrls": 1,
+      "status": "robots-restricted",
+      "http": "robots-stop",
+      "robotsHttpStatus": 403
+    },
+    {
+      "index": 309,
+      "sourceId": "src-8ad81e883d5f",
+      "url": "https://kenney.nl",
+      "registeredUrls": 6,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "6a851e3aaa8248e707cf643126e7dfbd35376178e6b1ed8e2efd05fde1428b6e",
+      "sha256": "83d3140a72a5e0beb5d9327dc6747d4ee2c71cef7028ca234bc25bb6b77720a6",
+      "comparison": {
+        "note": "Official feed only. Detailed pack browsing restricted by robots. No downloads.",
+        "requests": [
+          {
+            "url": "https://kenney.nl/feed",
+            "status": 200,
+            "bytes": 14701,
+            "sha256": "3de3e86dbb0c6078b35383a7fe6b133c8f9d35a532413e1721ece84f2cc567dd"
+          },
+          {
+            "url": "https://kenney.nl/assets/road-block-kit",
+            "status": "robots-stop"
+          },
+          {
+            "url": "https://kenney.nl/assets/retro-textures-liminal",
+            "status": "robots-stop"
+          }
+        ],
+        "inWindow": [
+          {
+            "title": "Road Block Kit",
+            "url": "https://kenney.nl/assets/road-block-kit",
+            "release": "2026-12-07"
+          },
+          {
+            "title": "Retro Textures Liminal",
+            "url": "https://kenney.nl/assets/retro-textures-liminal",
+            "release": "2026-12-01"
+          }
+        ]
+      }
+    },
+    {
+      "index": 310,
+      "sourceId": "src-bb5d1a16873c",
+      "url": "https://ctrlv.design/",
+      "registeredUrls": 1,
+      "status": "same-document",
+      "http": 200,
+      "priorSha256": "d8b4338a28b374a7c9dca79ed823344ab8a5f101fb9da43b9355408ba57fb847",
+      "sha256": "d8b4338a28b374a7c9dca79ed823344ab8a5f101fb9da43b9355408ba57fb847"
+    },
+    {
+      "index": 311,
+      "sourceId": "src-7e20032bab2b",
+      "url": "https://filtergrade.com/free-16mm-film-texture-downloads",
+      "registeredUrls": 1,
+      "status": "robots-restricted",
+      "http": "robots-stop",
+      "priorSha256": "9196d27c6c88bbebd49bb1bd4ca33eec9c6814c3f9281a4b02d29e8ee10f7344",
+      "robotsHttpStatus": 403
+    },
+    {
+      "index": 312,
+      "sourceId": "src-f0e02cc1c822",
+      "url": "https://drive.google.com/file/d/1yWUz8tVINGEAuBYrOuKu5ydujC9OPdek/view",
+      "registeredUrls": 1,
+      "status": "http-error",
+      "http": 401
+    },
+    {
+      "index": 313,
+      "sourceId": "src-50bf445407ba",
+      "url": "https://commons.wikimedia.org/wiki/File:Cardboard-546867.jpg",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "76a9d1b6ea7b7510da0f6dc679a786be5807181a41325722893b35c73b32aa64",
+      "sha256": "cc8b55e35e160c4b0666c0948aeaf52dcbcc791b390b838b3fbdc7da447fff94"
+    },
+    {
+      "index": 314,
+      "sourceId": "src-0d85dad7cd85",
+      "url": "https://commons.wikimedia.org/wiki/File:Light_grey_stones.jpg",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "889751605a9c0108079620a321c3217a1812620370b600c2b351868378ea065c",
+      "sha256": "1346e45cece2d239644cfd07d94d62838f90f9de0fb8a1fbb90919050ad6662b"
+    },
+    {
+      "index": 315,
+      "sourceId": "src-42c7376161c9",
+      "url": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Tarks.jpg",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "a2b216c63b7688515fe6e9c3174a49af143dff078c650d2c2b3d63922b3860d8",
+      "sha256": "1e6b4f66a59b084e8f3018a2bb68c65c9c93207940b604f6ee15a543a3365fef"
+    },
+    {
+      "index": 316,
+      "sourceId": "src-f668c9dc8c75",
+      "url": "https://commons.wikimedia.org/wiki/File:Material_Non-Woven_Fabric.jpg",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "db7c6cb42b58bd39a2a1d19087189a1fe16b5a6bd88f1d609c81d9729b9da936",
+      "sha256": "8b4c646ff04a70b2daa1b57c1a77e7688abc69132f81696ac4b03bc5af415309"
+    },
+    {
+      "index": 317,
+      "sourceId": "src-1bd43682ca64",
+      "url": "https://commons.wikimedia.org/wiki/File:Zebra-309425.svg",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "8b80ebbfc54d00f90aa8321b6a24e98594cbea6f78075a8e99f84ff83dda2460",
+      "sha256": "5b2b74ccce6204680f6a84f8c0ca6f155d71cb2a9b61b9966eba3f5031ed977d"
+    },
+    {
+      "index": 334,
+      "sourceId": "src-60e513716915",
+      "url": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/ProcTextureGenerator/Effects/Filters/TangentBlurFilter.metal",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "1f2bb11376606519ac293fbc047f8d82831a9e418718983e6e3df135a2de9ae7",
+      "sha256": "b76c6ca33117913f8419ccfb9bd01a52f3e7ae827aa210ed9989e4f3af603890",
+      "comparison": {
+        "note": "GitLab latest commit matches version pinned in source path.",
+        "requests": [
+          {
+            "url": "https://gitlab.com/api/v4/projects/wdf.gost%2Fproceduraltextures/repository/commits?per_page=1",
+            "status": 200,
+            "bytes": 615,
+            "sha256": "c80a790846492cc9b41abcf8cfbde8dfc2e1d8feecacf965914cba85a33509d8"
+          }
+        ],
+        "commit": "3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b"
+      }
+    },
+    {
+      "index": 335,
+      "sourceId": "src-e6d3a8a658e4",
+      "url": "https://gitlab.com/wdf.gost/proceduraltextures/-/blob/3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b/ProcTextureGenerator/Effects/Filters/xDoGFilter.metal",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "f2fb1a9b25e9b589dd07c31a7ab1ac57999ea9f65b60904cc737387c910b92b1",
+      "sha256": "c898fa99d891ae225507b6d494f42e0894daf1d6dae41ac7e9068d4e378a63c2",
+      "comparison": {
+        "note": "GitLab latest commit matches version pinned in source path.",
+        "requests": [
+          {
+            "url": "https://gitlab.com/api/v4/projects/wdf.gost%2Fproceduraltextures/repository/commits?per_page=1",
+            "status": 200,
+            "bytes": 615,
+            "sha256": "c80a790846492cc9b41abcf8cfbde8dfc2e1d8feecacf965914cba85a33509d8"
+          }
+        ],
+        "commit": "3ccc67f635bfed9c00080b42bd68d0bd61cc1b1b"
+      }
+    },
+    {
+      "index": 345,
+      "sourceId": "src-2239102f4cc1",
+      "url": "https://gitlab.com/richardnagy/webprojects/webgl-fractals/-/blob/37d059d0dfdaa6b041b50e15153da8cb6b76c2fe/source/shaders/mandelbulb.frag",
+      "registeredUrls": 1,
+      "status": "changed-document",
+      "http": 200,
+      "priorSha256": "0ae2ab1d2a2ead71cdc8d869c88be5545f13e9301bfe2cf1b2028945fc34510a",
+      "sha256": "dc8e619f887b9188db8b16bb351e92bf0dfc935a6647e0b7d3f196fb5302e64d",
+      "comparison": {
+        "note": "GitLab latest commit matches version pinned in source path.",
+        "requests": [
+          {
+            "url": "https://gitlab.com/api/v4/projects/richardnagy%2Fwebprojects%2Fwebgl-fractals/repository/commits?per_page=1",
+            "status": 200,
+            "bytes": 662,
+            "sha256": "6d6aba102c07b116e6e27e5953ff1716412adf89aa1b7429c1d26d228cb5f6e5"
+          }
+        ],
+        "commit": "37d059d0dfdaa6b041b50e15153da8cb6b76c2fe"
+      }
+    },
+    {
+      "index": 355,
+      "sourceId": "src-d0f4997e39fa",
+      "url": "https://lucianlabs.dev/icons",
+      "registeredUrls": 211,
+      "status": "no-comparable-document",
+      "http": 200,
+      "sha256": "bd3c66b20a8077395cbcfbcd76a310b0a1b2ad12f059afea0ae64e231c2b379d",
+      "resolvedUrl": "https://lucianlabs.dev/icons/",
+      "comparison": {
+        "note": "Official public index byte-identical to prior check. Compared all retained anchors to published IDs.",
+        "requests": [
+          {
+            "url": "https://lucianlabs.dev/icons/catalog.json",
+            "status": 200,
+            "bytes": 179221,
+            "sha256": "cd357c4f78ea7a80866eac60247c68c6b8baf7b773b0e1cc544b28d7f2fb5ba1"
+          }
+        ],
+        "listings": 211,
+        "matched": 211,
+        "missing": [],
+        "priorIndexSha256": "cd357c4f78ea7a80866eac60247c68c6b8baf7b773b0e1cc544b28d7f2fb5ba1"
+      }
+    }
+  ]
+}

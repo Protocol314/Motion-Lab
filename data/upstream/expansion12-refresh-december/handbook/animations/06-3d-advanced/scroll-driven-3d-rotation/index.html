@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll-Driven 3D Rotation: Live Demo and AI Prompt — Animation Handbook</title>
+  <meta name="description" content="Scrolling turns a 3D cube from pose to pose. Best for product tours. Live demo, how it works and a ready AI prompt.">
+  <link rel="canonical" href="https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/scroll-driven-3d-rotation/">
+  <link rel="icon" type="image/png" sizes="96x96" href="../../../favicon.png">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Animation Handbook">
+  <meta property="og:title" content="Scroll-Driven 3D Rotation: Live Demo and AI Prompt — Animation Handbook">
+  <meta property="og:description" content="Scrolling turns a 3D cube from pose to pose. Best for product tours. Live demo, how it works and a ready AI prompt.">
+  <meta property="og:url" content="https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/scroll-driven-3d-rotation/">
+  <meta property="og:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scroll-Driven 3D Rotation: Live Demo and AI Prompt — Animation Handbook">
+  <meta name="twitter:description" content="Scrolling turns a 3D cube from pose to pose. Best for product tours. Live demo, how it works and a ready AI prompt.">
+  <meta name="twitter:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Scroll-Driven 3D Rotation", "name": "Scroll-Driven 3D Rotation", "description": "Scrolling turns a 3D cube from pose to pose. Best for product tours. Live demo, how it works and a ready AI prompt.", "url": "https://matinmonshizadeh.github.io/animation-handbook/animations/06-3d-advanced/scroll-driven-3d-rotation/", "inLanguage": "en", "articleSection": "3D & Advanced", "isPartOf": {"@type": "WebSite", "name": "Animation Handbook", "url": "https://matinmonshizadeh.github.io/animation-handbook/"}, "author": {"@type": "Person", "name": "matinmonshizadeh"}, "keywords": "web animation, CSS animation, 3D & Advanced, Scroll-Driven 3D Rotation"}</script>
+  <style>
+    :root{--ui-accent:#3fd6c4}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    /* The stage is the scroller: its content is four stage heights tall, and the frame that holds the cube stays pinned */
+    .stage{background:#04060c;overflow-y:auto;overflow-x:hidden;color-scheme:dark}
+    .scroll-content{height:400%;position:relative;--cube:120px;--g:30px}
+    /* The cube is 120px; on a stage under about 285px tall it shrinks with the stage, so its tilted, enlarged pose stays inside */
+    @supports (height:1cqh){
+      .stage{container-type:size}
+      .scroll-content{--cube:min(120px,42cqh);--g:clamp(24px,9cqh,34px)}
+      /* Sizes worked out from how far the turning, enlarged cube reaches, so it stays clear of the captions and, in Compare, inside its half */
+      .stage[data-hb-mode="inside"] .scroll-content{--cube:min(120px,28cqh)}
+      .stage[data-hb-mode="compare"] .scroll-content{--cube:min(120px,30cqh,22cqw)}
+    }
+    .sticky-wrap{position:sticky;top:0;height:25%;display:flex;align-items:stretch}
+    /* 3D display */
+    .obj-panel{flex:1;display:flex;align-items:center;justify-content:center;perspective:600px}
+    .obj-wrap{transform-style:preserve-3d;will-change:transform;transition:transform 0ms linear}
+    /* CSS cube */
+    .cube{width:var(--cube);height:var(--cube);position:relative;transform-style:preserve-3d}
+    .face{position:absolute;width:var(--cube);height:var(--cube);border:2px solid rgba(88,166,255,.5);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:rgba(88,166,255,.9);letter-spacing:1px;transform-style:preserve-3d}
+    /* The faces are see-through: each label hides when its face turns away, or it would show mirrored through the front */
+    .face span{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+    .face.front{background:rgba(88,166,255,.08);transform:translateZ(calc(var(--cube)/2))}
+    .face.back{background:rgba(88,166,255,.06);transform:rotateY(180deg) translateZ(calc(var(--cube)/2))}
+    .face.left{background:rgba(88,166,255,.04);transform:rotateY(-90deg) translateZ(calc(var(--cube)/2))}
+    .face.right{background:rgba(88,166,255,.04);transform:rotateY(90deg) translateZ(calc(var(--cube)/2))}
+    .face.top{background:rgba(88,166,255,.03);transform:rotateX(90deg) translateZ(calc(var(--cube)/2))}
+    .face.bottom{background:rgba(88,166,255,.03);transform:rotateX(-90deg) translateZ(calc(var(--cube)/2))}
+    /* See inside and Compare: everything sits inside the pinned frame, so no mode changes the scroll length */
+    .strip,.tgt,.key,.q,.half,.twin{display:none}
+    .cap{position:absolute;z-index:3;padding:4px 9px;border-radius:999px;background:rgba(11,11,13,.9);color:#f4f4f2;font:600 13px/1.25 var(--hb-font);white-space:nowrap}
+    .key,.half{left:10px;top:10px}
+    .q{left:10px;bottom:10px}
+    .key .sh{display:none}
+    .half svg{width:13px;height:13px;margin-left:5px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    /* The strip: a track for the whole scroll, cut in four, with the cube's five poses beside it and a dot where the box is */
+    .strip{position:absolute;z-index:2;top:26px;bottom:26px;right:14px;width:calc(var(--g)*1.6 + 23px)}
+    .rail,.fill{position:absolute;right:10px;top:0;bottom:0;width:2px;margin-right:-1px;border-radius:1px}
+    .rail{background:rgba(244,244,242,.28)}
+    .fill{background:var(--ui-accent);transform-origin:top;transform:scaleY(0)}
+    .dot{position:absolute;right:10px;top:-7px;width:14px;height:14px;margin-right:-7px;border-radius:50%;background:var(--ui-accent);border:2px solid #04060c}
+    .gh{position:absolute;left:0;top:calc(var(--i)*25%);width:calc(var(--g) + 8px);height:calc(var(--g) + 8px);margin-top:calc(var(--g)/-2 - 4px);display:flex;align-items:center;justify-content:center;perspective:calc(var(--g)*8);--cube:var(--g)}
+    .gh::after{content:"";position:absolute;left:calc(var(--g)*1.6 + 7px);top:50%;width:12px;height:2px;margin-top:-1px;background:rgba(244,244,242,.55)}
+    .gc .face{border:1px solid rgba(88,166,255,.38);background:none}
+    .gc.lit .face{border-color:rgba(140,196,255,.95);background:rgba(88,166,255,.1)}
+    /* The ghosts are seen from a fixed angle off to one side, and their front face is brighter, so every pose looks different */
+    .gc .face.front{background:rgba(88,166,255,.3)}
+    .gc.lit .face.front{background:rgba(120,184,255,.55)}
+    .nm{right:calc(100% + 6px);top:50%;transform:translateY(-50%)}
+    /* The pose this spot in the scroll asks for, as a dashed outline cube over the live one */
+    .tgt{position:absolute;transform-style:preserve-3d;pointer-events:none}
+    .tgt .face{background:none;border:1.5px dashed rgba(244,244,242,.9)}
+    .stage[data-hb-mode="inside"] .strip,.stage[data-hb-mode="inside"] .key,.stage[data-hb-mode="inside"] .tgt{display:block}
+    .stage[data-hb-mode="inside"] .obj-panel{padding-right:calc(var(--g)*1.6 + 150px)}
+    /* Compare: the cube on a timer beside the real one, each named at its top */
+    .stage[data-hb-mode="compare"] .twin{display:flex}
+    .stage[data-hb-mode="compare"] .half{display:block}
+    .stage[data-hb-mode="compare"] .obj-panel{position:relative;min-width:0}
+    .stage[data-hb-mode="compare"] .twin+.obj-panel{box-shadow:inset 1px 0 0 rgba(255,255,255,.2)}
+    @media(max-width:600px),(max-height:500px){
+      @supports (height:1cqh){.stage[data-hb-mode="inside"] .scroll-content{--cube:min(78px,28cqh)}}
+      .stage[data-hb-mode="inside"] .nm{display:none}
+      .stage[data-hb-mode="inside"] .q{display:block}
+      .stage[data-hb-mode="inside"] .obj-panel{padding:0 calc(var(--g)*1.6 + 40px) 12px 0}
+      .key .lg{display:none}
+      .key .sh{display:inline}
+    }
+    @media(prefers-reduced-motion:reduce){.obj-wrap{transition:none!important}}
+  </style>
+  <link rel="stylesheet" href="../../../assets/css/demo-page.css?v=12">
+  <script src="../../../assets/js/demo-page.js?v=12" defer></script>
+</head>
+<body class="hb" data-hb-kind="scroll" data-hb-autoplay>
+<nav class="hb-bar" aria-label="Animation Handbook">
+  <a class="hb-home" href="../../../"><svg class="hb-mark" viewBox="0 0 32 32" aria-hidden="true"><g class="g"><circle cx="11.16" cy="20.84" r="6.1"/><circle cx="15.12" cy="16.88" r="6.1"/><circle cx="18.51" cy="13.49" r="6.1"/></g><circle class="b" cx="21.2" cy="10.8" r="6.6"/></svg><span>Animation Handbook</span></a>
+  <span class="hb-pager"><a href="../3d-model-orbit/" rel="prev" aria-label="Previous: 3D Model Orbit"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span><span class="hb-dir">Previous: </span>3D Model Orbit</span></a><a href="../parallax-3d-tilt/" rel="next" aria-label="Next: Parallax 3D Tilt"><span><span class="hb-dir">Next: </span>Parallax 3D Tilt</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></span>
+  <a class="hb-star" href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener" aria-label="Star on GitHub"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span>Star on GitHub</span></a>
+</nav>
+<main class="hb-page">
+  <header class="hb-head">
+    <p class="hb-cat">06.02 · 3D &amp; Advanced</p>
+    <h1>Scroll-Driven 3D Rotation</h1>
+    <p class="hb-lede">Scrolling turns a 3D cube from pose to pose. Best for product tours.</p>
+  </header>
+
+  <section class="hb-step hb-watch" aria-labelledby="hb-watch-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">1</span>
+      <div><h2 id="hb-watch-title">Scroll it</h2><p>Scroll inside the box, or press Play and it scrolls for you.</p></div>
+    </div>
+    <div class="seg hb-modes" role="group" aria-label="What the box shows" data-hb-modes>
+      <button type="button" data-hb-mode="normal" class="on" aria-pressed="true">Normal</button>
+      <button type="button" data-hb-mode="inside" aria-pressed="false">See inside</button>
+      <button type="button" data-hb-mode="compare" aria-pressed="false">Compare</button>
+    </div>
+    <div class="stage hb-dots" id="stage" tabindex="0" role="region" aria-label="A cube that turns as you scroll this box">
+      <div class="scroll-content">
+        <div class="sticky-wrap">
+          <div class="obj-panel">
+            <p class="cap half" data-hb-caption aria-hidden="true">With the scroll</p>
+            <div class="obj-wrap" id="obj-wrap" role="img" aria-label="A cube with its six faces labeled front, back, left, right, top and bottom">
+              <div class="cube">
+                <div class="face front"><span>FRONT</span></div>
+                <div class="face back"><span>BACK</span></div>
+                <div class="face left"><span>LEFT</span></div>
+                <div class="face right"><span>RIGHT</span></div>
+                <div class="face top"><span>TOP</span></div>
+                <div class="face bottom"><span>BOTTOM</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="cap key" data-hb-caption aria-hidden="true"><span class="lg">Dashed outline: the pose for this spot in the scroll</span><span class="sh">Dashed: pose for this spot</span></p>
+          <p class="cap q" data-hb-caption aria-hidden="true">Each quarter of the scroll:<br>the next pose</p>
+        </div>
+      </div>
+    </div>
+    <div class="hb-player">
+      <button class="hb-play" type="button" id="btn-scroll" data-hb-autoscroll><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>Play</button>
+      <button class="hb-play" type="button" id="btn-top" data-hb-top><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Back to top</button>
+    </div>
+    <div class="hb-mode-notes" aria-live="polite">
+      <p data-hb-for="inside" hidden>Inside, the strip is the scroll: each quarter turns the cube to its next pose, and the dot marks where you are. The cube glides after the dashed pose for that spot.</p>
+      <p data-hb-for="compare" hidden>On a timer spins one way whenever the box scrolls; With the scroll takes its pose from where you are and turns back as you scroll up. Scroll the box or press Play to watch.</p>
+    </div>
+  </section>
+
+  <section class="hb-step hb-try" aria-labelledby="hb-try-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">2</span>
+      <div><h2 id="hb-try-title">Try it</h2><p>Change a setting, then scroll again or press Play.</p></div>
+    </div>
+    <div class="hb-settings">
+      <div class="hb-setting">
+        <p class="hb-setting-name" id="turn-lbl">Turn amount</p>
+        <div class="seg" id="turn-seg" role="group" aria-labelledby="turn-lbl">
+          <button type="button" data-mult="6" aria-pressed="false">Less</button>
+          <button type="button" data-mult="10" class="on" aria-pressed="true">Normal</button>
+          <button type="button" data-mult="16" aria-pressed="false">More</button>
+        </div>
+        <p class="hb-hint">How far each pose turns the cube.</p>
+      </div>
+      <div class="hb-setting">
+        <label class="hb-switch-row"><span>Smooth follow</span><input class="hb-switch" type="checkbox" role="switch" id="smooth-tog" checked autocomplete="off"></label>
+        <p class="hb-hint">The cube glides to catch up instead of jumping.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hb-step hb-prompt-step" aria-labelledby="hb-prompt-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">3</span>
+      <div><h2 id="hb-prompt-title">Copy the prompt</h2><p>Paste it into an AI assistant such as ChatGPT, Claude or Cursor to build this in your own project.</p></div>
+    </div>
+    <div class="hb-card">
+      <p class="hb-prompt">Add a scroll-driven 3D rotation to [the product or object you want to show]. Pin the object in view while the visitor scrolls through a tall section, and turn the scroll position, from the top of the section to its end, into a series of poses: turned to one side, tilted forward, larger, then turned round to show its back. Blend smoothly between neighboring poses so scrolling back plays it in reverse, and when the settings include it, let the object glide to catch up instead of jumping with the scroll. If the visitor has reduced motion turned on, follow the scroll exactly, with no gliding. Match the settings listed below.</p>
+      <div class="hb-chips-box" hidden>
+        <p class="hb-chips-title">Your settings</p>
+        <ul class="hb-chips"></ul>
+      </div>
+      <div class="hb-copy-row">
+        <button class="hb-copy" type="button"><svg class="hb-ic hb-i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="hb-ic hb-i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="hb-copy-label" aria-live="polite">Copy prompt</span></button>
+        <p class="hb-hint">Replace the words in brackets with your own element. Your settings are added at the end.</p>
+      </div>
+    </div>
+    <div class="hb-star-row"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class="hb-star-btn" href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Star on GitHub</a></div>
+  </section>
+
+  <section class="hb-about" aria-labelledby="hb-what-title">
+    <div class="hb-what">
+      <h2 id="hb-what-title">What it is</h2>
+      <div class="hb-what-text"><p>Scroll-driven 3D rotation ties an object's turn to the scroll position. The object stays pinned in view while the visitor scrolls through a tall section, and each stretch of scrolling moves it on to the next pose: turned, tilted, grown, then showing its back. Scrolling back runs it in reverse, the way many product pages show off a new device.</p></div>
+    </div>
+    <div class="hb-fit">
+      <h2>Good for</h2>
+      <ul class="hb-tags hb-good"><li>Product tours</li><li>Device launches</li><li>Landing pages</li><li>Storytelling sections</li></ul>
+      <h3>Avoid on</h3>
+      <ul class="hb-tags hb-avoid"><li>Short pages</li><li>Forms and dashboards</li></ul>
+    </div>
+  </section>
+
+  <section class="hb-related" aria-labelledby="hb-related-title">
+    <h2 id="hb-related-title">Similar animations</h2>
+    <div class="hb-rel-list"><a class="hb-rel" href="../3d-model-orbit/"><b>3D Model Orbit</b><span>Time turns the object instead of scrolling</span></a><a class="hb-rel" href="../../01-scroll-based/scrub-animation/"><b>Scrub Animation</b><span>Scroll position drives any animation, without 3D</span></a><a class="hb-rel" href="../../01-scroll-based/sticky-section/"><b>Sticky Section</b><span>The pinning that keeps the object in view</span></a><a class="hb-rel" href="../../03-page-transitions/cube-transition/"><b>Cube Transition</b><span>A click turns a cube of pages instead of scrolling</span></a></div>
+  </section>
+</main>
+<footer class="hb-foot"><span>Animation Handbook</span><a href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener">Source on GitHub</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const stageEl=document.getElementById('stage');
+const objWrap=document.getElementById('obj-wrap');
+const smoothTog=document.getElementById('smooth-tog');
+let currRx=0,currRy=0,currSc=1,tgtRx=0,tgtRy=0,tgtSc=1,raf=null,mult=10,mode='normal',curP=0;
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+
+// Each pose is the state the cube reaches by the end of that quarter of the scroll
+const START={rx:0,ry:0,sc:1};
+const POSES=[
+  {rx:0,ry:90,sc:1},      // a quarter turn to the side
+  {rx:-30,ry:90,sc:1},    // tilted forward
+  {rx:-30,ry:90,sc:1.4},  // larger
+  {rx:0,ry:-180,sc:1},    // turned round to show its back
+];
+
+function lerp(a,b,t){return a+(b-a)*t}
+
+function render(){
+  objWrap.style.transform=`rotateX(${currRx.toFixed(1)}deg) rotateY(${currRy.toFixed(1)}deg) scale(${currSc.toFixed(3)})`;
+}
+
+// Smooth follow: keep easing toward the target until it settles, then stop the loop. The cube closes a tenth of the gap
+// in every 1/60 s (FRAME), so it catches up in the same time on every screen. A long gap between frames counts for at most
+// 50 ms, and the first frame after the loop starts again has no earlier frame to measure from, so it counts as one 1/60 s.
+const FRAME=1000/60;
+let lastT=null;
+function tick(now){
+  raf=null;
+  const dt=lastT===null?FRAME:Math.min(now-lastT,50);
+  lastT=now;
+  const ease=1-Math.pow(.9,dt/FRAME);
+  currRx=lerp(currRx,tgtRx,ease);currRy=lerp(currRy,tgtRy,ease);currSc=lerp(currSc,tgtSc,ease);
+  if(Math.abs(tgtRx-currRx)>.05||Math.abs(tgtRy-currRy)>.05||Math.abs(tgtSc-currSc)>.001){render();raf=requestAnimationFrame(tick);}
+  else{currRx=tgtRx;currRy=tgtRy;currSc=tgtSc;render();}
+}
+
+function applyRotation(p){
+  const cp=Math.min(Math.floor(p*4),3);const t=p*4-cp;
+  const c0=cp>0?POSES[cp-1]:START;const c1=POSES[cp];
+  const k=mult/10;
+  tgtRx=lerp(c0.rx,c1.rx,t)*k;tgtRy=lerp(c0.ry,c1.ry,t)*k;tgtSc=lerp(c0.sc,c1.sc,t);curP=p;
+  const smooth=smoothTog.checked&&!reduceMotion.matches;
+  if(smooth){if(!raf){lastT=null;raf=requestAnimationFrame(tick);}}
+  else{if(raf){cancelAnimationFrame(raf);raf=null;}currRx=tgtRx;currRy=tgtRy;currSc=tgtSc;render();}
+  drawView();
+}
+
+function onScroll(){
+  const {scrollTop,scrollHeight,clientHeight}=stageEl;
+  const max=scrollHeight-clientHeight;
+  applyRotation(max>0?scrollTop/max:0);
+}
+
+stageEl.addEventListener('scroll',onScroll,{passive:true});
+// Resizing changes scrollHeight/clientHeight without firing a scroll event,
+// so progress would stay frozen at its old value until the next scroll.
+new ResizeObserver(()=>{if(stageEl.scrollTop>0)onScroll();if(mode!=='normal')refresh();}).observe(stageEl);
+
+function choices(id,pick){
+  const buttons=document.querySelectorAll('#'+id+' button');
+  buttons.forEach(b=>b.addEventListener('click',()=>{
+    buttons.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});
+    pick(b.dataset);
+  }));
+}
+choices('turn-seg',d=>{mult=+d.mult;onScroll();});
+smoothTog.addEventListener('change',()=>{describe();onScroll();});
+reduceMotion.addEventListener('change',()=>{describe();onScroll();});
+
+// ── See inside and Compare. All of it sits inside the pinned frame, so no mode touches the scroll or its length. ──
+document.addEventListener('hb:mode',e=>{
+  const was=mode;mode=e.detail.mode;
+  stageEl.setAttribute('aria-label',NAMES[mode][0]);objWrap.setAttribute('aria-label',NAMES[mode][1]);
+  if(mode==='compare'&&was!=='compare')spin=0;
+  refresh();
+});
+const NAMES={
+  normal:['A cube that turns as you scroll this box','A cube with its six faces labeled front, back, left, right, top and bottom'],
+  inside:['A cube that turns as you scroll this box, beside a strip of its five poses, one for each quarter of the scroll','A cube with its six faces labeled, turning as you scroll, with a dashed outline of the pose for this spot'],
+  compare:['Two cubes in this box: one spins on a timer while the box scrolls, one takes its pose from the scroll','The cube that takes its pose from the scroll, with its six faces labeled'],
+};
+const frame=stageEl.querySelector('.sticky-wrap'),panel=stageEl.querySelector('.obj-panel');
+const faces=()=>['front','back','left','right','top','bottom'].map(f=>`<div class="face ${f}"></div>`).join('');
+const make=(cls,html)=>{const el=document.createElement('div');el.className=cls;el.setAttribute('aria-hidden','true');el.innerHTML=html;return el;};
+
+// Compare's first half: a copy of the cube panel with no ids, name or role, inert and hidden from screen readers
+const twin=panel.cloneNode(true);
+twin.classList.add('twin');twin.inert=true;twin.setAttribute('aria-hidden','true');
+twin.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+twin.querySelectorAll('[role],[aria-label]').forEach(el=>{el.removeAttribute('role');el.removeAttribute('aria-label');});
+twin.querySelector('.half').innerHTML='On a timer<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>';
+const twinWrap=twin.querySelector('.obj-wrap');
+panel.before(twin);
+
+// See inside: the dashed pose, and the strip with a ghost cube for the start and one at the end of each quarter
+const tgt=make('tgt',`<div class="cube">${faces()}</div>`);
+panel.append(tgt);
+const strip=make('strip','<i class="rail"></i><i class="fill"></i>'+['Start','Turned','Tilted','Bigger','Turned round']
+  .map((n,i)=>`<span class="gh" style="--i:${i}"><span class="gc cube">${faces()}</span><b class="cap nm" data-hb-caption>${n}</b></span>`).join('')+'<i class="dot"></i>');
+frame.append(strip);
+const rail=strip.querySelector('.rail'),fill=strip.querySelector('.fill'),dot=strip.querySelector('.dot'),ghosts=[...strip.querySelectorAll('.gc')];
+let railH=0,shownK=0;
+
+function drawInside(){
+  const cp=Math.min(Math.floor(curP*4),3),k=mult/10;
+  dot.style.transform=`translateY(${(curP*railH).toFixed(1)}px)`;
+  fill.style.transform=`scaleY(${curP.toFixed(4)})`;
+  tgt.style.transform=`rotateX(${tgtRx.toFixed(1)}deg) rotateY(${tgtRy.toFixed(1)}deg) scale(${(tgtSc*1.1).toFixed(3)})`;
+  ghosts.forEach((g,i)=>{
+    if(shownK!==k){const o=i?POSES[i-1]:START;g.style.transform=`rotateX(-14deg) rotateY(-24deg) rotateX(${o.rx*k}deg) rotateY(${o.ry*k}deg) scale(${o.sc})`;}
+    g.classList.toggle('lit',i===cp||i===cp+1);
+  });
+  shownK=k;
+}
+
+// Compare's "On a timer": it spins by the clock, a quarter turn a second at Turn amount Normal, only while the box is scrolling and for
+// a moment after, in either direction. It starts turned about 150 degrees and tipped back, so it never rests on a pose of the scroll cube.
+const TILT=22,BASE=150,DEG_PER_MS=.09;
+let spin=0,lastScroll=-1e3,spinRaf=null,spinT=null;
+function paintTimer(){twinWrap.style.transform=`rotateX(${TILT}deg) rotateY(${(BASE*mult/10+spin).toFixed(1)}deg)`;}
+function tickSpin(ts){
+  spinRaf=null;
+  const dt=spinT===null?0:Math.min(ts-spinT,50);spinT=ts;
+  if(mode!=='compare'||reduceMotion.matches||ts-lastScroll>170){spinT=null;return;}
+  spin+=dt*DEG_PER_MS*mult/10;paintTimer();spinRaf=requestAnimationFrame(tickSpin);
+}
+stageEl.addEventListener('scroll',()=>{
+  lastScroll=performance.now();
+  if(mode==='compare'&&!reduceMotion.matches&&!spinRaf){spinT=null;spinRaf=requestAnimationFrame(tickSpin);}
+},{passive:true});
+
+function drawView(){if(mode==='inside')drawInside();else if(mode==='compare')paintTimer();}
+function refresh(){railH=rail.clientHeight;drawView();}
+
+// The notes: the markup holds the default words; they change with Smooth follow and with reduced motion
+const noteIn=document.querySelector('[data-hb-for="inside"]'),noteCmp=document.querySelector('[data-hb-for="compare"]');
+const WORDS_IN=noteIn.textContent.replace(/ The cube glides.*/,'');
+const NOTE_IN={glide:noteIn.textContent,off:WORDS_IN+' Smooth follow is off, so the cube sits in the dashed pose.',still:WORDS_IN+' Motion is reduced, so the cube sits in the dashed pose.'};
+const NOTE_CMP={move:noteCmp.textContent,still:'Shown still: On a timer would spin whenever the box scrolls, wherever it is. With the scroll shows the pose for this spot in the box.'};
+function describe(){
+  const still=reduceMotion.matches,a=NOTE_IN[still?'still':smoothTog.checked?'glide':'off'],b=NOTE_CMP[still?'still':'move'];
+  if(noteIn.textContent!==a)noteIn.textContent=a;
+  if(noteCmp.textContent!==b)noteCmp.textContent=b;
+}
+describe();
+onScroll();
+</script>
+</body>
+</html>

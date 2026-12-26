@@ -24,6 +24,7 @@ COLLECTIONS = {
     'lucian-icons': ('expansion12-lucian-icons', 'expansion12-lucian-icons-items.json', 211),
     'source-refresh': ('expansion12-source-refresh', 'expansion12-source-refresh-items.json', 10_000),
     'refresh-november': ('expansion12-refresh-november', 'refresh-november-items.json', 10_000),
+    'refresh-december': ('expansion12-refresh-december', 'expansion12-refresh-december-items.json', 10_000),
     'ztd-charts': ('expansion12-ztd-charts', 'ztd-charts-items.json', 100),
 }
 

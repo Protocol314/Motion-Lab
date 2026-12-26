@@ -17,7 +17,9 @@ REVIEW_INPUTS = ("reference-review-cha.json", "reference-review-sources.json",
                 "reference-review-source-refresh.json", "reference-review-polyfork.json",
                 "reference-review-getdesign.json", "reference-review-design-diversity.json",
                 "reference-review-refresh-20261130.json", "reference-review-3dtextures-followup-20261130.json",
-                "reference-review-obsidianui.json", "reference-review-web-ui.json")
+                "reference-review-obsidianui.json", "reference-review-web-ui.json",
+                "reference-review-dec-motion.json", "reference-review-dec-motion-002.json",
+                "reference-review-dec-web.json", "reference-review-refresh-20261207.json")
 REMOVAL_INPUT = "reference-removals.json"
 TARGET_DOMAINS = ("motion", "design", "mixed", "tooling")
 RESOURCE_TYPES = ("example", "library", "tool", "design-system", "case-study", "collection", "learning", "portfolio")

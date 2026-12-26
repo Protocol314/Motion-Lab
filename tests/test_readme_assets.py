@@ -69,6 +69,7 @@ class ReadmeAssetsTest(unittest.TestCase):
             self.assertEqual(text.count(START), 1)
             self.assertEqual(text.count(END), 1)
             self.assertIn(CHART.as_posix(), text)
+            self.assertIn(f"총 {sum(expected):,}건" if name == "README-KO.md" else f"{sum(expected):,} entries", text)
             labels = ("모션", "디자인", "레퍼런스") if name == "README-KO.md" else ("Motion", "Design", "References")
             for label, count in zip(labels, expected):
                 self.assertRegex(text, rf"\|\s*{label}\s*\|\s*{count:,}\s*\|")

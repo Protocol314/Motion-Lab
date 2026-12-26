@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overlay Wipe: Live Demo and AI Prompt — Animation Handbook</title>
+  <meta name="description" content="A colored panel sweeps over the page as it changes. Best for portfolio sites. Live demo, how it works and a ready AI prompt.">
+  <link rel="canonical" href="https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/overlay-wipe/">
+  <link rel="icon" type="image/png" sizes="96x96" href="../../../favicon.png">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Animation Handbook">
+  <meta property="og:title" content="Overlay Wipe: Live Demo and AI Prompt — Animation Handbook">
+  <meta property="og:description" content="A colored panel sweeps over the page as it changes. Best for portfolio sites. Live demo, how it works and a ready AI prompt.">
+  <meta property="og:url" content="https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/overlay-wipe/">
+  <meta property="og:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Overlay Wipe: Live Demo and AI Prompt — Animation Handbook">
+  <meta name="twitter:description" content="A colored panel sweeps over the page as it changes. Best for portfolio sites. Live demo, how it works and a ready AI prompt.">
+  <meta name="twitter:image" content="https://matinmonshizadeh.github.io/animation-handbook/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Overlay Wipe", "name": "Overlay Wipe", "description": "A colored panel sweeps over the page as it changes. Best for portfolio sites. Live demo, how it works and a ready AI prompt.", "url": "https://matinmonshizadeh.github.io/animation-handbook/animations/03-page-transitions/overlay-wipe/", "inLanguage": "en", "articleSection": "Page Transitions", "isPartOf": {"@type": "WebSite", "name": "Animation Handbook", "url": "https://matinmonshizadeh.github.io/animation-handbook/"}, "author": {"@type": "Person", "name": "matinmonshizadeh"}, "keywords": "web animation, CSS animation, Page Transitions, Overlay Wipe"}</script>
+  <style>
+    :root{--bg:#0b0b0d;--ui-bg:#111114;--ui-border:rgba(255,255,255,.09);--ui-accent:#b98cff;--ui-text:#f4f4f2;--ui-muted:#8a8a92;--panel:#b98cff}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    .stage{position:relative;display:flex;flex-direction:column;overflow:hidden;background:var(--bg);color:var(--ui-text)}
+    .mini-nav{display:flex;gap:6px;padding:10px 12px;background:var(--ui-bg);border-bottom:1px solid var(--ui-border);flex-shrink:0}
+    .nav-btn{background:none;border:1px solid var(--ui-border);color:var(--ui-muted);font:inherit;font-size:13px;padding:0 12px;border-radius:4px;cursor:pointer;min-height:44px}
+    .nav-btn.active{border-color:var(--ui-accent);color:var(--ui-accent)}
+    @media(hover:hover){.nav-btn:hover{border-color:var(--ui-accent)}}
+    .page-area{flex:1;position:relative;overflow:hidden}
+    .page{position:absolute;inset:0;opacity:0;pointer-events:none}
+    .page.active{opacity:1;pointer-events:auto}
+    /* The panels lie over the page area only while a change runs; the front one carries the name of the page it goes to */
+    .wipe{position:absolute;inset:0;z-index:10;display:none;pointer-events:none}
+    .wipe.on{display:block}
+    .panel{position:absolute;inset:0;background:var(--panel);will-change:transform}
+    .panel.back{background:color-mix(in srgb,var(--panel) 45%,#fff)}
+    .panel.front{display:grid;place-items:center}
+    .pname{font-size:clamp(30px,6vw,56px);font-weight:800;letter-spacing:-.02em;color:#0b0b0d}
+    /* page content */
+    .pc{display:flex;flex-direction:column;justify-content:center;height:100%;padding:clamp(20px,4vw,40px);gap:12px}
+    .pe{font-size:10px;text-transform:uppercase;letter-spacing:3px;opacity:.6}
+    .ph{font-size:clamp(22px,3.5vw,36px);font-weight:bold;line-height:1.15}
+    .pp{font-size:12px;opacity:.6;line-height:1.65;max-width:320px}
+    .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px}
+    .gi{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:18px 12px;font-size:11px}
+    .pstat{display:flex;gap:20px;margin-top:4px}
+    .pstat b{display:block;font-size:clamp(18px,2.5vw,24px);color:var(--ui-accent)}
+    .pstat span{font-size:9px;opacity:.6;text-transform:uppercase;letter-spacing:1px}
+    /* Short windows leave the page area under 220px: tighter spacing keeps the tallest page inside it with room to spare */
+    @media(max-height:640px){.pc{gap:8px}.gi{padding:12px}}
+    /* The small site: its nav row over its page area. In Compare a copy of it, the twin, sits beside it. */
+    .box{display:flex;flex-direction:column;flex:1;min-height:0;min-width:0}
+    .twin,.steps,.lbl{display:none}
+    .twin .nav-btn{display:inline-flex;align-items:center}
+    .lbl{padding:2px 7px;border-radius:5px;background:#111114;color:#f4f4f2;font:600 12px/1.25 var(--hb-font);white-space:nowrap}
+    /* See inside: the panel see-through, so the page changing behind it shows, and under the page area the change's three steps
+       as numbered bars on one time line, with a marker that moves through them while a change runs. At rest the panel stands
+       over the page, with the marker where the page changes. */
+    .stage[data-hb-mode="inside"] .panel{opacity:.55}
+    /* With two panels the light one is fainter, so the page behind both still reads */
+    .stage[data-hb-mode="inside"] .panel.back{opacity:.3}
+    .stage[data-hb-mode="inside"].posed .wipe{display:block}
+    .stage[data-hb-mode="inside"] .steps{display:block}
+    .stage[data-hb-mode="inside"] .steps .lbl{display:inline-block}
+    /* The strip takes room from the page area, so the page keeps the tighter spacing of short windows (and on phones and short
+       windows only its eyebrow and heading); the panel's name rides in the panel's top corner, clear of the heading that shows through */
+    .stage[data-hb-mode="inside"] .pc{gap:8px}
+    .stage[data-hb-mode="inside"] .gi{padding:12px}
+    .stage[data-hb-mode="inside"] .panel.front{place-items:start end;padding:10px 18px}
+    .steps{flex:none;padding:6px 14px 8px;background:#111114;border-top:1px solid var(--ui-border)}
+    .bars{position:relative;height:28px}
+    .bar{position:absolute;top:8px;height:18px;border-radius:4px;background:var(--panel);color:#0b0b0d;font:700 12px/18px var(--hb-font);
+      text-align:center;overflow:hidden}
+    .bar.swap{background:repeating-linear-gradient(135deg,var(--panel) 0 5px,color-mix(in srgb,var(--panel) 35%,#111114) 5px 9px)}
+    /* The "2" sits on a chip of the panel's own color, so it reads as well as the "1" and the "3" over the dark stripes */
+    .bar .chip{display:inline-block;padding:0 4px;border-radius:3px;line-height:14px;background:var(--panel)}
+    .bar.lead{top:0;height:6px;background:color-mix(in srgb,var(--panel) 45%,#fff)}
+    .mark{position:absolute;left:0;top:0;width:2px;height:28px;background:#f4f4f2}
+    .key{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px}
+    /* On the strip's own dark ground the key needs no backing of its own (and so keeps to two rows on a small phone) */
+    .key .k{padding:2px 0}
+    /* Compare: on the left the copy, which changes page at once; on the right the real site, whose panel sweeps over. At rest the
+       real site's panel stands half way across, so the still picture shows the sweep; with two panels the light one stands a
+       quarter further in, so it shows beside the front one. */
+    .stage[data-hb-mode="compare"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#2a2a30}
+    .stage[data-hb-mode="compare"] .twin{display:flex}
+    .stage[data-hb-mode="compare"] .side{display:block}
+    .stage[data-hb-mode="compare"].posed .box:not(.twin) .wipe{display:block}
+    .stage[data-hb-mode="compare"].posed .box:not(.twin) .panel{transform:var(--half)}
+    .stage[data-hb-mode="compare"].posed .box:not(.twin) .panel.back{transform:var(--lead)}
+    .side{position:absolute;bottom:10px;z-index:11}
+    .side.first{left:10px}
+    .side.second{left:calc(50% + 10px)}
+    @media(max-width:600px){
+      .stage[data-hb-mode="compare"] .mini-nav{gap:4px;padding:6px}
+      .stage[data-hb-mode="compare"] .nav-btn{padding:0 6px;font-size:12px;min-width:44px;justify-content:center}
+      .stage[data-hb-mode="compare"] .pc{padding:12px;gap:6px}
+      .stage[data-hb-mode="compare"] .ph{font-size:16px}
+    }
+    /* Phones and short windows (a phone held sideways too) leave the page area short: the page keeps only its eyebrow and heading,
+       inside its area in See inside and clear of the half names in Compare */
+    @media(max-width:600px),(max-height:650px){
+      .stage[data-hb-mode="inside"] .pp,.stage[data-hb-mode="inside"] .pgrid,.stage[data-hb-mode="inside"] .pstat{display:none}
+      .stage[data-hb-mode="compare"] .pp,.stage[data-hb-mode="compare"] .pgrid,.stage[data-hb-mode="compare"] .pstat{display:none}
+    }
+    /* From 360px down the halves stack; a stacked half is short, so its page text starts at the top, clear of its name */
+    @media(max-width:360px){
+      .stage[data-hb-mode="compare"]{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr))}
+      .stage[data-hb-mode="compare"] .side.first{bottom:calc(50% + 10px)}
+      .stage[data-hb-mode="compare"] .side.second{left:10px}
+      .stage[data-hb-mode="compare"] .pc{justify-content:flex-start}
+    }
+  </style>
+  <link rel="stylesheet" href="../../../assets/css/demo-page.css?v=12">
+  <script src="../../../assets/js/demo-page.js?v=12" defer></script>
+</head>
+<body class="hb" data-hb-kind="do" data-hb-autoplay>
+<nav class="hb-bar" aria-label="Animation Handbook">
+  <a class="hb-home" href="../../../"><svg class="hb-mark" viewBox="0 0 32 32" aria-hidden="true"><g class="g"><circle cx="11.16" cy="20.84" r="6.1"/><circle cx="15.12" cy="16.88" r="6.1"/><circle cx="18.51" cy="13.49" r="6.1"/></g><circle class="b" cx="21.2" cy="10.8" r="6.6"/></svg><span>Animation Handbook</span></a>
+  <span class="hb-pager"><a href="../circle-reveal/" rel="prev" aria-label="Previous: Circle Reveal"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span><span class="hb-dir">Previous: </span>Circle Reveal</span></a><a href="../page-curl/" rel="next" aria-label="Next: Page Curl"><span><span class="hb-dir">Next: </span>Page Curl</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></span>
+  <a class="hb-star" href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener" aria-label="Star on GitHub"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span>Star on GitHub</span></a>
+</nav>
+<main class="hb-page">
+  <header class="hb-head">
+    <p class="hb-cat">03.14 · Page Transitions</p>
+    <h1>Overlay Wipe</h1>
+    <p class="hb-lede">A colored panel sweeps over the page as it changes. Best for portfolio sites.</p>
+  </header>
+
+  <section class="hb-step hb-watch" aria-labelledby="hb-watch-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">1</span>
+      <div><h2 id="hb-watch-title">Click it</h2><p>Click Work or About at the top of the box, or press Show me.</p></div>
+    </div>
+    <div class="seg hb-modes" role="group" aria-label="What the box shows" data-hb-modes>
+      <button type="button" data-hb-mode="normal" class="on" aria-pressed="true">Normal</button>
+      <button type="button" data-hb-mode="inside" aria-pressed="false">See inside</button>
+      <button type="button" data-hb-mode="compare" aria-pressed="false">Compare</button>
+    </div>
+    <div class="stage">
+      <div class="box" id="box">
+        <nav class="mini-nav" id="nav" aria-label="Demo pages"></nav>
+        <div class="page-area" id="page-area">
+          <div class="wipe" id="wipe" aria-hidden="true"><span class="panel back" id="back"></span><span class="panel front" id="front"><b class="pname" id="pname"></b></span></div>
+        </div>
+      </div>
+      <div class="steps" aria-hidden="true">
+        <div class="bars"><span class="bar lead" id="b-lead-in"></span><span class="bar lead" id="b-lead-out"></span><span class="bar" id="b-in">1</span><span class="bar swap" id="b-swap"><span class="chip">2</span></span><span class="bar" id="b-out">3</span><span class="mark" id="mark"></span></div>
+        <p class="key"><span class="lbl k" data-hb-caption>1 Panel comes in</span><span class="lbl k" data-hb-caption>2 Page changes behind it</span><span class="lbl k" data-hb-caption>3 Panel leaves</span><span class="lbl k" id="l-lead" data-hb-caption hidden>Light bar: the second panel</span></p>
+      </div>
+      <p class="lbl side first" aria-hidden="true" data-hb-caption>Switches at once</p>
+      <p class="lbl side second" aria-hidden="true" data-hb-caption>Panel sweeps over</p>
+    </div>
+    <div class="hb-player">
+      <button class="hb-play" type="button" id="btn-demo" data-hb-demo><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z"/></svg>Show me</button>
+      <button class="hb-play" type="button" id="btn-reset" data-hb-reset><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Reset</button>
+      <label class="hb-toggle"><input class="hb-switch" type="checkbox" role="switch" id="slow-tog" data-hb-slowmo autocomplete="off"><span>Slow motion</span></label>
+    </div>
+    <div class="hb-mode-notes" aria-live="polite">
+      <p data-hb-for="inside" hidden>Inside, the panel is see-through, so the page changing behind it shows; the bars are the change's three steps, and the marker moves through them. Click Work or About, or press Show me.</p>
+      <p data-hb-for="compare" hidden>Switches at once: the page simply changes; Panel sweeps over: a panel covers it while it changes. Click Work or About, or press Show me.</p>
+    </div>
+  </section>
+
+  <section class="hb-step hb-try" aria-labelledby="hb-try-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">2</span>
+      <div><h2 id="hb-try-title">Try it</h2><p>Change a setting, then try it again or press Show me.</p></div>
+    </div>
+    <div class="hb-settings">
+      <div class="hb-setting">
+        <p class="hb-setting-name" id="dir-lbl">Direction</p>
+        <div class="seg" id="dir-seg" role="group" aria-labelledby="dir-lbl">
+          <button type="button" data-dir="ltr" class="on" aria-pressed="true">Left to right</button>
+          <button type="button" data-dir="rtl" aria-pressed="false">Right to left</button>
+          <button type="button" data-dir="btt" aria-pressed="false">Bottom to top</button>
+          <button type="button" data-dir="ttb" aria-pressed="false">Top to bottom</button>
+        </div>
+        <p class="hb-hint">The panel comes in on one side and leaves on the other.</p>
+      </div>
+      <div class="hb-setting">
+        <p class="hb-setting-name" id="color-lbl">Panel color</p>
+        <div class="swatches" id="color-sw" role="group" aria-labelledby="color-lbl">
+          <button type="button" class="on" aria-pressed="true" aria-label="Violet" data-c="#b98cff" style="background:#b98cff"></button>
+          <button type="button" aria-pressed="false" aria-label="Coral" data-c="#ff7a6b" style="background:#ff7a6b"></button>
+          <button type="button" aria-pressed="false" aria-label="Teal" data-c="#3fd6c4" style="background:#3fd6c4"></button>
+          <button type="button" aria-pressed="false" aria-label="Gold" data-c="#ffce5a" style="background:#ffce5a"></button>
+        </div>
+        <p class="hb-hint">A brand color makes the change feel like part of the site.</p>
+      </div>
+      <div class="hb-setting">
+        <label class="hb-switch-row"><span>Two stacked panels</span><input class="hb-switch" type="checkbox" role="switch" id="two-tog" autocomplete="off"></label>
+        <p class="hb-hint">A lighter panel leads the way in and trails on the way out.</p>
+      </div>
+    </div>
+    <details class="hb-options">
+      <summary><span class="hb-more-label">More options</span><span class="hb-less">Fewer options</span><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="hb-settings">
+        <div class="hb-setting">
+          <p class="hb-setting-name" id="speed-lbl">Speed</p>
+          <div class="seg" id="speed-seg" role="group" aria-labelledby="speed-lbl">
+            <button type="button" data-ms="550" aria-pressed="false">Slow</button>
+            <button type="button" data-ms="400" class="on" aria-pressed="true">Normal</button>
+            <button type="button" data-ms="270" aria-pressed="false">Fast</button>
+          </div>
+          <p class="hb-hint">How long each sweep of the panel takes.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section class="hb-step hb-prompt-step" aria-labelledby="hb-prompt-title">
+    <div class="hb-step-head">
+      <span class="hb-num" aria-hidden="true">3</span>
+      <div><h2 id="hb-prompt-title">Copy the prompt</h2><p>Paste it into an AI assistant such as ChatGPT, Claude or Cursor to build this in your own project.</p></div>
+    </div>
+    <div class="hb-card">
+      <p class="hb-prompt">Add an overlay wipe to [the pages you want to switch between]. When the visitor changes page, sweep a solid colored panel across until it covers the whole page, swap the page while it is covered, then sweep the panel on out of the opposite side to reveal the new page. Move the panel only by sliding it, never by resizing it, and keep the covered moment short so the change still feels quick. Ease each sweep so the panel starts and stops softly. A second, lighter panel can lead the way in and trail the first on the way out. If the visitor has reduced motion turned on, use a quick fade instead. Match the settings listed below.</p>
+      <div class="hb-chips-box" hidden>
+        <p class="hb-chips-title">Your settings</p>
+        <ul class="hb-chips"></ul>
+      </div>
+      <div class="hb-copy-row">
+        <button class="hb-copy" type="button"><svg class="hb-ic hb-i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="hb-ic hb-i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span class="hb-copy-label" aria-live="polite">Copy prompt</span></button>
+        <p class="hb-hint">Replace the words in brackets with your own element. Your settings are added at the end.</p>
+      </div>
+    </div>
+    <div class="hb-star-row"><p>Free and open source. If this helped, a star on GitHub helps other people find it.</p><a class="hb-star-btn" href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener"><svg class="hb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Star on GitHub</a></div>
+  </section>
+
+  <section class="hb-about" aria-labelledby="hb-what-title">
+    <div class="hb-what">
+      <h2 id="hb-what-title">What it is</h2>
+      <div class="hb-what-text"><p>An overlay wipe hides a page change behind a solid colored panel. The panel sweeps in from one side until it covers the whole page, the page is swapped while nobody can see it, and the panel sweeps on out of the opposite side to uncover the new page. A second, lighter panel can run just ahead of it on the way in and just behind it on the way out, so the edge shows two bands of color.</p></div>
+    </div>
+    <div class="hb-fit">
+      <h2>Good for</h2>
+      <ul class="hb-tags hb-good"><li>Portfolio sites</li><li>Agency sites</li><li>Brand-colored sites</li><li>Chapter breaks</li></ul>
+      <h3>Avoid on</h3>
+      <ul class="hb-tags hb-avoid"><li>Apps used all day</li></ul>
+    </div>
+  </section>
+
+  <section class="hb-related" aria-labelledby="hb-related-title">
+    <h2 id="hb-related-title">Similar animations</h2>
+    <div class="hb-rel-list"><a class="hb-rel" href="../../02-entrance-and-exit/curtain-reveal/"><b>Curtain Reveal</b><span>A panel that uncovers a single element</span></a><a class="hb-rel" href="../../01-scroll-based/section-wipe/"><b>Section Wipe</b><span>Sections slide over each other as you scroll</span></a><a class="hb-rel" href="../flash-transition/"><b>Flash / Light Leak Transition</b><span>A burst of light hides the change instead</span></a><a class="hb-rel" href="../slide-transition/"><b>Slide Transition</b><span>The pages themselves slide instead</span></a></div>
+  </section>
+</main>
+<footer class="hb-foot"><span>Animation Handbook</span><a href="https://github.com/matinmonshizadeh/animation-handbook" target="_blank" rel="noopener">Source on GitHub</a><a href="#top">Back to top ↑</a></footer>
+<script>
+  const PAGES=[
+    {name:'Home',bg:'linear-gradient(135deg,#0d1a2e,#192640)',html:`<div class="pc"><div class="pe">Creative Studio</div><p class="ph">Design without compromise.</p><p class="pp">We craft digital products that earn attention and keep it. Every pixel considered.</p></div>`},
+    {name:'Work',bg:'linear-gradient(135deg,#0d1f15,#152e1e)',html:`<div class="pc"><div class="pe">Selected Work</div><p class="ph">The Portfolio</p><div class="pgrid">${['Atlas','Orbit','Prism','Lumen','Frame','Echo'].map(n=>`<div class="gi">${n}</div>`).join('')}</div></div>`},
+    {name:'About',bg:'linear-gradient(135deg,#1f0d26,#2e1540)',html:`<div class="pc"><div class="pe">Our Story</div><p class="ph">Built on conviction.</p><p class="pp">18 people who care unreasonably about craft. Independent since 2016.</p><div class="pstat"><div><b>140+</b><span>Projects</span></div><div><b>9</b><span>Years</span></div><div><b>3</b><span>Continents</span></div></div></div>`},
+  ];
+  const box=document.getElementById('box'),stage=box.parentElement;
+  const nav=document.getElementById('nav'),area=document.getElementById('page-area'),wipe=document.getElementById('wipe');
+  const front=document.getElementById('front'),back=document.getElementById('back'),nameEl=document.getElementById('pname');
+  const twoTog=document.getElementById('two-tog'),slowTog=document.getElementById('slow-tog');
+  const motionOk=!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Where a panel waits before it sweeps in, and where it goes when it sweeps out, for each direction
+  const FROM={ltr:'translateX(-100%)',rtl:'translateX(100%)',btt:'translateY(100%)',ttb:'translateY(-100%)'};
+  const TO={ltr:'translateX(100%)',rtl:'translateX(-100%)',btt:'translateY(-100%)',ttb:'translateY(100%)'};
+  // Half way in, for each direction: where Compare's still picture holds the panel; with two panels the light one, which leads,
+  // stands a quarter further in
+  const HALF={ltr:'translateX(-50%)',rtl:'translateX(50%)',btt:'translateY(50%)',ttb:'translateY(-50%)'};
+  const LEAD={ltr:'translateX(-25%)',rtl:'translateX(25%)',btt:'translateY(25%)',ttb:'translateY(-25%)'};
+  const EASE='cubic-bezier(.7,0,.3,1)';
+  let current=0,animating=false,dir='ltr',sweepMs=400,afterMove=null,wayBack=0,timers=[];
+  const pages=[],navBtns=[];
+
+  PAGES.forEach((p,i)=>{
+    const d=document.createElement('div');d.className='page';d.style.background=p.bg;d.innerHTML=p.html;area.insertBefore(d,wipe);pages.push(d);
+    const b=document.createElement('button');b.type='button';b.className='nav-btn';b.textContent=p.name;
+    b.addEventListener('click',()=>navigate(i));nav.appendChild(b);navBtns.push(b);
+  });
+  // Compare's first half: the same small site, changing page at once. A copy built from the same pages, with no ids and no
+  // buttons, out of the Tab order and hidden from screen readers; it changes page the moment a change of the real site starts (a
+  // click, Show me, Reset), so one input drives both halves.
+  const twin=document.createElement('div');
+  twin.className='box twin';twin.inert=true;twin.setAttribute('aria-hidden','true');
+  twin.innerHTML=`<div class="mini-nav">${PAGES.map(p=>`<span class="nav-btn">${p.name}</span>`).join('')}</div>`+
+    `<div class="page-area">${PAGES.map(p=>`<div class="page" style="background:${p.bg}">${p.html}</div>`).join('')}</div>`;
+  box.before(twin);
+  const twinPages=[...twin.querySelectorAll('.page')],twinNav=[...twin.querySelectorAll('.nav-btn')];
+  function showTwin(n){twinPages.forEach((el,i)=>el.classList.toggle('active',i===n));twinNav.forEach((b,i)=>b.classList.toggle('active',i===n))}
+  // See inside's bars, on a time line of 1.6 seconds (three times that in slow motion), and its marker
+  const mark=document.getElementById('mark'),bars=mark.parentElement,lblLead=document.getElementById('l-lead');
+  const B={in:'b-in',swap:'b-swap',out:'b-out',leadIn:'b-lead-in',leadOut:'b-lead-out'};
+  Object.keys(B).forEach(k=>{B[k]=document.getElementById(B[k])});
+  const SPAN=1600;
+  let mode='normal',changeAt=0,markRaf=0;
+  // Under reduced motion both views are still pictures, and their notes say so
+  if(!motionOk){
+    document.querySelector('[data-hb-for="inside"]').textContent='Inside, shown still: the see-through panel covers the page while it changes, and the bars are the three steps of the change.';
+    document.querySelector('[data-hb-for="compare"]').textContent='Shown still: Switches at once simply changes page; Panel sweeps over has its panel caught halfway across.';
+  }
+
+  // Drops a timer's id once it fires, so `timers` only holds the ones still waiting.
+  function later(fn,wait){
+    const id=setTimeout(()=>{
+      const i=timers.indexOf(id);
+      if(i>-1)timers.splice(i,1);
+      fn();
+    },wait);
+    timers.push(id);
+    return id;
+  }
+  function cancel(id){
+    clearTimeout(id);
+    const i=timers.indexOf(id);
+    if(i>-1)timers.splice(i,1);
+  }
+
+  function updateNav(n){navBtns.forEach((b,i)=>{b.classList.toggle('active',i===n);b.setAttribute('aria-current',i===n?'page':'false')})}
+  // One page's resting look: its class alone shows or hides it, with no fade left over (its background stays). A page that
+  // is not shown is also out of the Tab order and the accessibility tree (inert).
+  function rest(el,on){
+    el.classList.toggle('active',on);
+    el.inert=!on;
+    el.style.transition='';el.style.opacity='';el.style.zIndex='';
+  }
+  function clearWipe(){wipe.classList.remove('on');[front,back].forEach(p=>p.getAnimations().forEach(a=>a.cancel()))}
+  // The resting state for page n, at once: no panels, and no fade left running under reduced motion
+  function showPage(n){
+    pages.forEach((el,i)=>{rest(el,i===n);el.getAnimations().forEach(a=>a.cancel())});
+    clearWipe();
+    updateNav(n);
+    showTwin(n);
+  }
+
+  // Ends a change: the demo is idle again, and a Show me run goes on to its next step
+  function finish(){
+    animating=false;
+    const then=afterMove;afterMove=null;
+    if(then)then();
+    pose();
+  }
+  // Stops everything at once and shows the resting state for `current`
+  function settle(){
+    timers.forEach(clearTimeout);timers=[];wayBack=0;afterMove=null;
+    animating=false;
+    showPage(current);
+    pose();
+  }
+
+  // One panel slides from `from` to `to` over `ms`, after waiting `wait` ms, and holds where it ends
+  function slide(el,from,to,ms,wait){
+    return el.animate([{transform:from},{transform:to}],{duration:ms,delay:wait,easing:EASE,fill:'both'});
+  }
+
+  function navigate(next,then){
+    if(next===current||animating)return;
+    const prev=current;current=next;updateNav(next);
+    // The copy changes page at once; the pose goes, and the marker starts with the change
+    showTwin(next);stage.classList.remove('posed');changeAt=performance.now();
+    if(mode==='inside'&&motionOk)rideMark();
+    afterMove=then||null;animating=true;
+    const oldEl=pages[prev],newEl=pages[next];
+    if(!motionOk){
+      // Reduced motion: no panel, the new page fades in quickly over the old one
+      newEl.classList.add('active');newEl.style.zIndex='2';newEl.style.opacity='0';newEl.offsetHeight;
+      newEl.style.transition='opacity 250ms linear';newEl.style.opacity='1';
+      later(()=>{rest(oldEl,false);rest(newEl,true);finish()},300);
+      return;
+    }
+    // Read when the change starts; three times as long in slow motion. The page stays covered for a quarter of a sweep.
+    const ms=sweepMs*(slowTog.checked?3:1),stay=ms/4,two=twoTog.checked,lead=two?ms/4:0,from=FROM[dir],to=TO[dir];
+    nameEl.textContent=PAGES[next].name;
+    back.hidden=!two;
+    wipe.classList.add('on');
+    // In, swap, out: each step starts when the one before has finished, so a busy moment can delay the change but never
+    // uncover the old page. With two panels the lighter one goes in first and comes out last: it leads in and trails out.
+    if(two)slide(back,from,'none',ms,0);
+    slide(front,from,'none',ms,lead).onfinish=()=>{
+      rest(oldEl,false);rest(newEl,true);
+      const out=slide(front,'none',to,ms,stay),last=two?slide(back,'none',to,ms,stay+lead):out;
+      last.onfinish=()=>{clearWipe();finish()};
+    };
+  }
+
+  // Show me: one visit to the next page, a hold of 1200ms, and the way back to where the run started
+  function showMe(){
+    settle();
+    const start=current;
+    navigate((start+1)%PAGES.length,()=>{wayBack=later(()=>{wayBack=0;navigate(start)},1200)});
+  }
+  function reset(){current=0;settle()}
+
+  document.getElementById('btn-demo').addEventListener('click',showMe);
+  document.getElementById('btn-reset').addEventListener('click',reset);
+  // The visitor took over: cancel what the run has not started yet. A sweep already under way finishes on its own.
+  document.addEventListener('hb:input',()=>{afterMove=null;cancel(wayBack);wayBack=0;pose()});
+
+  // One change, in ms, as navigate() runs it: the front panel comes in after the lead, the page is covered for the stay (it changes
+  // at the start of it), then the front panel leaves; with two panels the lighter one comes in first and leaves last
+  function plan(){
+    const ms=sweepMs*(slowTog.checked?3:1),stay=ms/4,lead=twoTog.checked?ms/4:0;
+    return{ms,stay,lead,total:2*ms+stay+2*lead};
+  }
+  function drawSteps(){
+    const p=plan(),span=SPAN*(slowTog.checked?3:1);
+    const set=(el,from,len)=>{el.style.left=(100*from/span).toFixed(2)+'%';el.style.width=(100*len/span).toFixed(2)+'%'};
+    set(B.in,p.lead,p.ms);set(B.swap,p.lead+p.ms,p.stay);set(B.out,p.lead+p.ms+p.stay,p.ms);
+    set(B.leadIn,0,p.ms);set(B.leadOut,2*p.lead+p.ms+p.stay,p.ms);
+    B.leadIn.hidden=B.leadOut.hidden=lblLead.hidden=!twoTog.checked;
+  }
+  // The marker at time t of a change, on the bars' time line
+  function placeMark(t){
+    const span=SPAN*(slowTog.checked?3:1);
+    mark.style.transform=`translateX(${(bars.clientWidth*Math.min(t,span)/span).toFixed(1)}px)`;
+  }
+  function rideMark(){
+    cancelAnimationFrame(markRaf);
+    const step=()=>{const t=performance.now()-changeAt;placeMark(t);markRaf=t<plan().total&&mode==='inside'?requestAnimationFrame(step):0};
+    step();
+  }
+  // At rest in See inside and Compare the panel stands still at a telling moment: in See inside over the page, see-through,
+  // with the marker where the page changes; in Compare half way across the real site. A change lifts the pose.
+  function pose(){
+    const on=mode!=='normal'&&!animating&&!wayBack;
+    stage.classList.toggle('posed',on);
+    if(!on)return;
+    nameEl.textContent=PAGES[(current+1)%PAGES.length].name;
+    back.hidden=!twoTog.checked;
+    stage.style.setProperty('--half',HALF[dir]);stage.style.setProperty('--lead',LEAD[dir]);
+    // A change's last frame can still be waiting for the marker: it would move it off the pose
+    cancelAnimationFrame(markRaf);markRaf=0;
+    const p=plan();placeMark(p.lead+p.ms);
+  }
+  // The mode switch: draws the mode at once. The shared script then presses Show me (not under reduced motion), which plays it.
+  document.addEventListener('hb:mode',e=>{
+    mode=e.detail.mode;
+    drawSteps();
+    pose();
+  });
+  // The posed marker is placed in pixels, so a new size of the window (a phone turned) places it again
+  addEventListener('resize',()=>{if(mode==='inside'&&!animating&&!wayBack)pose()});
+
+  function choices(id,pick){
+    const buttons=document.querySelectorAll('#'+id+' button');
+    buttons.forEach(b=>b.addEventListener('click',()=>{
+      buttons.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});
+      pick(b.dataset);
+      drawSteps();pose();
+    }));
+  }
+  choices('dir-seg',d=>{dir=d.dir});
+  choices('color-sw',d=>{document.documentElement.style.setProperty('--panel',d.c)});
+  choices('speed-seg',d=>{sweepMs=+d.ms});
+  twoTog.addEventListener('change',()=>{drawSteps();pose()});
+  slowTog.addEventListener('change',()=>{drawSteps();pose()});
+  showPage(0);
+  drawSteps();
+</script>
+</body>
+</html>
