@@ -1,36 +1,36 @@
 {
-  "version": 27,
-  "verifiedAt": "2026-12-07T10:38:16+00:00",
+  "version": 28,
+  "verifiedAt": "2026-12-26T02:11:34+00:00",
   "provider": "Cloudflare Workers Static Assets + D1",
   "deployment": {
     "worker": "motion-lab",
-    "versionId": "a2c4dd19-362b-4bbc-a1b0-de9652b8a52c",
-    "sourceCommitBeforeDeployment": "e7f5a1eb31144b2fb7ccaccdafd98824818028bc",
-    "databaseName": "motion-lab-7fe51bc5e5cf",
-    "databaseId": "bc97fefd-ab32-4179-a943-34d81c35046f",
-    "databaseBytes": 82935808,
+    "versionId": "0a43f8e5-b5a4-4339-b53a-e30518e72780",
+    "sourceCommitBeforeDeployment": "a28c323eb9340756e8c478343fb3472cb083d0a0",
+    "databaseName": "motion-lab-4322eedf5fc1",
+    "databaseId": "e87c82b5-467a-4bb8-ba7d-f7e3f1fb5173",
+    "databaseBytes": 90558464,
     "databaseQuickCheck": "ok (remote D1)",
     "databaseUpdateMode": "new-database-full-seed-cloudflare-import-api",
-    "databaseSeedCatalogSha256": "7fe51bc5e5cfa90fc3e896aa3259767d7f5b75623362320e4ee7d72759970ca3",
+    "databaseSeedCatalogSha256": "4322eedf5fc117249cbff936428e7d511c979a90762ac6533a48aef7b0d9ce5a",
     "existingDatabaseDeleted": false,
     "existingDatabaseMutated": false,
     "wrangler": "4.154.0",
-    "stagedAssetFiles": 1733,
-    "uploadedChangedAssetFiles": 34,
-    "sqlSha256": "7fcc7991304b6906fc78955cb25a308fd056d9a6426ceff624a0d2f37e53bff3",
-    "stageManifestSha256": "212935b3f44e62d0ce3ab16c20d35dbd348c1359b3a3f9f56c7fafab34f98703",
-    "productionDeploymentId": "5ba99e02-b611-49b5-98c3-7060cc467307",
-    "deployedAt": "2026-12-07T10:36:36.06269Z",
+    "stagedAssetFiles": 1769,
+    "uploadedChangedAssetFiles": 79,
+    "sqlSha256": "f34df45b38fbbb935bdea94a71eea2b31cf53b4162ba8dff0576e2bedbf189a5",
+    "stageManifestSha256": "5cf829a99ca9f5b63c11c8ec42013f93f852c67de3c09d95019359849ab85f5f",
+    "productionDeploymentId": "76b3e88e-796d-47e5-88f8-2b0c9ceee7d1",
+    "deployedAt": "2026-12-26T01:54:35.890335Z",
     "trafficPercentage": 100
   },
   "previousDeployment": {
-    "workerVersionId": "3ff5a2bc-7158-438b-b87c-391f25675ae8",
-    "productionDeploymentId": "1ae26ee0-b5b6-4593-9432-ef608b4c490b",
-    "databaseName": "motion-lab-ee23edde8ded",
-    "databaseId": "14b0082d-5968-4346-b4d9-4dec01c7fc03",
+    "workerVersionId": "a2c4dd19-362b-4bbc-a1b0-de9652b8a52c",
+    "productionDeploymentId": "5ba99e02-b611-49b5-98c3-7060cc467307",
+    "databaseName": "motion-lab-7fe51bc5e5cf",
+    "databaseId": "bc97fefd-ab32-4179-a943-34d81c35046f",
     "databaseResourcePreserved": true,
-    "fullRecord": "data/cloudflare-deployment-20261207-pre-web-ui-libraries.json",
-    "fullRecordSha256": "3306cbca9feae12bcf85ba4ab52435613f9a358815ee279aedce2e7e52811199"
+    "fullRecord": "data/cloudflare-deployment-20261207-pre-source-refresh.json",
+    "fullRecordSha256": "1525ae5484fab9cfa9ae35a4ce65cd8f5a6120830294b3cf0e0f0e90efa4358b"
   },
   "urls": {
     "site": "https://motion-lab.jtech-co.workers.dev/dist/index.html",
@@ -52,16 +52,16 @@
     "projectSource": "https://github.com/Protocol314/Motion-Lab"
   },
   "catalog": {
-    "total": 14084,
-    "motion": 4170,
-    "design": 8538,
-    "references": 1376,
-    "designSystems": 84,
-    "sourceProjects": 360,
-    "storedAssets": 12708,
+    "total": 15652,
+    "motion": 4675,
+    "design": 8666,
+    "references": 2311,
+    "designSystems": 134,
+    "sourceProjects": 265,
+    "storedAssets": 13341,
     "aliases": 243,
-    "bytes": 152274403,
-    "sha256": "7fe51bc5e5cfa90fc3e896aa3259767d7f5b75623362320e4ee7d72759970ca3",
+    "bytes": 165070009,
+    "sha256": "4322eedf5fc117249cbff936428e7d511c979a90762ac6533a48aef7b0d9ce5a",
     "updatedAt": "2026-12-07",
     "getdesignPublicLinkReferences": 26,
     "obsidianUIReferences": 13,
@@ -71,54 +71,74 @@
       "Origin Kit": 1,
       "coss ui": 56,
       "Componentry": 53
-    }
+    },
+    "sourceUrls": 9463
   },
   "verification": {
     "remoteD1": {
-      "records": 14084,
-      "refs": 1376,
+      "records": 15652,
+      "refs": 2311,
       "nonpublic": 0,
-      "indexed": 14084,
+      "indexed": 15652,
       "aliases": 243,
       "quickCheck": "ok",
-      "newReferences": 131
+      "databaseId": "e87c82b5-467a-4bb8-ba7d-f7e3f1fb5173",
+      "databaseBytes": 90558464,
+      "allIdsAndLinksMatched": 15652,
+      "domainsAndAssetTypesMatched": 15652,
+      "newEntriesMatched": 1568,
+      "metadataMatched": true
     },
-    "publishedSourceCommit": "e7f5a1eb31144b2fb7ccaccdafd98824818028bc",
-    "liveSearch": {
-      "Beautiful UI": 21,
-      "Origin Kit": 1,
-      "coss ui": 56,
-      "Componentry": 53
-    },
-    "publishedReadmeFiles": [
-      "README.md",
-      "README-KO.md",
-      "docs/assets/catalog-composition.svg"
-    ],
-    "homepageChart": {
-      "checkedInBrowser": true,
-      "ready": true,
-      "total": 14084,
-      "motion": {
-        "count": 4170,
-        "share": "29.6%"
-      },
-      "design": {
-        "count": 8538,
-        "share": "60.6%"
-      },
-      "references": {
-        "count": 1376,
-        "share": "9.8%"
+    "publishedSourceCommit": "a28c323eb9340756e8c478343fb3472cb083d0a0",
+    "github": {
+      "sourceCommit": "a28c323eb9340756e8c478343fb3472cb083d0a0",
+      "allAuthorsVerified": 8,
+      "contributors": [
+        "Protocol314"
+      ],
+      "matchedFiles": {
+        "README.md": "2471c033790480bfd3a996a7d3802c82bd114d05e7fe2c9bd9df7e1c42d362b2",
+        "README-KO.md": "1bb70643a91583d0c3aba5b52a978413295c8c615a1fd2efd64f3d45459e892c",
+        "docs/assets/catalog-composition.svg": "aefae132f3c06bb4886cfed9e27f4eecfd6a290417e8101f2086957d7c4ce59c"
       }
     },
-    "catalogTransfer": {
-      "stagedSha256Matched": true,
-      "liveEtagAndLength": "matched",
-      "etagAnd304": "passed",
-      "liveSampleBytesMatched": 262144,
-      "liveSampleSha256": "27e2fca396ccfd4f4d0e1db908bf8138142c5ab0749a54290ba23b1169045c63"
+    "homepageChart": {
+      "checkedInBrowser": false,
+      "verificationMethod": "Live HTML, CSS, JS and stats matched byte-for-byte. Executed loadComposition and renderComposition from the matching home.js with simulated DOM elements in Node for ko and en. Browser attachment timed out.",
+      "svgSegmentsMatched": true,
+      "liveAssetSha256": {
+        "index.html": "10b53d2bb50463d025193fff8556409a25b56c39b63083a3d816649c2bfaaa9e",
+        "home.js": "81286ab27cd96cc920e0aa82110d5c0122e25641862cfd8c5db17e07a73e312b",
+        "home.css": "20fe4b262e07d4f9ae30af23b37ebc608f19e1d7e895e4fa67c7a264d37042b2",
+        "catalog-stats.json": "714cdb105a8db03be9f184171e20967621106067a80dc3144de91350514c435e"
+      },
+      "ready": true,
+      "total": 15652,
+      "motion": {
+        "count": 4675,
+        "share": "29.9%"
+      },
+      "design": {
+        "count": 8666,
+        "share": "55.4%"
+      },
+      "references": {
+        "count": 2311,
+        "share": "14.8%"
+      }
     },
+    "liveApiAndHomeStatsMatch": true,
+    "pagesMatch": true,
+    "liveSamples": [
+      "dec07-gl-accretiondisk",
+      "dec07-handbook-counter-animation",
+      "dec07-lucide-asterism",
+      "getdesign-algolia-design-md",
+      "ref-dec-motion-js-curtains-showcase",
+      "ref-dec-react-bits-animated-content",
+      "ref-refresh-20261207-hyperframes-agent-cursor",
+      "ref-dec-web-three-webgpu-impostors"
+    ],
     "originProtections": {
       "privatePathsReturned404": [
         "/.env",
@@ -129,22 +149,37 @@
       ],
       "securityHeaders": true
     },
+    "catalogTransfer": {
+      "stagedSha256Matched": true,
+      "liveEtagAndLength": "matched",
+      "etagAnd304": "passed",
+      "liveSampleBytesMatched": 262144,
+      "liveSampleSha256": "27e2fca396ccfd4f4d0e1db908bf8138142c5ab0749a54290ba23b1169045c63"
+    },
     "localTests": {
-      "referenceReview": 16,
-      "readmeAssets": 6,
+      "referenceReviewAndReadmeAndSourcesAndRefresh": 40,
       "worker": 25,
       "referenceUI": "passed",
       "catalog": "passed"
     }
   },
-  "reviewEvidence": "data/upstream/web-ui-libraries",
-  "stageEvidence": ".review-evidence/web-ui-libraries-release-20261207/stage-manifest.json",
+  "reviewEvidence": "data/upstream/refresh-20261207",
+  "refreshReport": "data/source-refresh-report-20261207.json",
+  "added": {
+    "motion": 505,
+    "design": 128,
+    "reference": 935
+  },
+  "stageEvidence": ".review-evidence/catalog-refresh-release-20261207/stage-manifest.json",
   "publishedReferenceManifests": [
     "data/design-diversity-reference-items.json",
     "data/refresh-20261130-reference-items.json",
     "data/3dtextures-followup-20261130-reference-items.json",
     "data/obsidianui-reference-items.json",
-    "data/web-ui-reference-items.json"
+    "data/web-ui-reference-items.json",
+    "data/dec-motion-reference-items.json",
+    "data/dec-web-reference-items.json",
+    "data/refresh-20261207-reference-items.json"
   ],
   "gitPushPerformed": true
 }
